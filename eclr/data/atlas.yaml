@@ -1,0 +1,24 @@
+# Settings of the ECLR atlas. It has no repository of its own: it lives in
+# the folder eclr/ of the ICCV atlas, and its page is docs/eclr/
+# (build: ATLAS_SUB=eclr). Made by tools/import_workshops.py.
+id: eclr
+short: "ECLR"
+name: "Workshop on Efficient Computing under Limited Resources: Visual Computing"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ICCV_atlas
+site: https://atlas-science.github.io/ICCV_atlas/eclr/
+intro: >-
+  Every circle is a person who took part in ECLR, the Workshop on Efficient Computing under Limited Resources: Visual Computing.
+  It is about computer vision with little memory, power and data.
+  It was held together with ICCV, the IEEE/CVF International Conference on Computer Vision (2025), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own, and from the open archive of the
+  Computer Vision Foundation.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes of the workshops (sessions, session chairs, and for many years the invited talks).
+talks_note: >-
+  Invited talks, organizers, demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

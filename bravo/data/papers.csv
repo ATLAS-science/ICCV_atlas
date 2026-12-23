@@ -1,0 +1,15 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,On the Interplay of Convolutional Padding and Adversarial Robustness,Paul Gavrikov; Janis Keuper,,,bravo2023.txt
+1,2023,paper,What Does Really Count? Estimating Relevance of Corner Cases for Semantic Segmentation in Automated Driving,Jasmin Breitenstein; Florian Heidecker; Maria Lyssenko; Daniel Bogdoll; Maarten Bieshaar; J. Marius Zöllner; Bernhard Sick; Tim Fingscheidt,,,bravo2023.txt
+1,2023,paper,GPS-GLASS: Learning Nighttime Semantic Segmentation Using Daytime Video and GPS data,Hongjae Lee; Changwoo Han; Jun-Sang Yoo; Seung-Won Jung,,,bravo2023.txt
+1,2023,paper,Camera-Based Road Snow Coverage Estimation,Kai Cordes; Hellward Broszio,,,bravo2023.txt
+1,2023,paper,You can have your ensemble and run it too - Deep Ensembles Spread Over Time,Isak Meding; Alexander Bodin; Adam Tonderski; Joakim Johnander; Christoffer Petersson; Lennart Svensson,,,bravo2023.txt
+1,2023,paper,T-FFTRadNet: Object Detection with Swin Vision Transformers from Raw ADC Radar Signals,James Giroux; Martin Bouchard; Robert Laganière,,,bravo2023.txt
+1,2023,paper,Unsupervised Domain Adaptation for Self-Driving from Past Traversal Features,Travis Zhang; Katie Luo; Cheng Perng Phoo; Yurong You; Wei-Lun Chao; Bharath Hariharan; Mark E. Campbell; Kilian Q. Weinberger,,,bravo2023.txt
+1,2023,paper,Introspection of 2D Object Detection using Processed Neural Activation Patterns in Automated Driving Systems,Hakan Yekta Yatbaz; Mehrdad Dianati; Konstantinos Koufos; Roger Woodman,,,bravo2023.txt
+1,2023,paper,Synthetic Dataset Acquisition for a Specific Target Domain,Joshua Niemeijer; Sudhanshu Mittal; Thomas Brox,,,bravo2023.txt
+1,2023,paper,Anomaly-Aware Semantic Segmentation via Style-Aligned OoD Augmentation,Dan Zhang; Kaspar Sakmann; William Beluch; Robin Hutmacher; Yumeng Li,,,bravo2023.txt
+1,2023,paper,An Empirical Analysis of Range for 3D Object Detection,Neehar Peri; Mengtian Li; Benjamin Wilson; Yu-Xiong Wang; James Hays; Deva Ramanan,,,bravo2023.txt
+1,2023,paper,On Offline Evaluation of 3D Object Detection for Autonomous Driving,Tim Schreier; Katrin Renz; Andreas Geiger; Kashyap Chitta,,,bravo2023.txt
+1,2023,paper,Identifying Systematic Errors in Object Detectors with the SCROD Pipeline,Valentyn Boreiko; Matthias Hein; Jan Hendrik Metzen,,,bravo2023.txt
+1,2023,paper,Sensitivity analysis of AI-based algorithms for autonomous driving on optical wavefront aberrations induced by the windshield,Dominik Werner Wolf; Markus Ulrich; Nikhil Kapoor,,,bravo2023.txt

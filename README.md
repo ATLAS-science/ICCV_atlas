@@ -22,7 +22,7 @@ The papers of 19 of the 20 conferences, from 1988 to 2025. The exact numbers of 
 From the programmes of the conferences: the sessions of 2003, 2009, 2017, 2019, 2023 and 2025, the session chairs of 2017 and
 2019, keynotes, panels and tutorials with their organizers.
 
-**Workshops**: 141 workshops that were held only together with ICCV (1998-2025) are atlases of their own, because each has its
+**Workshops**: 129 workshops that were held only together with ICCV (1998-2025) are atlases of their own, because each has its
 own organizers and programme committee: see the list in [WORKSHOPS.md](WORKSHOPS.md). Their papers are not counted as ICCV
 papers. Workshops that were also held with other conferences are in
 [CV-Workshops_atlas](https://github.com/ATLAS-science/CV-Workshops_atlas).

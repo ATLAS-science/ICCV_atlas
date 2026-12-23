@@ -1,0 +1,36 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Progressive Feature Adjustment for Semi-supervised Learning from Pretrained Models,Hai-Ming Xu; Lingqiao Liu; Hao Chen; Ehsan Abbasnejad; Rafael Felix,,,vcl2023.txt
+1,2023,paper,OpenIncrement: A Unified Framework for Open Set Recognition and Deep Class-Incremental Learning,Jiawen Xu; Claas Grohnfeldt; Odej Kao,,,vcl2023.txt
+1,2023,paper,Transformer-Based Sensor Fusion for Autonomous Driving: A Survey,Apoorv Singh,,,vcl2023.txt
+1,2023,paper,Trajectory-Prediction with Vision: A Survey,Apoorv Singh,,,vcl2023.txt
+1,2023,paper,Memory-augmented Variational Adaptation for Online Few-shot Segmentation,Jie Liu; Yingjun Du; Zehao Xiao; Cees G. M. Snoek; Jan-Jakob Sonke; Efstratios Gavves,,,vcl2023.txt
+1,2023,paper,Instant Continual Learning of Neural Radiance Fields,Ryan Po; Zhengyang Dong; Alexander W. Bergman; Gordon Wetzstein,,,vcl2023.txt
+1,2023,paper,ScrollNet: Dynamic Weight Importance for Continual Learning,Fei Yang; Kai Wang; Joost van de Weijer,,,vcl2023.txt
+1,2023,paper,Identification of Novel Classes for Improving Few-Shot Object Detection,Zeyu Shangguan; Mohammad Rostami,,,vcl2023.txt
+1,2023,paper,SAM-Adapter: Adapting Segment Anything in Underperformed Scenes,Tianrun Chen; Lanyun Zhu; Chaotao Ding; Runlong Cao; Yan Wang; Shangzhan Zhang; Zejian Li; Lingyun Sun; Ying Zang; Papa Mao,,,vcl2023.txt
+1,2023,paper,Experience Replay as an Effective Strategy for Optimizing Decentralized Federated Learning,Matteo Pennisi; Federica Proietto Salanitri; Giovanni Bellitto; Concetto Spampinato; Simone Palazzo; Bruno Casella; Marco Aldinucci,,,vcl2023.txt
+1,2023,paper,Clustering-based Domain-Incremental Learning,Christiaan Lamers; René Vidal; Nabil Belbachir; Niki van Stein; Thomas Bäck; Paris Giampouras,,,vcl2023.txt
+1,2023,paper,Multimodal Parameter-Efficient Few-Shot Class Incremental Learning,Marco D'Alessandro; Alberto Alonso; Enrique Calabrés; Mikel Galar,,,vcl2023.txt
+1,2023,paper,Multi-Task Hypergraphs for Semi-supervised Learning using Earth Observations,Mihai Cristian Pîrvu; Alina Marcu; Alexandra Dobrescu; Nabil Belbachir; Marius Leordeanu,,,vcl2023.txt
+1,2023,paper,Multi-Task Consistency for Active Learning,Aral Hekimoglu; Philipp Friedrich; Walter Zimmer; Michael Schmidt; Alvaro Marcos-Ramiro; Alois Knoll,,,vcl2023.txt
+1,2023,paper,Class-Incremental Learning using Diffusion Model for Distillation and Replay,Quentin Jodelet; Xin Liu; Yin Jun Phua; Tsuyoshi Murata,,,vcl2023.txt
+1,2023,paper,Flashback for Continual Learning,Leila Mahmoodi; Mehrtash Harandi; Peyman Moghadam,,,vcl2023.txt
+1,2023,paper,Continual Evidential Deep Learning for Out-of-Distribution Detection,Eduardo Aguilar; Bogdan Raducanu; Petia Radeva; Joost van de Weijer,,,vcl2023.txt
+1,2023,paper,Continual Learning with Deep Streaming Regularized Discriminant Analysis,Joe Khawand; Peter Hanappe; David Colliaux,,,vcl2023.txt
+1,2023,paper,FedRCIL: Federated Knowledge Distillation for Representation based Contrastive Incremental Learning,Athanasios Psaltis; Christos Chatzikonstantinou; Charalampos Z. Patrikakis; Petros Daras,,,vcl2023.txt
+1,2023,paper,SATHUR: Self Augmenting Task Hallucinal Unified Representation for Generalized Class Incremental Learning,Sathursan Kanagarajah; Thanuja D. Ambegoda; Ranga Rodrigo,,,vcl2023.txt
+1,2023,paper,Memory Population in Continual Learning via Outlier Elimination,Julio Hurtado; Alain Raymond-Saez; Vladimir Araujo; Vincenzo Lomonaco; Alvaro Soto; Davide Bacciu,,,vcl2023.txt
+1,2023,paper,AR-TTA: A Simple Method for Real-World Continual Test-Time Adaptation,Damian Sójka; Sebastian Cygert; Bartlomiej Twardowski; Tomasz Trzcinski,,,vcl2023.txt
+1,2023,paper,Looking through the past: better knowledge retention for generative replay in continual learning,Valeriya Khan; Sebastian Cygert; Bartlomiej Twardowski; Tomasz Trzcinski,,,vcl2023.txt
+1,2023,paper,Decision Boundary Optimization for Few-shot Class-Incremental Learning,Chenxu Guo; Qi Zhao; Shuchang Lyu; Binghao Liu; Chunlei Wang; Lijiang Chen; Guangliang Cheng,,,vcl2023.txt
+1,2023,paper,Adapt Your Teacher: Improving Knowledge Distillation for Exemplar-free Continual Learning,Filip Szatkowski; Mateusz Pyla; Marcin Przewiezlikowski; Sebastian Cygert; Bartlomiej Twardowski; Tomasz Trzcinski,,,vcl2023.txt
+1,2023,paper,A Comprehensive Empirical Evaluation on Online Continual Learning,Albin Soutif-Cormerais; Antonio Carta; Andrea Cossu; Julio Hurtado; Vincenzo Lomonaco; Joost van de Weijer; Hamed Hemati,,,vcl2023.txt
+1,2023,paper,TKIL: Tangent Kernel Optimization for Class Balanced Incremental Learning,Jinlin Xiang; Eli Shlizerman,,,vcl2023.txt
+1,2023,paper,Improving Replay Sample Selection and Storage for Less Forgetting in Continual Learning,Daniel Brignac; Niels Lobo; Abhijit Mahalanobis,,,vcl2023.txt
+1,2023,paper,Selective Freezing for Efficient Continual Learning,Amelia Sorrenti; Giovanni Bellitto; Federica Proietto Salanitri; Matteo Pennisi; Concetto Spampinato; Simone Palazzo,,,vcl2023.txt
+1,2023,paper,Confusion Mixup Regularized Multimodal Fusion Network for Continual Egocentric Activity Recognition,Hanxin Wang; Shuchang Zhou; Qingbo Wu; Hongliang Li; Fanman Meng; Linfeng Xu; Heqian Qiu,,,vcl2023.txt
+1,2023,paper,Margin Contrastive Learning with Learnable-Vector for Continual Learning,Kotaro Nagata; Kazuhiro Hotta,,,vcl2023.txt
+1,2023,paper,A Simple Signal for Domain Shift,Goirik Chakrabarty; Manogna Sreenivas; Soma Biswas,,,vcl2023.txt
+1,2023,paper,On the Effectiveness of LayerNorm Tuning for Continual Learning in Vision Transformers,Thomas De Min; Massimiliano Mancini; Karteek Alahari; Xavier Alameda-Pineda; Elisa Ricci,,,vcl2023.txt
+1,2023,paper,Comparative Study of Natural Replay and Experience Replay in Online Object Detection,Baptiste Wagner; Denis Pellerin; Sylvain Huet,,,vcl2023.txt
+1,2023,paper,Unseen And Adverse Outdoor Scenes Recognition Through Event-based Captions,Hidetomo Sakaino,,,vcl2023.txt

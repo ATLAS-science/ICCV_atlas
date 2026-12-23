@@ -1,0 +1,6 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Scalable MAV Indoor Reconstruction with Neural Implicit Surfaces,Haoda Li; Puyuan Yi; Yunhao Liu; Avideh Zakhor,,,cvaad2023.txt
+1,2023,paper,"PanoStyle: Semantic, Geometry-Aware and Shading Independent Photorealistic Style Transfer for Indoor Panoramic Scenes",Muhammad Tukur; Atiq ur Rehman; Giovanni Pintore; Enrico Gobbetti; Jens Schneider; Marco Agus,,,cvaad2023.txt
+1,2023,paper,MARL: Multi-scale Archetype Representation Learning for Urban Building Energy Modeling,Xinwei Zhuang; Zixun Huang; Wentao Zeng; Luisa Caldas,,,cvaad2023.txt
+1,2023,paper,SSIG: A Visually-Guided Graph Edit Distance for Floor Plan Similarity,Casper C. J. van Engelenburg; Seyran Khademi; Jan C. van Gemert,,,cvaad2023.txt
+1,2023,paper,Floor Plan Reconstruction from Sparse Views: Combining Graph Neural Network with Constrained Diffusion,Arnaud Gueze; Matthieu Ospici; Damien Rohmer; Marie-Paule Cani,,,cvaad2023.txt
