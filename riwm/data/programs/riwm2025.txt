@@ -1,5 +1,8 @@
 # RIWM 2025, held with ICCV 2025
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://openaccess.thecvf.com/ICCV2025_workshops/RIWM (which papers belong to the workshop; read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet (programme not read).
+# source: https://iccv.thecvf.com/virtual/2025/events/workshop (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
 A Multimodal Physics-Informed Neural Network Approach for Mean Radiant Temperature Modeling | Pouya Shaeri {Pouya Shaeri Dblpdidxjaai}; Saud AlKhaled {Saud AlKhaled Dblpeabxjefh}; Ariane Middel {Ariane Middel Dblpedxgijb}
+@session Organizers |
+@talk Organizing committee | Shixiang Tang {Shixiang Tang Dblpcgaxghfh} [organizer]; Thu Nguyen-Phuoc {Thu Nguyen-Phuoc Dblpcccxdaaa} [organizer]; Zhenfei Yin {Zhenfei Yin Dblpchbxaggj} [organizer]; Amir Bar {Amir Bar Dblphdxbbabb} [organizer]; Pengyu Zhang [organizer]; Xu Jia {Xu Jia Dblpjfxdgbgybc} [organizer]; Yutong Bai {Yutong Bai Dblpcbgxiedb} [organizer]; Lian Xu {Lian Xu Dblpcbcxcfhb} [organizer]; Francesco Ferroni {Francesco Ferroni Dblpbegxjejf} [organizer]; Flora Salim {Flora Salim Dblpaixbffe} [organizer]; Tinne Tuytelaars {Tinne Tuytelaars Dblphjxcdic} [organizer]; Jiajun Wu {Jiajun Wu Dblpbbhxehgi} [organizer]; Huchuan Lu {Huchuan Lu Dblpgexgijg} [organizer]; Yanyong Zhang {Yanyong Zhang Dblpeexchjj} [organizer]; Philip H.S. Torr {Philip H.S. Torr Dblptxphiliphstorr} [organizer]; Trevor Darrell {Trevor Darrell Dblpdxtrevordarrell} [organizer]

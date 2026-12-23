@@ -11,8 +11,13 @@ different: []
 info:
 # dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
   - {id: name:ali-kargarandehkordi-dblpdecxjagg, dblp: "342/9066"}
+  - {id: name:chen-yi-lu-dblpdfexecde, dblp: "354/4234"}
   - {id: name:dennis-paul-wall-dblpghxceee, dblp: "67/2444"}
+  - {id: name:dinesh-manocha-dblpmxdineshmanocha, dblp: "m/DineshManocha"}
   - {id: name:huaijin-chen-dblpbjbxegbb, dblp: "191/4611"}
+  - {id: name:ishita-dasgupta-dblpbgjxgcbiyc, dblp: "169/6218-2"}
+  - {id: name:kunjal-panchal-dblpchhxgdic, dblp: "277/6382"}
+  - {id: name:mehrab-tanjim-dblpechxdiei, dblp: "427/3848"}
   - {id: name:mohammed-jawwadul-islam-dblpebdxbibg, dblp: "413/1816"}
   - {id: name:montasir-chowdhury-dblpebdxdbia, dblp: "413/3180"}
   - {id: name:nicolas-aziere-dblpcfaxeeca, dblp: "250/4420"}
@@ -29,6 +34,7 @@ info:
   - {id: name:tashfia-sikder-dblpebdxcdeh, dblp: "413/2347"}
   - {id: name:tieqiao-wang-dblpciixhhdi, dblp: "288/7738"}
   - {id: name:ummay-maria-muna-dblpeafxabej, dblp: "405/0149"}
+  - {id: name:uttaran-bhattacharya-dblpccaxhhee, dblp: "220/7744"}
   - {id: name:yang-qian-dblpjgxcafe, dblp: "96/2054"}
   - {id: name:yinan-sun-dblpbcxiaac, dblp: "12/8002"}
   - {id: name:zain-jabbar-dblpdgixhbcc, dblp: "368/7122"}

@@ -10,13 +10,19 @@ same: []
 different: []
 info:
 # dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:andrew-melnik-dblpcbixffhb, dblp: "218/5571"}
   - {id: name:arslan-artykov-dblpebbxbfgb, dblp: "411/1561"}
+  - {id: name:chen-geng-dblpbcgxhibbyb, dblp: "126/7811-1"}
   - {id: name:clementin-boittiaux-dblpciaxedjb, dblp: "280/4391"}
+  - {id: name:jiayi-liu-dblpajxcehyg, dblp: "09/247-6"}
   - {id: name:jie-hong-dblpidxddhh, dblp: "83/3377"}
   - {id: name:jing-zhang-dblpafxdejjyfc, dblp: "05/3499-52"}
   - {id: name:jinguang-tong-dblpdaixfifi, dblp: "308/5858"}
   - {id: name:lars-petersson-dblpbixfeif, dblp: "18/5485"}
+  - {id: name:lei-ke-dblpcgxfccf, dblp: "26/5225"}
   - {id: name:qing-zhang-dblpgixbecj, dblp: "68/1429"}
+  - {id: name:qirui-wu-dblpchbxdbdg, dblp: "271/3136"}
   - {id: name:vincent-lepetit-dblpiaxfffg, dblp: "80/5556"}
   - {id: name:vivien-rolland-dblpdbdxijcf, dblp: "313/8925"}
   - {id: name:xuesong-li-dblphgxfifiyb, dblp: "76/5858-1"}
+  - {id: name:yujin-chen-dblpcbbxidfj, dblp: "211/8359"}

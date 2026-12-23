@@ -61,11 +61,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:jon-yngve-hardeberg-dblpjcxfheb",
-   "name": "Jon Yngve Hardeberg",
+   "id": "name:takeshi-oishi-dblpghxcde",
+   "name": "Takeshi Oishi",
    "aliases": [],
    "dblp": [
-    "92/5741"
+    "67/234"
    ],
    "orcid": "",
    "affiliations": [],
@@ -85,11 +85,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:ramesh-ashok-tabib-dblpcfdxjjdi",
-   "name": "Ramesh Ashok Tabib",
+   "id": "name:jon-yngve-hardeberg-dblpjcxfheb",
+   "name": "Jon Yngve Hardeberg",
    "aliases": [],
    "dblp": [
-    "253/9938"
+    "92/5741"
    ],
    "orcid": "",
    "affiliations": [],
@@ -97,11 +97,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:takeshi-oishi-dblpghxcde",
-   "name": "Takeshi Oishi",
+   "id": "name:ramesh-ashok-tabib-dblpcfdxjjdi",
+   "name": "Ramesh Ashok Tabib",
    "aliases": [],
    "dblp": [
-    "67/234"
+    "253/9938"
    ],
    "orcid": "",
    "affiliations": [],
@@ -162,6 +162,66 @@
    "aliases": [],
    "dblp": [
     "49/10275"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guillaume-caron-dblpffxhhdg",
+   "name": "Guillaume Caron",
+   "aliases": [],
+   "dblp": [
+    "55/7736"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jiawan-zhang-dblpjhxbhbb",
+   "name": "Jiawan Zhang",
+   "aliases": [],
+   "dblp": [
+    "97/1711"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:roberto-scopigno-dblpgexeehb",
+   "name": "Roberto Scopigno",
+   "aliases": [],
+   "dblp": [
+    "64/4471"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shaodi-you-dblphcxhjfa",
+   "name": "Shaodi You",
+   "aliases": [],
+   "dblp": [
+    "72/7950"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tianxiu-yu-dblpceexjjjh",
+   "name": "Tianxiu Yu",
+   "aliases": [],
+   "dblp": [
+    "244/9997"
    ],
    "orcid": "",
    "affiliations": [],
@@ -565,18 +625,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:guillaume-caron-dblpffxhhdg",
-   "name": "Guillaume Caron",
-   "aliases": [],
-   "dblp": [
-    "55/7736"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:hanan-elnaghy-dblpbgdxafgb",
    "name": "Hanan ElNaghy",
    "aliases": [],
@@ -726,18 +774,6 @@
    "aliases": [],
    "dblp": [
     "96/2744"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:jiawan-zhang-dblpjhxbhbb",
-   "name": "Jiawan Zhang",
-   "aliases": [],
-   "dblp": [
-    "97/1711"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1189,18 +1225,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:roberto-scopigno-dblpgexeehb",
-   "name": "Roberto Scopigno",
-   "aliases": [],
-   "dblp": [
-    "64/4471"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:roni-shweka-dblpbdxjfja",
    "name": "Roni Shweka",
    "aliases": [],
@@ -1290,18 +1314,6 @@
    "aliases": [],
    "dblp": [
     "49/11067"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:shaodi-you-dblphcxhjfa",
-   "name": "Shaodi You",
-   "aliases": [],
-   "dblp": [
-    "72/7950"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1446,18 +1458,6 @@
    "aliases": [],
    "dblp": [
     "21/4786"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:tianxiu-yu-dblpceexjjjh",
-   "name": "Tianxiu Yu",
-   "aliases": [],
-   "dblp": [
-    "244/9997"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1667,6 +1667,40 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:takeshi-masuda-dblpjgxcbbdyb",
+   "name": "Takeshi Masuda",
+   "aliases": [],
+   "dblp": [
+    "96/2113-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rei-kawakami-dblpgjxgiic",
+   "name": "Rei Kawakami",
+   "aliases": [],
+   "dblp": [
+    "69/6882"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:xudong-wang",
+   "name": "Xudong Wang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -2091,6 +2125,63 @@
    ]
   },
   {
+   "id": "eheritage2017:006",
+   "edition": 2,
+   "year": 2017,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "eheritage2017:007",
+   "edition": 2,
+   "year": 2017,
+   "kind": "invited",
+   "title": "3D Digitization – Publishing and Analysing Results on the Web?",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:roberto-scopigno-dblpgexeehb",
+     "as_printed": "Roberto Scopigno"
+    }
+   ]
+  },
+  {
+   "id": "eheritage2017:008",
+   "edition": 2,
+   "year": 2017,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "eheritage2017:009",
+   "edition": 2,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:takeshi-masuda-dblpjgxcbbdyb",
+     "as_printed": "Takeshi Masuda",
+     "role": "organizer"
+    },
+    {
+     "id": "name:takeshi-oishi-dblpghxcde",
+     "as_printed": "Takeshi Oishi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:guillaume-caron-dblpffxhhdg",
+     "as_printed": "Guillaume Caron",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
    "id": "eheritage2019:000",
    "edition": 3,
    "year": 2019,
@@ -2195,6 +2286,70 @@
     {
      "id": "name:jiawan-zhang-dblpjhxbhbb",
      "as_printed": "Jiawan Zhang"
+    }
+   ]
+  },
+  {
+   "id": "eheritage2019:004",
+   "edition": 3,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "eheritage2019:005",
+   "edition": 3,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:katsushi-ikeuchi-dblpeexehhb",
+     "as_printed": "Katsushi Ikeuchi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:xudong-wang",
+     "as_printed": "Xudong Wang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:takeshi-masuda-dblpjgxcbbdyb",
+     "as_printed": "Takeshi Masuda",
+     "role": "organizer"
+    },
+    {
+     "id": "name:takeshi-oishi-dblpghxcde",
+     "as_printed": "Takeshi Oishi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:guillaume-caron-dblpffxhhdg",
+     "as_printed": "Guillaume Caron",
+     "role": "organizer"
+    },
+    {
+     "id": "name:rei-kawakami-dblpgjxgiic",
+     "as_printed": "Rei Kawakami",
+     "role": "organizer"
+    },
+    {
+     "id": "name:shaodi-you-dblphcxhjfa",
+     "as_printed": "Shaodi You",
+     "role": "organizer"
+    },
+    {
+     "id": "name:tianxiu-yu-dblpceexjjjh",
+     "as_printed": "Tianxiu Yu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jiawan-zhang-dblpjhxbhbb",
+     "as_printed": "Jiawan Zhang",
+     "role": "organizer"
     }
    ]
   },

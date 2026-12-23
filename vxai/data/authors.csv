@@ -1,6 +1,7 @@
 person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
 name:jihyeun-yoon-dblpceixcagb,Jihyeun Yoon,,2,0,0,0,0,0,0,2019,2019,2019,5,3,high,one spelling of the name
 name:kyungyul-kim-dblpceixchjg,Kyungyul Kim,,2,0,0,0,0,0,0,2019,2019,2019,5,3,high,one spelling of the name
+name:seong-whan-lee-dblplxseongwhanlee,Seong-Whan Lee,,1,0,0,0,0,1,0,2019,2019,2019,2,11,high,one spelling of the name
 name:alexandros-stergiou-dblpcahxaehh,Alexandros Stergiou,,1,0,0,0,0,0,0,2019,2019,2019,5,1,high,one spelling of the name
 name:anastasia-ianina-dblpcegxejie,Anastasia Ianina,,1,0,0,0,0,0,0,2019,2019,2019,3,5,high,one spelling of the name
 name:asma-ghandeharioun-dblpbcexdbba,Asma Ghandeharioun,,1,0,0,0,0,0,0,2019,2019,2019,3,6,high,one spelling of the name
@@ -41,7 +42,6 @@ name:ruth-fong-dblpbjixafai,Ruth Fong,,1,0,0,0,0,0,0,2019,2019,2019,0,13,high,on
 name:ryohei-kuroki-dblpccfxffbh,Ryohei Kuroki,,1,0,0,0,0,0,0,2019,2019,2019,2,9,high,one spelling of the name
 name:sachiko-nakamura-dblpcfbxfeed,Sachiko Nakamura,,1,0,0,0,0,0,0,2019,2019,2019,8,0,high,one spelling of the name
 name:seiichi-uchida-dblpahxcdib,Seiichi Uchida,,1,0,0,0,0,0,0,2019,2019,2019,2,9,high,one spelling of the name
-name:seong-whan-lee-dblplxseongwhanlee,Seong-Whan Lee,,1,0,0,0,0,0,0,2019,2019,2019,2,11,high,one spelling of the name
 name:sergey-i-nikolenko-dblpfaxbiha,Sergey I. Nikolenko,,1,0,0,0,0,0,0,2019,2019,2019,3,5,high,one spelling of the name
 name:seunghyeon-jeon-dblpcccxbhai,Seunghyeon Jeon,,1,0,0,0,0,0,0,2019,2019,2019,5,2,high,one spelling of the name
 name:sin-han-kang-dblpcejxicjc,Sin-Han Kang,,1,0,0,0,0,0,0,2019,2019,2019,2,11,high,one spelling of the name
@@ -59,3 +59,10 @@ name:younghak-shin-dblpbggxjffc,Younghak Shin,,1,0,0,0,0,0,0,2019,2019,2019,4,3,
 name:yuji-adachi-dblpafxbeid,Yuji Adachi,,1,0,0,0,0,0,0,2019,2019,2019,8,0,high,one spelling of the name
 name:yunhua-lu-dblpefxcjfh,Yunhua Lu,,1,0,0,0,0,0,0,2019,2019,2019,3,8,high,one spelling of the name
 name:alvaro-parafita-dblpcejxcghh,Álvaro Parafita,,1,0,0,0,0,0,0,2019,2019,2019,1,12,high,one spelling of the name
+name:bohyung-han-dblphdxeiia,Bohyung Han,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:david-bau-dblpehxdgbe,David Bau,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:jaesik-choi-dblpbdxbeac,Jaesik Choi,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:klaus-robert-muller-dblpmxkrmuller,Klaus-Robert Müller,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:ludwig-schubert-dblpbdbxbgja,Ludwig Schubert,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:seongju-hwang-dblpdffxccbg,Seongju Hwang,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:yong-man-ro-dblpacxbccb,Yong Man Ro,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"

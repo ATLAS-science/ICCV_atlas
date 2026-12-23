@@ -7,3 +7,5 @@ edition,year,kind,title,people,session,track,programme
 1,2019,paper,Scene Graph Prediction with Limited Labels,Vincent S. Chen; Paroma Varma; Ranjay Krishna; Michael S. Bernstein; Christopher Ré; Li Fei-Fei,,,sgrl2019.txt
 1,2019,paper,Triplet-Aware Scene Graph Embeddings,Brigit Schroeder; Subarna Tripathi; Hanlin Tang,,,sgrl2019.txt
 1,2019,paper,A Topological Graph-Based Representation for Denoising Low Quality Binary Images,Catherine Potts; Liping Yang; Diane Oyen; Brendt Wohlberg,,,sgrl2019.txt
+1,2019,session,Organizers,,,,sgrl2019.txt
+1,2019,talk,Organizing committee,Ranjay Krishna (organizer); Jia Deng (organizer); Michael Bernstein (organizer); Li Fei-Fei (organizer),Organizers,,sgrl2019.txt

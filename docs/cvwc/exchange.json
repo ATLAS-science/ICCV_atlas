@@ -22,6 +22,18 @@
  ],
  "people": [
   {
+   "id": "name:joachim-denzler-dblpdxjoachimdenzler",
+   "name": "Joachim Denzler",
+   "aliases": [],
+   "dblp": [
+    "d/JoachimDenzler"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:andrew-howard-dblpbdjxajih",
    "name": "Andrew Howard",
    "aliases": [],
@@ -267,18 +279,6 @@
    "aliases": [],
    "dblp": [
     "259/4277"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:joachim-denzler-dblpdxjoachimdenzler",
-   "name": "Joachim Denzler",
-   "aliases": [],
-   "dblp": [
-    "d/JoachimDenzler"
    ],
    "orcid": "",
    "affiliations": [],
@@ -644,6 +644,54 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:greg-mori-dblpmxgregmori",
+   "name": "Greg Mori",
+   "aliases": [],
+   "dblp": [
+    "m/GregMori"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hanlin-tang-dblpbhjxddii",
+   "name": "Hanlin Tang",
+   "aliases": [],
+   "dblp": [
+    "179/3388"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jianguo-li-dblphaxgcdhyc",
+   "name": "Jianguo Li",
+   "aliases": [],
+   "dblp": [
+    "70/6237-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:weiyao-lin-dblpecxgajf",
+   "name": "Weiyao Lin",
+   "aliases": [],
+   "dblp": [
+    "42/6095"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -962,6 +1010,50 @@
     {
      "id": "name:lijun-guo-dblpdfxddgc",
      "as_printed": "Lijun Guo"
+    }
+   ]
+  },
+  {
+   "id": "cvwc2019:011",
+   "edition": 1,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "cvwc2019:012",
+   "edition": 1,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:jianguo-li-dblphaxgcdhyc",
+     "as_printed": "Jianguo Li",
+     "role": "organizer"
+    },
+    {
+     "id": "name:weiyao-lin-dblpecxgajf",
+     "as_printed": "Weiyao Lin",
+     "role": "organizer"
+    },
+    {
+     "id": "name:hanlin-tang-dblpbhjxddii",
+     "as_printed": "Hanlin Tang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:greg-mori-dblpmxgregmori",
+     "as_printed": "Greg Mori",
+     "role": "organizer"
+    },
+    {
+     "id": "name:joachim-denzler-dblpdxjoachimdenzler",
+     "as_printed": "Joachim Denzler",
+     "role": "organizer"
     }
    ]
   }

@@ -46,6 +46,30 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:ioannis-a-kakadiaris-dblpcjxbaii",
+   "name": "Ioannis A. Kakadiaris",
+   "aliases": [],
+   "dblp": [
+    "29/1088"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shaogang-gong-dblpbhxedij",
+   "name": "Shaogang Gong",
+   "aliases": [],
+   "dblp": [
+    "17/4389"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:ankan-bansal-dblpbggxbfjf",
    "name": "Ankan Bansal",
    "aliases": [],
@@ -99,18 +123,6 @@
    "aliases": [],
    "dblp": [
     "206/6577"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:ioannis-a-kakadiaris-dblpcjxbaii",
-   "name": "Ioannis A. Kakadiaris",
-   "aliases": [],
-   "dblp": [
-    "29/1088"
    ],
    "orcid": "",
    "affiliations": [],
@@ -238,18 +250,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:shaogang-gong-dblpbhxedij",
-   "name": "Shaogang Gong",
-   "aliases": [],
-   "dblp": [
-    "17/4389"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:silong-peng-dblpaexhhg",
    "name": "Silong Peng",
    "aliases": [],
@@ -320,6 +320,146 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amit-k-roy-chowdhury-dblpcxamitkroychowdhury",
+   "name": "Amit K. Roy Chowdhury",
+   "aliases": [],
+   "dblp": [
+    "c/AmitKRoyChowdhury"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chunhua-shen-dblpfgxbghd",
+   "name": "Chunhua Shen",
+   "aliases": [],
+   "dblp": [
+    "56/1673"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:erik-g-learned-miller-dblplxerikglearnedmiller",
+   "name": "Erik G. Learned-Miller",
+   "aliases": [],
+   "dblp": [
+    "l/ErikGLearnedMiller"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:gerard-medioni-dblpacxdabg",
+   "name": "Gerard Medioni",
+   "aliases": [],
+   "dblp": [
+    "02/3016"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:giuseppe-lisanti-dblpbexigbi",
+   "name": "Giuseppe Lisanti",
+   "aliases": [],
+   "dblp": [
+    "14/8618"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hailin-shi-dblpbhcxbbbc",
+   "name": "Hailin Shi",
+   "aliases": [],
+   "dblp": [
+    "172/1112"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:iacopo-masi-dblpjjxigbh",
+   "name": "Iacopo Masi",
+   "aliases": [],
+   "dblp": [
+    "99/8617"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shengca-liao",
+   "name": "Shengca Liao",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:stan-z-li-dblplxstanzli",
+   "name": "Stan Z. Li",
+   "aliases": [],
+   "dblp": [
+    "l/StanZLi"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tal-hassner-dblpgcxg",
+   "name": "Tal Hassner",
+   "aliases": [],
+   "dblp": [
+    "62/6"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:wanli-ouyang-dblpbhxhjjc",
+   "name": "Wanli Ouyang",
+   "aliases": [],
+   "dblp": [
+    "17/7992"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yang-yang",
+   "name": "Yang Yang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -508,6 +648,164 @@
     {
      "id": "name:kuk-jin-yoon-dblpecxfghh",
      "as_printed": "Kuk-Jin Yoon"
+    }
+   ]
+  },
+  {
+   "id": "chi2017:008",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "chi2017:009",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Landmark Free, Unconstrained Face Recognition With Face Specific Data Augmentation",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:gerard-medioni-dblpacxdabg",
+     "as_printed": "Gerard Medioni"
+    }
+   ]
+  },
+  {
+   "id": "chi2017:010",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Scalability in Person Re-Identification",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:amit-k-roy-chowdhury-dblpcxamitkroychowdhury",
+     "as_printed": "Amit K. Roy Chowdhury"
+    }
+   ]
+  },
+  {
+   "id": "chi2017:011",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Grouping Faces in Movies: Rank-1 Counts Similarity and Erdos-Renyi Clustering",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:erik-g-learned-miller-dblplxerikglearnedmiller",
+     "as_printed": "Erik G. Learned-Miller"
+    }
+   ]
+  },
+  {
+   "id": "chi2017:012",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:ioannis-a-kakadiaris-dblpcjxbaii",
+     "as_printed": "Ioannis A. Kakadiaris"
+    }
+   ]
+  },
+  {
+   "id": "chi2017:013",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Feature and Metric Learning for Person Re-Identification",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:stan-z-li-dblplxstanzli",
+     "as_printed": "Stan Z. Li"
+    },
+    {
+     "id": "name:shengca-liao",
+     "as_printed": "Shengca Liao"
+    },
+    {
+     "id": "name:yang-yang",
+     "as_printed": "Yang Yang"
+    },
+    {
+     "id": "name:hailin-shi-dblpbhcxbbbc",
+     "as_printed": "Hailin Shi"
+    }
+   ]
+  },
+  {
+   "id": "chi2017:014",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "From Multi-Domain Multi-Modal Person Re-Identification to Person Search",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:wanli-ouyang-dblpbhxhjjc",
+     "as_printed": "Wanli Ouyang"
+    }
+   ]
+  },
+  {
+   "id": "chi2017:015",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Sequential Person Recognition in Photos With a Recurrent Neural Network",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:chunhua-shen-dblpfgxbghd",
+     "as_printed": "Chunhua Shen"
+    }
+   ]
+  },
+  {
+   "id": "chi2017:016",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "chi2017:017",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:giuseppe-lisanti-dblpbexigbi",
+     "as_printed": "Giuseppe Lisanti",
+     "role": "organizer"
+    },
+    {
+     "id": "name:iacopo-masi-dblpjjxigbh",
+     "as_printed": "Iacopo Masi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:tal-hassner-dblpgcxg",
+     "as_printed": "Tal Hassner",
+     "role": "organizer"
+    },
+    {
+     "id": "name:shaogang-gong-dblpbhxedij",
+     "as_printed": "Shaogang Gong",
+     "role": "organizer"
     }
    ]
   }

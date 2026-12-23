@@ -8,3 +8,5 @@ edition,year,kind,title,people,session,track,programme
 1,2019,paper,DIFRINT: Deep Iterative Frame Interpolation for Full-Frame Video Stabilization,Jinsoo Choi; In So Kweon,,,mmvamtc2019.txt
 1,2019,paper,Audio-Video Based Emotion Recognition Using Minimum Cost Flow Algorithm,Xuan-Bac Nguyen; Gueesang Lee; Soo-Hyung Kim; Hyung-Jeong Yang,,,mmvamtc2019.txt
 1,2019,paper,Multi-Modal Pyramid Feature Combination for Human Action Recognition,Carlos Roig; Manuel Sarmiento; David Varas; Issey Masuda; Juan Carlos Riveiro; Elisenda Bou-Balust,,,mmvamtc2019.txt
+1,2019,session,Organizers,,,,mmvamtc2019.txt
+1,2019,talk,Organizing committee,Dhiraj Joshi (organizer); Mathew Monfort (organizer); Kandan Ramakrishnan (organizer); Rogério Feris (organizer); David Harwath (organizer); Dan Gutfreund (organizer); Carl Vondrick (organizer); Bolei Zhou (organizer); Hang Zhou (organizer); Zhicheng Yan (organizer); Aude Oliva (organizer),Organizers,,mmvamtc2019.txt

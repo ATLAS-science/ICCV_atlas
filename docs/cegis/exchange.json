@@ -116,6 +116,66 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amelia-katirai-dblpdgcxdcee",
+   "name": "Amelia Katirai",
+   "aliases": [],
+   "dblp": [
+    "362/3244"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kento-masui-dblpcbbxjchj",
+   "name": "Kento Masui",
+   "aliases": [],
+   "dblp": [
+    "211/9279"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mayu-otani-dblphcxbbeic",
+   "name": "Mayu Otani",
+   "aliases": [],
+   "dblp": [
+    "72/11482"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:noa-garcia-dblpcagxggha",
+   "name": "Noa Garcia",
+   "aliases": [],
+   "dblp": [
+    "206/6670"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yankun-wu-dblpbjfxcfig",
+   "name": "Yankun Wu",
+   "aliases": [],
+   "dblp": [
+    "195/2586"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -172,6 +232,50 @@
     {
      "id": "name:bei-yu-dblpcixeffgyb",
      "as_printed": "Bei Yu"
+    }
+   ]
+  },
+  {
+   "id": "cegis2025:002",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "cegis2025:003",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:noa-garcia-dblpcagxggha",
+     "as_printed": "Noa Garcia",
+     "role": "organizer"
+    },
+    {
+     "id": "name:amelia-katirai-dblpdgcxdcee",
+     "as_printed": "Amelia Katirai",
+     "role": "organizer"
+    },
+    {
+     "id": "name:kento-masui-dblpcbbxjchj",
+     "as_printed": "Kento Masui",
+     "role": "organizer"
+    },
+    {
+     "id": "name:mayu-otani-dblphcxbbeic",
+     "as_printed": "Mayu Otani",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yankun-wu-dblpbjfxcfig",
+     "as_printed": "Yankun Wu",
+     "role": "organizer"
     }
    ]
   }

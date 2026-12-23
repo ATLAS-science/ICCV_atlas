@@ -108,6 +108,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:kate-saenko-dblpiixchfe",
+   "name": "Kate Saenko",
+   "aliases": [],
+   "dblp": [
+    "88/2754"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:abu-zaher-md-faridee-dblpcbexfaih",
    "name": "Abu Zaher Md Faridee",
    "aliases": [],
@@ -917,18 +929,6 @@
    "aliases": [],
    "dblp": [
     "303/6522"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:kate-saenko-dblpiixchfe",
-   "name": "Kate Saenko",
-   "aliases": [],
-   "dblp": [
-    "88/2754"
    ],
    "orcid": "",
    "affiliations": [],
@@ -2158,6 +2158,174 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anna-rohrbach-dblpbfcxfbbe",
+   "name": "Anna Rohrbach",
+   "aliases": [],
+   "dblp": [
+    "152/5114"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:boqing-gong-dblpcjxhefh",
+   "name": "Boqing Gong",
+   "aliases": [],
+   "dblp": [
+    "29/7457"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:bryan-plummer-dblpbgdxcdda",
+   "name": "Bryan Plummer",
+   "aliases": [],
+   "dblp": [
+    "163/2330"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:bryan-russell-dblpcghxcchc",
+   "name": "Bryan Russell",
+   "aliases": [],
+   "dblp": [
+    "267/2272"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:deepti-ghadiyaram-dblpbfixjddc",
+   "name": "Deepti Ghadiyaram",
+   "aliases": [],
+   "dblp": [
+    "158/9332"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:derek-hoiem-dblpaixgjei",
+   "name": "Derek Hoiem",
+   "aliases": [],
+   "dblp": [
+    "08/6948"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:grigorios-chrysos-dblphfxgbbhyc",
+   "name": "Grigorios Chrysos",
+   "aliases": [],
+   "dblp": [
+    "75/6117-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:humphrey-shi-dblpbhgxffbg",
+   "name": "Humphrey Shi",
+   "aliases": [],
+   "dblp": [
+    "176/5516"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:juan-c-caicedo-dblphbxfbge",
+   "name": "Juan C. Caicedo",
+   "aliases": [],
+   "dblp": [
+    "71/5164"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kevin-shih-dblpbfexghdi",
+   "name": "Kevin Shih",
+   "aliases": [],
+   "dblp": [
+    "154/6738"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:margrit-betke-dblpbxmargritbetke",
+   "name": "Margrit Betke",
+   "aliases": [],
+   "dblp": [
+    "b/MargritBetke"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:trevor-darrell-dblpdxtrevordarrell",
+   "name": "Trevor Darrell",
+   "aliases": [],
+   "dblp": [
+    "d/TrevorDarrell"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yonatan-bisk-dblpdixjcic",
+   "name": "Yonatan Bisk",
+   "aliases": [],
+   "dblp": [
+    "38/9282"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ziwei-liu-dblpafxgdaayc",
+   "name": "Ziwei Liu",
+   "aliases": [],
+   "dblp": [
+    "05/6300-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -3224,6 +3392,100 @@
     {
      "id": "name:jinwoo-shin-dblpdbxhagc",
      "as_printed": "Jinwoo Shin"
+    }
+   ]
+  },
+  {
+   "id": "iccvfindings2025:031",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "iccvfindings2025:032",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:margrit-betke-dblpbxmargritbetke",
+     "as_printed": "Margrit Betke",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yonatan-bisk-dblpdixjcic",
+     "as_printed": "Yonatan Bisk",
+     "role": "organizer"
+    },
+    {
+     "id": "name:juan-c-caicedo-dblphbxfbge",
+     "as_printed": "Juan C. Caicedo",
+     "role": "organizer"
+    },
+    {
+     "id": "name:grigorios-chrysos-dblphfxgbbhyc",
+     "as_printed": "Grigorios Chrysos",
+     "role": "organizer"
+    },
+    {
+     "id": "name:trevor-darrell-dblpdxtrevordarrell",
+     "as_printed": "Trevor Darrell",
+     "role": "organizer"
+    },
+    {
+     "id": "name:deepti-ghadiyaram-dblpbfixjddc",
+     "as_printed": "Deepti Ghadiyaram",
+     "role": "organizer"
+    },
+    {
+     "id": "name:boqing-gong-dblpcjxhefh",
+     "as_printed": "Boqing Gong",
+     "role": "organizer"
+    },
+    {
+     "id": "name:derek-hoiem-dblpaixgjei",
+     "as_printed": "Derek Hoiem",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ziwei-liu-dblpafxgdaayc",
+     "as_printed": "Ziwei Liu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:bryan-plummer-dblpbgdxcdda",
+     "as_printed": "Bryan Plummer",
+     "role": "organizer"
+    },
+    {
+     "id": "name:anna-rohrbach-dblpbfcxfbbe",
+     "as_printed": "Anna Rohrbach",
+     "role": "organizer"
+    },
+    {
+     "id": "name:bryan-russell-dblpcghxcchc",
+     "as_printed": "Bryan Russell",
+     "role": "organizer"
+    },
+    {
+     "id": "name:kate-saenko-dblpiixchfe",
+     "as_printed": "Kate Saenko",
+     "role": "organizer"
+    },
+    {
+     "id": "name:humphrey-shi-dblpbhgxffbg",
+     "as_printed": "Humphrey Shi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:kevin-shih-dblpbfexghdi",
+     "as_printed": "Kevin Shih",
+     "role": "organizer"
     }
    ]
   }

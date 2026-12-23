@@ -10,3 +10,5 @@ edition,year,kind,title,people,session,track,programme
 1,2019,paper,A Strong Baseline for Tiger Re-ID and its Bag of Tricks,Jiwen Yu; Haibo Su; Junnan Liu; Zhizheng Yang; Zhouyangzi Zhang; Yixin Zhu; Lu Yang; Bingliang Jiao,,,cvwc2019.txt
 1,2019,paper,Fast and Efficient Model for Real-Time Tiger Detection In The Wild,Orest Kupyn; Dmitry Pranchuk,,,cvwc2019.txt
 1,2019,paper,Part-Pose Guided Amur Tiger Re-Identification,Cen Liu; Rong Zhang; Lijun Guo,,,cvwc2019.txt
+1,2019,session,Organizers,,,,cvwc2019.txt
+1,2019,talk,Organizing committee,Jianguo Li (organizer); Weiyao Lin (organizer); Hanlin Tang (organizer); Greg Mori (organizer); Joachim Denzler (organizer),Organizers,,cvwc2019.txt

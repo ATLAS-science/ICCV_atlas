@@ -8,3 +8,5 @@ edition,year,kind,title,people,session,track,programme
 1,2025,paper,SAM-SPJunc: Self-Prompting for Junction Detection in Retinal Images via Radius-Based Representations,Minasadat Attari; Kannappan Palaniappan; Filiz Bunyak,,,biscuit2025.txt
 1,2025,paper,Measuring and Addressing Information Leakage in Concept Bottleneck Models,Raffael Schon; Baptiste Abeloos; Stéphane Herbin,,,biscuit2025.txt
 1,2025,paper,Are Medical Image Generative Models Biologically Trustworthy?,Suhyun Ahn; Wonjung Park; Jinah Park,,,biscuit2025.txt
+1,2025,session,Organizers,,,,biscuit2025.txt
+1,2025,talk,Organizing committee,Romeo Lanzino (organizer); Bardh Prenkaj (organizer); Joanna Materzynska (organizer); Ananya Joshi (organizer); Silvia Zottin (organizer); Axel De Nardin (organizer); Tsui-Wei Weng (organizer); Fabio Galasso (organizer); Gian Luca Foresti (organizer); Luigi Cinque (organizer); Roberto Cipolla (organizer),Organizers,,biscuit2025.txt

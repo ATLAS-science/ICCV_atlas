@@ -20,6 +20,8 @@ edition,year,kind,title,people,session,track,programme
 1,2019,paper,Deep Learning-Based Imaging using Single-Lens and Multi-Aperture Diffractive Optical Systems,Artem V. Nikonorov; Viktoria Evdokimova; Maksim V. Petrov; Pavel Y. Yakimov; Sergey A. Bibikov; Yuriy V. Yuzifovich; Roman V. Skidanov; Nikolay Lvovich Kazanskiy,,,lci2019.txt
 1,2019,paper,Deep Compressive Sensing for Visual Privacy Protection in FlatCam Imaging,Thuong Nguyen Canh; Hajime Nagahara,,,lci2019.txt
 1,2019,paper,DeepRED: Deep Image Prior Powered by RED,Gary Mataev; Peyman Milanfar; Michael Elad,,,lci2019.txt
+1,2019,session,Organizers,,,,lci2019.txt
+1,2019,talk,Organizing committee,Bihan Wen (organizer); Saiprasad Ravishankar (organizer); Brendt Wohlberg (organizer); Jong Chul Ye (organizer),Organizers,,lci2019.txt
 2,2021,paper,Photon-Limited Object Detection using Non-local Feature Matching and Knowledge Distillation,Chengxi Li; Xiangyu Qu; Abhiram Gnanasambandam; Omar A. Elgendy; Jiaju Ma; Stanley H. Chan,,,lci2021.txt
 2,2021,paper,Fast Unsupervised MRI Reconstruction Without Fully-Sampled Ground Truth Data Using Generative Adversarial Networks,Elizabeth K. Cole; Frank Ong; Shreyas S. Vasanawala; John M. Pauly,,,lci2021.txt
 2,2021,paper,How to cheat with metrics in single-image HDR reconstruction,Gabriel Eilertsen; Saghi Hajisharif; Param Hanji; Apostolia Tsirikoglou; Rafal K. Mantiuk; Jonas Unger,,,lci2021.txt

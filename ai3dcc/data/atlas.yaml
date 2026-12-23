@@ -8,9 +8,9 @@ edition_word: workshop
 repo: https://github.com/ATLAS-science/ICCV_atlas
 site: https://atlas-science.github.io/ICCV_atlas/ai3dcc/
 intro: >-
-  Every circle is a person who gave a paper at AI3DCC, the Workshop on AI for 3D Content Creation.
+  Every circle is a person who took part in AI3DCC, the Workshop on AI for 3D Content Creation.
   It is about making 3D things by a neural network.
-  It was held together with ICCV, the IEEE/CVF International Conference on Computer Vision (2023), and has its own organizers and programme committee.
+  It was held together with ICCV, the IEEE/CVF International Conference on Computer Vision (2023, 2025), and has its own organizers and programme committee.
   A line joins two people who wrote a paper together; a thicker line means more joint papers.
   The papers come from dblp, which gives every author an id of their own, and from the open archive of the
   Computer Vision Foundation.
@@ -18,7 +18,7 @@ intro: >-
 # the page shows it only when the button "Suggestions & corrections" is pressed
 contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
 gaps: >-
-  Not complete yet: the programmes (sessions, session chairs, invited talks) of the workshops.
+  Not complete yet: the programmes of the workshops (sessions, session chairs, and for many years the invited talks).
 talks_note: >-
-  Demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  Invited talks, organizers, demonstrations and posters are shown with a label and counted apart from the papers; choose what to
   see in the list “Show”.

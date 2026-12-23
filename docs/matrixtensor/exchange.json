@@ -22,6 +22,30 @@
  ],
  "people": [
   {
+   "id": "name:stefanos-zafeiriou-dblpcfxbiif",
+   "name": "Stefanos Zafeiriou",
+   "aliases": [],
+   "dblp": [
+    "25/1885"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yannis-panagakis-dblpjjxidah",
+   "name": "Yannis Panagakis",
+   "aliases": [],
+   "dblp": [
+    "99/8307"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:baoyuan-liu-dblpbdfxejcc",
    "name": "Baoyuan Liu",
    "aliases": [],
@@ -130,35 +154,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:stefanos-zafeiriou-dblpcfxbiif",
-   "name": "Stefanos Zafeiriou",
-   "aliases": [],
-   "dblp": [
-    "25/1885"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:vahan-hovhannisyan-dblpbgixigbb",
    "name": "Vahan Hovhannisyan",
    "aliases": [],
    "dblp": [
     "168/8611"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:yannis-panagakis-dblpjjxidah",
-   "name": "Yannis Panagakis",
-   "aliases": [],
-   "dblp": [
-    "99/8307"
    ],
    "orcid": "",
    "affiliations": [],
@@ -176,6 +176,66 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anima-anandkumar-dblpcfxbfcj",
+   "name": "Anima Anandkumar",
+   "aliases": [],
+   "dblp": [
+    "25/1529"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:furong-huang-dblphcxifbd",
+   "name": "Furong Huang",
+   "aliases": [],
+   "dblp": [
+    "72/8513"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jean-kossaifi-dblpbffxghgg",
+   "name": "Jean Kossaifi",
+   "aliases": [],
+   "dblp": [
+    "155/6766"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mihalis-nicolaou-dblpdcxigbf",
+   "name": "Mihalis Nicolaou",
+   "aliases": [],
+   "dblp": [
+    "32/8615"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vagelis-papalexakis-dblpeixjace",
+   "name": "Vagelis Papalexakis",
+   "aliases": [],
+   "dblp": [
+    "48/9024"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -268,6 +328,96 @@
     {
      "id": "name:rajiv-ranjan-sahay-dblpidxbjid",
      "as_printed": "Rajiv Ranjan Sahay"
+    }
+   ]
+  },
+  {
+   "id": "matrixtensor2017:004",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "matrixtensor2017:005",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Tensor Decompositions for Big Multi-Aspect Data Analytics",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:vagelis-papalexakis-dblpeixjace",
+     "as_printed": "Vagelis Papalexakis"
+    }
+   ]
+  },
+  {
+   "id": "matrixtensor2017:006",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Convolutional Dictionary Learning Through Tensor Factorization",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:furong-huang-dblphcxifbd",
+     "as_printed": "Furong Huang"
+    }
+   ]
+  },
+  {
+   "id": "matrixtensor2017:007",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Shared Space Component Analysis",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:mihalis-nicolaou-dblpdcxigbf",
+     "as_printed": "Mihalis Nicolaou"
+    }
+   ]
+  },
+  {
+   "id": "matrixtensor2017:008",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "matrixtensor2017:009",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:yannis-panagakis-dblpjjxidah",
+     "as_printed": "Yannis Panagakis",
+     "role": "organizer"
+    },
+    {
+     "id": "name:stefanos-zafeiriou-dblpcfxbiif",
+     "as_printed": "Stefanos Zafeiriou",
+     "role": "organizer"
+    },
+    {
+     "id": "name:anima-anandkumar-dblpcfxbfcj",
+     "as_printed": "Anima Anandkumar",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jean-kossaifi-dblpbffxghgg",
+     "as_printed": "Jean Kossaifi",
+     "role": "organizer"
     }
    ]
   }

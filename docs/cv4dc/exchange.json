@@ -308,6 +308,90 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cuong-dao-dblpdedxeabd",
+   "name": "Cuong Dao",
+   "aliases": [],
+   "dblp": [
+    "343/4013"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:du-tran-dblpdexgeii",
+   "name": "Du Tran",
+   "aliases": [],
+   "dblp": [
+    "34/6488"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:siddhartha-gairola-dblpcahxhigf",
+   "name": "Siddhartha Gairola",
+   "aliases": [],
+   "dblp": [
+    "207/7865"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tuan-anh-vu-dblpcecxchce",
+   "name": "Tuan-Anh Vu",
+   "aliases": [],
+   "dblp": [
+    "242/2724"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ujjwal-verma-dblpbfbxbbbc",
+   "name": "Ujjwal Verma",
+   "aliases": [],
+   "dblp": [
+    "151/1112"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vannkinh-nom-dblpdjbxdhdf",
+   "name": "Vannkinh Nom",
+   "aliases": [],
+   "dblp": [
+    "391/3735"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:williem-dblpbegxhfdf",
+   "name": "Williem",
+   "aliases": [],
+   "dblp": [
+    "146/7535"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -462,6 +546,60 @@
     {
      "id": "name:vyoman-jain-dblpebdxddda",
      "as_printed": "Vyoman Jain"
+    }
+   ]
+  },
+  {
+   "id": "cv4dc2025:005",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "cv4dc2025:006",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:cuong-dao-dblpdedxeabd",
+     "as_printed": "Cuong Dao",
+     "role": "organizer"
+    },
+    {
+     "id": "name:du-tran-dblpdexgeii",
+     "as_printed": "Du Tran",
+     "role": "organizer"
+    },
+    {
+     "id": "name:tuan-anh-vu-dblpcecxchce",
+     "as_printed": "Tuan-Anh Vu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:williem-dblpbegxhfdf",
+     "as_printed": "Williem",
+     "role": "organizer"
+    },
+    {
+     "id": "name:siddhartha-gairola-dblpcahxhigf",
+     "as_printed": "Siddhartha Gairola",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ujjwal-verma-dblpbfbxbbbc",
+     "as_printed": "Ujjwal Verma",
+     "role": "organizer"
+    },
+    {
+     "id": "name:vannkinh-nom-dblpdjbxdhdf",
+     "as_printed": "Vannkinh Nom",
+     "role": "organizer"
     }
    ]
   }

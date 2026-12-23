@@ -1,15 +1,15 @@
 person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:mayank-vatsa-dblpfixdcd,Mayank Vatsa,,2,0,0,0,0,1,0,2025,2025,2025,4,1,high,one spelling of the name
+name:richa-singh-dblphfxdfbc,Richa Singh,,2,0,0,0,0,1,0,2025,2025,2025,4,1,high,one spelling of the name
 name:fadi-boutros-dblpcdbxcfab,Fadi Boutros,,2,0,0,0,0,0,0,2025,2025,2025,3,3,high,one spelling of the name
-name:mayank-vatsa-dblpfixdcd,Mayank Vatsa,,2,0,0,0,0,0,0,2025,2025,2025,4,1,high,one spelling of the name
 name:naser-damer-dblpjixbaagf,Naser Damer,,2,0,0,0,0,0,0,2025,2025,2025,3,3,high,one spelling of the name
-name:richa-singh-dblphfxdfbc,Richa Singh,,2,0,0,0,0,0,0,2025,2025,2025,4,1,high,one spelling of the name
+name:antitza-dantcheva-dblpbdxcjig,Antitza Dantcheva,,1,0,0,0,0,1,0,2025,2025,2025,2,4,high,one spelling of the name
 name:akshay-agarwal-dblpbfcxdghcyb,Akshay Agarwal,,1,0,0,0,0,0,0,2025,2025,2025,2,1,high,one spelling of the name
 name:aman-bhatta-dblpdccxdhdh,Aman Bhatta,,1,0,0,0,0,0,0,2025,2025,2025,3,2,high,one spelling of the name
 name:andrea-atzori-dblpcigxhjfd,Andrea Atzori,,1,0,0,0,0,0,0,2025,2025,2025,2,3,high,one spelling of the name
 name:andrea-tangherloni-dblpbjaxcfdg,Andrea Tangherloni,,1,0,0,0,0,0,0,2025,2025,2025,2,4,high,one spelling of the name
 name:andre-dorsch-dblpdahxebhh,André Dörsch,,1,0,0,0,0,0,0,2025,2025,2025,6,0,high,one spelling of the name
 name:anil-egin-dblpechxacfa,Anil Egin,,1,0,0,0,0,0,0,2025,2025,2025,2,4,high,one spelling of the name
-name:antitza-dantcheva-dblpbdxcjig,Antitza Dantcheva,,1,0,0,0,0,0,0,2025,2025,2025,2,4,high,one spelling of the name
 name:anubhooti-jain-dblpdgdxhejg,Anubhooti Jain,,1,0,0,0,0,0,0,2025,2025,2025,3,1,high,one spelling of the name
 name:benjamin-tams-dblpecxhifa,Benjamin Tams,,1,0,0,0,0,0,0,2025,2025,2025,6,0,high,one spelling of the name
 name:christian-rathgeb-dblphixdhdb,Christian Rathgeb,,1,0,0,0,0,0,0,2025,2025,2025,6,0,high,one spelling of the name
@@ -28,3 +28,7 @@ name:michael-c-king-dblpcbexdcia,Michael C. King,,1,0,0,0,0,0,0,2025,2025,2025,3
 name:peter-munch-dblpcefxchbg,Peter Munch,,1,0,0,0,0,0,0,2025,2025,2025,6,0,high,one spelling of the name
 name:sara-abdulaziz-dblpebdxchgh,Sara Abdulaziz,,1,0,0,0,0,0,0,2025,2025,2025,2,5,high,one spelling of the name
 name:susim-mukul-roy-dblpdihxddfc,Susim Mukul Roy,,1,0,0,0,0,0,0,2025,2025,2025,3,1,high,one spelling of the name
+name:abhijit-das-dblphdxbihbyb,Abhijit Das,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:arun-ross-dblprxarunross,Arun Ross,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:raghavendra-ramachandra-dblpjcxbageh,Raghavendra Ramachandra,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:vitomir-struc-dblpehxehjg,Vitomir Štruc,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"

@@ -24,21 +24,11 @@
   {
    "id": "name:li-fei-fei-dblphjxcfci",
    "name": "Li Fei-Fei",
-   "aliases": [],
+   "aliases": [
+    "Fei-Fei Li"
+   ],
    "dblp": [
     "79/2528"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:michael-s-bernstein-dblpeixcfeh",
-   "name": "Michael S. Bernstein",
-   "aliases": [],
-   "dblp": [
-    "48/2547"
    ],
    "orcid": "",
    "affiliations": [],
@@ -51,6 +41,18 @@
    "aliases": [],
    "dblp": [
     "167/3785"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-s-bernstein-dblpeixcfeh",
+   "name": "Michael S. Bernstein",
+   "aliases": [],
+   "dblp": [
+    "48/2547"
    ],
    "orcid": "",
    "affiliations": [],
@@ -356,6 +358,30 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jia-deng-dblpahxgfcgyb",
+   "name": "Jia Deng",
+   "aliases": [],
+   "dblp": [
+    "07/6526-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michael-bernstein-dblpbghxidfj",
+   "name": "Michael Bernstein",
+   "aliases": [],
+   "dblp": [
+    "167/8359"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -560,6 +586,45 @@
     {
      "id": "name:brendt-wohlberg-dblpefxfeda",
      "as_printed": "Brendt Wohlberg"
+    }
+   ]
+  },
+  {
+   "id": "sgrl2019:008",
+   "edition": 1,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "sgrl2019:009",
+   "edition": 1,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:ranjay-krishna-dblpbghxdhif",
+     "as_printed": "Ranjay Krishna",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jia-deng-dblpahxgfcgyb",
+     "as_printed": "Jia Deng",
+     "role": "organizer"
+    },
+    {
+     "id": "name:michael-bernstein-dblpbghxidfj",
+     "as_printed": "Michael Bernstein",
+     "role": "organizer"
+    },
+    {
+     "id": "name:li-fei-fei-dblphjxcfci",
+     "as_printed": "Fei-Fei Li",
+     "role": "organizer"
     }
    ]
   }

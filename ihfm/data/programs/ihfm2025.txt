@@ -1,7 +1,10 @@
 # I-HFM 2025, held with ICCV 2025
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://openaccess.thecvf.com/ICCV2025_workshops/I-HFM (which papers belong to the workshop; read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet (programme not read).
+# source: https://iccv.thecvf.com/virtual/2025/events/workshop (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
 Superior and Pragmatic Talking Face Generation with Teacher-Student Framework | Chao Liang {Chao Liang Dblpbaxdahc}; Jianwen Jiang {Jianwen Jiang Dblpcixeigc}; Tianyun Zhong {Tianyun Zhong Dblpceaxccaf}; Gaojie Lin {Gaojie Lin Dblpcfgxfaee}; Zhengkun Rong {Zhengkun Rong Dblpcegxcibf}; Yongming Zhu {Yongming Zhu Dblpdhxebgb}; Jiaqi Yang {Jiaqi Yang Dblpbdbxhcdeyi}; Xin Chen {Xin Chen Dblpcexbfbi}
 Causal Motion Tokenizer for Streaming Motion Generation | Biao Jiang {Biao Jiang Dblpdixehjc}; Xin Chen {Xin Chen Dblpcexbfbiyea}; Ailing Zeng {Ailing Zeng Dblpccgxehca}; Xinru Sun {Xinru Sun Dblpdhixfbjc}; Fukun Yin {Fukun Yin Dblpchcxaiec}; Xianfang Zeng {Xianfang Zeng Dblpcebxjedj}; Xuanyang Zhang {Xuanyang Zhang Dblpcfhxihgg}; Gang Yu {Gang Yu Dblphfxbgidyc}; Tao Chen {Tao Chen Dblpgjxfbayd}
 ID-Consistent, Precise Expression Generation with Blendshape-Guided Diffusion | Foivos Paraperas Papantoniou {Foivos Paraperas Papantoniou Dblpdaixahga}; Stefanos Zafeiriou {Stefanos Zafeiriou Dblpcfxbiif}
+@session Organizers |
+@talk Organizing committee | Shixiang Tang {Shixiang Tang Dblpcgaxghfh} [organizer]; Yizhou Wang {Yizhou Wang Dblphbxddihyb} [organizer]; Xin Chen [organizer]; Wanli Ouyang {Wanli Ouyang Dblpbhxhjjc} [organizer]; Shiyao Xu {Shiyao Xu Dblpcbixadff} [organizer]; Jing Liu [organizer]; Emily Kim {Emily Kim Dblpceexdfdh} [organizer]; Xiaowei Zhou {Xiaowei Zhou Dblpdaxbchdyb} [organizer]; Taku Komura {Taku Komura Dblpjhxgidc} [organizer]; Gül Varol {Gül Varol Dblpbecxdagg} [organizer]; Nicu Sebe {Nicu Sebe Dblpcaxdfbj} [organizer]; Rafael Wampfler {Rafael Wampfler Dblpabxcjda} [organizer]

@@ -22,6 +22,20 @@
  ],
  "people": [
   {
+   "id": "name:pavan-k-turaga-dblpiaxbgic",
+   "name": "Pavan K. Turaga",
+   "aliases": [
+    "Pavan Turaga"
+   ],
+   "dblp": [
+    "80/1682"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:amin-katouzian-dblpdexbadg",
    "name": "Amin Katouzian",
    "aliases": [],
@@ -142,18 +156,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:pavan-k-turaga-dblpiaxbgic",
-   "name": "Pavan K. Turaga",
-   "aliases": [],
-   "dblp": [
-    "80/1682"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:sailesh-conjeti-dblpbbfxfgha",
    "name": "Sailesh Conjeti",
    "aliases": [],
@@ -200,6 +202,102 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cristian-sminchisescu-dblpjgxdicg",
+   "name": "Cristian Sminchisescu",
+   "aliases": [],
+   "dblp": [
+    "96/3826"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mehrtash-harandi-dblpjcxfjcb",
+   "name": "Mehrtash Harandi",
+   "aliases": [],
+   "dblp": [
+    "92/5921"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:minh-ha-quang-dblpihxcajd",
+   "name": "Minh Ha Quang",
+   "aliases": [],
+   "dblp": [
+    "87/2093"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mohamed-daoudi-dblphdxcebh",
+   "name": "Mohamed Daoudi",
+   "aliases": [],
+   "dblp": [
+    "73/2417"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:pierre-absil-dblpaixbiia",
+   "name": "Pierre Absil",
+   "aliases": [],
+   "dblp": [
+    "08/1880"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:richard-hartley-dblphxrihartley",
+   "name": "Richard Hartley",
+   "aliases": [],
+   "dblp": [
+    "h/RIHartley"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:subhransu-maji-dblpjcxgfji",
+   "name": "Subhransu Maji",
+   "aliases": [],
+   "dblp": [
+    "92/6598"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vittorio-murino-dblpgcxghja",
+   "name": "Vittorio Murino",
+   "aliases": [],
+   "dblp": [
+    "62/6790"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -310,6 +408,124 @@
     {
      "id": "name:pavan-k-turaga-dblpiaxbgic",
      "as_printed": "Pavan K. Turaga"
+    }
+   ]
+  },
+  {
+   "id": "manifold2017:005",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "manifold2017:006",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Fitting Composite Bézier Curves on Manifolds and Their Applications in Computer Vision",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:pierre-absil-dblpaixbiia",
+     "as_printed": "Pierre Absil"
+    }
+   ]
+  },
+  {
+   "id": "manifold2017:007",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Deep Structured Models for Visual Recognition",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:cristian-sminchisescu-dblpjgxdicg",
+     "as_printed": "Cristian Sminchisescu"
+    }
+   ]
+  },
+  {
+   "id": "manifold2017:008",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Infinite-Dimensional Covariance Operators and Their Applications in Computer Vision",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:minh-ha-quang-dblpihxcajd",
+     "as_printed": "Minh Ha Quang"
+    }
+   ]
+  },
+  {
+   "id": "manifold2017:009",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Geometric Methods in Modeling Dynamical Phenomenon: Applications in Video Analysis",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:pavan-k-turaga-dblpiaxbgic",
+     "as_printed": "Pavan Turaga"
+    }
+   ]
+  },
+  {
+   "id": "manifold2017:010",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Efficiently Training Bilinear Networks With Spectral Normalization Layers With Applications to Fine-Grained Recognition",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:subhransu-maji-dblpjcxgfji",
+     "as_printed": "Subhransu Maji"
+    }
+   ]
+  },
+  {
+   "id": "manifold2017:011",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "manifold2017:012",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:mohamed-daoudi-dblphdxcebh",
+     "as_printed": "Mohamed Daoudi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:mehrtash-harandi-dblpjcxfjcb",
+     "as_printed": "Mehrtash Harandi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:vittorio-murino-dblpgcxghja",
+     "as_printed": "Vittorio Murino",
+     "role": "organizer"
+    },
+    {
+     "id": "name:richard-hartley-dblphxrihartley",
+     "as_printed": "Richard Hartley",
+     "role": "organizer"
     }
    ]
   }

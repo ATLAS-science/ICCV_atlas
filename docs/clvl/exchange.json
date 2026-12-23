@@ -12,6 +12,15 @@
  "editions": [
   {
    "n": 1,
+   "year": 2017,
+   "dates": "October 22-29, 2017",
+   "place": "Venice, Italy",
+   "web": "https://iccv2017.thecvf.com/files/ICCV_2017_Workshops_Tutorials.pdf",
+   "programme": true,
+   "host": "iccv"
+  },
+  {
+   "n": 2,
    "year": 2019,
    "dates": "October 27 - November 2, 2019",
    "place": "Seoul, South Korea",
@@ -20,7 +29,7 @@
    "host": "iccv"
   },
   {
-   "n": 2,
+   "n": 3,
    "year": 2021,
    "dates": "October 10-17, 2021",
    "place": "online (planned in Montreal, Canada)",
@@ -29,7 +38,7 @@
    "host": "iccv"
   },
   {
-   "n": 3,
+   "n": 4,
    "year": 2023,
    "dates": "October 1-6, 2023",
    "place": "Paris, France",
@@ -38,7 +47,7 @@
    "host": "iccv"
   },
   {
-   "n": 4,
+   "n": 5,
    "year": 2025,
    "dates": "October 19-25, 2025",
    "place": "Honolulu, HI, USA",
@@ -48,6 +57,18 @@
   }
  ],
  "people": [
+  {
+   "id": "name:ishan-misra-dblpbcxbajfe",
+   "name": "Ishan Misra",
+   "aliases": [],
+   "dblp": [
+    "12/10954"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
   {
    "id": "name:alberto-baldrati-dblpdbaxfffa",
    "name": "Alberto Baldrati",
@@ -102,18 +123,6 @@
    "aliases": [],
    "dblp": [
     "82/2248-38"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:ishan-misra-dblpbcxbajfe",
-   "name": "Ishan Misra",
-   "aliases": [],
-   "dblp": [
-    "12/10954"
    ],
    "orcid": "",
    "affiliations": [],
@@ -205,6 +214,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:antonio-torralba-dblptxantoniobtorralba",
+   "name": "Antonio Torralba",
+   "aliases": [],
+   "dblp": [
+    "t/AntonioBTorralba"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:aaron-adcock-dblpbddxcajj",
    "name": "Aaron Adcock",
    "aliases": [],
@@ -246,18 +267,6 @@
    "aliases": [],
    "dblp": [
     "63/3257"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:antonio-torralba-dblptxantoniobtorralba",
-   "name": "Antonio Torralba",
-   "aliases": [],
-   "dblp": [
-    "t/AntonioBTorralba"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1631,12 +1640,442 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anna-rohrbach-dblpbfcxfbbe",
+   "name": "Anna Rohrbach",
+   "aliases": [],
+   "dblp": [
+    "152/5114"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:leonid-sigal-dblpajxejjb",
+   "name": "Leonid Sigal",
+   "aliases": [],
+   "dblp": [
+    "09/4991"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:marcus-rohrbach-dblpgfxhchb",
+   "name": "Marcus Rohrbach",
+   "aliases": [],
+   "dblp": [
+    "65/7271"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mohamed-elhoseiny-dblpbcfxcijeyb",
+   "name": "Mohamed Elhoseiny",
+   "aliases": [],
+   "dblp": [
+    "125/2894-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ahmed-elgammal-dblpexahmedmelgammal",
+   "name": "Ahmed Elgammal",
+   "aliases": [],
+   "dblp": [
+    "e/AhmedMElgammal"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:angel-chang-dblpegxbaeij",
+   "name": "Angel Chang",
+   "aliases": [],
+   "dblp": [
+    "46/10489"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:austin-wang-dblpbghxiddb",
+   "name": "Austin Wang",
+   "aliases": [],
+   "dblp": [
+    "167/8331"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:devi-parikh-dblpgexcbcb",
+   "name": "Devi Parikh",
+   "aliases": [],
+   "dblp": [
+    "64/2121"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dhruv-batra-dblpghxgfig",
+   "name": "Dhruv Batra",
+   "aliases": [],
+   "dblp": [
+    "67/6586"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:eslam-abdelrahman-dblpdhbxgagf",
+   "name": "Eslam Abdelrahman",
+   "aliases": [],
+   "dblp": [
+    "371/6065"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:frank-o-ferraro-dblpjdxbahib",
+   "name": "Frank O Ferraro",
+   "aliases": [],
+   "dblp": [
+    "93/10781"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:justin-johnson-dblpaexddjgyb",
+   "name": "Justin Johnson",
+   "aliases": [],
+   "dblp": [
+    "04/3396-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kilichbek-haydarov-dblpcfjxbeaj",
+   "name": "Kilichbek Haydarov",
+   "aliases": [],
+   "dblp": [
+    "259/1409"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:krishna-kumar-dblphdxgigh",
+   "name": "Krishna Kumar",
+   "aliases": [],
+   "dblp": [
+    "73/6867"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:larry-zitnick-dblpbaxgiii",
+   "name": "Larry Zitnick",
+   "aliases": [],
+   "dblp": [
+    "10/6888"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:manohar-paluri-dblpbbgxihjd",
+   "name": "Manohar Paluri",
+   "aliases": [],
+   "dblp": [
+    "116/8793"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:margaret-mitchell-dblpfgxcifg",
+   "name": "Margaret Mitchell",
+   "aliases": [],
+   "dblp": [
+    "56/2856"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mohamed-elhoseiny",
+   "name": "Mohamed Elhoseiny",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:qianqi-yan-dblpdghxehaf",
+   "name": "Qianqi Yan",
+   "aliases": [],
+   "dblp": [
+    "367/4705"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sanja-fidler-dblpaixggah",
+   "name": "Sanja Fidler",
+   "aliases": [],
+   "dblp": [
+    "08/6607"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ting-hao-kenneth-huang-dblpcbfxefib",
+   "name": "Ting-Hao Kenneth Huang",
+   "aliases": [],
+   "dblp": [
+    "215/4581"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tobias-wieczorek",
+   "name": "Tobias Wieczorek",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:xin-eric-wang-dblpbaxfgdaygb",
+   "name": "Xin Eric Wang",
+   "aliases": [],
+   "dblp": [
+    "10/5630-61"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:xin-wang-dblpbaxfgdaygg",
+   "name": "Xin Wang",
+   "aliases": [],
+   "dblp": [
+    "10/5630-66"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yiming-zhang-dblphgxfebgybj",
+   "name": "Yiming Zhang",
+   "aliases": [],
+   "dblp": [
+    "76/5416-19"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
   {
-   "id": "clvl2019:000",
+   "id": "clvl2017:000",
    "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "clvl2017:001",
+   "edition": 1,
+   "year": 2017,
+   "kind": "keynote",
+   "title": "Keynote",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:larry-zitnick-dblpbaxgiii",
+     "as_printed": "Larry Zitnick"
+    }
+   ]
+  },
+  {
+   "id": "clvl2017:002",
+   "edition": 1,
+   "year": 2017,
+   "kind": "keynote",
+   "title": "Keynote",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:antonio-torralba-dblptxantoniobtorralba",
+     "as_printed": "Antonio Torralba"
+    }
+   ]
+  },
+  {
+   "id": "clvl2017:003",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:dhruv-batra-dblpghxgfig",
+     "as_printed": "Dhruv Batra"
+    }
+   ]
+  },
+  {
+   "id": "clvl2017:004",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:sanja-fidler-dblpaixggah",
+     "as_printed": "Sanja Fidler"
+    }
+   ]
+  },
+  {
+   "id": "clvl2017:005",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "clvl2017:006",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:mohamed-elhoseiny",
+     "as_printed": "Mohamed Elhoseiny",
+     "role": "organizer"
+    },
+    {
+     "id": "name:devi-parikh-dblpgexcbcb",
+     "as_printed": "Devi Parikh",
+     "role": "organizer"
+    },
+    {
+     "id": "name:leonid-sigal-dblpajxejjb",
+     "as_printed": "Leonid Sigal",
+     "role": "organizer"
+    },
+    {
+     "id": "name:manohar-paluri-dblpbbgxihjd",
+     "as_printed": "Manohar Paluri",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ahmed-elgammal-dblpexahmedmelgammal",
+     "as_printed": "Ahmed Elgammal",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ishan-misra-dblpbcxbajfe",
+     "as_printed": "Ishan Misra",
+     "role": "organizer"
+    },
+    {
+     "id": "name:justin-johnson-dblpaexddjgyb",
+     "as_printed": "Justin Johnson",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ting-hao-kenneth-huang-dblpcbfxefib",
+     "as_printed": "Ting-Hao Kenneth Huang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:frank-o-ferraro-dblpjdxbahib",
+     "as_printed": "Frank O Ferraro",
+     "role": "organizer"
+    },
+    {
+     "id": "name:margaret-mitchell-dblpfgxcifg",
+     "as_printed": "Margaret Mitchell",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "clvl2019:000",
+   "edition": 2,
    "year": 2019,
    "kind": "paper",
    "title": "Are we Asking the Right Questions in MovieQA?",
@@ -1658,7 +2097,7 @@
   },
   {
    "id": "clvl2019:001",
-   "edition": 1,
+   "edition": 2,
    "year": 2019,
    "kind": "paper",
    "title": "SUN-Spot: An RGB-D Dataset With Spatial Referring Expressions",
@@ -1680,7 +2119,7 @@
   },
   {
    "id": "clvl2019:002",
-   "edition": 1,
+   "edition": 2,
    "year": 2019,
    "kind": "paper",
    "title": "Evaluating Text-to-Image Matching using Binary Image Selection (BISON)",
@@ -1701,8 +2140,52 @@
    ]
   },
   {
-   "id": "clvl2021:000",
+   "id": "clvl2019:003",
    "edition": 2,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "clvl2019:004",
+   "edition": 2,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:mohamed-elhoseiny-dblpbcfxcijeyb",
+     "as_printed": "Mohamed Elhoseiny",
+     "role": "organizer"
+    },
+    {
+     "id": "name:anna-rohrbach-dblpbfcxfbbe",
+     "as_printed": "Anna Rohrbach",
+     "role": "organizer"
+    },
+    {
+     "id": "name:xin-wang-dblpbaxfgdaygg",
+     "as_printed": "Xin Wang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:leonid-sigal-dblpajxejjb",
+     "as_printed": "Leonid Sigal",
+     "role": "organizer"
+    },
+    {
+     "id": "name:marcus-rohrbach-dblpgfxhchb",
+     "as_printed": "Marcus Rohrbach",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "clvl2021:000",
+   "edition": 3,
    "year": 2021,
    "kind": "paper",
    "title": "Egocentric Biochemical Video-and-Language Dataset",
@@ -1744,7 +2227,7 @@
   },
   {
    "id": "clvl2021:001",
-   "edition": 2,
+   "edition": 3,
    "year": 2021,
    "kind": "paper",
    "title": "CIGLI: Conditional Image Generation from Language & Image",
@@ -1770,7 +2253,7 @@
   },
   {
    "id": "clvl2021:002",
-   "edition": 2,
+   "edition": 3,
    "year": 2021,
    "kind": "paper",
    "title": "Semi-Autoregressive Transformer for Image Captioning",
@@ -1796,7 +2279,7 @@
   },
   {
    "id": "clvl2021:003",
-   "edition": 2,
+   "edition": 3,
    "year": 2021,
    "kind": "paper",
    "title": "Latent Variable Models for Visual Question Answering",
@@ -1818,7 +2301,7 @@
   },
   {
    "id": "clvl2021:004",
-   "edition": 2,
+   "edition": 3,
    "year": 2021,
    "kind": "paper",
    "title": "What You Say Is Not What You Do: Studying Visio-Linguistic Models for TV Series Summarization",
@@ -1836,7 +2319,7 @@
   },
   {
    "id": "clvl2021:005",
-   "edition": 2,
+   "edition": 3,
    "year": 2021,
    "kind": "paper",
    "title": "Visual Question Answering with Textual Representations for Images",
@@ -1874,7 +2357,7 @@
   },
   {
    "id": "clvl2021:006",
-   "edition": 2,
+   "edition": 3,
    "year": 2021,
    "kind": "paper",
    "title": "Language-guided Multi-Modal Fusion for Video Action Recognition",
@@ -1896,7 +2379,7 @@
   },
   {
    "id": "clvl2023:000",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "Sparse Linear Concept Discovery Models",
@@ -1918,7 +2401,7 @@
   },
   {
    "id": "clvl2023:001",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "ProVLA: Compositional Image Search with Progressive Vision-Language Alignment and Multimodal Fusion",
@@ -1948,7 +2431,7 @@
   },
   {
    "id": "clvl2023:002",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "Vision-Language Models Performing Zero-Shot Tasks Exhibit Disparities Between Gender Groups",
@@ -1978,7 +2461,7 @@
   },
   {
    "id": "clvl2023:003",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "BiLMa: Bidirectional Local-Matching for Text-based Person Re-identification",
@@ -1996,7 +2479,7 @@
   },
   {
    "id": "clvl2023:004",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "Alignment and Generation Adapter for Efficient Video-text Understanding",
@@ -2042,7 +2525,7 @@
   },
   {
    "id": "clvl2023:005",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "LLaViLo: Boosting Video Moment Retrieval via Adapter-Based Multimodal Modeling",
@@ -2088,7 +2571,7 @@
   },
   {
    "id": "clvl2023:006",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "Zero-Shot and Few-Shot Video Question Answering with Multi-Modal Prompts",
@@ -2106,7 +2589,7 @@
   },
   {
    "id": "clvl2023:007",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "ECO: Ensembling Context Optimization for Vision-Language Models",
@@ -2140,7 +2623,7 @@
   },
   {
    "id": "clvl2023:008",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "A Cross-Dataset Study on the Brazilian Sign Language Translation",
@@ -2158,7 +2641,7 @@
   },
   {
    "id": "clvl2023:009",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "Context-VQA: Towards Context-Aware and Purposeful Visual Question Answering",
@@ -2180,7 +2663,7 @@
   },
   {
    "id": "clvl2023:010",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "Explaining Vision and Language through Graphs of Events in Space and Time",
@@ -2206,7 +2689,7 @@
   },
   {
    "id": "clvl2023:011",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "Mapping Memes to Words for Multimodal Hateful Meme Classification",
@@ -2236,7 +2719,7 @@
   },
   {
    "id": "clvl2023:012",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "Cross-Modal Dense Passage Retrieval for Outside Knowledge Visual Question Answering",
@@ -2254,7 +2737,7 @@
   },
   {
    "id": "clvl2023:013",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "PatFig: Generating Short and Long Captions for Patent Figures",
@@ -2276,7 +2759,7 @@
   },
   {
    "id": "clvl2023:014",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "An empirical study of the effect of video encoders on Temporal Video Grounding",
@@ -2302,7 +2785,7 @@
   },
   {
    "id": "clvl2023:015",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "Towards Vision-Language Mechanistic Interpretability: A Causal Tracing Tool for BLIP",
@@ -2328,7 +2811,7 @@
   },
   {
    "id": "clvl2023:016",
-   "edition": 3,
+   "edition": 4,
    "year": 2023,
    "kind": "paper",
    "title": "Multimodal Neurons in Pretrained Text-Only Transformers",
@@ -2358,7 +2841,7 @@
   },
   {
    "id": "clvl2025:000",
-   "edition": 4,
+   "edition": 5,
    "year": 2025,
    "kind": "paper",
    "title": "Noise is an Efficient Learner for Zero-Shot Vision-Language Models",
@@ -2392,7 +2875,7 @@
   },
   {
    "id": "clvl2025:001",
-   "edition": 4,
+   "edition": 5,
    "year": 2025,
    "kind": "paper",
    "title": "STORM: Token-Efficient Long Video Understanding for Multimodal LLMs",
@@ -2466,7 +2949,7 @@
   },
   {
    "id": "clvl2025:002",
-   "edition": 4,
+   "edition": 5,
    "year": 2025,
    "kind": "paper",
    "title": "Context-Aware Image Caption Editing via Hallucination-Resistant Visual Instruction Tuning",
@@ -2488,7 +2971,7 @@
   },
   {
    "id": "clvl2025:003",
-   "edition": 4,
+   "edition": 5,
    "year": 2025,
    "kind": "paper",
    "title": "PLOT-TAL: Prompt-Learning with Optimal Transport for Few-Shot Temporal Action Localization",
@@ -2506,7 +2989,7 @@
   },
   {
    "id": "clvl2025:004",
-   "edition": 4,
+   "edition": 5,
    "year": 2025,
    "kind": "paper",
    "title": "AutoConcept: Unsupervised Extraction of Constituent Concepts from Single Image",
@@ -2531,6 +3014,85 @@
     {
      "id": "name:pravendra-singh-dblpbgaxihed",
      "as_printed": "Pravendra Singh"
+    }
+   ]
+  },
+  {
+   "id": "clvl2025:005",
+   "edition": 5,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "clvl2025:006",
+   "edition": 5,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:mohamed-elhoseiny-dblpbcfxcijeyb",
+     "as_printed": "Mohamed Elhoseiny",
+     "role": "organizer"
+    },
+    {
+     "id": "name:angel-chang-dblpegxbaeij",
+     "as_printed": "Angel Chang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:anna-rohrbach-dblpbfcxfbbe",
+     "as_printed": "Anna Rohrbach",
+     "role": "organizer"
+    },
+    {
+     "id": "name:marcus-rohrbach-dblpgfxhchb",
+     "as_printed": "Marcus Rohrbach",
+     "role": "organizer"
+    },
+    {
+     "id": "name:xin-eric-wang-dblpbaxfgdaygb",
+     "as_printed": "Xin Eric Wang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:krishna-kumar-dblphdxgigh",
+     "as_printed": "Krishna Kumar",
+     "role": "organizer"
+    },
+    {
+     "id": "name:kilichbek-haydarov-dblpcfjxbeaj",
+     "as_printed": "Kilichbek Haydarov",
+     "role": "organizer"
+    },
+    {
+     "id": "name:eslam-abdelrahman-dblpdhbxgagf",
+     "as_printed": "Eslam Abdelrahman",
+     "role": "organizer"
+    },
+    {
+     "id": "name:austin-wang-dblpbghxiddb",
+     "as_printed": "Austin Wang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yiming-zhang-dblphgxfebgybj",
+     "as_printed": "Yiming Zhang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:tobias-wieczorek",
+     "as_printed": "Tobias Wieczorek",
+     "role": "organizer"
+    },
+    {
+     "id": "name:qianqi-yan-dblpdghxehaf",
+     "as_printed": "Qianqi Yan",
+     "role": "organizer"
     }
    ]
   }

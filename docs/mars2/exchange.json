@@ -46,6 +46,80 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:chen-change-loy-dblpabxfiff",
+   "name": "Chen Change Loy",
+   "aliases": [],
+   "dblp": [
+    "01/5855"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-a-clifton-dblpijxgece",
+   "name": "David A. Clifton",
+   "aliases": [
+    "David Clifton"
+   ],
+   "dblp": [
+    "89/6424"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jiajun-zhang-dblphbxgjfa",
+   "name": "Jiajun Zhang",
+   "aliases": [],
+   "dblp": [
+    "71/6950"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luc-van-gool-dblpgbxfabh",
+   "name": "Luc Van Gool",
+   "aliases": [],
+   "dblp": [
+    "61/5017"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:peng-xu-dblpiexfigyf",
+   "name": "Peng Xu",
+   "aliases": [],
+   "dblp": [
+    "84/586-5"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shengwu-xiong-dblpjgxebdeyb",
+   "name": "Shengwu Xiong",
+   "aliases": [],
+   "dblp": [
+    "96/4134-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:bowen-zhou-dblpgbxfaceyc",
    "name": "Bowen Zhou",
    "aliases": [],
@@ -75,18 +149,6 @@
    "aliases": [],
    "dblp": [
     "417/6862"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:chen-change-loy-dblpabxfiff",
-   "name": "Chen Change Loy",
-   "aliases": [],
-   "dblp": [
-    "01/5855"
    ],
    "orcid": "",
    "affiliations": [],
@@ -183,18 +245,6 @@
    "aliases": [],
    "dblp": [
     "216/8052"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:david-a-clifton-dblpijxgece",
-   "name": "David A. Clifton",
-   "aliases": [],
-   "dblp": [
-    "89/6424"
    ],
    "orcid": "",
    "affiliations": [],
@@ -430,18 +480,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:jiajun-zhang-dblphbxgjfa",
-   "name": "Jiajun Zhang",
-   "aliases": [],
-   "dblp": [
-    "71/6950"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:jiakai-zhou-dblpdecxfaif",
    "name": "Jiakai Zhou",
    "aliases": [],
@@ -658,18 +696,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:luc-van-gool-dblpgbxfabh",
-   "name": "Luc Van Gool",
-   "aliases": [],
-   "dblp": [
-    "61/5017"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:mengxi-jia-dblpcgixhjie",
    "name": "Mengxi Jia",
    "aliases": [],
@@ -742,18 +768,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:peng-xu-dblpiexfigyf",
-   "name": "Peng Xu",
-   "aliases": [],
-   "dblp": [
-    "84/586-5"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:pu-luo-dblpdhdxgbad",
    "name": "Pu Luo",
    "aliases": [],
@@ -819,18 +833,6 @@
    "aliases": [],
    "dblp": [
     "134/8946"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:shengwu-xiong-dblpjgxebdeyb",
-   "name": "Shengwu Xiong",
-   "aliases": [],
-   "dblp": [
-    "96/4134-1"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1688,6 +1690,18 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chen-cheng-dblpbbhxejhc",
+   "name": "Chen Cheng",
+   "aliases": [],
+   "dblp": [
+    "117/4972"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -2302,6 +2316,60 @@
     {
      "id": "name:zongshu-li-dblpdjexfgce",
      "as_printed": "Zongshu Li"
+    }
+   ]
+  },
+  {
+   "id": "mars22025:005",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "mars22025:006",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:chen-cheng-dblpbbhxejhc",
+     "as_printed": "Chen Cheng",
+     "role": "organizer"
+    },
+    {
+     "id": "name:chen-change-loy-dblpabxfiff",
+     "as_printed": "Chen Change Loy",
+     "role": "organizer"
+    },
+    {
+     "id": "name:david-a-clifton-dblpijxgece",
+     "as_printed": "David Clifton",
+     "role": "organizer"
+    },
+    {
+     "id": "name:luc-van-gool-dblpgbxfabh",
+     "as_printed": "Luc Van Gool",
+     "role": "organizer"
+    },
+    {
+     "id": "name:shengwu-xiong-dblpjgxebdeyb",
+     "as_printed": "Shengwu Xiong",
+     "role": "organizer"
+    },
+    {
+     "id": "name:peng-xu-dblpiexfigyf",
+     "as_printed": "Peng Xu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jiajun-zhang-dblphbxgjfa",
+     "as_printed": "Jiajun Zhang",
+     "role": "organizer"
     }
    ]
   }

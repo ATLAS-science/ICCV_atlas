@@ -572,6 +572,42 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ryan-farrell-dblpibxjfd",
+   "name": "Ryan Farrell",
+   "aliases": [],
+   "dblp": [
+    "81/953"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sai-ravela-dblpcfxgihg",
+   "name": "Sai Ravela",
+   "aliases": [],
+   "dblp": [
+    "25/6876"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:saket-anand-dblpbbxeheh",
+   "name": "Saket Anand",
+   "aliases": [],
+   "dblp": [
+    "11/4747"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -860,6 +896,40 @@
     {
      "id": "name:tim-w-nattkemper-dblpbgxfaga",
      "as_printed": "Tim W. Nattkemper"
+    }
+   ]
+  },
+  {
+   "id": "vwm2017:010",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "vwm2017:011",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:saket-anand-dblpbbxeheh",
+     "as_printed": "Saket Anand",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ryan-farrell-dblpibxjfd",
+     "as_printed": "Ryan Farrell",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sai-ravela-dblpcfxgihg",
+     "as_printed": "Sai Ravela",
+     "role": "organizer"
     }
    ]
   }

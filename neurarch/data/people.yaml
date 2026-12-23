@@ -19,10 +19,13 @@ info:
   - {id: name:alexander-andreopoulos-dblpigxbfhe, dblp: "86/1574"}
   - {id: name:alon-shenkler-dblpcjgxdjia, dblp: "296/3980"}
   - {id: name:andre-fu-dblpcjaxhjjf, dblp: "290/7995"}
+  - {id: name:andrea-vedaldi-dblpjjxcicf, dblp: "99/2825"}
   - {id: name:andrew-brown-dblpcaxechi, dblp: "20/4278"}
+  - {id: name:andrew-zisserman-dblpzxandrewzisserman, dblp: "z/AndrewZisserman"}
   - {id: name:anqi-xiao-dblpdahxigej, dblp: "307/8649"}
   - {id: name:anthony-d-rhodes-dblpbidxgcab, dblp: "183/6201"}
   - {id: name:anupam-k-gupta-dblpcdhxjadi, dblp: "237/9038"}
+  - {id: name:barret-zoph-dblpbgjxdehe, dblp: "169/3474"}
   - {id: name:biluo-shen-dblpdahxidih, dblp: "307/8387"}
   - {id: name:biyi-fang-dblpbggxdbje, dblp: "166/3194"}
   - {id: name:bo-zhang-dblpdgxccfjyeg, dblp: "36/2259-46"}
@@ -71,6 +74,7 @@ info:
   - {id: name:kaiqiang-xu-dblpfexccad, dblp: "54/2203"}
   - {id: name:konstantinos-n-plataniotis-dblppxkonstantinosnplataniotis, dblp: "p/KonstantinosNPlataniotis"}
   - {id: name:lama-nachman-dblpgfxddef, dblp: "65/3345"}
+  - {id: name:li-shen-dblpjbxdgiayf, dblp: "91/3680-5"}
   - {id: name:lingyu-zhu-dblpbddxdebhyb, dblp: "133/3417-1"}
   - {id: name:lucas-theis-dblpcixihhc, dblp: "28/8772"}
   - {id: name:mahdi-s-hosseini-dblpbbixiiii, dblp: "118/8888"}
@@ -106,6 +110,7 @@ info:
   - {id: name:ruizhe-zhao-dblpbdaxjaae, dblp: "130/9004"}
   - {id: name:sakshi-varshney-dblpcegxegdj, dblp: "246/4639"}
   - {id: name:sammy-sidhu-dblpcdaxecib, dblp: "230/4281"}
+  - {id: name:samuel-albanie-dblpbiixfhgf, dblp: "188/5765"}
   - {id: name:shen-yan-dblpfbxijdjyi, dblp: "51/8939-8"}
   - {id: name:stephen-lin-dblpffxehffyb, dblp: "55/4755-1"}
   - {id: name:suii-im-dblpceexbjgb, dblp: "244/1961"}

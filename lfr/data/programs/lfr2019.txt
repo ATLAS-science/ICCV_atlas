@@ -1,7 +1,8 @@
 # LFR 2019, held with ICCV 2019
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://openaccess.thecvf.com/ICCV2019_workshops/ICCV2019_LSR (which papers belong to the workshop; read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet (programme not read).
+# source: https://iccv2019.thecvf.com/files/guides/ICCV_2019_Workshops_Tutorials.pdf (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
 Lightweight Face Recognition Challenge | Jiankang Deng {Jiankang Deng Dblpbfgxhiai}; Jia Guo {Jia Guo Dblpfhxebecyd}; Debing Zhang {Debing Zhang Dblpcjxbbaje}; Yafeng Deng {Yafeng Deng Dblpcjxbgbf}; Xiangju Lu {Xiangju Lu Dblpcbxedeg}; Song Shi {Song Shi Dblpifxgjeg}
 VarGFaceNet: An Efficient Variable Group Convolutional Neural Network for Lightweight Face Recognition | Mengjia Yan {Mengjia Yan Dblpbdhxafjaye}; Mengao Zhao {Mengao Zhao Dblpccjxhdic}; Zining Xu {Zining Xu Dblpcfaxjaif}; Qian Zhang {Qian Zhang Dblpaexcaceyj}; Guoli Wang {Guoli Wang Dblpdaxhaeaye}; Zhizhong Su {Zhizhong Su Dblpbfjxbjgh}
 Improved Knowledge Distillation for Training Fast Low Resolution Face Recognition Model | Mengjiao Wang {Mengjiao Wang Dblpjdxjhciyb}; Rujie Liu {Rujie Liu Dblpbixbdfd}; Hajime Nada {Hajime Nada Dblpcbixgceg}; Narishige Abe {Narishige Abe Dblpbfdxafbh}; Hidetsugu Uchida {Hidetsugu Uchida Dblpbfixecei}; Tomoaki Matsunami {Tomoaki Matsunami Dblpaixbabdg}
@@ -14,3 +15,5 @@ Towards Flops-Constrained Face Recognition | Yu Liu {Yu Liu Dblpjhxccheybf}; Gua
 A Progressive Learning Framework for Unconstrained Face Recognition | Zhenhua Chai {Zhenhua Chai Dblpbexbgae}; Shengxi Li {Shengxi Li Dblpbehxfefd}; Huanhuan Meng {Huanhuan Meng Dblpcgaxcibb}; Shenqi Lai {Shenqi Lai Dblpcdixabfj}; Xiaoming Wei {Xiaoming Wei Dblpfixigj}; Jianwei Zhang {Jianwei Zhang Dblpbeexbgci}
 A Graph Based Unsupervised Feature Aggregation for Face Recognition | Yu Cheng {Yu Cheng Dblpjgxdagayj}; Yanfeng Li {Yanfeng Li Dblpbbxdeaa}; Qiankun Liu {Qiankun Liu Dblpbhjxiicc}; Yuan Yao {Yuan Yao Dblpcfxebca}; Venkata Sai Vijay Kumar Pedapudi {Venkata Sai Vijay Kumar Pedapudi Dblpcgaxdajg}; Xiaotian Fan {Xiaotian Fan Dblpcgaxddaa}; Chi Su {Chi Su Dblpcixicie}; Shengmei Shen {Shengmei Shen Dblpbiixbbeb}
 ShuffleFaceNet: A Lightweight Face Architecture for Efficient and Highly-Accurate Face Recognition | Yoanna Martínez-Díaz {Yoanna Martínez-Díaz Dblpbbhxddfi}; Luis S. Luevano {Luis S. Luevano Dblpcgaxdbaj}; Heydi Mendez Vazquez {Heydi Mendez Vazquez Dblpgfxfaee}; Miguel Nicolás-Díaz {Miguel Nicolás-Díaz Dblpcfbxgaej}; Leonardo Chang {Leonardo Chang Dblpgaxgdb}; Miguel González-Mendoza {Miguel González-Mendoza Dblpffxgbja}
+@session Organizers |
+@talk Organizing committee | Jiankang Deng {Jiankang Deng Dblpbfgxhiai} [organizer]; Jia Guo {Jia Guo Dblpfhxebecyd} [organizer]; Debing Zhang {Debing Zhang Dblpcjxbbaje} [organizer]; Yafeng Deng {Yafeng Deng Dblpcjxbgbf} [organizer]; Shi Song {Shi Song Dblpdahxbgfj} [organizer]; Xiangju Lu {Xiangju Lu Dblpcbxedeg} [organizer]

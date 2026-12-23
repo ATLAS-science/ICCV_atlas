@@ -404,6 +404,102 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hila-chefer-dblpcibxhdgc",
+   "name": "Hila Chefer",
+   "aliases": [],
+   "dblp": [
+    "281/7362"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hritik-bansal-dblpcdjxfjcc",
+   "name": "Hritik Bansal",
+   "aliases": [],
+   "dblp": [
+    "239/5922"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:inbar-mosseri-dblpbdfxeiib",
+   "name": "Inbar Mosseri",
+   "aliases": [],
+   "dblp": [
+    "135/4881"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jehanzeb-mirza-dblpcjfxcdhj",
+   "name": "Jehanzeb Mirza",
+   "aliases": [],
+   "dblp": [
+    "295/2379"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:joao-magalhaes-dblpaixbhja",
+   "name": "Joao Magalhaes",
+   "aliases": [],
+   "dblp": [
+    "08/1790"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:regev-cohen-dblpcabxhhfj",
+   "name": "Regev Cohen",
+   "aliases": [],
+   "dblp": [
+    "201/7759"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sivan-doveh-dblpcdjxfiag",
+   "name": "Sivan Doveh",
+   "aliases": [],
+   "dblp": [
+    "239/5806"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vasco-ramos-dblpdcbxfgib",
+   "name": "Vasco Ramos",
+   "aliases": [],
+   "dblp": [
+    "321/5681"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -552,6 +648,65 @@
     {
      "id": "name:franck-dernoncourt-dblpbdcxeaed",
      "as_printed": "Franck Dernoncourt"
+    }
+   ]
+  },
+  {
+   "id": "longvid2025:002",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "longvid2025:003",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:vasco-ramos-dblpdcbxfgib",
+     "as_printed": "Vasco Ramos",
+     "role": "organizer"
+    },
+    {
+     "id": "name:regev-cohen-dblpcabxhhfj",
+     "as_printed": "Regev Cohen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:hila-chefer-dblpcibxhdgc",
+     "as_printed": "Hila Chefer",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sivan-doveh-dblpcdjxfiag",
+     "as_printed": "Sivan Doveh",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jehanzeb-mirza-dblpcjfxcdhj",
+     "as_printed": "Jehanzeb Mirza",
+     "role": "organizer"
+    },
+    {
+     "id": "name:hritik-bansal-dblpcdjxfjcc",
+     "as_printed": "Hritik Bansal",
+     "role": "organizer"
+    },
+    {
+     "id": "name:inbar-mosseri-dblpbdfxeiib",
+     "as_printed": "Inbar Mosseri",
+     "role": "organizer"
+    },
+    {
+     "id": "name:joao-magalhaes-dblpaixbhja",
+     "as_printed": "Joao Magalhaes",
+     "role": "organizer"
     }
    ]
   }

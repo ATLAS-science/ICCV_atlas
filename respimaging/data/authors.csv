@@ -1,4 +1,5 @@
 person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:yinqiang-zheng-dblphjxfagi,Yinqiang Zheng,,1,0,0,0,0,1,0,2025,2025,2025,2,3,high,one spelling of the name
 name:abbie-t-watnik-dblpdhbxebjc,Abbie T. Watnik,,1,0,0,0,0,0,0,2025,2025,2025,5,1,high,one spelling of the name
 name:chenglu-pan-dblpdgfxhacd,Chenglu Pan,,1,0,0,0,0,0,0,2025,2025,2025,6,0,high,one spelling of the name
 name:erin-f-fleet-dblpdhbxedjf,Erin F. Fleet,,1,0,0,0,0,0,0,2025,2025,2025,5,1,high,one spelling of the name
@@ -16,6 +17,13 @@ name:xiaogang-xu-dblpbbixccgiyj,Xiaogang Xu,,1,0,0,0,0,0,0,2025,2025,2025,6,0,hi
 name:xiaopeng-peng-dblpcjxhifcyb,Xiaopeng Peng,,1,0,0,0,0,0,0,2025,2025,2025,5,1,high,one spelling of the name
 name:xin-yuan-dblphixhbdyc,Xin Yuan,,1,0,0,0,0,0,0,2025,2025,2025,3,2,high,one spelling of the name
 name:yanan-hu-dblpbdaxbidhye,Yanan Hu,,1,0,0,0,0,0,0,2025,2025,2025,3,2,high,one spelling of the name
-name:yinqiang-zheng-dblphjxfagi,Yinqiang Zheng,,1,0,0,0,0,0,0,2025,2025,2025,2,3,high,one spelling of the name
 name:yunke-zhang-dblpcahxfdbj,Yunke Zhang,,1,0,0,0,0,0,0,2025,2025,2025,6,0,high,one spelling of the name
 name:zijun-he-dblpbgcxjhdc,Zijun He,,1,0,0,0,0,0,0,2025,2025,2025,3,2,high,one spelling of the name
+name:brandon-y-feng-dblpciexcbjd,Brandon Y. Feng,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:jian-wang,Jian Wang,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:laura-waller-dblpbcaxgiec,Laura Waller,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:mingmin-zhao-dblpbfaxdcff,Mingmin Zhao,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:mohan-kankanhalli-dblpajxdgbd,Mohan Kankanhalli,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:yang-liu,Yang Liu,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:zheng-wang-dblpwxzhengwangh,Zheng Wang,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:zhixiang-wang-dblpbdexdhddyb,Zhixiang Wang,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"

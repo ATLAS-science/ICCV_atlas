@@ -728,6 +728,120 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bo-zhao",
+   "name": "Bo Zhao",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:george-cazenavette-dblpcacxfehi",
+   "name": "George Cazenavette",
+   "aliases": [],
+   "dblp": [
+    "202/5478"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jun-yan-zhu-dblpbbhxehic",
+   "name": "Jun-Yan Zhu",
+   "aliases": [],
+   "dblp": [
+    "117/4782"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kai-wang",
+   "name": "Kai Wang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:peihao-wang-dblpcdjxeahf",
+   "name": "Peihao Wang",
+   "aliases": [],
+   "dblp": [
+    "239/4075"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ruihan-gao-dblpceexheib",
+   "name": "Ruihan Gao",
+   "aliases": [],
+   "dblp": [
+    "244/7481"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tongzhou-wang-dblpcabxigef",
+   "name": "Tongzhou Wang",
+   "aliases": [],
+   "dblp": [
+    "201/8645"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:xindi-wu-dblpcdfxahie",
+   "name": "Xindi Wu",
+   "aliases": [],
+   "dblp": [
+    "235/0784"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zekai-li",
+   "name": "Zekai Li",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zhangyang-wang-dblpbbjxeacg",
+   "name": "Zhangyang Wang",
+   "aliases": [],
+   "dblp": [
+    "119/4026"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -1094,6 +1208,75 @@
     {
      "id": "name:yogesh-s-rawat-dblpbeixccfi",
      "as_printed": "Yogesh S. Rawat"
+    }
+   ]
+  },
+  {
+   "id": "cdel2025:013",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "cdel2025:014",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:george-cazenavette-dblpcacxfehi",
+     "as_printed": "George Cazenavette",
+     "role": "organizer"
+    },
+    {
+     "id": "name:kai-wang",
+     "as_printed": "Kai Wang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:zekai-li",
+     "as_printed": "Zekai Li",
+     "role": "organizer"
+    },
+    {
+     "id": "name:xindi-wu-dblpcdfxahie",
+     "as_printed": "Xindi Wu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:tongzhou-wang-dblpcabxigef",
+     "as_printed": "Tongzhou Wang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:peihao-wang-dblpcdjxeahf",
+     "as_printed": "Peihao Wang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ruihan-gao-dblpceexheib",
+     "as_printed": "Ruihan Gao",
+     "role": "organizer"
+    },
+    {
+     "id": "name:bo-zhao",
+     "as_printed": "Bo Zhao",
+     "role": "organizer"
+    },
+    {
+     "id": "name:zhangyang-wang-dblpbbjxeacg",
+     "as_printed": "Zhangyang Wang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jun-yan-zhu-dblpbbhxehic",
+     "as_printed": "Jun-Yan Zhu",
+     "role": "organizer"
     }
    ]
   }

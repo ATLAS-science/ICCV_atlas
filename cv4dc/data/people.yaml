@@ -12,7 +12,9 @@ info:
 # dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
   - {id: name:adithya-s-kolavi-dblpecexgijd, dblp: "424/6893"}
   - {id: name:amit-sethi-dblpdcxeff, dblp: "32/455"}
+  - {id: name:cuong-dao-dblpdedxeabd, dblp: "343/4013"}
   - {id: name:dharshan-sampath-kumar-dblpdfbxbfaa, dblp: "351/1500"}
+  - {id: name:du-tran-dblpdexgeii, dblp: "34/6488"}
   - {id: name:feimei-chen-dblpebcxjbbb, dblp: "412/9111"}
   - {id: name:hok-wai-chan-dblpebcxigce, dblp: "412/8624"}
   - {id: name:huaijin-chen-dblpbjbxegbb, dblp: "191/4611"}
@@ -30,7 +32,12 @@ info:
   - {id: name:nicola-christie-dblpciexibjb, dblp: "284/8191"}
   - {id: name:pranav-jeevan-dblpcjgxdhch, dblp: "296/3727"}
   - {id: name:samarth-p-dblpeaixdhgf, dblp: "408/3765"}
+  - {id: name:siddhartha-gairola-dblpcahxhigf, dblp: "207/7865"}
   - {id: name:thulani-babeli-dblpebcxifjd, dblp: "412/8593"}
+  - {id: name:tuan-anh-vu-dblpcecxchce, dblp: "242/2724"}
+  - {id: name:ujjwal-verma-dblpbfbxbbbc, dblp: "151/1112"}
+  - {id: name:vannkinh-nom-dblpdjbxdhdf, dblp: "391/3735"}
   - {id: name:vyoman-jain-dblpebdxddda, dblp: "413/3330"}
+  - {id: name:williem-dblpbegxhfdf, dblp: "146/7535"}
   - {id: name:xinglei-wang-dblpcdjxfafd, dblp: "239/5053"}
   - {id: name:zichao-zeng-dblpdffxfedh, dblp: "355/5437"}

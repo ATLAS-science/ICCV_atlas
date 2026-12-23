@@ -1,7 +1,8 @@
 # VRMI 2019, held with ICCV 2019
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://openaccess.thecvf.com/ICCV2019_workshops/ICCV2019_VRMI (which papers belong to the workshop; read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet (programme not read).
+# source: https://iccv2019.thecvf.com/files/guides/ICCV_2019_Workshops_Tutorials.pdf (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
 Domain-Agnostic Learning With Anatomy-Consistent Embedding for Cross-Modality Liver Segmentation | Junlin Yang {Junlin Yang Dblpccgxfgde}; Nicha C. Dvornek {Nicha C. Dvornek Dblpaaxifcg}; Fan Zhang {Fan Zhang Dblpcbxdgcgyj}; Juntang Zhuang {Juntang Zhuang Dblpccaxbebh}; Julius Chapiro {Julius Chapiro Dblpcafxdfja}; Ming De Lin {Ming De Lin Dblpghxdgha}; James S. Duncan {James S. Duncan Dblpjgxeeij}
 Unimodal-Uniform Constrained Wasserstein Training for Medical Diagnosis | Xiaofeng Liu {Xiaofeng Liu Dblpjfxgddcyb}; Xu Han {Xu Han Dblpbjxdabb}; Yukai Qiao {Yukai Qiao Dblpcfcxfiie}; Yi Ge {Yi Ge Dblphjxfebh}; Site Li {Site Li Dblpccbxihjd}; Jun Lu {Jun Lu Dblpffxgggyc}
 Deep Multiresolution Cellular Communities for Semantic Segmentation of Multi-Gigapixel Histology Images | Sajid Javed {Sajid Javed Dblpbedxcjgb}; Arif Mahmood {Arif Mahmood Dblpbixebdi}; Naoufel Werghi {Naoufel Werghi Dblpdgxfbbf}; Nasir M. Rajpoot {Nasir M. Rajpoot Dblprxnasirrajpoot}
@@ -20,3 +21,5 @@ Improving Robustness of Deep Learning Based Knee MRI Segmentation: Mixup and Adv
 Photometric Transformer Networks and Label Adjustment for Breast Density Prediction | Jaehwan Lee {Jaehwan Lee Dblpcfxgbaf}; Donggeun Yoo {Donggeun Yoo Dblpbeexcjad}; Hyo-Eun Kim {Hyo-Eun Kim Dblpdfxbacei}
 Branding - Fusion of Meta Data and Musculoskeletal Radiographs for Multi-Modal Diagnostic Recognition | Obioma Pelka {Obioma Pelka Dblpbghxejab}; Felix Nensa {Felix Nensa Dblpcbgxibde}; Christoph M. Friedrich {Christoph M. Friedrich Dblpdixcica}
 WhiteNNer-Blind Image Denoising via Noise Whiteness Priors | Saeed Izadi {Saeed Izadi Dblpbhdxfbee}; Zahra Mirikharaji {Zahra Mirikharaji Dblpbhdxibhh}; Mengliu Zhao {Mengliu Zhao Dblpbejxhgih}; Ghassan Hamarneh {Ghassan Hamarneh Dblphxghassanhamarneh}
+@session Organizers |
+@talk Organizing committee | Hoo-Chang Shin {Hoo-Chang Shin Dblpbbjxhccf} [organizer]; Kyunghyun Cho {Kyunghyun Cho Dblpebxjhdg} [organizer]; Donggeun Yoo {Donggeun Yoo Dblpbeexcjad} [organizer]

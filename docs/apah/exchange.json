@@ -668,6 +668,78 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anwesa-choudhuri-dblpdajxggdb",
+   "name": "Anwesa Choudhuri",
+   "aliases": [],
+   "dblp": [
+    "309/6631"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:benjamin-planche-dblpbfdxggbb",
+   "name": "Benjamin Planche",
+   "aliases": [],
+   "dblp": [
+    "153/6611"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:meng-zheng-dblpdbxhjbayc",
+   "name": "Meng Zheng",
+   "aliases": [],
+   "dblp": [
+    "31/7910-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:terrence-chen-dblpfbxecec",
+   "name": "Terrence Chen",
+   "aliases": [],
+   "dblp": [
+    "51/4242"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zhongpai-gao-dblpbejxejec",
+   "name": "Zhongpai Gao",
+   "aliases": [],
+   "dblp": [
+    "149/4942"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ziyan-wu-dblpgjxhciiyb",
+   "name": "Ziyan Wu",
+   "aliases": [],
+   "dblp": [
+    "69/7288-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -954,6 +1026,55 @@
     {
      "id": "name:curtis-langlotz-dblpbcxbhfb",
      "as_printed": "Curtis Langlotz"
+    }
+   ]
+  },
+  {
+   "id": "apah2025:007",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "apah2025:008",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:ziyan-wu-dblpgjxhciiyb",
+     "as_printed": "Ziyan Wu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:meng-zheng-dblpdbxhjbayc",
+     "as_printed": "Meng Zheng",
+     "role": "organizer"
+    },
+    {
+     "id": "name:benjamin-planche-dblpbfdxggbb",
+     "as_printed": "Benjamin Planche",
+     "role": "organizer"
+    },
+    {
+     "id": "name:zhongpai-gao-dblpbejxejec",
+     "as_printed": "Zhongpai Gao",
+     "role": "organizer"
+    },
+    {
+     "id": "name:anwesa-choudhuri-dblpdajxggdb",
+     "as_printed": "Anwesa Choudhuri",
+     "role": "organizer"
+    },
+    {
+     "id": "name:terrence-chen-dblpfbxecec",
+     "as_printed": "Terrence Chen",
+     "role": "organizer"
     }
    ]
   }

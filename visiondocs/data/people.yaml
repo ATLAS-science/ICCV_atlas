@@ -11,6 +11,7 @@ different: []
 info:
 # dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
   - {id: name:abderrahmane-rahiche-dblpcegxgbha, dblp: "246/6170"}
+  - {id: name:alessio-fagioli-dblpbedxeiahyb, dblp: "143/4807-1"}
   - {id: name:andreas-fischer-dblpbgaxjida, dblp: "160/9830"}
   - {id: name:anh-khoi-nguyen-dblpebdxcaid, dblp: "413/2083"}
   - {id: name:anna-scius-bertrand-dblpbgaxbaea, dblp: "160/1040"}
@@ -27,6 +28,7 @@ info:
   - {id: name:dinh-thang-duong-dblpebdxcggc, dblp: "413/2662"}
   - {id: name:elad-ben-avraham-dblpdaexdgbe, dblp: "304/3614"}
   - {id: name:emanuele-vivoli-dblpdchxdfbb, dblp: "327/3511"}
+  - {id: name:fabio-galasso-dblpeixdijh, dblp: "48/3897"}
   - {id: name:gabriele-facciolo-dblpbcxhcch, dblp: "12/7227"}
   - {id: name:george-retsinas-dblpbhbxfggj, dblp: "171/5669"}
   - {id: name:gian-luca-foresti-dblpjdxffcc, dblp: "93/5522"}
@@ -47,8 +49,10 @@ info:
   - {id: name:konstantina-nikolaidou-dblpcjcxdggb, dblp: "292/3661"}
   - {id: name:lanqing-li-dblpchfxjjhj, dblp: "275/9979"}
   - {id: name:le-thien-phuc-nguyen-dblpdjixaeie, dblp: "398/0484"}
+  - {id: name:luigi-cinque-dblpgexebhg, dblp: "64/4176"}
   - {id: name:marc-serra-ortega-dblpebcxidge, dblp: "412/8364"}
   - {id: name:marco-peer-dblpddexgejh, dblp: "334/6497"}
+  - {id: name:marco-raoul-marini-dblpcahxaaia, dblp: "207/0080"}
   - {id: name:marcus-liwicki-dblpcixbceh, dblp: "28/1247"}
   - {id: name:marina-gardella-dblpcjgxcdje, dblp: "296/2394"}
   - {id: name:masao-yamanaka-dblpfixbahib, dblp: "58/10781"}
@@ -64,6 +68,7 @@ info:
   - {id: name:rafael-grompone-von-gioi-dblpjdxfdea, dblp: "93/5340"}
   - {id: name:rayane-bencharef-dblpecixiiag, dblp: "428/8806"}
   - {id: name:rita-cucchiara-dblpcxritacucchiara, dblp: "c/RitaCucchiara"}
+  - {id: name:romeo-lanzino-dblpdcjxhjbf, dblp: "329/7915"}
   - {id: name:ron-litman-dblpcgbxjfji, dblp: "261/9598"}
   - {id: name:roy-ganz-dblpcijxficc, dblp: "289/5822"}
   - {id: name:roy-y-he-dblpdicxffbj, dblp: "382/5519"}

@@ -22,6 +22,18 @@
  ],
  "people": [
   {
+   "id": "name:yinqiang-zheng-dblphjxfagi",
+   "name": "Yinqiang Zheng",
+   "aliases": [],
+   "dblp": [
+    "79/5068"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:abbie-t-watnik-dblpdhbxebjc",
    "name": "Abbie T. Watnik",
    "aliases": [],
@@ -226,18 +238,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:yinqiang-zheng-dblphjxfagi",
-   "name": "Yinqiang Zheng",
-   "aliases": [],
-   "dblp": [
-    "79/5068"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:yunke-zhang-dblpcahxfdbj",
    "name": "Yunke Zhang",
    "aliases": [],
@@ -260,6 +260,98 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:brandon-y-feng-dblpciexcbjd",
+   "name": "Brandon Y. Feng",
+   "aliases": [],
+   "dblp": [
+    "284/2193"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jian-wang",
+   "name": "Jian Wang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:laura-waller-dblpbcaxgiec",
+   "name": "Laura Waller",
+   "aliases": [],
+   "dblp": [
+    "120/6842"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mingmin-zhao-dblpbfaxdcff",
+   "name": "Mingmin Zhao",
+   "aliases": [],
+   "dblp": [
+    "150/3255"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mohan-kankanhalli-dblpajxdgbd",
+   "name": "Mohan Kankanhalli",
+   "aliases": [],
+   "dblp": [
+    "09/3613"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yang-liu",
+   "name": "Yang Liu",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zheng-wang-dblpwxzhengwangh",
+   "name": "Zheng Wang",
+   "aliases": [],
+   "dblp": [
+    "w/ZhengWang7"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zhixiang-wang-dblpbdexdhddyb",
+   "name": "Zhixiang Wang",
+   "aliases": [],
+   "dblp": [
+    "134/3733-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -380,6 +472,70 @@
     {
      "id": "name:grover-a-swartzlander-dblpbgjxhfia",
      "as_printed": "Grover A. Swartzlander"
+    }
+   ]
+  },
+  {
+   "id": "respimaging2025:004",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "respimaging2025:005",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:zhixiang-wang-dblpbdexdhddyb",
+     "as_printed": "Zhixiang Wang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jian-wang",
+     "as_printed": "Jian Wang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yang-liu",
+     "as_printed": "Yang Liu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:brandon-y-feng-dblpciexcbjd",
+     "as_printed": "Brandon Y. Feng",
+     "role": "organizer"
+    },
+    {
+     "id": "name:zheng-wang-dblpwxzhengwangh",
+     "as_printed": "Zheng Wang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yinqiang-zheng-dblphjxfagi",
+     "as_printed": "Yinqiang Zheng",
+     "role": "organizer"
+    },
+    {
+     "id": "name:mingmin-zhao-dblpbfaxdcff",
+     "as_printed": "Mingmin Zhao",
+     "role": "organizer"
+    },
+    {
+     "id": "name:mohan-kankanhalli-dblpajxdgbd",
+     "as_printed": "Mohan Kankanhalli",
+     "role": "organizer"
+    },
+    {
+     "id": "name:laura-waller-dblpbcaxgiec",
+     "as_printed": "Laura Waller",
+     "role": "organizer"
     }
    ]
   }

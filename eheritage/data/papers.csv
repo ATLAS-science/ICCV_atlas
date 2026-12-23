@@ -17,10 +17,16 @@ edition,year,kind,title,people,session,track,programme
 2,2017,paper,Analysis of Partial Axial Symmetry on 3D Surfaces and Its Application in the Restoration of Cultural Heritage Objects,Ivan Sipiran,,,eheritage2017.txt
 2,2017,paper,Geometry Based Faceting of 3D Digitized Archaeological Fragments,Hanan ElNaghy; Leo Dorst,,,eheritage2017.txt
 2,2017,paper,An Interactive Tour Guide for a Heritage Site,Sahil Chelaramani; Vamsidhar Muthireddy; C. V. Jawahar,,,eheritage2017.txt
+2,2017,session,Talks and panels,,,,eheritage2017.txt
+2,2017,invited,3D Digitization – Publishing and Analysing Results on the Web?,Roberto Scopigno,Talks and panels,,eheritage2017.txt
+2,2017,session,Organizers,,,,eheritage2017.txt
+2,2017,talk,Organizing committee,Takeshi Masuda (organizer); Takeshi Oishi (organizer); Guillaume Caron (organizer),Organizers,,eheritage2017.txt
 3,2019,paper,PotSAC: A Robust Axis Estimator for Axially Symmetric Pot Fragments,Je Hyeong Hong; Young Min Kim; Koang-Chul Wi; Jinwook Kim,,,eheritage2019.txt
 3,2019,paper,Craquelure as a Graph: Application of Image Processing and Graph Neural Networks to the Description of Fracture Patterns,Oleksii Sidorov; Jon Yngve Hardeberg,,,eheritage2019.txt
 3,2019,paper,Attention-Aware Age-Agnostic Visual Place Recognition,Ziqi Wang; Jiahui Li; Seyran Khademi; Jan van Gemert,,,eheritage2019.txt
 3,2019,paper,End-to-End Partial Convolutions Neural Networks for Dunhuang Grottoes Wall-Painting Restoration,Tianxiu Yu; Cong Lin; Shijie Zhang; Shaodi You; Xiaohong Ding; Jian Wu; Jiawan Zhang,,,eheritage2019.txt
+3,2019,session,Organizers,,,,eheritage2019.txt
+3,2019,talk,Organizing committee,Katsushi Ikeuchi (organizer); Xudong Wang (organizer); Takeshi Masuda (organizer); Takeshi Oishi (organizer); Guillaume Caron (organizer); Rei Kawakami (organizer); Shaodi You (organizer); Tianxiu Yu (organizer); Jiawan Zhang (organizer),Organizers,,eheritage2019.txt
 4,2023,paper,3D surface Approximation of the Entire Bayeux Tapestry for Improved Pedagogical Access,Marjorie Redon; Matthieu Pizenberg; Yvain Quéau; Abderrahim Elmoataz,,,eheritage2023.txt
 4,2023,paper,DeFi: Detection and Filling of Holes in Point Clouds Towards Restoration of Digitized Cultural Heritage Models,Ramesh Ashok Tabib; Dikshit Hegde; Tejas Anvekar; Uma Mudenagudi,,,eheritage2023.txt
 4,2023,paper,Facsimiles-based deep learning for matching relief-printed decorations on medieval ceramic sherds,Khawla Brahim; Sylvie Treuillet; Matthieu Exbrayat; Sébastien Jesset,,,eheritage2023.txt

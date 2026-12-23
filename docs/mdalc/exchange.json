@@ -596,6 +596,102 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:benoit-huet-dblphxbenoithuet",
+   "name": "Benoit Huet",
+   "aliases": [],
+   "dblp": [
+    "h/BenoitHuet"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chong-wah-ngo-dblpdaxecgf",
+   "name": "Chong-Wah Ngo",
+   "aliases": [],
+   "dblp": [
+    "30/4265"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hirokatsu-kataoka-dblpbcixhfcc",
+   "name": "Hirokatsu Kataoka",
+   "aliases": [],
+   "dblp": [
+    "128/7522"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:koichi-shinoda-dblphexegcd",
+   "name": "Koichi Shinoda",
+   "aliases": [],
+   "dblp": [
+    "74/4623"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nakamasa-inoue-dblpchxigbi",
+   "name": "Nakamasa Inoue",
+   "aliases": [],
+   "dblp": [
+    "27/8618"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shin-ichi-satoh-dblpfaxcja",
+   "name": "Shin'ichi Satoh",
+   "aliases": [],
+   "dblp": [
+    "50/290"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yoshitaka-ushiku-dblpcexiied",
+   "name": "Yoshitaka Ushiku",
+   "aliases": [],
+   "dblp": [
+    "24/8843"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yusuke-matsui-dblpfgxbafeayb",
+   "name": "Yusuke Matsui",
+   "aliases": [],
+   "dblp": [
+    "56/10540-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -928,6 +1024,65 @@
     {
      "id": "name:masahiro-okuda-dblpjfxeibh",
      "as_printed": "Masahiro Okuda"
+    }
+   ]
+  },
+  {
+   "id": "mdalc2019:014",
+   "edition": 1,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "mdalc2019:015",
+   "edition": 1,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:nakamasa-inoue-dblpchxigbi",
+     "as_printed": "Nakamasa Inoue",
+     "role": "organizer"
+    },
+    {
+     "id": "name:hirokatsu-kataoka-dblpbcixhfcc",
+     "as_printed": "Hirokatsu Kataoka",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yoshitaka-ushiku-dblpcexiied",
+     "as_printed": "Yoshitaka Ushiku",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yusuke-matsui-dblpfgxbafeayb",
+     "as_printed": "Yusuke Matsui",
+     "role": "organizer"
+    },
+    {
+     "id": "name:koichi-shinoda-dblphexegcd",
+     "as_printed": "Koichi Shinoda",
+     "role": "organizer"
+    },
+    {
+     "id": "name:shin-ichi-satoh-dblpfaxcja",
+     "as_printed": "Shin'ichi Satoh",
+     "role": "organizer"
+    },
+    {
+     "id": "name:benoit-huet-dblphxbenoithuet",
+     "as_printed": "Benoit Huet",
+     "role": "organizer"
+    },
+    {
+     "id": "name:chong-wah-ngo-dblpdaxecgf",
+     "as_printed": "Chong-Wah Ngo",
+     "role": "organizer"
     }
    ]
   }

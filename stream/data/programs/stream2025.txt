@@ -1,7 +1,8 @@
 # STREAM 2025, held with ICCV 2025
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://openaccess.thecvf.com/ICCV2025_workshops/STREAM (which papers belong to the workshop; read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet (programme not read).
+# source: https://iccv.thecvf.com/virtual/2025/events/workshop (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
 ImageNet-BG: A Toolkit and Dataset for Evaluating Vision Model Robustness Against Background Variations | Lukasz Piekarek {Lukasz Piekarek Dblpecixigif}; Kamil Szyc {Kamil Szyc Dblpceaxjiif}
 From Global to Local: Social Bias Transfer in CLIP | Ryan Ramos {Ryan Ramos Dblpdgfxbheh}; Yusuke Hirota {Yusuke Hirota Dblpcfxhjj}; Yuta Nakashima {Yuta Nakashima Dblpadxcdcdyb}; Noa Garcia {Noa Garcia Dblpcagxggha}
 Robust Experts: the Effect of Adversarial Training on CNNs with Sparse Mixture-of-Experts Layers | Svetlana Pavlitska {Svetlana Pavlitska Dblpcfdxgbjb}; Haixi Fan {Haixi Fan Dblpebhxeaei}; Konstantin Ditschuneit {Konstantin Ditschuneit Dblpdbcxegeg}; J. Marius Zöllner {J. Marius Zöllner Dblpjhxdefc}
@@ -13,3 +14,5 @@ Data Bias Mitigation and Evaluation Framework for Diffusion-Based Generative Fac
 Extracting Uncertainty Estimates from Mixtures of Experts for Semantic Segmentation | Svetlana Pavlitska {Svetlana Pavlitska Dblpcfdxgbjb}; Beyza Keskin {Beyza Keskin Dblpebhxedah}; Alwin Faßbender {Alwin Faßbender Dblpebhxdjbe}; Christian Hubschneider {Christian Hubschneider Dblpbjfxidge}; J. Marius Zöllner {J. Marius Zöllner Dblpjhxdefc}
 GenAI Confessions: Black-Box Membership Inference for Generative Image Models | Matyas Bohacek {Matyas Bohacek Dblpdaaxhdja}; Hany Farid {Hany Farid Dblpfaxgjjd}
 Enhancing Vision-Language Models for Zero-Shot Video Action Recognition via Visual-Textual Refinement and Improved Interpretability | Adeel Yousaf {Adeel Yousaf Dblpcbhxbbgh}; Mubarak Shah {Mubarak Shah Dblpsxmubarakshah}
+@session Organizers |
+@talk Organizing committee | Arun George Zachariah {Arun George Zachariah Dblpdghxgjhc} [organizer]; Michael Boone {Michael Boone Dblpdjjxbjgj} [organizer]; Ryo Hachiuma {Ryo Hachiuma Dblpcaaxabhh} [organizer]; Nikki Pope {Nikki Pope Dblpecdxhdii} [organizer]; Shivika Prasanna {Shivika Prasanna Dblpcjcxffeg} [organizer]; Khulud Alsultan {Khulud Alsultan Dblpccfxcbfi} [organizer]

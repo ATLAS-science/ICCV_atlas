@@ -1,7 +1,8 @@
 # CHI 2017, held with ICCV 2017
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://openaccess.thecvf.com/ICCV2017_workshops/ICCV2017_W37 (which papers belong to the workshop; read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet (programme not read).
+# source: https://iccv2017.thecvf.com/files/ICCV_2017_Workshops_Tutorials.pdf (read 2026-12-23)
+# GAP: no sessions of papers and no session chairs.
 Learning to Identify While Failing to Discriminate | Jure Sokolic {Jure Sokolic Dblpbghxeajc}; Miguel R. D. Rodrigues {Miguel R. D. Rodrigues Dblpcbxghgd}; Qiang Qiu {Qiang Qiu Dblpjhxdgayb}; Guillermo Sapiro {Guillermo Sapiro Dblpicxfbhf}
 The Do's and Don'ts for CNN-Based Face Verification | Ankan Bansal {Ankan Bansal Dblpbggxbfjf}; Carlos Domingo Castillo {Carlos Domingo Castillo Dblpcxcarlosdcastillo}; Rajeev Ranjan {Rajeev Ranjan Dblpihxgidayd}; Rama Chellappa {Rama Chellappa Dblpcxramachellappa}
 UHDB31: A Dataset for Better Understanding Face Recognition Across Pose and Illumination Variation | Ha A. Le {Ha A. Le Dblpcagxgfhh}; Ioannis A. Kakadiaris {Ioannis A. Kakadiaris Dblpcjxbaii}
@@ -10,3 +11,13 @@ From Groups to Co-Traveler Sets: Pair Matching Based Person Re-identification Fr
 View-Invariant Gait Representation Using Joint Bayesian Regularized Non-negative Matrix Factorization | Maryam Babaee {Maryam Babaee Dblpbhdxahjd}; Gerhard Rigoll {Gerhard Rigoll Dblphixcidf}
 Person Re-identification by Deep Learning Multi-scale Representations | Yanbei Chen {Yanbei Chen Dblpcbdxeaei}; Xiatian Zhu {Xiatian Zhu Dblpbcixhjdf}; Shaogang Gong {Shaogang Gong Dblpbhxedij}
 Unified Framework for Automated Person Re-identification and Camera Network Topology Inference in Camera Networks | Yeong-Jun Cho {Yeong-Jun Cho Dblpcdbxfgij}; Jae-Han Park {Jae-Han Park Dblpdcxcfjg}; Su-A. Kim {Su-A. Kim Dblpcahxhgbi}; Kyuewang Lee {Kyuewang Lee Dblpbijxfhga}; Kuk-Jin Yoon {Kuk-Jin Yoon Dblpecxfghh}
+@session Talks and panels |
+@invited Landmark Free, Unconstrained Face Recognition With Face Specific Data Augmentation | Gerard Medioni {Gerard Medioni Dblpacxdabg}
+@invited Scalability in Person Re-Identification | Amit K. Roy Chowdhury {Amit K. Roy Chowdhury Dblpcxamitkroychowdhury}
+@invited Grouping Faces in Movies: Rank-1 Counts Similarity and Erdos-Renyi Clustering | Erik G. Learned-Miller {Erik G. Learned-Miller Dblplxerikglearnedmiller}
+@invited Invited talk | Ioannis A. Kakadiaris {Ioannis A. Kakadiaris Dblpcjxbaii}
+@invited Feature and Metric Learning for Person Re-Identification | Stan Z. Li {Stan Z. Li Dblplxstanzli}; Shengca Liao; Yang Yang; Hailin Shi {Hailin Shi Dblpbhcxbbbc}
+@invited From Multi-Domain Multi-Modal Person Re-Identification to Person Search | Wanli Ouyang {Wanli Ouyang Dblpbhxhjjc}
+@invited Sequential Person Recognition in Photos With a Recurrent Neural Network | Chunhua Shen {Chunhua Shen Dblpfgxbghd}
+@session Organizers |
+@talk Organizing committee | Giuseppe Lisanti {Giuseppe Lisanti Dblpbexigbi} [organizer]; Iacopo Masi {Iacopo Masi Dblpjjxigbh} [organizer]; Tal Hassner {Tal Hassner Dblpgcxg} [organizer]; Shaogang Gong {Shaogang Gong Dblpbhxedij} [organizer]

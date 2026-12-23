@@ -8,3 +8,5 @@ edition,year,kind,title,people,session,track,programme
 1,2023,paper,SPARF: Large-Scale Learning of 3D Sparse Radiance Fields from Few Input Images,Abdullah Hamdi; Bernard Ghanem; Matthias Nießner,,,ai3dcc2023.txt
 1,2023,paper,Blended-NeRF: Zero-Shot Object Generation and Blending in Existing Neural Radiance Fields,Ori Gordon; Omri Avrahami; Dani Lischinski,,,ai3dcc2023.txt
 1,2023,paper,S2RF: Semantically Stylized Radiance Fields,Moneish Kumar; Neeraj Panse; Dishani Lahiri,,,ai3dcc2023.txt
+2,2025,session,Organizers,,,,ai3dcc2025.txt
+2,2025,talk,Organizing committee,Hezhen Hu (organizer); Georgios Pavlakos (organizer); Despoina Paschalidou (organizer); Nikos Kolotouros (organizer); Davis Rempe (organizer); Angel X. Chang (organizer); Kai Wang (organizer); Amlan Kar (organizer); Kaichun Mo (organizer); Daniel Ritchie (organizer); Leonidas Guibas (organizer),Organizers,,ai3dcc2025.txt

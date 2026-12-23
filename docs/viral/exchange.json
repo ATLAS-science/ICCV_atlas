@@ -341,6 +341,90 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:asad-a-butt-dblpgcxfhii",
+   "name": "Asad A. Butt",
+   "aliases": [],
+   "dblp": [
+    "62/5788"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:george-awad-dblpdbxbfga",
+   "name": "George Awad",
+   "aliases": [],
+   "dblp": [
+    "31/1560"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ian-soboroff-dblpjexcigf",
+   "name": "Ian Soboroff",
+   "aliases": [],
+   "dblp": [
+    "94/2865"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:keith-curtis-dblpbdgxcfeh",
+   "name": "Keith Curtis",
+   "aliases": [],
+   "dblp": [
+    "136/2547"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:klaus-schoeffmann-dblpdixfffh",
+   "name": "Klaus Schoeffmann",
+   "aliases": [],
+   "dblp": [
+    "38/5557"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:luca-rossetto-dblpbfgxbgcd",
+   "name": "Luca Rossetto",
+   "aliases": [],
+   "dblp": [
+    "156/1623"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:werner-bailer-dblpfixdheg",
+   "name": "Werner Bailer",
+   "aliases": [],
+   "dblp": [
+    "58/3746"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -439,6 +523,60 @@
     {
      "id": "name:fei-su-dblpgaxdaagyb",
      "as_printed": "Fei Su"
+    }
+   ]
+  },
+  {
+   "id": "viral2019:003",
+   "edition": 1,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "viral2019:004",
+   "edition": 1,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:ian-soboroff-dblpjexcigf",
+     "as_printed": "Ian Soboroff",
+     "role": "organizer"
+    },
+    {
+     "id": "name:keith-curtis-dblpbdgxcfeh",
+     "as_printed": "Keith Curtis",
+     "role": "organizer"
+    },
+    {
+     "id": "name:asad-a-butt-dblpgcxfhii",
+     "as_printed": "Asad A. Butt",
+     "role": "organizer"
+    },
+    {
+     "id": "name:george-awad-dblpdbxbfga",
+     "as_printed": "George Awad",
+     "role": "organizer"
+    },
+    {
+     "id": "name:klaus-schoeffmann-dblpdixfffh",
+     "as_printed": "Klaus Schoeffmann",
+     "role": "organizer"
+    },
+    {
+     "id": "name:luca-rossetto-dblpbfgxbgcd",
+     "as_printed": "Luca Rossetto",
+     "role": "organizer"
+    },
+    {
+     "id": "name:werner-bailer-dblpfixdheg",
+     "as_printed": "Werner Bailer",
+     "role": "organizer"
     }
    ]
   },

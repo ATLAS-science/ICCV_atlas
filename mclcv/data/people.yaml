@@ -11,7 +11,12 @@ different: []
 info:
 # dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
   - {id: name:chandan-kumar-sah-dblpdecxgbfh, dblp: "342/6157"}
+  - {id: name:henry-gouk-dblpbhcxajed, dblp: "172/0943"}
   - {id: name:maryam-eyvazi-dblpebhxicbb, dblp: "417/8211"}
   - {id: name:mohammad-saleh-vahdatpour-dblpccexgghi, dblp: "224/6678"}
+  - {id: name:sarthak-maharana-dblpcjgxefgg, dblp: "296/4566"}
+  - {id: name:sayna-ebrahimi-dblpcahxhfie, dblp: "207/7584"}
   - {id: name:yan-qing-zhang-dblpzxyanqingzhang, dblp: "z/YanqingZhang"}
+  - {id: name:yapeng-tian-dblpbhgxeaca, dblp: "176/4020"}
+  - {id: name:yunhui-guo-dblpbgfxdbaf, dblp: "165/3105"}
   - {id: name:zichao-li-dblpjfxbeh, dblp: "95/147"}

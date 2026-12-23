@@ -82,6 +82,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:donggeun-yoo-dblpbeexcjad",
+   "name": "Donggeun Yoo",
+   "aliases": [],
+   "dblp": [
+    "144/2903"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:alexander-rakhlin-dblpfjxeah",
    "name": "Alexander Rakhlin",
    "aliases": [],
@@ -135,18 +147,6 @@
    "aliases": [],
    "dblp": [
     "38/2820"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:donggeun-yoo-dblpbeexcjad",
-   "name": "Donggeun Yoo",
-   "aliases": [],
-   "dblp": [
-    "144/2903"
    ],
    "orcid": "",
    "affiliations": [],
@@ -896,6 +896,30 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hoo-chang-shin-dblpbbjxhccf",
+   "name": "Hoo-Chang Shin",
+   "aliases": [],
+   "dblp": [
+    "119/7225"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kyunghyun-cho-dblpebxjhdg",
+   "name": "Kyunghyun Cho",
+   "aliases": [],
+   "dblp": [
+    "41/9736"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -1392,6 +1416,40 @@
     {
      "id": "name:ghassan-hamarneh-dblphxghassanhamarneh",
      "as_printed": "Ghassan Hamarneh"
+    }
+   ]
+  },
+  {
+   "id": "vrmi2019:018",
+   "edition": 1,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "vrmi2019:019",
+   "edition": 1,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:hoo-chang-shin-dblpbbjxhccf",
+     "as_printed": "Hoo-Chang Shin",
+     "role": "organizer"
+    },
+    {
+     "id": "name:kyunghyun-cho-dblpebxjhdg",
+     "as_printed": "Kyunghyun Cho",
+     "role": "organizer"
+    },
+    {
+     "id": "name:donggeun-yoo-dblpbeexcjad",
+     "as_printed": "Donggeun Yoo",
+     "role": "organizer"
     }
    ]
   }

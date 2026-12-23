@@ -46,6 +46,42 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:chu-li-dblpbiexjbfbyb",
+   "name": "Chu Li",
+   "aliases": [],
+   "dblp": [
+    "184/9151-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuhang-zhao-dblpihxihaayb",
+   "name": "Yuhang Zhao",
+   "aliases": [],
+   "dblp": [
+    "87/8700-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuheng-wu-dblphdxjgig",
+   "name": "Yuheng Wu",
+   "aliases": [],
+   "dblp": [
+    "73/9686"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:alexandre-symeonidis-herzig-dblpebcxjgaj",
    "name": "Alexandre Symeonidis-Herzig",
    "aliases": [],
@@ -99,18 +135,6 @@
    "aliases": [],
    "dblp": [
     "65/4423-1"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:chu-li-dblpbiexjbfbyb",
-   "name": "Chu Li",
-   "aliases": [],
-   "dblp": [
-    "184/9151-1"
    ],
    "orcid": "",
    "affiliations": [],
@@ -394,30 +418,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:yuhang-zhao-dblpihxihaayb",
-   "name": "Yuhang Zhao",
-   "aliases": [],
-   "dblp": [
-    "87/8700-1"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:yuheng-wu-dblphdxjgig",
-   "name": "Yuheng Wu",
-   "aliases": [],
-   "dblp": [
-    "73/9686"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:zeyu-wang-dblpbdcxhiicycd",
    "name": "Zeyu Wang",
    "aliases": [],
@@ -652,6 +652,50 @@
     {
      "id": "name:yuheng-wu-dblphdxjgig",
      "as_printed": "Yuheng Wu"
+    }
+   ]
+  },
+  {
+   "id": "cv4a11y2025:008",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "cv4a11y2025:009",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:yapeng-tian-dblpbhgxeaca",
+     "as_printed": "Yapeng Tian",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yuhang-zhao-dblpihxihaayb",
+     "as_printed": "Yuhang Zhao",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jon-e-froehlich-dblpbixcdfe",
+     "as_printed": "Jon E. Froehlich",
+     "role": "organizer"
+    },
+    {
+     "id": "name:chu-li-dblpbiexjbfbyb",
+     "as_printed": "Chu Li",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yuheng-wu-dblphdxjgig",
+     "as_printed": "Yuheng Wu",
+     "role": "organizer"
     }
    ]
   }

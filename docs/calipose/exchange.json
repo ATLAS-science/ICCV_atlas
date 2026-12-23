@@ -416,6 +416,66 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:akihiro-sugimoto-dblpdgxedbi",
+   "name": "Akihiro Sugimoto",
+   "aliases": [],
+   "dblp": [
+    "36/4318"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:gabrielle-flood-dblpcbhxcgic",
+   "name": "Gabrielle Flood",
+   "aliases": [],
+   "dblp": [
+    "217/2682"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:torsten-sattler-dblpfbxjafe",
+   "name": "Torsten Sattler",
+   "aliases": [],
+   "dblp": [
+    "51/9054"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:viktor-larsson-dblpbegxdahb",
+   "name": "Viktor Larsson",
+   "aliases": [],
+   "dblp": [
+    "146/3071"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zuzana-kukelova-dblpbhxefid",
+   "name": "Zuzana Kukelova",
+   "aliases": [],
+   "dblp": [
+    "17/4583"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -638,6 +698,50 @@
     {
      "id": "name:javier-civera-dblpfdxicg",
      "as_printed": "Javier Civera"
+    }
+   ]
+  },
+  {
+   "id": "calipose2025:009",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "calipose2025:010",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:zuzana-kukelova-dblpbhxefid",
+     "as_printed": "Zuzana Kukelova",
+     "role": "organizer"
+    },
+    {
+     "id": "name:gabrielle-flood-dblpcbhxcgic",
+     "as_printed": "Gabrielle Flood",
+     "role": "organizer"
+    },
+    {
+     "id": "name:viktor-larsson-dblpbegxdahb",
+     "as_printed": "Viktor Larsson",
+     "role": "organizer"
+    },
+    {
+     "id": "name:torsten-sattler-dblpfbxjafe",
+     "as_printed": "Torsten Sattler",
+     "role": "organizer"
+    },
+    {
+     "id": "name:akihiro-sugimoto-dblpdgxedbi",
+     "as_printed": "Akihiro Sugimoto",
+     "role": "organizer"
     }
    ]
   }

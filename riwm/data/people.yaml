@@ -10,6 +10,21 @@ same: []
 different: []
 info:
 # dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:amir-bar-dblphdxbbabb, dblp: "73/11011"}
   - {id: name:ariane-middel-dblpedxgijb, dblp: "43/6891"}
+  - {id: name:flora-salim-dblpaixbffe, dblp: "08/1554"}
+  - {id: name:francesco-ferroni-dblpbegxjejf, dblp: "146/9495"}
+  - {id: name:huchuan-lu-dblpgexgijg, dblp: "64/6896"}
+  - {id: name:jiajun-wu-dblpbbhxehgi, dblp: "117/4768"}
+  - {id: name:lian-xu-dblpcbcxcfhb, dblp: "212/2571"}
+  - {id: name:philip-h-s-torr-dblptxphiliphstorr, dblp: "t/PhilipHSTorr"}
   - {id: name:pouya-shaeri-dblpdidxjaai, dblp: "383/9008"}
   - {id: name:saud-alkhaled-dblpeabxjefh, dblp: "401/9457"}
+  - {id: name:shixiang-tang-dblpcgaxghfh, dblp: "260/6757"}
+  - {id: name:thu-nguyen-phuoc-dblpcccxdaaa, dblp: "222/3000"}
+  - {id: name:tinne-tuytelaars-dblphjxcdic, dblp: "79/2382"}
+  - {id: name:trevor-darrell-dblpdxtrevordarrell, dblp: "d/TrevorDarrell"}
+  - {id: name:xu-jia-dblpjfxdgbgybc, dblp: "95/3616-12"}
+  - {id: name:yanyong-zhang-dblpeexchjj, dblp: "44/2799"}
+  - {id: name:yutong-bai-dblpcbgxiedb, dblp: "216/8431"}
+  - {id: name:zhenfei-yin-dblpchbxaggj, dblp: "271/0669"}

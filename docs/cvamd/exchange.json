@@ -148,6 +148,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:tingying-peng-dblpacxbbfbb",
+   "name": "Tingying Peng",
+   "aliases": [],
+   "dblp": [
+    "02/11511"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:adrit-rao-dblpcjaxibgg",
    "name": "Adrit Rao",
    "aliases": [],
@@ -388,18 +400,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:tingying-peng-dblpacxbbfbb",
-   "name": "Tingying Peng",
-   "aliases": [],
-   "dblp": [
-    "02/11511"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:yijun-yang-dblpbbjxbjbi",
    "name": "Yijun Yang",
    "aliases": [],
@@ -441,6 +441,18 @@
    "aliases": [],
    "dblp": [
     "359/4287"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lequan-yu-dblpbgfxiajc",
+   "name": "Lequan Yu",
+   "aliases": [],
+   "dblp": [
+    "165/8092"
    ],
    "orcid": "",
    "affiliations": [],
@@ -3537,18 +3549,6 @@
    "aliases": [],
    "dblp": [
     "383/6463"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:lequan-yu-dblpbgfxiajc",
-   "name": "Lequan Yu",
-   "aliases": [],
-   "dblp": [
-    "165/8092"
    ],
    "orcid": "",
    "affiliations": [],
@@ -6926,6 +6926,124 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:angelica-aviles-rivero-dblpbdixjfah",
+   "name": "Angelica Aviles-Rivero",
+   "aliases": [],
+   "dblp": [
+    "138/9507"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:atlas-wang-dblpcghxbfjj",
+   "name": "Atlas Wang",
+   "aliases": [],
+   "dblp": [
+    "267/1599"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:fuying-wang-dblpcifxdbeb",
+   "name": "Fuying Wang",
+   "aliases": [],
+   "dblp": [
+    "285/3141"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hao-chen-dblpigxehfybb",
+   "name": "Hao Chen",
+   "aliases": [],
+   "dblp": [
+    "86/475-11"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:qingyue-wei-dblpcfhxdbbb",
+   "name": "Qingyue Wei",
+   "aliases": [],
+   "dblp": [
+    "257/3111"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sheng-liu",
+   "name": "Sheng Liu",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yi-lin-dblpecxfbca",
+   "name": "Yi Lin",
+   "aliases": [],
+   "dblp": [
+    "42/5120"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yifan-peng-dblpbcdxhjeb",
+   "name": "Yifan Peng",
+   "aliases": [],
+   "dblp": [
+    "123/7941"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yuyin-zhou-dblpbjcxbebd",
+   "name": "Yuyin Zhou",
+   "aliases": [],
+   "dblp": [
+    "192/1413"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yuzhe-yang-dblpcbdxajgcyd",
+   "name": "Yuzhe Yang",
+   "aliases": [],
+   "dblp": [
+    "213/0962-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -10592,6 +10710,85 @@
     {
      "id": "name:chandrakala-s-dblpdjjxbeje",
      "as_printed": "Chandrakala S"
+    }
+   ]
+  },
+  {
+   "id": "cvamd2025:049",
+   "edition": 3,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "cvamd2025:050",
+   "edition": 3,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:fuying-wang-dblpcifxdbeb",
+     "as_printed": "Fuying Wang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sheng-liu",
+     "as_printed": "Sheng Liu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:qingyue-wei-dblpcfhxdbbb",
+     "as_printed": "Qingyue Wei",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yi-lin-dblpecxfbca",
+     "as_printed": "Yi Lin",
+     "role": "organizer"
+    },
+    {
+     "id": "name:lequan-yu-dblpbgfxiajc",
+     "as_printed": "Lequan Yu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yuyin-zhou-dblpbjcxbebd",
+     "as_printed": "Yuyin Zhou",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yuzhe-yang-dblpcbdxajgcyd",
+     "as_printed": "Yuzhe Yang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:angelica-aviles-rivero-dblpbdixjfah",
+     "as_printed": "Angelica Aviles-Rivero",
+     "role": "organizer"
+    },
+    {
+     "id": "name:hao-chen-dblpigxehfybb",
+     "as_printed": "Hao Chen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:tingying-peng-dblpacxbbfbb",
+     "as_printed": "Tingying Peng",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yifan-peng-dblpbcdxhjeb",
+     "as_printed": "Yifan Peng",
+     "role": "organizer"
+    },
+    {
+     "id": "name:atlas-wang-dblpcghxbfjj",
+     "as_printed": "Atlas Wang",
+     "role": "organizer"
     }
    ]
   }

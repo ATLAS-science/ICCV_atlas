@@ -1,10 +1,15 @@
 # e-Heritage 2017, held with ICCV 2017
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://openaccess.thecvf.com/ICCV2017_workshops/ICCV2017_W42 (which papers belong to the workshop; read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet (programme not read).
+# source: https://iccv2017.thecvf.com/files/ICCV_2017_Workshops_Tutorials.pdf (read 2026-12-23)
+# GAP: no sessions of papers and no session chairs.
 Ancient Roman Coin Recognition in the Wild Using Deep Learning Based Recognition of Artistically Depicted Face Profiles | Imanol Schlag {Imanol Schlag Dblpcbdxebee}; Ognjen Arandjelovic {Ognjen Arandjelovic Dblpjixfhbi}
 A Learned Representation of Artist-Specific Colourisation | Nanne van Noord {Nanne van Noord Dblpbcdxfbae}; Eric O. Postma {Eric O. Postma Dblpdaxggeh}
 Learning to Detect Fine-Grained Change Under Variant Imaging Conditions | Rui Huang {Rui Huang Dblpfgxcihfyg}; Wei Feng {Wei Feng Dblpbhxbbfcyf}; Zezheng Wang {Zezheng Wang Dblpjbxbbbif}; Mingyuan Fan {Mingyuan Fan Dblpbcjxjedgyb}; Liang Wan {Liang Wan Dblpdaxbjddyb}; Jizhou Sun {Jizhou Sun Dblpfgxchg}
 Analysis of Partial Axial Symmetry on 3D Surfaces and Its Application in the Restoration of Cultural Heritage Objects | Ivan Sipiran {Ivan Sipiran Dblpejxjcbi}
 Geometry Based Faceting of 3D Digitized Archaeological Fragments | Hanan ElNaghy {Hanan ElNaghy Dblpbgdxafgb}; Leo Dorst {Leo Dorst Dblpfhxcaij}
 An Interactive Tour Guide for a Heritage Site | Sahil Chelaramani {Sahil Chelaramani Dblpcbdxebdb}; Vamsidhar Muthireddy {Vamsidhar Muthireddy Dblpcbdxebae}; C. V. Jawahar {C. V. Jawahar Dblpjxcvjawahar}
+@session Talks and panels |
+@invited 3D Digitization – Publishing and Analysing Results on the Web? | Roberto Scopigno {Roberto Scopigno Dblpgexeehb}
+@session Organizers |
+@talk Organizing committee | Takeshi Masuda {Takeshi Masuda Dblpjgxcbbdyb} [organizer]; Takeshi Oishi {Takeshi Oishi Dblpghxcde} [organizer]; Guillaume Caron {Guillaume Caron Dblpffxhhdg} [organizer]

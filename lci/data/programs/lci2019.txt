@@ -1,7 +1,8 @@
 # LCI 2019, held with ICCV 2019
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://openaccess.thecvf.com/ICCV2019_workshops/ICCV2019_LCI (which papers belong to the workshop; read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet (programme not read).
+# source: https://iccv2019.thecvf.com/files/guides/ICCV_2019_Workshops_Tutorials.pdf (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
 Removing Imaging Artifacts in Electron Microscopy using an Asymmetrically Cyclic Adversarial Network without Paired Training Data | Tran Minh Quan {Tran Minh Quan Dblpbfdxhghc}; David Grant Colburn Hildebrand {David Grant Colburn Hildebrand Dblpbfdxheji}; Kanggeun Lee {Kanggeun Lee Dblpcgaxddgb}; Logan A. Thomas {Logan A. Thomas Dblpcgaxdbai}; Aaron T. Kuan {Aaron T. Kuan Dblpcgaxcgfd}; Wei-Chung Allen Lee {Wei-Chung Allen Lee Dblpcjxhbidyb}; Won-Ki Jeong {Won-Ki Jeong Dblphaxfcig}
 Lightweight and Accurate Recursive Fractal Network for Image Super-Resolution | Juncheng Li {Juncheng Li Dblpbicxhgheyd}; Yiting Yuan {Yiting Yuan Dblpcgaxcjgg}; Kangfu Mei {Kangfu Mei Dblpcchxehac}; Faming Fang {Faming Fang Dblpjgxibhe}
 Deep Video Deblurring: The Devil is in the Details | Jochen Gast {Jochen Gast Dblpbhjxccii}; Stefan Roth {Stefan Roth Dblpcexdefc}
@@ -23,3 +24,5 @@ SUPER Learning: A Supervised-Unsupervised Framework for Low-Dose CT Image Recons
 Deep Learning-Based Imaging using Single-Lens and Multi-Aperture Diffractive Optical Systems | Artem V. Nikonorov {Artem V. Nikonorov Dblpcgxijde}; Viktoria Evdokimova {Viktoria Evdokimova Dblpcgaxdagi}; Maksim V. Petrov {Maksim V. Petrov Dblpbggxebjh}; Pavel Y. Yakimov {Pavel Y. Yakimov Dblpbggxecab}; Sergey A. Bibikov {Sergey A. Bibikov Dblpebxijde}; Yuriy V. Yuzifovich {Yuriy V. Yuzifovich Dblpbggxecgf}; Roman V. Skidanov {Roman V. Skidanov Dblpbeixdafj}; Nikolay Lvovich Kazanskiy {Nikolay Lvovich Kazanskiy Dblpbdbxccbd}
 Deep Compressive Sensing for Visual Privacy Protection in FlatCam Imaging | Thuong Nguyen Canh {Thuong Nguyen Canh Dblpbcjxchdi}; Hajime Nagahara {Hajime Nagahara Dblphixfied}
 DeepRED: Deep Image Prior Powered by RED | Gary Mataev {Gary Mataev Dblpcdixaddg}; Peyman Milanfar {Peyman Milanfar Dblpeixgiic}; Michael Elad {Michael Elad Dblpexmichaelelad}
+@session Organizers |
+@talk Organizing committee | Bihan Wen {Bihan Wen Dblpbfixjiea} [organizer]; Saiprasad Ravishankar {Saiprasad Ravishankar Dblpegxbfdc} [organizer]; Brendt Wohlberg {Brendt Wohlberg Dblpefxfeda} [organizer]; Jong Chul Ye {Jong Chul Ye Dblpbfxfgbd} [organizer]

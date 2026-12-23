@@ -1,12 +1,14 @@
 person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
-name:jon-e-froehlich-dblpbixcdfe,Jon E. Froehlich,,2,0,0,0,0,0,0,2025,2025,2025,8,0,high,one spelling of the name
-name:yapeng-tian-dblpbhgxeaca,Yapeng Tian,,2,0,0,0,0,0,0,2025,2025,2025,9,0,high,one spelling of the name
+name:jon-e-froehlich-dblpbixcdfe,Jon E. Froehlich,,2,0,0,0,0,1,0,2025,2025,2025,8,0,high,one spelling of the name
+name:yapeng-tian-dblpbhgxeaca,Yapeng Tian,,2,0,0,0,0,1,0,2025,2025,2025,9,0,high,one spelling of the name
+name:chu-li-dblpbiexjbfbyb,Chu Li,,1,0,0,0,0,1,0,2025,2025,2025,4,0,high,one spelling of the name
+name:yuhang-zhao-dblpihxihaayb,Yuhang Zhao,,1,0,0,0,0,1,0,2025,2025,2025,4,0,high,one spelling of the name
+name:yuheng-wu-dblphdxjgig,Yuheng Wu,,1,0,0,0,0,1,0,2025,2025,2025,4,0,high,one spelling of the name
 name:alexandre-symeonidis-herzig-dblpebcxjgaj,Alexandre Symeonidis-Herzig,,1,0,0,0,0,0,0,2025,2025,2025,2,4,high,one spelling of the name
 name:alton-chao-dblpecfxjdbe,Alton Chao,,1,0,0,0,0,0,0,2025,2025,2025,5,1,high,one spelling of the name
 name:amit-agarwal-dblpghxdeayj,Amit Agarwal,,1,0,0,0,0,0,0,2025,2025,2025,4,3,high,one spelling of the name
 name:ce-zheng-dblpjjxgjgh,Ce Zheng,,1,0,0,0,0,0,0,2025,2025,2025,5,0,high,one spelling of the name
 name:chen-chen-dblpgfxeecdyb,Chen Chen,,1,0,0,0,0,0,0,2025,2025,2025,5,0,high,one spelling of the name
-name:chu-li-dblpbiexjbfbyb,Chu Li,,1,0,0,0,0,0,0,2025,2025,2025,4,0,high,one spelling of the name
 name:chunyu-sui-dblpdcgxidbc,Chunyu Sui,,1,0,0,0,0,0,0,2025,2025,2025,5,0,high,one spelling of the name
 name:edmund-chao-dblpecixiibg,Edmund Chao,,1,0,0,0,0,0,0,2025,2025,2025,5,1,high,one spelling of the name
 name:erika-maquiling-dblpeahxhigd,Erika Maquiling,,1,0,0,0,0,0,0,2025,2025,2025,5,1,high,one spelling of the name
@@ -30,6 +32,4 @@ name:srikant-panda-dblpdjexgfba,Srikant Panda,,1,0,0,0,0,0,0,2025,2025,2025,4,3,
 name:tonko-e-w-bossen-dblpeafxegfg,Tonko E. W. Bossen,,1,0,0,0,0,0,0,2025,2025,2025,5,1,high,one spelling of the name
 name:vishnu-hari-dblpebfxchda,Vishnu Hari,,1,0,0,0,0,0,0,2025,2025,2025,4,3,high,one spelling of the name
 name:xiantao-zhang-dblpfgxbbdg,Xiantao Zhang,,1,0,0,0,0,0,0,2025,2025,2025,0,5,high,one spelling of the name
-name:yuhang-zhao-dblpihxihaayb,Yuhang Zhao,,1,0,0,0,0,0,0,2025,2025,2025,4,0,high,one spelling of the name
-name:yuheng-wu-dblphdxjgig,Yuheng Wu,,1,0,0,0,0,0,0,2025,2025,2025,4,0,high,one spelling of the name
 name:zeyu-wang-dblpbdcxhiicycd,Zeyu Wang,,1,0,0,0,0,0,0,2025,2025,2025,4,0,high,one spelling of the name

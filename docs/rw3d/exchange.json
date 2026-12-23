@@ -34,11 +34,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:abbhinav-venkat-dblpccgxehha",
-   "name": "Abbhinav Venkat",
+   "id": "name:adrian-hilton-dblpgdxde",
+   "name": "Adrian Hilton",
    "aliases": [],
    "dblp": [
-    "226/4770"
+    "63/34"
    ],
    "orcid": "",
    "affiliations": [],
@@ -46,11 +46,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:adrian-hilton-dblpgdxde",
-   "name": "Adrian Hilton",
+   "id": "name:abbhinav-venkat-dblpccgxehha",
+   "name": "Abbhinav Venkat",
    "aliases": [],
    "dblp": [
-    "63/34"
+    "226/4770"
    ],
    "orcid": "",
    "affiliations": [],
@@ -536,6 +536,42 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:akihiro-sugimoto-dblpdgxedbi",
+   "name": "Akihiro Sugimoto",
+   "aliases": [],
+   "dblp": [
+    "36/4318"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jan-michael-frahm-dblpbjxgabb",
+   "name": "Jan-Michael Frahm",
+   "aliases": [],
+   "dblp": [
+    "19/6011"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tomas-pajdla-dblppxtomaspajdla",
+   "name": "Tomas Pajdla",
+   "aliases": [],
+   "dblp": [
+    "p/TomasPajdla"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -862,6 +898,45 @@
     {
      "id": "name:marie-d-autume-dblpcbhxccfd",
      "as_printed": "Marie d'Autume"
+    }
+   ]
+  },
+  {
+   "id": "rw3d2019:015",
+   "edition": 1,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "rw3d2019:016",
+   "edition": 1,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:jan-michael-frahm-dblpbjxgabb",
+     "as_printed": "Jan-Michael Frahm",
+     "role": "organizer"
+    },
+    {
+     "id": "name:adrian-hilton-dblpgdxde",
+     "as_printed": "Adrian Hilton",
+     "role": "organizer"
+    },
+    {
+     "id": "name:tomas-pajdla-dblppxtomaspajdla",
+     "as_printed": "Tomas Pajdla",
+     "role": "organizer"
+    },
+    {
+     "id": "name:akihiro-sugimoto-dblpdgxedbi",
+     "as_printed": "Akihiro Sugimoto",
+     "role": "organizer"
     }
    ]
   }

@@ -1,7 +1,8 @@
 # MVR3D 2017, held with ICCV 2017
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://openaccess.thecvf.com/ICCV2017_workshops/ICCV2017_W35 (which papers belong to the workshop; read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet (programme not read).
+# source: https://iccv2017.thecvf.com/files/ICCV_2017_Workshops_Tutorials.pdf (read 2026-12-23)
+# GAP: no sessions of papers and no session chairs.
 Edge SLAM: Edge Points Based Monocular Visual SLAM | Soumyadip Maity {Soumyadip Maity Dblpcbdxeaee}; Arindam Saha {Arindam Saha Dblpfaxdcgf}; Brojeshwar Bhowmick {Brojeshwar Bhowmick Dblpiixhfcj}
 Probabilistic Surfel Fusion for Dense LiDAR Mapping | Chanoh Park {Chanoh Park Dblpcagxgfed}; Soohwan Kim {Soohwan Kim Dblpchxhfgj}; Peyman Moghadam {Peyman Moghadam Dblpagxcgaf}; Clinton Fookes {Clinton Fookes Dblpadxffcj}; Sridha Sridharan {Sridha Sridharan Dblpiaxbgg}
 Computer Vision Meets Geometric Modeling: Multi-view Reconstruction of Surface Points and Normals Using Affine Correspondences | Levente Hajder {Levente Hajder Dblpjexejij}; Ivan Eichhardt {Ivan Eichhardt Dblpbidxdgcb}
@@ -13,3 +14,14 @@ Multiview Absolute Pose Using 3D - 2D Perspective Line Correspondences and Verti
 Combining Exemplar-Based Approach and learning-Based Approach for Light Field Super-Resolution Using a Hybrid Imaging System | Haitian Zheng {Haitian Zheng Dblpbhbxajbj}; Minghao Guo {Minghao Guo Dblpbefxaaai}; Haoqian Wang {Haoqian Wang Dblpfhxhaea}; Yebin Liu {Yebin Liu Dblpiexbebb}; Lu Fang {Lu Fang Dblpddxibbgyb}
 A Content-Aware Metric for Stitched Panoramic Image Quality Assessment | Gene Cheung {Gene Cheung Dblpbhxgdbf}; Luyu Yang {Luyu Yang Dblpbchxcjfj}; Zhigang Tan {Zhigang Tan Dblpddxiai}; Zhe Huang {Zhe Huang Dblpdaxiahdybd}
 KPPF: Keypoint-Based Point-Pair-Feature for Scalable Automatic Global Registration of Large RGB-D Scans | Lucas Malleus {Lucas Malleus Dblpcbdxebbj}; Thomas Fisichella {Thomas Fisichella Dblpcbdxeadj}; Diane Lingrand {Diane Lingrand Dblpcbxhada}; Frédéric Precioso {Frédéric Precioso Dblpidxbeah}; N. Gros {N. Gros Dblpcbdxdjjh}; Y. Noutary {Y. Noutary Dblpcbdxebfa}; L. Robert {L. Robert Dblpgcxcadi}; Lirone Samoun {Lirone Samoun Dblpcbdxebij}
+@session Talks and panels |
+@invited The Importance of Good Matches for 3D Reconstruction | Christopher Zach {Christopher Zach Dblpjdxeice}
+@invited Invited talk | Vladlen Koltun {Vladlen Koltun Dblpggxfefi}
+@invited Optimization for Reconstruction Problem | Andrew Fitzgibbon {Andrew Fitzgibbon Dblpfxandrewwfitzgibbon}
+@invited Image-Based Reconstruction of Semantically Interpreted 3D City Models | Konrad Schindler {Konrad Schindler Dblphdxeii}
+@invited Geometry and Learning in 3D Correspondence Problems | Alex Bronstein {Alex Bronstein Dblphhxdbji}
+@invited Towards High-Resolution Reconstruction of People Using a Very Large Number of RGB and Depth Cameras | Radu Horaud {Radu Horaud Dblpfjxcajh}
+@invited Continuous-Time SLAM for High-Precise Kinematic Mapping of 3D Point Clouds | Andreas Nüchter {Andreas Nüchter Dblpbfxciea}
+@invited Context Capture – Solving Industry Problems Using Multi-View Relationships | Luc Robert {Luc Robert Dblphhxeifj}
+@session Organizers |
+@talk Organizing committee | Tolga Birdal {Tolga Birdal Dblpbedxhafg} [organizer]; Emanuele Rodolà {Emanuele Rodolà Dblpfexieab} [organizer]; Gül Varol {Gül Varol Dblpbecxdagg} [organizer]; Slobodan Ilic {Slobodan Ilic Dblphgxca} [organizer]; Umberto Castellani {Umberto Castellani Dblpcjxggea} [organizer]; Andrea Torsello {Andrea Torsello Dblpbbxcejb} [organizer]

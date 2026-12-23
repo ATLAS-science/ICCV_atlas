@@ -22,18 +22,6 @@
  ],
  "people": [
   {
-   "id": "name:jinze-yu-dblpbdjxadje",
-   "name": "Jinze Yu",
-   "aliases": [],
-   "dblp": [
-    "139/0394"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:maciej-szankin-dblpccexhdba",
    "name": "Maciej Szankin",
    "aliases": [],
@@ -58,11 +46,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:adi-levi-dblpebexjhag",
-   "name": "Adi Levi",
+   "id": "name:jinze-yu-dblpbdjxadje",
+   "name": "Jinze Yu",
    "aliases": [],
    "dblp": [
-    "414/9706"
+    "139/0394"
    ],
    "orcid": "",
    "affiliations": [],
@@ -75,6 +63,30 @@
    "aliases": [],
    "dblp": [
     "208/3436"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tz-ying-wu-dblpcahxiaii",
+   "name": "Tz-Ying Wu",
+   "aliases": [],
+   "dblp": [
+    "207/8088"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:adi-levi-dblpebexjhag",
+   "name": "Adi Levi",
+   "aliases": [],
+   "dblp": [
+    "414/9706"
    ],
    "orcid": "",
    "affiliations": [],
@@ -490,18 +502,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:tz-ying-wu-dblpcahxiaii",
-   "name": "Tz-Ying Wu",
-   "aliases": [],
-   "dblp": [
-    "207/8088"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:vidhyananth-venkatasamy-dblpebdxcjjf",
    "name": "Vidhyananth Venkatasamy",
    "aliases": [],
@@ -536,6 +536,28 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mateusz-ruminski",
+   "name": "Mateusz Ruminski",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sayantan-mahinder-dblpcfgxajja",
+   "name": "Sayantan Mahinder",
+   "aliases": [],
+   "dblp": [
+    "256/0990"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -860,6 +882,55 @@
     {
      "id": "name:subarna-tripathi-dblpidxdcid",
      "as_printed": "Subarna Tripathi"
+    }
+   ]
+  },
+  {
+   "id": "cvam2025:014",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "cvam2025:015",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:alicja-kwasniewska-dblpcaixdedg",
+     "as_printed": "Alicja Kwasniewska",
+     "role": "organizer"
+    },
+    {
+     "id": "name:subarna-tripathi-dblpidxdcid",
+     "as_printed": "Subarna Tripathi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:maciej-szankin-dblpccexhdba",
+     "as_printed": "Maciej Szankin",
+     "role": "organizer"
+    },
+    {
+     "id": "name:tz-ying-wu-dblpcahxiaii",
+     "as_printed": "Tz-Ying Wu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:mateusz-ruminski",
+     "as_printed": "Mateusz Ruminski",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sayantan-mahinder-dblpcfgxajja",
+     "as_printed": "Sayantan Mahinder",
+     "role": "organizer"
     }
    ]
   }

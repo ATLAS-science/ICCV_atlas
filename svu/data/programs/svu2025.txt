@@ -1,8 +1,11 @@
 # SVU 2025, held with ICCV 2025
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://openaccess.thecvf.com/ICCV2025_workshops/SVU (which papers belong to the workshop; read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet (programme not read).
+# source: https://iccv.thecvf.com/virtual/2025/events/workshop (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
 Watch, Listen, Understand, Mislead: Tri-Modal Adversarial Attacks on Short Videos for Content Appropriateness Evaluation | Sahid Hossain Mustakim {Sahid Hossain Mustakim Dblpdhcxhaed}; S. M. Jishanul Islam {S. M. Jishanul Islam Dblpdhcxgife}; Ummay Maria Muna {Ummay Maria Muna Dblpeafxabej}; Montasir Chowdhury {Montasir Chowdhury Dblpebdxdbia}; Mohammed Jawwadul Islam {Mohammed Jawwadul Islam Dblpebdxbibg}; Sadia Ahmmed {Sadia Ahmmed Dblpdhcxhegd}; Tashfia Sikder {Tashfia Sikder Dblpebdxcdeh}; Syed Tasdid Azam Dhrubo {Syed Tasdid Azam Dhrubo Dblpdjexehcb}; Swakkhar Shatabda {Swakkhar Shatabda Dblpcfxcgge}
 Hashtag2Action: Data Engineering and Self-Supervised Pre-Training for Action Recognition in Short-Form Videos | Yang Qian {Yang Qian Dblpjgxcafe}; Ali Kargarandehkordi {Ali Kargarandehkordi Dblpdecxjagg}; Yinan Sun {Yinan Sun Dblpbcxiaac}; Parnian Azizian {Parnian Azizian Dblpdigxcdci}; Onur Cezmi Mutlu {Onur Cezmi Mutlu Dblpcibxghah}; Saimourya Surabhi {Saimourya Surabhi Dblpdchxdfcd}; Zain Jabbar {Zain Jabbar Dblpdgixhbcc}; Dennis Paul Wall {Dennis Paul Wall Dblpghxceee}; Peter Washington {Peter Washington Dblpbdjxcdgj}; Huaijin Chen {Huaijin Chen Dblpbjbxegbb}
 End-to-End Action Segmentation Transformer | Tieqiao Wang {Tieqiao Wang Dblpciixhhdi}; Sinisa Todorovic {Sinisa Todorovic Dblpabxgijc}
 Difformer for Action Segmentation | Nicolas Aziere {Nicolas Aziere Dblpcfaxeeca}; Tieqiao Wang {Tieqiao Wang Dblpciixhhdi}; Sinisa Todorovic {Sinisa Todorovic Dblpabxgijc}
+@session Organizers |
+@talk Organizing committee | Uttaran Bhattacharya {Uttaran Bhattacharya Dblpccaxhhee} [organizer]; Ishita Dasgupta {Ishita Dasgupta Dblpbgjxgcbiyc} [organizer]; Mehrab Tanjim {Mehrab Tanjim Dblpechxdiei} [organizer]; Chen-Yi Lu {Chen-Yi Lu Dblpdfexecde} [organizer]; Kunjal Panchal {Kunjal Panchal Dblpchhxgdic} [organizer]; Dinesh Manocha {Dinesh Manocha Dblpmxdineshmanocha} [organizer]

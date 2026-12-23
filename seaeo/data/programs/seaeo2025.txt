@@ -1,7 +1,8 @@
 # SEA 2025, held with ICCV 2025
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://openaccess.thecvf.com/ICCV2025_workshops/SEA (which papers belong to the workshop; read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet (programme not read).
+# source: https://iccv.thecvf.com/virtual/2025/events/workshop (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
 Towards High-Resolution Alignment and Super-Resolution of Multi-Sensor Satellite Imagery | Philip Wootaek Shin {Philip Wootaek Shin Dblpcgexbdaj}; Vishal Gaur {Vishal Gaur Dblpdfxhcia}; Rahul Ramachandran {Rahul Ramachandran Dblpjbxfefh}; Manil Maskey {Manil Maskey Dblpaixdeej}; Jack Sampson {Jack Sampson Dblpbbxcbjc}; Vijaykrishnan Narayanan {Vijaykrishnan Narayanan Dblpvxnarayananvijaykrishnan}; Sujit Roy {Sujit Roy Dblpcebxdebf}
 GasTwinFormer: A Hybrid Vision Transformer for Livestock Methane Emission Segmentation and Dietary Classification in Optical Gas Imaging | Toqi Tahamid Sarker {Toqi Tahamid Sarker Dblpcfexbejh}; Mohamed G. Embaby {Mohamed G. Embaby Dblpdhfxbafd}; Taminul Islam {Taminul Islam Dblpdcdxeghh}; Amer AbuGhazaleh {Amer AbuGhazaleh Dblpdhfxbhhe}; Khaled R. Ahmed {Khaled R. Ahmed Dblpbdxgie}
 ViewDelta: Scaling Scene Change Detection Through Text-Conditioning | Subin Varghese {Subin Varghese Dblpdfbxdbbf}; Joshua Gao {Joshua Gao Dblpdjfxbagh}; Vedhus Hoskere {Vedhus Hoskere Dblpcajxjebj}
@@ -21,3 +22,5 @@ Combining Transformers and CNNs for Efficient Object Detection in High-Resolutio
 AQUAH: Automatic Quantification and Unified Agent in Hydrology | Songkun Yan {Songkun Yan Dblpdahxgdjd}; Zhi Li {Zhi Li Dblpedxdbggygg}; Siyu Zhu {Siyu Zhu Dblpibxiiecyc}; Yixin Wen {Yixin Wen Dblpbedxaafj}; Mofan Zhang {Mofan Zhang Dblpdejxaiij}; Mengye Chen {Mengye Chen Dblpbfgxjijh}; Jie Cao {Jie Cao Dblpdjxgbjbyba}; Yang Hong {Yang Hong Dblphcxgiihyb}
 BiodiverseNet: Multitask Learning on Fused Multispectral and Radar Data for Scalable Ecosystem Monitoring | Prasanth Yadla {Prasanth Yadla Dblpecixihdd}
 Plantation Bench: A Multiscale, Multimodal Remote Sensing Benchmark for Plantation Mapping Under Distribution Shift | Angela Tsao {Angela Tsao Dblpdaixfdjj}; David B. Lobell {David B. Lobell Dblpaaxbbdcc}
+@session Organizers |
+@talk Organizing committee | Zhuo Zheng {Zhuo Zheng Dblpcbhxeafa} [organizer]; Junjue Wang {Junjue Wang Dblpbegxabae} [organizer]; Xiaoyan Lu {Xiaoyan Lu Dblpabxhhec} [organizer]; Xinyu Dou {Xinyu Dou Dblpbfgxicig} [organizer]; Gengchen Mai {Gengchen Mai Dblpbfbxffid} [organizer]; Yanfei Zhong {Yanfei Zhong Dblpcexcceh} [organizer]; Liangpei Zhang {Liangpei Zhang Dblpbcxeieg} [organizer]; Marshall Burke {Marshall Burke Dblpbgjxjhfd} [organizer]; David Lobell {David B. Lobell Dblpaaxbbdcc} [organizer]; Stefano Ermon {Stefano Ermon Dblpehxibdf} [organizer]

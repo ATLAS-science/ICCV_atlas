@@ -22,6 +22,32 @@
  ],
  "people": [
   {
+   "id": "name:david-b-lobell-dblpaaxbbdcc",
+   "name": "David B. Lobell",
+   "aliases": [
+    "David Lobell"
+   ],
+   "dblp": [
+    "00/11322"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaoyan-lu-dblpabxhhec",
+   "name": "Xiaoyan Lu",
+   "aliases": [],
+   "dblp": [
+    "01/7742"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:abhiroop-chatterjee-dblpdfexgdhb",
    "name": "Abhiroop Chatterjee",
    "aliases": [],
@@ -171,18 +197,6 @@
    "aliases": [],
    "dblp": [
     "15/3579"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:david-b-lobell-dblpaaxbbdcc",
-   "name": "David B. Lobell",
-   "aliases": [],
-   "dblp": [
-    "00/11322"
    ],
    "orcid": "",
    "affiliations": [],
@@ -862,18 +876,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:xiaoyan-lu-dblpabxhhec",
-   "name": "Xiaoyan Lu",
-   "aliases": [],
-   "dblp": [
-    "01/7742"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:yahya-ibrahim-dblpgfxbhcg",
    "name": "Yahya Ibrahim",
    "aliases": [],
@@ -920,6 +922,102 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gengchen-mai-dblpbfbxffid",
+   "name": "Gengchen Mai",
+   "aliases": [],
+   "dblp": [
+    "151/5583"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:junjue-wang-dblpbegxabae",
+   "name": "Junjue Wang",
+   "aliases": [],
+   "dblp": [
+    "146/0104"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:liangpei-zhang-dblpbcxeieg",
+   "name": "Liangpei Zhang",
+   "aliases": [],
+   "dblp": [
+    "12/4846"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:marshall-burke-dblpbgjxjhfd",
+   "name": "Marshall Burke",
+   "aliases": [],
+   "dblp": [
+    "169/9753"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:stefano-ermon-dblpehxibdf",
+   "name": "Stefano Ermon",
+   "aliases": [],
+   "dblp": [
+    "47/8135"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:xinyu-dou-dblpbfgxicig",
+   "name": "Xinyu Dou",
+   "aliases": [],
+   "dblp": [
+    "156/8286"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yanfei-zhong-dblpcexcceh",
+   "name": "Yanfei Zhong",
+   "aliases": [],
+   "dblp": [
+    "24/2247"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zhuo-zheng-dblpcbhxeafa",
+   "name": "Zhuo Zheng",
+   "aliases": [],
+   "dblp": [
+    "217/4050"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -1410,6 +1508,75 @@
     {
      "id": "name:david-b-lobell-dblpaaxbbdcc",
      "as_printed": "David B. Lobell"
+    }
+   ]
+  },
+  {
+   "id": "seaeo2025:019",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "seaeo2025:020",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:zhuo-zheng-dblpcbhxeafa",
+     "as_printed": "Zhuo Zheng",
+     "role": "organizer"
+    },
+    {
+     "id": "name:junjue-wang-dblpbegxabae",
+     "as_printed": "Junjue Wang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:xiaoyan-lu-dblpabxhhec",
+     "as_printed": "Xiaoyan Lu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:xinyu-dou-dblpbfgxicig",
+     "as_printed": "Xinyu Dou",
+     "role": "organizer"
+    },
+    {
+     "id": "name:gengchen-mai-dblpbfbxffid",
+     "as_printed": "Gengchen Mai",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yanfei-zhong-dblpcexcceh",
+     "as_printed": "Yanfei Zhong",
+     "role": "organizer"
+    },
+    {
+     "id": "name:liangpei-zhang-dblpbcxeieg",
+     "as_printed": "Liangpei Zhang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:marshall-burke-dblpbgjxjhfd",
+     "as_printed": "Marshall Burke",
+     "role": "organizer"
+    },
+    {
+     "id": "name:david-b-lobell-dblpaaxbbdcc",
+     "as_printed": "David Lobell",
+     "role": "organizer"
+    },
+    {
+     "id": "name:stefano-ermon-dblpehxibdf",
+     "as_printed": "Stefano Ermon",
+     "role": "organizer"
     }
    ]
   }

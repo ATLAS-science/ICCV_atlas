@@ -8,3 +8,5 @@ edition,year,kind,title,people,session,track,programme
 1,2025,paper,Generalizable Visual Localization for Gaussian Splatting Scene Representations,Fadi Khatib; Dror Moran; Guy Trostianetsky; Yoni Kasten; Meirav Galun; Ronen Basri,,,calipose2025.txt
 1,2025,paper,FUSELOC: Fusing Global and Local Descriptors for Fast and Robust 2D-3D Matching in Visual Localization,Son Tung Nguyen; Alejandro Fontán; Michael Milford; Tobias Fischer,,,calipose2025.txt
 1,2025,paper,Alignment Scores: Robust Metrics for Multiview Pose Accuracy Evaluation,Seong Hun Lee; Javier Civera,,,calipose2025.txt
+1,2025,session,Organizers,,,,calipose2025.txt
+1,2025,talk,Organizing committee,Zuzana Kukelova (organizer); Gabrielle Flood (organizer); Viktor Larsson (organizer); Torsten Sattler (organizer); Akihiro Sugimoto (organizer),Organizers,,calipose2025.txt

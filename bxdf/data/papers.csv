@@ -2,3 +2,8 @@ edition,year,kind,title,people,session,track,programme
 1,2017,paper,A Variational Study on BRDF Reconstruction in a Structured Light Scanner,Jannik Boll Nielsen; Jonathan Dyssel Stets; Rasmus Ahrenkiel Lyngby; Henrik Aanæs; Anders Bjorholm Dahl; Jeppe Revall Frisvad,,,bxdf2017.txt
 1,2017,paper,Efficient BRDF Sampling Using Projected Deviation Vector Parameterization,Tanaboon Tongbuasirilai; Jonas Unger; Murat Kurt,,,bxdf2017.txt
 1,2017,paper,Modeling the Anisotropic Reflectance of a Surface with Microstructure Engineered to Obtain Visible Contrast After Rotation,Andrea Luongo; Viggo Falster; Mads Brix Doest; Dongya Li; Francesco Regi; Yang Zhang,,,bxdf2017.txt
+1,2017,session,Talks and panels,,,,bxdf2017.txt
+1,2017,invited,The Relentless Pursuit of Reflection,Paul Debevec,Talks and panels,,bxdf2017.txt
+1,2017,invited,Invited talk,Manmohan Chandraker,Talks and panels,,bxdf2017.txt
+1,2017,session,Organizers,,,,bxdf2017.txt
+1,2017,talk,Organizing committee,Henrik Aanæs (organizer); Jannik Boll Nielsen (organizer); Jonas Unger (organizer); Hendrik Lensch (organizer); Jeppe Revall Frisvad (organizer),Organizers,,bxdf2017.txt

@@ -8,7 +8,7 @@ edition_word: workshop
 repo: https://github.com/ATLAS-science/ICCV_atlas
 site: https://atlas-science.github.io/ICCV_atlas/e2e3d/
 intro: >-
-  Every circle is a person who gave a paper at E2E3D, the Workshop on End-to-End 3D Learning.
+  Every circle is a person who took part in E2E3D, the Workshop on End-to-End 3D Learning.
   It is about one network from photos to a 3D model.
   It was held together with ICCV, the IEEE/CVF International Conference on Computer Vision (2025), and has its own organizers and programme committee.
   A line joins two people who wrote a paper together; a thicker line means more joint papers.
@@ -18,7 +18,7 @@ intro: >-
 # the page shows it only when the button "Suggestions & corrections" is pressed
 contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
 gaps: >-
-  Not complete yet: the programmes (sessions, session chairs, invited talks) of the workshops.
+  Not complete yet: the programmes of the workshops (sessions, session chairs, and for many years the invited talks).
 talks_note: >-
-  Demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  Invited talks, organizers, demonstrations and posters are shown with a label and counted apart from the papers; choose what to
   see in the list “Show”.

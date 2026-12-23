@@ -5,3 +5,8 @@ edition,year,kind,title,people,session,track,programme
 1,2017,paper,Is Deep Learning Safe for Robot Vision? Adversarial Examples Against the iCub Humanoid,Marco Melis; Ambra Demontis; Battista Biggio; Gavin Brown; Giorgio Fumera; Fabio Roli,,,vipar2017.txt
 1,2017,paper,CAD: Scale Invariant Framework for Real-Time Object Detection,Huajun Zhou; Zechao Li; Chengcheng Ning; Jinhui Tang,,,vipar2017.txt
 1,2017,paper,Learning to Segment Affordances,Timo Lüddecke; Florentin Wörgötter,,,vipar2017.txt
+1,2017,session,Talks and panels,,,,vipar2017.txt
+1,2017,invited,"Active Perception Beyond Appearance, and its Robotic Applications",Yezhou Yang,Talks and panels,,vipar2017.txt
+1,2017,invited,Study and Simulation of Human Functional Movements,Zoran Duric,Talks and panels,,vipar2017.txt
+1,2017,session,Organizers,,,,vipar2017.txt
+1,2017,talk,Organizing committee,Keith Sullivan (organizer); Eric Martinson (organizer),Organizers,,vipar2017.txt

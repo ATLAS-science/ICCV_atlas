@@ -2,6 +2,8 @@ edition,year,kind,title,people,session,track,programme
 1,2019,paper,Unsupervised Teacher-Student Model for Large-Scale Video Retrieval,Dong Liang; Lanfen Lin; Rui Wang; Jie Shao; Changhu Wang; Yen-Wei Chen,,,viral2019.txt
 1,2019,paper,Fusion of Multimodal Embeddings for Ad-Hoc Video Search,Danny Francis; Phuong Anh Nguyen; Benoit Huet; Chong-Wah Ngo,,,viral2019.txt
 1,2019,paper,Instance-Based Video Search via Multi-Task Retrieval and Re-Ranking,Zhicheng Zhao; Guanyu Chen; Chong Chen; Xinyu Li; Xuanlu Xiang; Yanyun Zhao; Fei Su,,,viral2019.txt
+1,2019,session,Organizers,,,,viral2019.txt
+1,2019,talk,Organizing committee,Ian Soboroff (organizer); Keith Curtis (organizer); Asad A. Butt (organizer); George Awad (organizer); Klaus Schoeffmann (organizer); Luca Rossetto (organizer); Werner Bailer (organizer),Organizers,,viral2019.txt
 2,2021,paper,Hard-Negatives or Non-Negatives? A Hard-Negative Selection Strategy for Cross-Modal Retrieval Using the Improved Marginal Ranking Loss,Damianos Galanopoulos; Vasileios Mezaris,,,viral2021.txt
 2,2021,paper,What Matters for Ad-hoc Video Search? A Large-scale Evaluation on TRECVID,Aozhu Chen; Fan Hu; Zihan Wang; Fangming Zhou; Xirong Li,,,viral2021.txt
 2,2021,paper,Instance Search via Fusing Hierarchical Multi-level Retrieval and Human-object Interaction Detection,Wenhao Yang; Yinan Song; Zhicheng Zhao; Fei Su,,,viral2021.txt

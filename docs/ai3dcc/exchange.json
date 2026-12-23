@@ -18,6 +18,15 @@
    "web": "https://openaccess.thecvf.com/ICCV2023_workshops/AI3DCC",
    "programme": true,
    "host": "iccv"
+  },
+  {
+   "n": 2,
+   "year": 2025,
+   "dates": "October 19-25, 2025",
+   "place": "Honolulu, HI, USA",
+   "web": "https://iccv.thecvf.com/virtual/2025/events/workshop",
+   "programme": true,
+   "host": "iccv"
   }
  ],
  "people": [
@@ -440,6 +449,136 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amlan-kar-dblpbjaxhahd",
+   "name": "Amlan Kar",
+   "aliases": [],
+   "dblp": [
+    "190/7073"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:angel-x-chang-dblpegxbaeij",
+   "name": "Angel X. Chang",
+   "aliases": [],
+   "dblp": [
+    "46/10489"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:daniel-ritchie-dblpbhxhbii",
+   "name": "Daniel Ritchie",
+   "aliases": [],
+   "dblp": [
+    "17/7188"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:davis-rempe-dblpbjjxhiae",
+   "name": "Davis Rempe",
+   "aliases": [],
+   "dblp": [
+    "199/7804"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:despoina-paschalidou-dblpbiixbbdi",
+   "name": "Despoina Paschalidou",
+   "aliases": [],
+   "dblp": [
+    "188/1138"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:georgios-pavlakos-dblpbefxddgb",
+   "name": "Georgios Pavlakos",
+   "aliases": [],
+   "dblp": [
+    "145/3361"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hezhen-hu-dblpchdxdgga",
+   "name": "Hezhen Hu",
+   "aliases": [],
+   "dblp": [
+    "273/3660"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kai-wang",
+   "name": "Kai Wang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kaichun-mo-dblpbhcxbcid",
+   "name": "Kaichun Mo",
+   "aliases": [],
+   "dblp": [
+    "172/1283"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:leonidas-guibas-dblpgxleonidasjguibas",
+   "name": "Leonidas Guibas",
+   "aliases": [],
+   "dblp": [
+    "g/LeonidasJGuibas"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nikos-kolotouros-dblpcebxfcdc",
+   "name": "Nikos Kolotouros",
+   "aliases": [],
+   "dblp": [
+    "241/5232"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -674,6 +813,80 @@
     {
      "id": "name:dishani-lahiri-dblpdfgxdajb",
      "as_printed": "Dishani Lahiri"
+    }
+   ]
+  },
+  {
+   "id": "ai3dcc2025:000",
+   "edition": 2,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "ai3dcc2025:001",
+   "edition": 2,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:hezhen-hu-dblpchdxdgga",
+     "as_printed": "Hezhen Hu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:georgios-pavlakos-dblpbefxddgb",
+     "as_printed": "Georgios Pavlakos",
+     "role": "organizer"
+    },
+    {
+     "id": "name:despoina-paschalidou-dblpbiixbbdi",
+     "as_printed": "Despoina Paschalidou",
+     "role": "organizer"
+    },
+    {
+     "id": "name:nikos-kolotouros-dblpcebxfcdc",
+     "as_printed": "Nikos Kolotouros",
+     "role": "organizer"
+    },
+    {
+     "id": "name:davis-rempe-dblpbjjxhiae",
+     "as_printed": "Davis Rempe",
+     "role": "organizer"
+    },
+    {
+     "id": "name:angel-x-chang-dblpegxbaeij",
+     "as_printed": "Angel X. Chang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:kai-wang",
+     "as_printed": "Kai Wang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:amlan-kar-dblpbjaxhahd",
+     "as_printed": "Amlan Kar",
+     "role": "organizer"
+    },
+    {
+     "id": "name:kaichun-mo-dblpbhcxbcid",
+     "as_printed": "Kaichun Mo",
+     "role": "organizer"
+    },
+    {
+     "id": "name:daniel-ritchie-dblpbhxhbii",
+     "as_printed": "Daniel Ritchie",
+     "role": "organizer"
+    },
+    {
+     "id": "name:leonidas-guibas-dblpgxleonidasjguibas",
+     "as_printed": "Leonidas Guibas",
+     "role": "organizer"
     }
    ]
   }

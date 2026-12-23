@@ -13,3 +13,5 @@ edition,year,kind,title,people,session,track,programme
 1,2019,paper,Weakly Supervised One Shot Segmentation,Hasnain Raza; Mahdyar Ravanbakhsh; Tassilo Klein; Moin Nabi,,,mdalc2019.txt
 1,2019,paper,Object Grounding via Iterative Context Reasoning,Lei Chen; Mengyao Zhai; Jiawei He; Greg Mori,,,mdalc2019.txt
 1,2019,paper,Zero-Shot Hyperspectral Image Denoising With Separable Image Prior,Ryuji Imamura; Tatsuki Itasaka; Masahiro Okuda,,,mdalc2019.txt
+1,2019,session,Organizers,,,,mdalc2019.txt
+1,2019,talk,Organizing committee,Nakamasa Inoue (organizer); Hirokatsu Kataoka (organizer); Yoshitaka Ushiku (organizer); Yusuke Matsui (organizer); Koichi Shinoda (organizer); Shin'ichi Satoh (organizer); Benoit Huet (organizer); Chong-Wah Ngo (organizer),Organizers,,mdalc2019.txt

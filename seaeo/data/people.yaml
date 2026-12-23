@@ -27,6 +27,7 @@ info:
   - {id: name:douglas-morton-dblpecexhhff, dblp: "424/7755"}
   - {id: name:gabriel-guerra-trigo-dblpeahxgfea, dblp: "407/6540"}
   - {id: name:gabriele-facciolo-dblpbcxhcch, dblp: "12/7227"}
+  - {id: name:gengchen-mai-dblpbfbxffid, dblp: "151/5583"}
   - {id: name:hidetaka-saomoto-dblpecixihhb, dblp: "428/8771"}
   - {id: name:hoang-d-nguyen-dblpbegxcahj, dblp: "146/2079"}
   - {id: name:hod-lipson-dblplxhodlipson, dblp: "l/HodLipson"}
@@ -38,10 +39,13 @@ info:
   - {id: name:joseph-chai-dblpcijxaagc, dblp: "289/0062"}
   - {id: name:joshua-gao-dblpdjfxbagh, dblp: "395/1067"}
   - {id: name:judah-goldfeder-dblpceaxidfb, dblp: "240/8351"}
+  - {id: name:junjue-wang-dblpbegxabae, dblp: "146/0104"}
   - {id: name:khaled-r-ahmed-dblpbdxgie, dblp: "13/684"}
+  - {id: name:liangpei-zhang-dblpbcxeieg, dblp: "12/4846"}
   - {id: name:lu-zhang-dblpicxbagajyhg, dblp: "82/10609-76"}
   - {id: name:manil-maskey-dblpaixdeej, dblp: "08/3449"}
   - {id: name:mark-moussa-dblpdfjxjdcb, dblp: "359/9321"}
+  - {id: name:marshall-burke-dblpbgjxjhfd, dblp: "169/9753"}
   - {id: name:marta-belenyesi-dblpecixigih, dblp: "428/8687"}
   - {id: name:mate-simon-dblpecixihdg, dblp: "428/8736"}
   - {id: name:matyas-richter-cserey-dblpecixiifg, dblp: "428/8856"}
@@ -66,6 +70,7 @@ info:
   - {id: name:siqin-wang-dblpcgxifad, dblp: "26/8503"}
   - {id: name:siyu-zhu-dblpibxiiecyc, dblp: "81/8842-2"}
   - {id: name:songkun-yan-dblpdahxgdjd, dblp: "307/6393"}
+  - {id: name:stefano-ermon-dblpehxibdf, dblp: "47/8135"}
   - {id: name:subin-varghese-dblpdfbxdbbf, dblp: "351/3115"}
   - {id: name:sujit-roy-dblpcebxdebf, dblp: "241/3415"}
   - {id: name:susmita-ghosh-dblpajxgdad, dblp: "09/6303"}
@@ -81,7 +86,10 @@ info:
   - {id: name:wei-lu-dblpjixggbdydc, dblp: "98/6613-32"}
   - {id: name:xavier-bou-dblpcexjdbj, dblp: "24/9319"}
   - {id: name:xiaoyan-lu-dblpabxhhec, dblp: "01/7742"}
+  - {id: name:xinyu-dou-dblpbfgxicig, dblp: "156/8286"}
   - {id: name:yahya-ibrahim-dblpgfxbhcg, dblp: "65/1726"}
+  - {id: name:yanfei-zhong-dblpcexcceh, dblp: "24/2247"}
   - {id: name:yang-hong-dblphcxgiihyb, dblp: "72/6887-1"}
   - {id: name:yixin-wen-dblpbedxaafj, dblp: "143/0059"}
   - {id: name:zhi-li-dblpedxdbggygg, dblp: "43/3166-66"}
+  - {id: name:zhuo-zheng-dblpcbhxeafa, dblp: "217/4050"}

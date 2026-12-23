@@ -8,7 +8,7 @@ edition_word: workshop
 repo: https://github.com/ATLAS-science/ICCV_atlas
 site: https://atlas-science.github.io/ICCV_atlas/mdalc/
 intro: >-
-  Every circle is a person who gave a paper at MDALC, the Workshop on Multi-Discipline Approach for Learning Concepts: Zero-Shot, One-Shot, Few-Shot and Beyond.
+  Every circle is a person who took part in MDALC, the Workshop on Multi-Discipline Approach for Learning Concepts: Zero-Shot, One-Shot, Few-Shot and Beyond.
   It is about learning a new thing from a few examples or from none.
   It was held together with ICCV, the IEEE/CVF International Conference on Computer Vision (2019), and has its own organizers and programme committee.
   A line joins two people who wrote a paper together; a thicker line means more joint papers.
@@ -18,7 +18,7 @@ intro: >-
 # the page shows it only when the button "Suggestions & corrections" is pressed
 contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
 gaps: >-
-  Not complete yet: the programmes (sessions, session chairs, invited talks) of the workshops.
+  Not complete yet: the programmes of the workshops (sessions, session chairs, and for many years the invited talks).
 talks_note: >-
-  Demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  Invited talks, organizers, demonstrations and posters are shown with a label and counted apart from the papers; choose what to
   see in the list “Show”.

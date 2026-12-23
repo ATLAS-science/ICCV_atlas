@@ -1,3 +1,5 @@
 edition,year,kind,title,people,session,track,programme
 1,2025,paper,Reinforcement Learning Meets Masked Video Modeling : Trajectory-Guided Adaptive Token Selection,Ayush K. Rai; Kyle Min; Tarun Krishna; Feiyan Hu; Alan F. Smeaton; Noel E. O'Connor,,,longvid2025.txt
 1,2025,paper,"A Survey on Long-Video Storytelling Generation: Architectures, Consistency, and Cinematic Quality",Mohamed Elmoghany; Ryan A. Rossi; Seunghyun Yoon; Subhojyoti Mukherjee; Eslam Mohamed Bakr; Puneet Mathur; Gang Wu; Viet Dac Lai; Nedim Lipka; Ruiyi Zhang; Varun Manjunatha; Chien Nguyen; Daksh Dangi; Abel Salinas; Hongjie Chen; Xiaolei Huang; Joe Barrow; Nesreen K. Ahmed; Hoda Eldardiry; Namyong Park; Yu Wang; Zhengzhong Tu; Thien Huu Nguyen; Dinesh Manocha; Mohamed Elhoseiny; Franck Dernoncourt,,,longvid2025.txt
+1,2025,session,Organizers,,,,longvid2025.txt
+1,2025,talk,Organizing committee,Vasco Ramos (organizer); Regev Cohen (organizer); Hila Chefer (organizer); Sivan Doveh (organizer); Jehanzeb Mirza (organizer); Hritik Bansal (organizer); Inbar Mosseri (organizer); Joao Magalhaes (organizer),Organizers,,longvid2025.txt

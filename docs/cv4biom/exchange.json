@@ -22,11 +22,11 @@
  ],
  "people": [
   {
-   "id": "name:fadi-boutros-dblpcdbxcfab",
-   "name": "Fadi Boutros",
+   "id": "name:mayank-vatsa-dblpfixdcd",
+   "name": "Mayank Vatsa",
    "aliases": [],
    "dblp": [
-    "231/2501"
+    "58/323"
    ],
    "orcid": "",
    "affiliations": [],
@@ -34,11 +34,23 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:mayank-vatsa-dblpfixdcd",
-   "name": "Mayank Vatsa",
+   "id": "name:richa-singh-dblphfxdfbc",
+   "name": "Richa Singh",
    "aliases": [],
    "dblp": [
-    "58/323"
+    "75/3512"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fadi-boutros-dblpcdbxcfab",
+   "name": "Fadi Boutros",
+   "aliases": [],
+   "dblp": [
+    "231/2501"
    ],
    "orcid": "",
    "affiliations": [],
@@ -58,11 +70,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:richa-singh-dblphfxdfbc",
-   "name": "Richa Singh",
+   "id": "name:antitza-dantcheva-dblpbdxcjig",
+   "name": "Antitza Dantcheva",
    "aliases": [],
    "dblp": [
-    "75/3512"
+    "13/2986"
    ],
    "orcid": "",
    "affiliations": [],
@@ -135,18 +147,6 @@
    "aliases": [],
    "dblp": [
     "427/0250"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:antitza-dantcheva-dblpbdxcjig",
-   "name": "Antitza Dantcheva",
-   "aliases": [],
-   "dblp": [
-    "13/2986"
    ],
    "orcid": "",
    "affiliations": [],
@@ -368,6 +368,54 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:abhijit-das-dblphdxbihbyb",
+   "name": "Abhijit Das",
+   "aliases": [],
+   "dblp": [
+    "73/1871-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:arun-ross-dblprxarunross",
+   "name": "Arun Ross",
+   "aliases": [],
+   "dblp": [
+    "r/ArunRoss"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:raghavendra-ramachandra-dblpjcxbageh",
+   "name": "Raghavendra Ramachandra",
+   "aliases": [],
+   "dblp": [
+    "92/10647"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vitomir-struc-dblpehxehjg",
+   "name": "Vitomir Štruc",
+   "aliases": [],
+   "dblp": [
+    "47/4796"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -590,6 +638,60 @@
     {
      "id": "name:richa-singh-dblphfxdfbc",
      "as_printed": "Richa Singh"
+    }
+   ]
+  },
+  {
+   "id": "cv4biom2025:009",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "cv4biom2025:010",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:abhijit-das-dblphdxbihbyb",
+     "as_printed": "Abhijit Das",
+     "role": "organizer"
+    },
+    {
+     "id": "name:mayank-vatsa-dblpfixdcd",
+     "as_printed": "Mayank Vatsa",
+     "role": "organizer"
+    },
+    {
+     "id": "name:richa-singh-dblphfxdfbc",
+     "as_printed": "Richa Singh",
+     "role": "organizer"
+    },
+    {
+     "id": "name:arun-ross-dblprxarunross",
+     "as_printed": "Arun Ross",
+     "role": "organizer"
+    },
+    {
+     "id": "name:vitomir-struc-dblpehxehjg",
+     "as_printed": "Vitomir Štruc",
+     "role": "organizer"
+    },
+    {
+     "id": "name:antitza-dantcheva-dblpbdxcjig",
+     "as_printed": "Antitza Dantcheva",
+     "role": "organizer"
+    },
+    {
+     "id": "name:raghavendra-ramachandra-dblpjcxbageh",
+     "as_printed": "Raghavendra Ramachandra",
+     "role": "organizer"
     }
    ]
   }

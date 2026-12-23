@@ -14,3 +14,5 @@ edition,year,kind,title,people,session,track,programme
 1,2019,paper,HumanMeshNet: Polygonal Mesh Recovery of Humans,Abbhinav Venkat; Chaitanya Patel; Yudhik Agrawal; Avinash Sharma,,,rw3d2019.txt
 1,2019,paper,To Bundle Adjust or Not: A Comparison of Relative Geolocation Correction Strategies for Satellite Multi-View Stereo,Roger Marí; Carlo de Franchis; Enric Meinhardt-Llopis; Gabriele Facciolo,,,rw3d2019.txt
 1,2019,paper,3D Texturing From Multi-Date Satellite Images,Enric Meinhardt-Llopis; Marie d'Autume,,,rw3d2019.txt
+1,2019,session,Organizers,,,,rw3d2019.txt
+1,2019,talk,Organizing committee,Jan-Michael Frahm (organizer); Adrian Hilton (organizer); Tomas Pajdla (organizer); Akihiro Sugimoto (organizer),Organizers,,rw3d2019.txt

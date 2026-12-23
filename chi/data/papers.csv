@@ -7,3 +7,13 @@ edition,year,kind,title,people,session,track,programme
 1,2017,paper,View-Invariant Gait Representation Using Joint Bayesian Regularized Non-negative Matrix Factorization,Maryam Babaee; Gerhard Rigoll,,,chi2017.txt
 1,2017,paper,Person Re-identification by Deep Learning Multi-scale Representations,Yanbei Chen; Xiatian Zhu; Shaogang Gong,,,chi2017.txt
 1,2017,paper,Unified Framework for Automated Person Re-identification and Camera Network Topology Inference in Camera Networks,Yeong-Jun Cho; Jae-Han Park; Su-A. Kim; Kyuewang Lee; Kuk-Jin Yoon,,,chi2017.txt
+1,2017,session,Talks and panels,,,,chi2017.txt
+1,2017,invited,"Landmark Free, Unconstrained Face Recognition With Face Specific Data Augmentation",Gerard Medioni,Talks and panels,,chi2017.txt
+1,2017,invited,Scalability in Person Re-Identification,Amit K. Roy Chowdhury,Talks and panels,,chi2017.txt
+1,2017,invited,Grouping Faces in Movies: Rank-1 Counts Similarity and Erdos-Renyi Clustering,Erik G. Learned-Miller,Talks and panels,,chi2017.txt
+1,2017,invited,Invited talk,Ioannis A. Kakadiaris,Talks and panels,,chi2017.txt
+1,2017,invited,Feature and Metric Learning for Person Re-Identification,Stan Z. Li; Shengca Liao; Yang Yang; Hailin Shi,Talks and panels,,chi2017.txt
+1,2017,invited,From Multi-Domain Multi-Modal Person Re-Identification to Person Search,Wanli Ouyang,Talks and panels,,chi2017.txt
+1,2017,invited,Sequential Person Recognition in Photos With a Recurrent Neural Network,Chunhua Shen,Talks and panels,,chi2017.txt
+1,2017,session,Organizers,,,,chi2017.txt
+1,2017,talk,Organizing committee,Giuseppe Lisanti (organizer); Iacopo Masi (organizer); Tal Hassner (organizer); Shaogang Gong (organizer),Organizers,,chi2017.txt

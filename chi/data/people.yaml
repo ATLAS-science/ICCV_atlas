@@ -10,12 +10,19 @@ same: []
 different: []
 info:
 # dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:amit-k-roy-chowdhury-dblpcxamitkroychowdhury, dblp: "c/AmitKRoyChowdhury"}
   - {id: name:ankan-bansal-dblpbggxbfjf, dblp: "166/1595"}
   - {id: name:carlos-domingo-castillo-dblpcxcarlosdcastillo, dblp: "c/CarlosDCastillo"}
   - {id: name:chen-chen-dblpgfxeecdydg, dblp: "65/4423-36"}
+  - {id: name:chunhua-shen-dblpfgxbghd, dblp: "56/1673"}
+  - {id: name:erik-g-learned-miller-dblplxerikglearnedmiller, dblp: "l/ErikGLearnedMiller"}
+  - {id: name:gerard-medioni-dblpacxdabg, dblp: "02/3016"}
   - {id: name:gerhard-rigoll-dblphixcidf, dblp: "78/2835"}
+  - {id: name:giuseppe-lisanti-dblpbexigbi, dblp: "14/8618"}
   - {id: name:guillermo-sapiro-dblpicxfbhf, dblp: "82/5175"}
   - {id: name:ha-a-le-dblpcagxgfhh, dblp: "206/6577"}
+  - {id: name:hailin-shi-dblpbhcxbbbc, dblp: "172/1112"}
+  - {id: name:iacopo-masi-dblpjjxigbh, dblp: "99/8617"}
   - {id: name:ioannis-a-kakadiaris-dblpcjxbaii, dblp: "29/1088"}
   - {id: name:jae-han-park-dblpdcxcfjg, dblp: "32/2596"}
   - {id: name:jordan-hashemi-dblpbcaxhdae, dblp: "120/7304"}
@@ -30,7 +37,10 @@ info:
   - {id: name:rama-chellappa-dblpcxramachellappa, dblp: "c/RamaChellappa"}
   - {id: name:shaogang-gong-dblpbhxedij, dblp: "17/4389"}
   - {id: name:silong-peng-dblpaexhhg, dblp: "04/776"}
+  - {id: name:stan-z-li-dblplxstanzli, dblp: "l/StanZLi"}
   - {id: name:su-a-kim-dblpcahxhgbi, dblp: "207/7618"}
+  - {id: name:tal-hassner-dblpgcxg, dblp: "62/6"}
+  - {id: name:wanli-ouyang-dblpbhxhjjc, dblp: "17/7992"}
   - {id: name:xiatian-zhu-dblpbcixhjdf, dblp: "128/7935"}
   - {id: name:xiyuan-hu-dblpidxhgbe, dblp: "83/7614"}
   - {id: name:yanbei-chen-dblpcbdxeaei, dblp: "213/4048"}

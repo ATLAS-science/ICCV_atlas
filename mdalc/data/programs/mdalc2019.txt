@@ -1,7 +1,8 @@
 # MDALC 2019, held with ICCV 2019
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://openaccess.thecvf.com/ICCV2019_workshops/ICCV2019_MDALC (which papers belong to the workshop; read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet (programme not read).
+# source: https://iccv2019.thecvf.com/files/guides/ICCV_2019_Workshops_Tutorials.pdf (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
 Enhancing Visual Embeddings through Weakly Supervised Captioning for Zero-Shot Learning | Matteo Bustreo {Matteo Bustreo Dblpbcaxhcdc}; Jacopo Cavazza {Jacopo Cavazza Dblpbhjxcbdj}; Vittorio Murino {Vittorio Murino Dblpgcxghja}
 ProtoGAN: Towards Few Shot Learning for Action Recognition | Sai Kumar Dwivedi {Sai Kumar Dwivedi Dblpcdjxfiha}; Vikram Gupta {Vikram Gupta Dblpgfxgcbf}; Rahul Mitra {Rahul Mitra Dblpbcgxccfj}; Shuaib Ahmed {Shuaib Ahmed Dblpbdfxaecj}; Arjun Jain {Arjun Jain Dblpeixbabc}
 Deep Metric Transfer for Label Propagation with Limited Annotated Data | Bin Liu {Bin Liu Dblpdfxidhydf}; Zhirong Wu {Zhirong Wu Dblpbehxfacf}; Han Hu {Han Hu Dblpfjxdhfeyb}; Stephen Lin {Stephen Lin Dblpffxehffyb}
@@ -16,3 +17,5 @@ Adversarial Joint-Distribution Learning for Novel Class Sketch-Based Image Retri
 Weakly Supervised One Shot Segmentation | Hasnain Raza {Hasnain Raza Dblpcgaxdach}; Mahdyar Ravanbakhsh {Mahdyar Ravanbakhsh Dblpbhdxfdej}; Tassilo Klein {Tassilo Klein Dblpgfxegjf}; Moin Nabi {Moin Nabi Dblpbghxahei}
 Object Grounding via Iterative Context Reasoning | Lei Chen {Lei Chen Dblpajxdgggycd}; Mengyao Zhai {Mengyao Zhai Dblpbdjxicah}; Jiawei He {Jiawei He Dblpbhcxcfgeyb}; Greg Mori {Greg Mori Dblpmxgregmori}
 Zero-Shot Hyperspectral Image Denoising With Separable Image Prior | Ryuji Imamura {Ryuji Imamura Dblpcdhxaace}; Tatsuki Itasaka {Tatsuki Itasaka Dblpceexcabf}; Masahiro Okuda {Masahiro Okuda Dblpjfxeibh}
+@session Organizers |
+@talk Organizing committee | Nakamasa Inoue {Nakamasa Inoue Dblpchxigbi} [organizer]; Hirokatsu Kataoka {Hirokatsu Kataoka Dblpbcixhfcc} [organizer]; Yoshitaka Ushiku {Yoshitaka Ushiku Dblpcexiied} [organizer]; Yusuke Matsui {Yusuke Matsui Dblpfgxbafeayb} [organizer]; Koichi Shinoda {Koichi Shinoda Dblphexegcd} [organizer]; Shin'ichi Satoh {Shin'ichi Satoh Dblpfaxcja} [organizer]; Benoit Huet {Benoit Huet Dblphxbenoithuet} [organizer]; Chong-Wah Ngo {Chong-Wah Ngo Dblpdaxecgf} [organizer]

@@ -15,3 +15,5 @@ edition,year,kind,title,people,session,track,programme
 1,2025,paper,Improved Information Extraction by Leveraging Multi-Hypothesis OCR at Inference Time,Arthur Hemmer; Nicola Bartolo; Mickaël Coustaty; Jean-Marc Ogier,,,visiondocs2025.txt
 1,2025,paper,"A Survey on Reading Order, Table of Contents, and Structure Extraction in Document Analysis",Simone Giovannini; Simone Marinai,,,visiondocs2025.txt
 1,2025,paper,ChemMiner: A Large Language Model Agent System for Chemical Literature Data Mining,Kexin Chen; Yuyang Du; Junyou Li; Hanqun Cao; Menghao Guo; Xilin Dang; Lanqing Li; Jiezhong Qiu; Guangyong Chen; Pheng-Ann Heng,,,visiondocs2025.txt
+1,2025,session,Organizers,,,,visiondocs2025.txt
+1,2025,talk,Organizing committee,Axel De Nardin (organizer); Silvia Zottin (organizer); Silvia Cascianelli (organizer); Alessio Fagioli (organizer); Marco Raoul Marini (organizer); Claudio Piciarelli (organizer); Romeo Lanzino (organizer); Luigi Cinque (organizer); Fabio Galasso (organizer); Rita Cucchiara (organizer); Gian Luca Foresti (organizer),Organizers,,visiondocs2025.txt

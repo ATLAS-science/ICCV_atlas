@@ -12,12 +12,17 @@ info:
 # dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
   - {id: name:abdullah-hamdi-dblpcafxcgcf, dblp: "205/2625"}
   - {id: name:alessio-tonioni-dblpcadxiidb, dblp: "203/8831"}
+  - {id: name:amlan-kar-dblpbjaxhahd, dblp: "190/7073"}
   - {id: name:andrea-amaduzzi-dblpdfhxadbg, dblp: "357/0316"}
+  - {id: name:angel-x-chang-dblpegxbaeij, dblp: "46/10489"}
   - {id: name:bernard-ghanem-dblpdhxcfbg, dblp: "37/2516"}
   - {id: name:dana-cohen-bar-dblpdeexajaj, dblp: "344/0909"}
   - {id: name:danda-pani-paudel-dblpbfbxiidg, dblp: "151/8836"}
   - {id: name:dani-lischinski-dblpcjxbj, dblp: "29/19"}
   - {id: name:daniel-cohen-or-dblpcxdcohenor, dblp: "c/DCohenOr"}
+  - {id: name:daniel-ritchie-dblpbhxhbii, dblp: "17/7188"}
+  - {id: name:davis-rempe-dblpbjjxhiae, dblp: "199/7804"}
+  - {id: name:despoina-paschalidou-dblpbiixbbdi, dblp: "188/1138"}
   - {id: name:dishani-lahiri-dblpdfgxdajb, dblp: "356/3091"}
   - {id: name:edo-collins-dblpbhgxchje, dblp: "176/2794"}
   - {id: name:elad-richardson-dblpbigxhica, dblp: "186/7820"}
@@ -27,7 +32,11 @@ info:
   - {id: name:federico-tombari-dblpbgxdfdj, dblp: "16/3539"}
   - {id: name:gal-metzer-dblpcggxbfee, dblp: "266/1544"}
   - {id: name:george-vosselman-dblpjbxeghe, dblp: "91/4674"}
+  - {id: name:georgios-pavlakos-dblpbefxddgb, dblp: "145/3361"}
   - {id: name:giuseppe-lisanti-dblpbexigbi, dblp: "14/8618"}
+  - {id: name:hezhen-hu-dblpchdxdgga, dblp: "273/3660"}
+  - {id: name:kaichun-mo-dblpbhcxbcid, dblp: "172/1283"}
+  - {id: name:leonidas-guibas-dblpgxleonidasjguibas, dblp: "g/LeonidasJGuibas"}
   - {id: name:luc-van-gool-dblpgbxfabh, dblp: "61/5017"}
   - {id: name:luigi-di-stefano-dblpaaxcacj, dblp: "00/2029"}
   - {id: name:marc-christie-dblpgdxfiaa, dblp: "63/5800"}
@@ -37,6 +46,7 @@ info:
   - {id: name:mohamad-shahbazi-dblpcdgxggeh, dblp: "236/6647"}
   - {id: name:moneish-kumar-dblpcabxeffb, dblp: "201/4551"}
   - {id: name:neeraj-panse-dblpdaixiieg, dblp: "308/8846"}
+  - {id: name:nikos-kolotouros-dblpcebxfcdc, dblp: "241/5232"}
   - {id: name:omri-avrahami-dblpcjexfdgg, dblp: "294/5366"}
   - {id: name:ori-gordon-dblpdfaxahec, dblp: "350/0742"}
   - {id: name:raja-giryes-dblpfaxhjji, dblp: "50/7998"}

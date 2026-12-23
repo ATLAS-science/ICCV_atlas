@@ -11,6 +11,7 @@ different: []
 info:
 # dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
   - {id: name:abdelrahman-mohamed-dblpcixihfj, dblp: "28/8759"}
+  - {id: name:akihiro-sugimoto-dblpdgxedbi, dblp: "36/4318"}
   - {id: name:alejandro-fontan-dblpchcxagci, dblp: "272/0628"}
   - {id: name:amit-more-dblpbjcxcegg, dblp: "192/2466"}
   - {id: name:bhuvan-aggarwal-dblpeacxhehd, dblp: "402/7473"}
@@ -19,6 +20,7 @@ info:
   - {id: name:dror-moran-dblpciaxbdai, dblp: "280/1308"}
   - {id: name:fadi-khatib-dblpddexdiih, dblp: "334/3887"}
   - {id: name:fumihiko-sakaue-dblpjaxdeee, dblp: "90/3444"}
+  - {id: name:gabrielle-flood-dblpcbhxcgic, dblp: "217/2682"}
   - {id: name:gaku-nakano-dblpfaxhbbe, dblp: "50/7114"}
   - {id: name:guy-trostianetsky-dblpdibxadjg, dblp: "381/0396"}
   - {id: name:javier-civera-dblpfdxicg, dblp: "53/826"}
@@ -39,7 +41,10 @@ info:
   - {id: name:son-tung-nguyen-dblpbcexeacc, dblp: "124/4022"}
   - {id: name:takenobu-kiyama-dblpdahxhhhe, dblp: "307/7774"}
   - {id: name:tobias-fischer-dblpbibxdijh, dblp: "181/3897"}
+  - {id: name:torsten-sattler-dblpfbxjafe, dblp: "51/9054"}
+  - {id: name:viktor-larsson-dblpbegxdahb, dblp: "146/3071"}
   - {id: name:xiangting-meng-dblpdffxabci, dblp: "355/0128"}
   - {id: name:xinyue-zhang-dblpbecxdgfb, dblp: "142/3651"}
   - {id: name:yoni-kasten-dblpbidxgfch, dblp: "183/6527"}
   - {id: name:yusuke-ueda-dblpbcexgigc, dblp: "124/6862"}
+  - {id: name:zuzana-kukelova-dblpbhxefid, dblp: "17/4583"}

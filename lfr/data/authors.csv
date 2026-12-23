@@ -1,10 +1,13 @@
 person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
-name:xiangju-lu-dblpcbxedeg,Xiangju Lu,,2,0,0,0,0,0,0,2019,2019,2019,11,0,high,one spelling of the name
+name:xiangju-lu-dblpcbxedeg,Xiangju Lu,,2,0,0,0,0,1,0,2019,2019,2019,11,0,high,one spelling of the name
+name:debing-zhang-dblpcjxbbaje,Debing Zhang,,1,0,0,0,0,1,0,2019,2019,2019,5,0,high,one spelling of the name
+name:jia-guo-dblpfhxebecyd,Jia Guo,,1,0,0,0,0,1,0,2019,2019,2019,5,0,high,one spelling of the name
+name:jiankang-deng-dblpbfgxhiai,Jiankang Deng,,1,0,0,0,0,1,0,2019,2019,2019,5,0,high,one spelling of the name
+name:yafeng-deng-dblpcjxbgbf,Yafeng Deng,,1,0,0,0,0,1,0,2019,2019,2019,5,0,high,one spelling of the name
 name:baoyun-peng-dblpbdhxafic,Baoyun Peng,,1,0,0,0,0,0,0,2019,2019,2019,3,8,high,one spelling of the name
 name:chi-su-dblpcixicie,Chi Su,,1,0,0,0,0,0,0,2019,2019,2019,7,1,high,one spelling of the name
 name:cong-leng-dblpbehxjbii,Cong Leng,,1,0,0,0,0,0,0,2019,2019,2019,3,9,high,one spelling of the name
 name:danming-xie-dblpcdaxedch,Danming Xie,,1,0,0,0,0,0,0,2019,2019,2019,6,0,high,one spelling of the name
-name:debing-zhang-dblpcjxbbaje,Debing Zhang,,1,0,0,0,0,0,0,2019,2019,2019,5,0,high,one spelling of the name
 name:dongsheng-li-dblpcfexaidayb,Dongsheng Li,,1,0,0,0,0,0,0,2019,2019,2019,3,8,high,one spelling of the name
 name:feng-wang-dblpjaxeccf,Feng Wang,,1,0,0,0,0,0,0,2019,2019,2019,3,9,high,one spelling of the name
 name:guanglu-song-dblpcahxehef,Guanglu Song,,1,0,0,0,0,0,0,2019,2019,2019,5,5,high,one spelling of the name
@@ -15,8 +18,6 @@ name:he-yan-dblpgaxghaf,He Yan,,1,0,0,0,0,0,0,2019,2019,2019,6,0,high,one spelli
 name:heydi-mendez-vazquez-dblpgfxfaee,Heydi Mendez Vazquez,,1,0,0,0,0,0,0,2019,2019,2019,5,6,high,one spelling of the name
 name:hidetsugu-uchida-dblpbfixecei,Hidetsugu Uchida,,1,0,0,0,0,0,0,2019,2019,2019,5,3,high,one spelling of the name
 name:huanhuan-meng-dblpcgaxcibb,Huanhuan Meng,,1,0,0,0,0,0,0,2019,2019,2019,5,4,high,one spelling of the name
-name:jia-guo-dblpfhxebecyd,Jia Guo,,1,0,0,0,0,0,0,2019,2019,2019,5,0,high,one spelling of the name
-name:jiankang-deng-dblpbfgxhiai,Jiankang Deng,,1,0,0,0,0,0,0,2019,2019,2019,5,0,high,one spelling of the name
 name:jianwei-zhang-dblpbeexbgci,Jianwei Zhang,,1,0,0,0,0,0,0,2019,2019,2019,5,4,high,one spelling of the name
 name:jihao-liu-dblpbghxafaj,Jihao Liu,,1,0,0,0,0,0,0,2019,2019,2019,5,5,high,one spelling of the name
 name:jing-jiang-dblpgixbjhe,Jing Jiang,,1,0,0,0,0,0,0,2019,2019,2019,4,7,high,one spelling of the name
@@ -48,7 +49,6 @@ name:xianyang-li-dblpccjxdhag,Xianyang Li,,1,0,0,0,0,0,0,2019,2019,2019,3,9,high
 name:xiao-jin-dblpbedxbaij,Xiao Jin,,1,0,0,0,0,0,0,2019,2019,2019,3,8,high,one spelling of the name
 name:xiaoming-wei-dblpfixigj,Xiaoming Wei,,1,0,0,0,0,0,0,2019,2019,2019,5,4,high,one spelling of the name
 name:xiaotian-fan-dblpcgaxddaa,Xiaotian Fan,,1,0,0,0,0,0,0,2019,2019,2019,7,1,high,one spelling of the name
-name:yafeng-deng-dblpcjxbgbf,Yafeng Deng,,1,0,0,0,0,0,0,2019,2019,2019,5,0,high,one spelling of the name
 name:yanfeng-li-dblpbbxdeaa,Yanfeng Li,,1,0,0,0,0,0,0,2019,2019,2019,7,1,high,one spelling of the name
 name:yaqi-lyu-dblpcgaxdcaj,Yaqi Lyu,,1,0,0,0,0,0,0,2019,2019,2019,4,7,high,one spelling of the name
 name:yichao-wu-dblphexiecj,Yichao Wu,,1,0,0,0,0,0,0,2019,2019,2019,3,8,high,one spelling of the name
@@ -63,3 +63,4 @@ name:yucong-zhou-dblpbiixfhje,Yucong Zhou,,1,0,0,0,0,0,0,2019,2019,2019,5,5,high
 name:zhenhua-chai-dblpbexbgae,Zhenhua Chai,,1,0,0,0,0,0,0,2019,2019,2019,5,4,high,one spelling of the name
 name:zhizhong-su-dblpbfjxbjgh,Zhizhong Su,,1,0,0,0,0,0,0,2019,2019,2019,5,2,high,one spelling of the name
 name:zining-xu-dblpcfaxjaif,Zining Xu,,1,0,0,0,0,0,0,2019,2019,2019,5,2,high,one spelling of the name
+name:shi-song-dblpdahxbgfj,Shi Song,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"

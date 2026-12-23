@@ -1,7 +1,8 @@
 # VXAI 2019, held with ICCV 2019
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
-# GAP: no sessions, session chairs or invited talks yet (programme not read).
+# source: https://iccv2019.thecvf.com/files/guides/ICCV_2019_Workshops_Tutorials.pdf (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
 Why are Saliency Maps Noisy? Cause of and Solution to Noisy Saliency Maps | Beomsu Kim {Beomsu Kim Dblpeexbjeh}; Junghoon Seo {Junghoon Seo Dblpcbbxhgff}; Seunghyeon Jeon {Seunghyeon Jeon Dblpcccxbhai}; Jamyoung Koo {Jamyoung Koo Dblpcccxbjbj}; Jeongyeol Choe {Jeongyeol Choe Dblpcccxbhei}; Taegyun Jeon {Taegyun Jeon Dblpcbbxiacj}
 Occlusions for Effective Data Augmentation in Image Classification | Ruth Fong {Ruth Fong Dblpbjixafai}
 Explaining Visual Models by Causal Attribution | Álvaro Parafita {Álvaro Parafita Dblpcejxcghh}; Jordi Vitrià {Jordi Vitrià Dblpebxhf}
@@ -17,3 +18,5 @@ Decision explanation and feature importance for invertible networks | Juntang Zh
 Free-Lunch Saliency via Attention in Atari Agents | Dmitry Nikulin {Dmitry Nikulin Dblpcegxeiai}; Anastasia Ianina {Anastasia Ianina Dblpcegxejie}; Vladimir Aliev {Vladimir Aliev Dblpcahxcabc}; Sergey I. Nikolenko {Sergey I. Nikolenko Dblpfaxbiha}
 Interpreting Undesirable Pixels for Image Classification on Black-Box Models | Sin-Han Kang {Sin-Han Kang Dblpcejxicjc}; Honggyu Jung {Honggyu Jung Dblpbegxieae}; Seong-Whan Lee {Seong-Whan Lee Dblplxseongwhanlee}
 Class Feature Pyramids for Video Explanation | Alexandros Stergiou {Alexandros Stergiou Dblpcahxaehh}; Georgios Kapidis {Georgios Kapidis Dblpcchxfdfe}; Grigorios Kalliatakis {Grigorios Kalliatakis Dblpbgaxagbb}; Christos Chrysoulas {Christos Chrysoulas Dblpaexdgcj}; Ronald Poppe {Ronald Poppe Dblpgdxeaha}; Remco C. Veltkamp {Remco C. Veltkamp Dblpvxremcocveltkamp}
+@session Organizers |
+@talk Organizing committee | Jaesik Choi {Jaesik Choi Dblpbdxbeac} [organizer]; Seong-Whan Lee {Seong-Whan Lee Dblplxseongwhanlee} [organizer]; Klaus-Robert Müller {Klaus-Robert Müller Dblpmxkrmuller} [organizer]; Seongju Hwang {Seongju Hwang Dblpdffxccbg} [organizer]; Bohyung Han {Bohyung Han Dblphdxeiia} [organizer]; David Bau {David Bau Dblpehxdgbe} [organizer]; Ludwig Schubert {Ludwig Schubert Dblpbdbxbgja} [organizer]; Yong Man Ro {Yong Man Ro Dblpacxbccb} [organizer]

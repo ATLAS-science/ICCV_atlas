@@ -440,6 +440,136 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ananya-joshi",
+   "name": "Ananya Joshi",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:axel-de-nardin-dblpdajxaacd",
+   "name": "Axel De Nardin",
+   "aliases": [],
+   "dblp": [
+    "309/0023"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:bardh-prenkaj-dblpcbbxjede",
+   "name": "Bardh Prenkaj",
+   "aliases": [],
+   "dblp": [
+    "211/9434"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:fabio-galasso-dblpeixdijh",
+   "name": "Fabio Galasso",
+   "aliases": [],
+   "dblp": [
+    "48/3897"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:gian-luca-foresti-dblpjdxffcc",
+   "name": "Gian Luca Foresti",
+   "aliases": [],
+   "dblp": [
+    "93/5522"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:joanna-materzynska-dblpbjbxegdi",
+   "name": "Joanna Materzynska",
+   "aliases": [],
+   "dblp": [
+    "191/4638"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:luigi-cinque-dblpgexebhg",
+   "name": "Luigi Cinque",
+   "aliases": [],
+   "dblp": [
+    "64/4176"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:roberto-cipolla-dblpcxrobertocipolla",
+   "name": "Roberto Cipolla",
+   "aliases": [],
+   "dblp": [
+    "c/RobertoCipolla"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:romeo-lanzino-dblpdcjxhjbf",
+   "name": "Romeo Lanzino",
+   "aliases": [],
+   "dblp": [
+    "329/7915"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:silvia-zottin-dblpddcxaihh",
+   "name": "Silvia Zottin",
+   "aliases": [],
+   "dblp": [
+    "332/0877"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tsui-wei-weng-dblpbhhxjbjh",
+   "name": "Tsui-Wei Weng",
+   "aliases": [],
+   "dblp": [
+    "177/9197"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -670,6 +800,80 @@
     {
      "id": "name:jinah-park-dblpjhxgecf",
      "as_printed": "Jinah Park"
+    }
+   ]
+  },
+  {
+   "id": "biscuit2025:009",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "biscuit2025:010",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:romeo-lanzino-dblpdcjxhjbf",
+     "as_printed": "Romeo Lanzino",
+     "role": "organizer"
+    },
+    {
+     "id": "name:bardh-prenkaj-dblpcbbxjede",
+     "as_printed": "Bardh Prenkaj",
+     "role": "organizer"
+    },
+    {
+     "id": "name:joanna-materzynska-dblpbjbxegdi",
+     "as_printed": "Joanna Materzynska",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ananya-joshi",
+     "as_printed": "Ananya Joshi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:silvia-zottin-dblpddcxaihh",
+     "as_printed": "Silvia Zottin",
+     "role": "organizer"
+    },
+    {
+     "id": "name:axel-de-nardin-dblpdajxaacd",
+     "as_printed": "Axel De Nardin",
+     "role": "organizer"
+    },
+    {
+     "id": "name:tsui-wei-weng-dblpbhhxjbjh",
+     "as_printed": "Tsui-Wei Weng",
+     "role": "organizer"
+    },
+    {
+     "id": "name:fabio-galasso-dblpeixdijh",
+     "as_printed": "Fabio Galasso",
+     "role": "organizer"
+    },
+    {
+     "id": "name:gian-luca-foresti-dblpjdxffcc",
+     "as_printed": "Gian Luca Foresti",
+     "role": "organizer"
+    },
+    {
+     "id": "name:luigi-cinque-dblpgexebhg",
+     "as_printed": "Luigi Cinque",
+     "role": "organizer"
+    },
+    {
+     "id": "name:roberto-cipolla-dblpcxrobertocipolla",
+     "as_printed": "Roberto Cipolla",
+     "role": "organizer"
     }
    ]
   }

@@ -1,7 +1,7 @@
 person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
 name:enric-meinhardt-llopis-dblpaexdedf,Enric Meinhardt-Llopis,,2,0,0,0,0,0,0,2019,2019,2019,4,0,high,one spelling of the name
+name:adrian-hilton-dblpgdxde,Adrian Hilton,,1,0,0,0,0,1,0,2019,2019,2019,3,2,high,one spelling of the name
 name:abbhinav-venkat-dblpccgxehha,Abbhinav Venkat,,1,0,0,0,0,0,0,2019,2019,2019,3,1,high,one spelling of the name
-name:adrian-hilton-dblpgdxde,Adrian Hilton,,1,0,0,0,0,0,0,2019,2019,2019,3,2,high,one spelling of the name
 name:akin-caliskan-dblpbijxdjbg,Akin Caliskan,,1,0,0,0,0,0,0,2019,2019,2019,3,2,high,one spelling of the name
 name:armin-mustafa-dblpedxbabgj,Armin Mustafa,,1,0,0,0,0,0,0,2019,2019,2019,3,2,high,one spelling of the name
 name:avinash-sharma-dblpaixeibbyb,Avinash Sharma,,1,0,0,0,0,0,0,2019,2019,2019,3,1,high,one spelling of the name
@@ -42,3 +42,6 @@ name:theerasit-issaranon-dblpbjcxbfaa,Theerasit Issaranon,,1,0,0,0,0,0,0,2019,20
 name:vincent-lepetit-dblpiaxfffg,Vincent Lepetit,,1,0,0,0,0,0,0,2019,2019,2019,1,12,high,one spelling of the name
 name:yudhik-agrawal-dblpcehxfjfi,Yudhik Agrawal,,1,0,0,0,0,0,0,2019,2019,2019,3,1,high,one spelling of the name
 name:zoltan-kato-dblpkxzkato,Zoltan Kato,,1,0,0,0,0,0,0,2019,2019,2019,2,7,high,one spelling of the name
+name:akihiro-sugimoto-dblpdgxedbi,Akihiro Sugimoto,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:jan-michael-frahm-dblpbjxgabb,Jan-Michael Frahm,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:tomas-pajdla-dblppxtomaspajdla,Tomas Pajdla,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"

@@ -11,6 +11,7 @@ different: []
 info:
 # dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
   - {id: name:abbie-t-watnik-dblpdhbxebjc, dblp: "371/4192"}
+  - {id: name:brandon-y-feng-dblpciexcbjd, dblp: "284/2193"}
   - {id: name:chenglu-pan-dblpdgfxhacd, dblp: "365/7023"}
   - {id: name:erin-f-fleet-dblpdhbxedjf, dblp: "371/4395"}
   - {id: name:ganggui-ding-dblpdhixbgbc, dblp: "378/1612"}
@@ -20,6 +21,9 @@ info:
   - {id: name:hongjun-wang-dblpgfxdgch, dblp: "65/3627"}
   - {id: name:jiarong-xu-dblpbhgxhejh, dblp: "176/7497"}
   - {id: name:kyle-novak-dblpebfxhacd, dblp: "415/7023"}
+  - {id: name:laura-waller-dblpbcaxgiec, dblp: "120/6842"}
+  - {id: name:mingmin-zhao-dblpbfaxdcff, dblp: "150/3255"}
+  - {id: name:mohan-kankanhalli-dblpajxdgbd, dblp: "09/3613"}
   - {id: name:qingbiao-wu-dblpijxfdj, dblp: "89/539"}
   - {id: name:wenbo-li-dblpfbxdbif, dblp: "51/3185"}
   - {id: name:xiaodong-wang-dblpahxbacbycg, dblp: "07/1021-26"}
@@ -29,4 +33,6 @@ info:
   - {id: name:yanan-hu-dblpbdaxbidhye, dblp: "130/1837-4"}
   - {id: name:yinqiang-zheng-dblphjxfagi, dblp: "79/5068"}
   - {id: name:yunke-zhang-dblpcahxfdbj, dblp: "207/5319"}
+  - {id: name:zheng-wang-dblpwxzhengwangh, dblp: "w/ZhengWang7"}
+  - {id: name:zhixiang-wang-dblpbdexdhddyb, dblp: "134/3733-1"}
   - {id: name:zijun-he-dblpbgcxjhdc, dblp: "162/9732"}

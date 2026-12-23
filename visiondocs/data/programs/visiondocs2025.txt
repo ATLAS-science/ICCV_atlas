@@ -1,7 +1,8 @@
 # VisionDocs 2025, held with ICCV 2025
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://openaccess.thecvf.com/ICCV2025_workshops/VisionDocs (which papers belong to the workshop; read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet (programme not read).
+# source: https://iccv.thecvf.com/virtual/2025/events/workshop (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
 Text Image Generation for Low-Resource Languages with Dual Translation Learning | Chihiro Noguchi {Chihiro Noguchi Dblpcbexejej}; Shun Fukuda {Shun Fukuda Dblpbhexbiae}; Shoichiro Mihara {Shoichiro Mihara Dblpbfaxjhac}; Masao Yamanaka {Masao Yamanaka Dblpfixbahib}
 TAP-VL: Text Layout Aware Pretraining for Enriched Vision-Language Models | Jonathan Fhima {Jonathan Fhima Dblpdcgxafhf}; Elad Ben-Avraham {Elad Ben-Avraham Dblpdaexdgbe}; Oren Nuriel {Oren Nuriel Dblpchgxfeij}; Yair Kittenplon {Yair Kittenplon Dblpchjxcjig}; Roy Ganz {Roy Ganz Dblpcijxficc}; Aviad Aberdam {Aviad Aberdam Dblpcbixgbgb}; Ron Litman {Ron Litman Dblpcgbxjfji}
 Structure-Aware Contrastive Learning for Diagram Understanding of Multimodal Models | Hiroshi Sasaki {Hiroshi Sasaki Dblpghxciagyj}
@@ -18,3 +19,5 @@ Deep Learning-Based Intrusion Detection Systems for Phishing Email Detection: A 
 Improved Information Extraction by Leveraging Multi-Hypothesis OCR at Inference Time | Arthur Hemmer {Arthur Hemmer Dblpdfbxbbeg}; Nicola Bartolo {Nicola Bartolo Dblpdgcxhhdg}; Mickaël Coustaty {Mickaël Coustaty Dblpbgxjaf}; Jean-Marc Ogier {Jean-Marc Ogier Dblpjjxhca}
 A Survey on Reading Order, Table of Contents, and Structure Extraction in Document Analysis | Simone Giovannini {Simone Giovannini Dblpdjhxdbih}; Simone Marinai {Simone Marinai Dblpggxfiec}
 ChemMiner: A Large Language Model Agent System for Chemical Literature Data Mining | Kexin Chen {Kexin Chen Dblpbgixjejcyd}; Yuyang Du {Yuyang Du Dblpjfxidhfyb}; Junyou Li {Junyou Li Dblpcgexfaig}; Hanqun Cao {Hanqun Cao Dblpdcjxebbg}; Menghao Guo {Menghao Guo Dblpcdhxjggdyc}; Xilin Dang {Xilin Dang Dblpdabxbiii}; Lanqing Li {Lanqing Li Dblpchfxjjhj}; Jiezhong Qiu {Jiezhong Qiu Dblpbfcxbhdd}; Guangyong Chen {Guangyong Chen Dblpbhfxbdfe}; Pheng-Ann Heng {Pheng-Ann Heng Dblpfcxciij}
+@session Organizers |
+@talk Organizing committee | Axel De Nardin {Axel De Nardin Dblpdajxaacd} [organizer]; Silvia Zottin {Silvia Zottin Dblpddcxaihh} [organizer]; Silvia Cascianelli {Silvia Cascianelli Dblpbgexjdbj} [organizer]; Alessio Fagioli {Alessio Fagioli Dblpbedxeiahyb} [organizer]; Marco Raoul Marini {Marco Raoul Marini Dblpcahxaaia} [organizer]; Claudio Piciarelli {Claudio Piciarelli Dblpjhxfbcf} [organizer]; Romeo Lanzino {Romeo Lanzino Dblpdcjxhjbf} [organizer]; Luigi Cinque {Luigi Cinque Dblpgexebhg} [organizer]; Fabio Galasso {Fabio Galasso Dblpeixdijh} [organizer]; Rita Cucchiara {Rita Cucchiara Dblpcxritacucchiara} [organizer]; Gian Luca Foresti {Gian Luca Foresti Dblpjdxffcc} [organizer]

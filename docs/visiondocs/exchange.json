@@ -70,6 +70,78 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:axel-de-nardin-dblpdajxaacd",
+   "name": "Axel De Nardin",
+   "aliases": [],
+   "dblp": [
+    "309/0023"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:claudio-piciarelli-dblpjhxfbcf",
+   "name": "Claudio Piciarelli",
+   "aliases": [],
+   "dblp": [
+    "97/5125"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gian-luca-foresti-dblpjdxffcc",
+   "name": "Gian Luca Foresti",
+   "aliases": [],
+   "dblp": [
+    "93/5522"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rita-cucchiara-dblpcxritacucchiara",
+   "name": "Rita Cucchiara",
+   "aliases": [],
+   "dblp": [
+    "c/RitaCucchiara"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:silvia-cascianelli-dblpbgexjdbj",
+   "name": "Silvia Cascianelli",
+   "aliases": [],
+   "dblp": [
+    "164/9319"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:silvia-zottin-dblpddcxaihh",
+   "name": "Silvia Zottin",
+   "aliases": [],
+   "dblp": [
+    "332/0877"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:andreas-fischer-dblpbgaxjida",
    "name": "Andreas Fischer",
    "aliases": [],
@@ -154,35 +226,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:axel-de-nardin-dblpdajxaacd",
-   "name": "Axel De Nardin",
-   "aliases": [],
-   "dblp": [
-    "309/0023"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:chihiro-noguchi-dblpcbexejej",
    "name": "Chihiro Noguchi",
    "aliases": [],
    "dblp": [
     "214/4949"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:claudio-piciarelli-dblpjhxfbcf",
-   "name": "Claudio Piciarelli",
-   "aliases": [],
-   "dblp": [
-    "97/5125"
    ],
    "orcid": "",
    "affiliations": [],
@@ -267,18 +315,6 @@
    "aliases": [],
    "dblp": [
     "171/5669"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:gian-luca-foresti-dblpjdxffcc",
-   "name": "Gian Luca Foresti",
-   "aliases": [],
-   "dblp": [
-    "93/5522"
    ],
    "orcid": "",
    "affiliations": [],
@@ -658,18 +694,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:rita-cucchiara-dblpcxritacucchiara",
-   "name": "Rita Cucchiara",
-   "aliases": [],
-   "dblp": [
-    "c/RitaCucchiara"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:ron-litman-dblpcgbxjfji",
    "name": "Ron Litman",
    "aliases": [],
@@ -759,30 +783,6 @@
    "aliases": [],
    "dblp": [
     "174/1804"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:silvia-cascianelli-dblpbgexjdbj",
-   "name": "Silvia Cascianelli",
-   "aliases": [],
-   "dblp": [
-    "164/9319"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:silvia-zottin-dblpddcxaihh",
-   "name": "Silvia Zottin",
-   "aliases": [],
-   "dblp": [
-    "332/0877"
    ],
    "orcid": "",
    "affiliations": [],
@@ -956,6 +956,66 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alessio-fagioli-dblpbedxeiahyb",
+   "name": "Alessio Fagioli",
+   "aliases": [],
+   "dblp": [
+    "143/4807-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:fabio-galasso-dblpeixdijh",
+   "name": "Fabio Galasso",
+   "aliases": [],
+   "dblp": [
+    "48/3897"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:luigi-cinque-dblpgexebhg",
+   "name": "Luigi Cinque",
+   "aliases": [],
+   "dblp": [
+    "64/4176"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:marco-raoul-marini-dblpcahxaaia",
+   "name": "Marco Raoul Marini",
+   "aliases": [],
+   "dblp": [
+    "207/0080"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:romeo-lanzino-dblpdcjxhjbf",
+   "name": "Romeo Lanzino",
+   "aliases": [],
+   "dblp": [
+    "329/7915"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -1444,6 +1504,80 @@
     {
      "id": "name:pheng-ann-heng-dblpfcxciij",
      "as_printed": "Pheng-Ann Heng"
+    }
+   ]
+  },
+  {
+   "id": "visiondocs2025:016",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "visiondocs2025:017",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:axel-de-nardin-dblpdajxaacd",
+     "as_printed": "Axel De Nardin",
+     "role": "organizer"
+    },
+    {
+     "id": "name:silvia-zottin-dblpddcxaihh",
+     "as_printed": "Silvia Zottin",
+     "role": "organizer"
+    },
+    {
+     "id": "name:silvia-cascianelli-dblpbgexjdbj",
+     "as_printed": "Silvia Cascianelli",
+     "role": "organizer"
+    },
+    {
+     "id": "name:alessio-fagioli-dblpbedxeiahyb",
+     "as_printed": "Alessio Fagioli",
+     "role": "organizer"
+    },
+    {
+     "id": "name:marco-raoul-marini-dblpcahxaaia",
+     "as_printed": "Marco Raoul Marini",
+     "role": "organizer"
+    },
+    {
+     "id": "name:claudio-piciarelli-dblpjhxfbcf",
+     "as_printed": "Claudio Piciarelli",
+     "role": "organizer"
+    },
+    {
+     "id": "name:romeo-lanzino-dblpdcjxhjbf",
+     "as_printed": "Romeo Lanzino",
+     "role": "organizer"
+    },
+    {
+     "id": "name:luigi-cinque-dblpgexebhg",
+     "as_printed": "Luigi Cinque",
+     "role": "organizer"
+    },
+    {
+     "id": "name:fabio-galasso-dblpeixdijh",
+     "as_printed": "Fabio Galasso",
+     "role": "organizer"
+    },
+    {
+     "id": "name:rita-cucchiara-dblpcxritacucchiara",
+     "as_printed": "Rita Cucchiara",
+     "role": "organizer"
+    },
+    {
+     "id": "name:gian-luca-foresti-dblpjdxffcc",
+     "as_printed": "Gian Luca Foresti",
+     "role": "organizer"
     }
    ]
   }

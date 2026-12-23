@@ -1,8 +1,11 @@
 # CroCoDL 2025, held with ICCV 2025
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://openaccess.thecvf.com/ICCV2025_workshops/CroCoDL (which papers belong to the workshop; read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet (programme not read).
+# source: https://iccv.thecvf.com/virtual/2025/events/workshop (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
 PixCuboid: Room Layout Estimation from Multi-View Featuremetric Alignment | Gustav Hanning {Gustav Hanning Dblpedxbahib}; Kalle Åström {Kalle Åström Dblpefxcajh}; Viktor Larsson {Viktor Larsson Dblpbegxdahb}
 The Overlooked Value of Test-Time Reference Sets in Visual Place Recognition | Mubariz Zaffar {Mubariz Zaffar Dblpbhjxaacj}; Liangliang Nan {Liangliang Nan Dblpbhxbhga}; Sebastian Scherer {Sebastian Scherer Dblpcfdxfhed}; Julian F. P. Kooij {Julian F. P. Kooij Dblpfgxhbfi}
 LightGlueStick: A Fast and Robust Glue for Joint Point-Line Matching | Aidyn Ubingazhibov {Aidyn Ubingazhibov Dblpdcgxcfea}; Rémi Pautrat {Rémi Pautrat Dblpcagxgjij}; Iago Suárez {Iago Suárez Dblpcddxafef}; Shaohui Liu {Shaohui Liu Dblpfjxjgc}; Marc Pollefeys {Marc Pollefeys Dblppxmarcpollefeys}; Viktor Larsson {Viktor Larsson Dblpbegxdahb}
 Triangulation of 3D Target Points from Radar Range and Bearing Data | Magnus Oskarsson {Magnus Oskarsson Dblpedxcjaf}
+@session Organizers |
+@talk Organizing committee | Zuria Bauer {Zuria Bauer Dblpccixbhia} [organizer]; Hermann Blum {Hermann Blum Dblpcaexihfj} [organizer]; Mihai Dusmanu {Mihai Dusmanu Dblpcafxijgg} [organizer]; Linfei Pan {Linfei Pan Dblpciexbfbb} [organizer]; Qunjie Zhou {Qunjie Zhou Dblpcbjxjhgb} [organizer]; Marc Pollefeys {Marc Pollefeys Dblppxmarcpollefeys} [organizer]

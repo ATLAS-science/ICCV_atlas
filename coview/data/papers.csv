@@ -4,3 +4,5 @@ edition,year,kind,title,people,session,track,programme
 1,2019,paper,Video Summarization by Learning Relationships between Action and Scene,Jungin Park; Jiyoung Lee; Sangryul Jeon; Kwanghoon Sohn,,,coview2019.txt
 1,2019,paper,Video Multitask Transformer Network,Hongje Seong; Junhyuk Hyun; Euntai Kim,,,coview2019.txt
 1,2019,paper,Comprehensive Video Understanding: Video Summarization with Content-Based Video Recommender Design,Yudong Jiang; Kaixu Cui; Bo Peng; Changliang Xu,,,coview2019.txt
+1,2019,session,Organizers,,,,coview2019.txt
+1,2019,talk,Organizing committee,Kuk-Jin Yoon (organizer); Kwanghoon Sohn (organizer); Ming-Hsuan Yang (organizer); Karteek Alahari (organizer); Yale Song (organizer),Organizers,,coview2019.txt

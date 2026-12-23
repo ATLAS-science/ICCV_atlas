@@ -10,13 +10,14 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [3dRR](https://atlas-science.github.io/ICCV_atlas/rr3d/) | IEEE Workshop on 3D Representation and Recognition | 2009, 2011, 2013, 2015 | 33 |
 | [3DRW](https://atlas-science.github.io/ICCV_atlas/rw3d/) | Workshop on 3D Reconstruction in the Wild | 2019 | 15 |
 | [4DMOD](https://atlas-science.github.io/ICCV_atlas/dmod4/) | International Workshop on Dynamic Shape Capture and Analysis | 2011, 2013 | 16 |
-| [AI3DCC](https://atlas-science.github.io/ICCV_atlas/ai3dcc/) | Workshop on AI for 3D Content Creation | 2023 | 9 |
+| [AI3DCC](https://atlas-science.github.io/ICCV_atlas/ai3dcc/) | Workshop on AI for 3D Content Creation | 2023, 2025 | 9 |
 | [AOT](https://atlas-science.github.io/ICCV_atlas/aotw/) | Airborne Object Tracking Workshop and Challenge | 2021 | 2 |
 | [APAH](https://atlas-science.github.io/ICCV_atlas/apah/) | Workshop on Advanced Perception for Autonomous Healthcare | 2025 | 7 |
 | [Articulated Objects](https://atlas-science.github.io/ICCV_atlas/ibmad/) | Workshop on Image-Based Modeling of Articulated and Deformable Objects | 2017 | 4 |
 | [ASI](https://atlas-science.github.io/ICCV_atlas/asi/) | Artificial Social Intelligence Workshop and Challenge | 2023, 2025 | 9 |
 | [BigData3DCV](https://atlas-science.github.io/ICCV_atlas/bigdata3d/) | Workshop on Big Data in 3D Computer Vision | 2013 | 12 |
 | [BISCUIT](https://atlas-science.github.io/ICCV_atlas/biscuit/) | Workshop on Biomedical Image and Signal Computing for Unbiasedness, Interpretability and Trustworthiness | 2025 | 9 |
+| [BSL](https://atlas-science.github.io/ICCV_atlas/beyondsup/) | Workshop on Beyond Supervised Learning | 2017 | 0 |
 | [BxDF4CV](https://atlas-science.github.io/ICCV_atlas/bxdf/) | Workshop on Data-Driven BxDF Models for Computer Vision Applications | 2017 | 3 |
 | [CAIVD](https://atlas-science.github.io/ICCV_atlas/caivd/) | IEEE International Workshop on Content-Based Access of Image and Video Databases | 1998 | 10 |
 | [CALIPOSE](https://atlas-science.github.io/ICCV_atlas/calipose/) | Workshop on Camera Calibration and Pose Estimation | 2025 | 9 |
@@ -24,7 +25,7 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [CDPath](https://atlas-science.github.io/ICCV_atlas/cdpath/) | Workshop on Computational Challenges in Digital Pathology | 2021 | 17 |
 | [CEGIS](https://atlas-science.github.io/ICCV_atlas/cegis/) | Workshop on Critical Evaluation of Generative Models and Their Impact on Society | 2025 | 2 |
 | [CHI](https://atlas-science.github.io/ICCV_atlas/chi/) | Workshop on Cross-Domain Human Identification | 2017 | 8 |
-| [CLVL](https://atlas-science.github.io/ICCV_atlas/clvl/) | Workshop on Closing the Loop Between Vision and Language | 2019, 2021, 2023, 2025 | 32 |
+| [CLVL](https://atlas-science.github.io/ICCV_atlas/clvl/) | Workshop on Closing the Loop Between Vision and Language | 2017, 2019, 2021, 2023, 2025 | 32 |
 | [Converging Perspectives](https://atlas-science.github.io/ICCV_atlas/ccp/) | IEEE International Workshop on Computer Vision for Converging Perspectives | 2013 | 3 |
 | [CORP](https://atlas-science.github.io/ICCV_atlas/corp/) | IEEE Workshop on Challenges and Opportunities in Robot Perception | 2011 | 18 |
 | [CoView](https://atlas-science.github.io/ICCV_atlas/coview/) | Workshop on Comprehensive Video Understanding in the Wild | 2019 | 5 |
@@ -34,6 +35,7 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [CV4A11y](https://atlas-science.github.io/ICCV_atlas/cv4a11y/) | Workshop on Vision Foundation Models and Generative AI for Accessibility | 2025 | 8 |
 | [CV4BIOM](https://atlas-science.github.io/ICCV_atlas/cv4biom/) | Workshop on Computer Vision for Biometrics, Identity and Behaviour | 2025 | 9 |
 | [CV4DC](https://atlas-science.github.io/ICCV_atlas/cv4dc/) | Workshop on Computer Vision for Developing Countries | 2025 | 5 |
+| [CV4VR](https://atlas-science.github.io/ICCV_atlas/cvvr/) | Workshop on Computer Vision for Virtual Reality | 2017 | 0 |
 | [CVAB](https://atlas-science.github.io/ICCV_atlas/cvab/) | Workshop on Computer Vision for Accelerated Bioscience | 2013 | 9 |
 | [CVAC](https://atlas-science.github.io/ICCV_atlas/cvac/) | Workshop on Computer Vision for Affective Computing | 2015 | 4 |
 | [CVAD](https://atlas-science.github.io/ICCV_atlas/cvad/) | Workshop on Computer Vision for Autonomous Driving | 2013 | 5 |
@@ -67,6 +69,7 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [ILDAV](https://atlas-science.github.io/ICCV_atlas/ildav/) | Workshop on Interactive Labeling and Data Augmentation for Vision | 2021 | 17 |
 | [Inverse Rendering](https://atlas-science.github.io/ICCV_atlas/invrender/) | Workshop on Inverse Rendering | 2015 | 5 |
 | [ITCVPR](https://atlas-science.github.io/ICCV_atlas/itcv/) | IEEE Workshop on Information Theory in Computer Vision and Pattern Recognition | 2011 | 17 |
+| [L2S3D](https://atlas-science.github.io/ICCV_atlas/l2s3d/) | Workshop on Learning to See from 3D Data | 2017 | 0 |
 | [LargeFineFoodAI](https://atlas-science.github.io/ICCV_atlas/lffai/) | Workshop on Large-Scale Fine-Grained Food Analysis | 2021 | 2 |
 | [LCI](https://atlas-science.github.io/ICCV_atlas/lci/) | Workshop on Learning for Computational Imaging | 2019, 2021 | 31 |
 | [LDRMC](https://atlas-science.github.io/ICCV_atlas/ldrmc/) | IEEE Workshop on Live Dense Reconstruction with Moving Cameras | 2011 | 10 |
@@ -101,6 +104,7 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [Responsible Imaging](https://atlas-science.github.io/ICCV_atlas/respimaging/) | Workshop on Responsible Imaging | 2025 | 4 |
 | [RHWC](https://atlas-science.github.io/ICCV_atlas/rhwc/) | To NeRF or Not to NeRF: A View Synthesis Challenge for Human Heads | 2023 | 2 |
 | [RIWM](https://atlas-science.github.io/ICCV_atlas/riwm/) | Workshop on Reliable and Interactable World Models | 2025 | 1 |
+| [ROSIM](https://atlas-science.github.io/ICCV_atlas/rolesim/) | Workshop on the Role of Simulation in Computer Vision | 2017 | 0 |
 | [RPRMI](https://atlas-science.github.io/ICCV_atlas/rprmi/) | Workshop on Responsible Pattern Recognition and Machine Intelligence | 2021 | 6 |
 | [RSL-CV](https://atlas-science.github.io/ICCV_atlas/rslcv/) | International Workshop on Robust Subspace Learning and Applications in Computer Vision | 2015, 2017, 2019, 2021 | 48 |
 | [SafeMM-AI](https://atlas-science.github.io/ICCV_atlas/safemmai/) | Workshop on Safe and Trustworthy Multimodal AI Systems | 2025 | 5 |

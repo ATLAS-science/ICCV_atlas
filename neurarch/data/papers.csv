@@ -22,6 +22,8 @@ edition,year,kind,title,people,session,track,programme
 1,2019,paper,Layer-Wise Invertibility for Extreme Memory Cost Reduction of CNN Training,Tristan Hascoet; Quentin Febvre; Weihao Zhuang; Yasuo Ariki; Tetsuya Takiguchi,,,neurarch2019.txt
 1,2019,paper,Investigating Convolutional Neural Networks using Spatial Orderness,Rohan Ghosh; Anupam K. Gupta; Mehul Motani,,,neurarch2019.txt
 1,2019,paper,Why Does Data-Driven Beat Theory-Driven Computer Vision?,John K. Tsotsos; Iuliia Kotseruba; Alexander Andreopoulos; Yulong Wu,,,neurarch2019.txt
+1,2019,session,Organizers,,,,neurarch2019.txt
+1,2019,talk,Organizing committee,Samuel Albanie (organizer); Li Shen (organizer); Jie Hu (organizer); Barret Zoph (organizer); Andrea Vedaldi (organizer); Andrew Zisserman (organizer),Organizers,,neurarch2019.txt
 2,2021,paper,SCARLET-NAS: Bridging the Gap between Stability and Scalability in Weight-sharing Neural Architecture Search,Xiangxiang Chu; Bo Zhang; Qingyuan Li; Ruijun Xu; Xudong Li,,,neurarch2021.txt
 2,2021,paper,CONet: Channel Optimization for Convolutional Neural Networks,Mahdi S. Hosseini; Jia Shu Zhang; Zhe Liu; Andre Fu; Jingxuan Su; Mathieu Tuli; Konstantinos N. Plataniotis,,,neurarch2021.txt
 2,2021,paper,Russian Doll Network: Learning Nested Networks for Sample-Adaptive Dynamic Inference,Borui Jiang; Yadong Mu,,,neurarch2021.txt

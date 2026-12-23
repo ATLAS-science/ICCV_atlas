@@ -1,7 +1,8 @@
 # CVAMD 2025, held with ICCV 2025
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://openaccess.thecvf.com/ICCV2025_workshops/CVAMD (which papers belong to the workshop; read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet (programme not read).
+# source: https://iccv.thecvf.com/virtual/2025/events/workshop (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
 Weakly Supervised Intracranial Aneurysm Detection and Segmentation in MR Angiography via Multi-Task UNet with Vesselness Prior | Erin Rainville {Erin Rainville Dblpecixigec}; Amirhossein Rasoulian {Amirhossein Rasoulian Dblpddaxjfgh}; Hassan Rivaz {Hassan Rivaz Dblpfbxgigg}; Yiming Xiao {Yiming Xiao Dblpgexiedhyb}
 Efficient Self-Supervised Adaptation for Medical Image Analysis | Moein Sorkhei {Moein Sorkhei Dblpcibxgifd}; Emir Konuk {Emir Konuk Dblpcfexaiaa}; Jingyu Guo {Jingyu Guo Dblpbhjxcaff}; Chanjuan Meng {Chanjuan Meng Dblpecixihhj}; Christos Matsoukas {Christos Matsoukas Dblpcdfxfdeh}; Kevin Smith {Kevin Smith Dblpahxecebyb}
 Comparison of Digital Histology AI Models with Low-Dimensional Genomic and Clinical Models in Survival Modeling for Prostate Cancer | Aidan Mcloughlin {Aidan Mcloughlin Dblpdcixecjf}; Ho YinHo {Ho YinHo Dblpecixiicd}; Xin Zhao {Xin Zhao Dblpgixchgg}; Alexander Karl Hakansson {Alexander Karl Hakansson Dblpecixihda}; Alireza Moradi {Alireza Moradi Dblpbcdxaaji}; Qi Joslove Xu {Qi Joslove Xu Dblpecixihdf}; Yang Liu {Yang Liu Dblpfbxdhba}
@@ -51,3 +52,5 @@ Prompt4Trust: A Reinforcement Learning Prompt Augmentation Framework for Clinica
 Diffusion-Based Data Augmentation for Medical Image Segmentation | Maham Nazir {Maham Nazir Dblpdcjxajif}; Muhammad Aqeel {Muhammad Aqeel Dblpcfixefdf}; Francesco Setti {Francesco Setti Dblpjjxijbe}
 Autoregressive-Conditioned Diffusion for Semi-Supervised Thyroid Ultrasound Segmentation with Optical Flow-Based Pseudo Labels | Xiaorui Liu {Xiaorui Liu Dblpbhcxajjf}; Yijun Yang {Yijun Yang Dblpbbjxbjbi}; Yingjing Xu {Yingjing Xu Dblpdebxeafb}; Lei Zhu {Lei Zhu Dblpjjxfej}
 UGPL: Uncertainty-Guided Progressive Learning for Evidence-Based Classification in Computed Tomography | Shravan Venkatraman {Shravan Venkatraman Dblpdidxiaaa}; Pavan Kumar S {Pavan Kumar S Dblpdidxicje}; Rakesh Raj Madavan {Rakesh Raj Madavan Dblpdjdxbfhg}; Chandrakala S {Chandrakala S Dblpdjjxbeje}
+@session Organizers |
+@talk Organizing committee | Fuying Wang {Fuying Wang Dblpcifxdbeb} [organizer]; Sheng Liu [organizer]; Qingyue Wei {Qingyue Wei Dblpcfhxdbbb} [organizer]; Yi Lin {Yi Lin Dblpecxfbca} [organizer]; Lequan Yu {Lequan Yu Dblpbgfxiajc} [organizer]; Yuyin Zhou {Yuyin Zhou Dblpbjcxbebd} [organizer]; Yuzhe Yang {Yuzhe Yang Dblpcbdxajgcyd} [organizer]; Angelica Aviles-Rivero {Angelica Aviles-Rivero Dblpbdixjfah} [organizer]; Hao Chen {Hao Chen Dblpigxehfybb} [organizer]; Tingying Peng {Tingying Peng Dblpacxbbfbb} [organizer]; Yifan Peng {Yifan Peng Dblpbcdxhjeb} [organizer]; Atlas Wang {Atlas Wang Dblpcghxbfjj} [organizer]

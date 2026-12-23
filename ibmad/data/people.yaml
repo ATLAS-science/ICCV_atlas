@@ -10,13 +10,24 @@ same: []
 different: []
 info:
 # dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alla-sheffer-dblpgfxdhdf, dblp: "65/3735"}
+  - {id: name:andrew-fitzgibbon-dblpfxandrewwfitzgibbon, dblp: "f/AndrewWFitzgibbon"}
   - {id: name:christian-theobalt-dblpffxddeg, dblp: "55/3346"}
   - {id: name:dan-casas-dblpaaxbadjg, dblp: "00/10396"}
   - {id: name:dushyant-mehta-dblpbhhxihjb, dblp: "177/8791"}
+  - {id: name:emanuele-rodola-dblpfexieab, dblp: "54/8401"}
   - {id: name:emel-kupcu-dblpcbdxeagd, dblp: "213/4063"}
+  - {id: name:fiora-pirri-dblppxfiorapirri, dblp: "p/FioraPirri"}
   - {id: name:franziska-mueller-dblpbgjxehgjyb, dblp: "169/4769-1"}
+  - {id: name:lourdes-agapito-dblphaxdgjh, dblp: "70/3697"}
+  - {id: name:marco-fratarcangeli-dblpfcxdeg, dblp: "52/346"}
+  - {id: name:matan-sela-dblpbhcxiead, dblp: "172/8403"}
+  - {id: name:michael-bronstein-dblpahxcggi, dblp: "07/2668"}
+  - {id: name:niloy-mitra-dblpefxbfhf, dblp: "45/1575"}
   - {id: name:oleksandr-sotnychenko-dblpbjaxheje, dblp: "190/7494"}
+  - {id: name:silvia-zuffi-dblpbexbhje, dblp: "14/1794"}
   - {id: name:somenath-das-dblpeexffhe, dblp: "44/5574"}
   - {id: name:srinath-sridhar-dblphixbegdyc, dblp: "78/1463-2"}
   - {id: name:suchendra-m-bhandarkar-dblpbxsuchendrambhandarkar, dblp: "b/SuchendraMBhandarkar"}
+  - {id: name:valsamis-ntouskos-dblpaixbbede, dblp: "08/11434"}
   - {id: name:yucel-yemez-dblpyxyucelyemez, dblp: "y/YucelYemez"}

@@ -1,2 +1,4 @@
 edition,year,kind,title,people,session,track,programme
 1,2025,paper,DROID-Splat Combining End-to-End SLAM with 3D Gaussian Splatting,Christian Homeyer; Leon Begiristain; Christoph Schnörr,,,neuslam2025.txt
+1,2025,session,Organizers,,,,neuslam2025.txt
+1,2025,talk,Organizing committee,Martin R. Oswald (organizer); Matteo Poggi (organizer); Fabio Tosi (organizer); Youmin Zhang (organizer); Yiyi Liao (organizer); Vladimir Yugay (organizer); Yue Li (organizer),Organizers,,neuslam2025.txt

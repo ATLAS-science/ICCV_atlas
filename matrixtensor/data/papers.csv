@@ -3,3 +3,9 @@ edition,year,kind,title,people,session,track,programme
 1,2017,paper,Factorized Convolutional Neural Networks,Min Wang; Baoyuan Liu; Hassan Foroosh,,,matrixtensor2017.txt
 1,2017,paper,A Factorization Approach for Enabling Structure-from-Motion/SLAM Using Integer Arithmetic,Nilesh A. Ahuja; Mahesh Subedar; Omesh Tickoo; Yeongseon Lee,,,matrixtensor2017.txt
 1,2017,paper,Accurate Structure Recovery via Weighted Nuclear Norm: A Low Rank Approach to Shape-from-Focus,Prashanth Kumar G.; Rajiv Ranjan Sahay,,,matrixtensor2017.txt
+1,2017,session,Talks and panels,,,,matrixtensor2017.txt
+1,2017,invited,Tensor Decompositions for Big Multi-Aspect Data Analytics,Vagelis Papalexakis,Talks and panels,,matrixtensor2017.txt
+1,2017,invited,Convolutional Dictionary Learning Through Tensor Factorization,Furong Huang,Talks and panels,,matrixtensor2017.txt
+1,2017,invited,Shared Space Component Analysis,Mihalis Nicolaou,Talks and panels,,matrixtensor2017.txt
+1,2017,session,Organizers,,,,matrixtensor2017.txt
+1,2017,talk,Organizing committee,Yannis Panagakis (organizer); Stefanos Zafeiriou (organizer); Anima Anandkumar (organizer); Jean Kossaifi (organizer),Organizers,,matrixtensor2017.txt

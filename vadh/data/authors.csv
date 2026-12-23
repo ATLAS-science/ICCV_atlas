@@ -1,10 +1,11 @@
 person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:hui-zhang-dblpbibxciegybca,Hui Zhang,,2,0,0,0,0,1,0,2025,2025,2025,4,2,high,one spelling of the name
 name:bojian-hou-dblpdafxebha,Bojian Hou,,2,0,0,0,0,0,0,2025,2025,2025,21,0,high,one spelling of the name
 name:christos-davatzikos-dblpdxchristosdavatzikos,Christos Davatzikos,,2,0,0,0,0,0,0,2025,2025,2025,21,0,high,one spelling of the name
-name:hui-zhang-dblpbibxciegybca,Hui Zhang,,2,0,0,0,0,0,0,2025,2025,2025,4,2,high,one spelling of the name
 name:jian-yang-dblpbibxcife,Jian Yang,,2,0,0,0,0,0,0,2025,2025,2025,4,2,high,one spelling of the name
 name:li-shen-dblpsxlishen,Li Shen,,2,0,0,0,0,0,0,2025,2025,2025,21,0,high,one spelling of the name
 name:shu-yang-dblpbixghdjyj,Shu Yang,,2,0,0,0,0,0,0,2025,2025,2025,21,0,high,one spelling of the name
+name:guangchen-ruan-dblpgfxhgaa,Guangchen Ruan,,1,0,0,0,0,1,0,2025,2025,2025,3,2,high,one spelling of the name
 name:alejandro-mendoza-garcia-dblpecixigid,Alejandro Mendoza Garcia,,1,0,0,0,0,0,0,2025,2025,2025,5,1,high,one spelling of the name
 name:andrew-j-saykin-dblpdcxciih,Andrew J. Saykin,,1,0,0,0,0,0,0,2025,2025,2025,10,0,high,one spelling of the name
 name:cameron-beeche-dblpecixiibf,Cameron Beeche,,1,0,0,0,0,0,0,2025,2025,2025,14,0,high,one spelling of the name
@@ -14,7 +15,6 @@ name:duy-minh-ho-nguyen-dblpbjjxidej,Duy Minh Ho Nguyen,,1,0,0,0,0,0,0,2025,2025
 name:elin-haf-davies-dblpecixigfh,Elin Haf Davies,,1,0,0,0,0,0,0,2025,2025,2025,5,1,high,one spelling of the name
 name:elisa-ferrer-dblpecixiggc,Elisa Ferrer,,1,0,0,0,0,0,0,2025,2025,2025,5,1,high,one spelling of the name
 name:fereshteh-poursaeed-dblpecixiibd,Fereshteh Poursaeed,,1,0,0,0,0,0,0,2025,2025,2025,5,1,high,one spelling of the name
-name:guangchen-ruan-dblpgfxhgaa,Guangchen Ruan,,1,0,0,0,0,0,0,2025,2025,2025,3,2,high,one spelling of the name
 name:heng-huang-dblpadxcib,Heng Huang,,1,0,0,0,0,0,0,2025,2025,2025,10,0,high,one spelling of the name
 name:hongzhuo-chen-dblpeaaxbijh,Hongzhuo Chen,,1,0,0,0,0,0,0,2025,2025,2025,14,0,high,one spelling of the name
 name:hui-xiao-dblpifxecah,Hui Xiao,,1,0,0,0,0,0,0,2025,2025,2025,3,2,high,one spelling of the name
@@ -34,3 +34,5 @@ name:walter-r-witschey-dblpcebxgaib,Walter R. Witschey,,1,0,0,0,0,0,0,2025,2025,
 name:wei-yan-peh-dblpcjexdgdg,Wei Yan Peh,,1,0,0,0,0,0,0,2025,2025,2025,2,2,high,one spelling of the name
 name:weiqing-he-dblpaaxfaac,Weiqing He,,1,0,0,0,0,0,0,2025,2025,2025,10,0,high,one spelling of the name
 name:zixuan-wen-dblpddhxecjb,Zixuan Wen,,1,0,0,0,0,0,0,2025,2025,2025,10,0,high,one spelling of the name
+name:bojian-ho,Bojian Ho,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:yuanfang-guan-dblpacxbbaba,Yuanfang Guan,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"

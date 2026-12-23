@@ -12,3 +12,5 @@ edition,year,kind,title,people,session,track,programme
 1,2025,paper,Synthetic Captions for Open-Vocabulary Zero-Shot Segmentation,Tim Lebailly; Vijay Veerabadran; Satwik Kottur; Karl Ridgeway; Michael Louis Iuzzolino,,,cdel2025.txt
 1,2025,paper,Few-Shot Vision-Language Reasoning for Satellite Imagery via Verifiable Rewards,Aybora Köksal; A. Aydin Alatan,,,cdel2025.txt
 1,2025,paper,OmViD: Omni-Supervised Active Learning for Video Action Detection,Aayush Jung Rana; Akash Kumar; Vibhav Vineet; Yogesh S. Rawat,,,cdel2025.txt
+1,2025,session,Organizers,,,,cdel2025.txt
+1,2025,talk,Organizing committee,George Cazenavette (organizer); Kai Wang (organizer); Zekai Li (organizer); Xindi Wu (organizer); Tongzhou Wang (organizer); Peihao Wang (organizer); Ruihan Gao (organizer); Bo Zhao (organizer); Zhangyang Wang (organizer); Jun-Yan Zhu (organizer),Organizers,,cdel2025.txt

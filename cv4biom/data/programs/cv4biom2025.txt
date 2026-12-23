@@ -1,7 +1,8 @@
 # CV4BIOM 2025, held with ICCV 2025
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://openaccess.thecvf.com/ICCV2025_workshops/CV4BIOM (which papers belong to the workshop; read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet (programme not read).
+# source: https://iccv.thecvf.com/virtual/2025/events/workshop (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
 Demographic Differentials in Face Image Quality: Evaluation and Comparison on Real and Synthetic Data | André Dörsch {André Dörsch Dblpdahxebhh}; Johannes Merkle {Johannes Merkle Dblpfcxffja}; Benjamin Tams {Benjamin Tams Dblpecxhifa}; G. Gutierrez Alvarez {G. Gutierrez Alvarez Dblpecixiheh}; Peter Munch {Peter Munch Dblpcefxchbg}; Christoph Busch {Christoph Busch Dblpejxgchd}; Christian Rathgeb {Christian Rathgeb Dblphixdhdb}
 Intrinsically-Interpretable Siamese Networks for Identity Recognition | Marco A. Rocha {Marco A. Rocha Dblpecixihce}; Jaime S. Cardoso {Jaime S. Cardoso Dblpgfxfcdg}; Helena Montenegro {Helena Montenegro Dblpcjixagad}
 Evaluation of Human Visual Privacy Protection: A Three-Dimensional Framework and Benchmark Dataset | Sara Abdulaziz {Sara Abdulaziz Dblpebdxchgh}; Giacomo D'Amicantonio {Giacomo D'Amicantonio Dblpdfdxfjbj}; Egor Bondarev {Egor Bondarev Dblpfcxcefa}
@@ -11,3 +12,5 @@ Now You See Me, Now You Don't: A Unified Framework for Expression Consistent Ano
 ViT-FIQA: Assessing Face Image Quality using Vision Transformers | Andrea Atzori {Andrea Atzori Dblpcigxhjfd}; Fadi Boutros {Fadi Boutros Dblpcdbxcfab}; Naser Damer {Naser Damer Dblpjixbaagf}
 Are You in or Out (of Gallery)? Wisdom from the Same-Identity Crowd | Aman Bhatta {Aman Bhatta Dblpdccxdhdh}; Maria Dhakal {Maria Dhakal Dblpeaixadbi}; Michael C. King {Michael C. King Dblpcbexdcia}; Kevin W. Bowyer {Kevin W. Bowyer Dblpbxkevinwbowyer}
 On Adversarial Robustness of Face Presentation Attack Detection Algorithms | Akshay Agarwal {Akshay Agarwal Dblpbfcxdghcyb}; Mayank Vatsa {Mayank Vatsa Dblpfixdcd}; Richa Singh {Richa Singh Dblphfxdfbc}
+@session Organizers |
+@talk Organizing committee | Abhijit Das {Abhijit Das Dblphdxbihbyb} [organizer]; Mayank Vatsa {Mayank Vatsa Dblpfixdcd} [organizer]; Richa Singh {Richa Singh Dblphfxdfbc} [organizer]; Arun Ross {Arun Ross Dblprxarunross} [organizer]; Vitomir Štruc {Vitomir Štruc Dblpehxehjg} [organizer]; Antitza Dantcheva {Antitza Dantcheva Dblpbdxcjig} [organizer]; Raghavendra Ramachandra {Raghavendra Ramachandra Dblpjcxbageh} [organizer]
