@@ -1,0 +1,9 @@
+# CVAAD 2023, held with ICCV 2023
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2023_workshops/CVAAD (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Scalable MAV Indoor Reconstruction with Neural Implicit Surfaces | Haoda Li {Haoda Li Dblpcdjxeefh}; Puyuan Yi {Puyuan Yi Dblpcijxagej}; Yunhao Liu {Yunhao Liu Dblpchxceadyh}; Avideh Zakhor {Avideh Zakhor Dblpcixbjhe}
+PanoStyle: Semantic, Geometry-Aware and Shading Independent Photorealistic Style Transfer for Indoor Panoramic Scenes | Muhammad Tukur {Muhammad Tukur Dblpddexagjh}; Atiq ur Rehman {Atiq ur Rehman Dblpbedxcjijyc}; Giovanni Pintore {Giovanni Pintore Dblpddxeadd}; Enrico Gobbetti {Enrico Gobbetti Dblpdbxcfhf}; Jens Schneider {Jens Schneider Dblpffxfchfyc}; Marco Agus {Marco Agus Dblpbdxgcbf}
+MARL: Multi-scale Archetype Representation Learning for Urban Building Energy Modeling | Xinwei Zhuang {Xinwei Zhuang Dblpcgjxhhig}; Zixun Huang {Zixun Huang Dblpchgxbeib}; Wentao Zeng {Wentao Zeng Dblpdbbxffah}; Luisa Caldas {Luisa Caldas Dblpjixebg}
+SSIG: A Visually-Guided Graph Edit Distance for Floor Plan Similarity | Casper C. J. van Engelenburg {Casper C. J. van Engelenburg Dblpdfgxdfbc}; Seyran Khademi {Seyran Khademi Dblpejxbbagh}; Jan C. van Gemert {Jan C. van Gemert Dblpcfxdbfd}
+Floor Plan Reconstruction from Sparse Views: Combining Graph Neural Network with Constrained Diffusion | Arnaud Gueze {Arnaud Gueze Dblpdgexibgb}; Matthieu Ospici {Matthieu Ospici Dblpbicxaibc}; Damien Rohmer {Damien Rohmer Dblpbdxdja}; Marie-Paule Cani {Marie-Paule Cani Dblpcxmariepaulecani}

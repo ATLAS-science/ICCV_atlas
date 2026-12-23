@@ -1,0 +1,24 @@
+# Settings of the BRAVO atlas. It has no repository of its own: it lives in
+# the folder bravo/ of the ICCV atlas, and its page is docs/bravo/
+# (build: ATLAS_SUB=bravo). Made by tools/import_workshops.py.
+id: bravo
+short: "BRAVO"
+name: "Workshop on Robustness and Reliability of Autonomous Vehicles in the Open World"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ICCV_atlas
+site: https://atlas-science.github.io/ICCV_atlas/bravo/
+intro: >-
+  Every circle is a person who took part in BRAVO, the Workshop on Robustness and Reliability of Autonomous Vehicles in the Open World.
+  It is about cars that drive themselves safely where they have not been before.
+  It was held together with ICCV, the IEEE/CVF International Conference on Computer Vision (2023), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own, and from the open archive of the
+  Computer Vision Foundation.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes of the workshops (sessions, session chairs, and for many years the invited talks).
+talks_note: >-
+  Invited talks, organizers, demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

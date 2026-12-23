@@ -1,6 +1,6 @@
 # CV4VR 2017, held with ICCV 2017
 # source: https://iccv2017.thecvf.com/files/ICCV_2017_Workshops_Tutorials.pdf (read 2026-12-23)
-# GAP: the programme names no papers of this workshop, and the books of the conference have none.
+# GAP: the pages read here name no papers of this workshop, and no book known here has them.
 @session Talks and panels |
 @invited Invited talk | Brian Cabral {Brian Cabral Dblphjxgfhf}
 @invited Invited talk | Michael Goesele {Michael Goesele Dblpjexbae}

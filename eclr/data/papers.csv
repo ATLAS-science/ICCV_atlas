@@ -1,0 +1,23 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Low-Bit FlashAttention Accelerated Operator Design Based on Triton,Jinyang Du; Jinyang Guo; Yifu Ding,,,eclr2025.txt
+1,2025,paper,Pruning by Block Benefit: Exploring the Properties of Vision Transformer Blocks During Domain Adaptation,Patrick Glandorf; Bodo Rosenhahn,,,eclr2025.txt
+1,2025,paper,Kernel-Based Motion Free B-Frame Coding for Neural Video Compression,Thang V. Nguyen,,,eclr2025.txt
+1,2025,paper,Efficient Depth- and Spatially-Varying Image Simulation for Defocus Deblur,Xinge Yang; Chuong Nguyen; Wenbin Wang; Kaizhang Kang; Wolfgang Heidrich; Xiaoxing Li,,,eclr2025.txt
+1,2025,paper,VCMamba: Bridging Convolutions with Multi-Directional Mamba for Efficient Visual Representation,Mustafa Munir; Alex Zhang; Radu Marculescu,,,eclr2025.txt
+1,2025,paper,Leveraging Learned Image Prior for 3D Gaussian Compression,Seungjoo Shin; Jaesik Park; Sunghyun Cho,,,eclr2025.txt
+1,2025,paper,L-GGSC: Learnable Graph-Based Gaussian Splatting Compression,Akihiro Kuwabara; Hinata Kirihara; Sorachi Kato; Toshiaki Koike-Akino; Takuya Fujihashi,,,eclr2025.txt
+1,2025,paper,Fisheye Image Augmentation for Overcoming Domain Gaps with the Limited Dataset,Hyeseong Lee; Sunmin Park; Miyoung Lee,,,eclr2025.txt
+1,2025,paper,From Binary to Semantic: Utilizing Large-Scale Binary Occupancy Data for 3D Semantic Occupancy Prediction,Chihiro Noguchi; Takaki Yamamoto,,,eclr2025.txt
+1,2025,paper,Relevance-Guided Activation Sparsification for Bandwidth-Efficient Collaborative Inference,Maximilian Andreas Hoefler; Daniel Becking; Karsten Müller; Detlev Marpe; Wojciech Samek,,,eclr2025.txt
+1,2025,paper,Tiny-vGamba: Distilling Large Vision-(Language) Knowledge from CLIP into a Lightweight vGamba Network,Yunusa Haruna; Adamu Lawan; Ismail Abdulrashid; Abdulganiyu Abdu Yusuf,,,eclr2025.txt
+1,2025,paper,Your Super Resolution Model is not Enough for Tackling Real-World Scenarios,DongSik Yoon; Jongeun Kim,,,eclr2025.txt
+1,2025,paper,Linear Attention with Global Context: A Multipole Attention Mechanism for Vision and Physics,Alex Colagrande; Paul Caillon; Eva Feillet; Alexandre Allauzen,,,eclr2025.txt
+1,2025,paper,Adaptive Compression of Large Vision Models for Efficient Image Quality Assessment of AI-Generated Content,Shivam Bhardwaj; Tushar Shinde,,,eclr2025.txt
+1,2025,paper,Decay Pruning Method: Smooth Pruning with a Self-Rectifying Procedure,Minghao Yang; Pengyuan Li; Linlin Gao; Zhiying Cui; Wenbo Li; Jiangjian Xiao,,,eclr2025.txt
+1,2025,paper,Latent Representation of Microstructures Using Variational Autoencoders with Spatial Statistics-Space Loss,Andy Cai; Sayed Sajad Hashemi; Noah H. Paulson; Michael Guerzhoy,,,eclr2025.txt
+1,2025,paper,FDAL: Leveraging Feature Distillation for Efficient and Task-Aware Active Learning,Rebati Raman Gaire; Arman Roohi,,,eclr2025.txt
+1,2025,paper,From Coarse to Fine: Learnable Discrete Wavelet Transforms for Efficient 3D Gaussian Splatting,Hung Nguyen; An Le; Blark Runfa Li; Truong Nguyen,,,eclr2025.txt
+1,2025,paper,Compressed Diffusion: Pruning with Knowledge Distillation for Efficient Text-to-Image Generation,Nasrin Kalanat; Ohiremen Dibua; Yan Kang; Yifan Gong; Xiaowei Jia,,,eclr2025.txt
+1,2025,paper,ECLR'25: 2nd Workshop on Efficient Computing Under Limited Resources: Visual Computing,Jinyang Guo; Zhenghao Chen; Yuqing Ma; Yifu Ding; Xianglong Liu; Jinman Kim; Wanli Ouyang; Dacheng Tao,,,eclr2025.txt
+1,2025,session,Organizers,,,,eclr2025.txt
+1,2025,talk,Organizing committee,Jinyang Guo (organizer); Zhenghao Chen (organizer); Yuqing Ma (organizer); Yifu Ding (organizer); Xianglong Liu (organizer); Jinman Kim (organizer); Wanli Ouyang (organizer); Dacheng Tao (organizer),Organizers,,eclr2025.txt

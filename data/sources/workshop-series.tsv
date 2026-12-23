@@ -1,19 +1,15 @@
 # The workshops, one a line: id, short name, full name, what it is about.
 # id	short	name	about
-ai3dcc	AI3DCC	Workshop on AI for 3D Content Creation	making 3D things by a neural network
 aotw	AOT	Airborne Object Tracking Workshop and Challenge	seeing other aircraft in time
 apah	APAH	Workshop on Advanced Perception for Autonomous Healthcare	hospitals that see and help
-asi	ASI	Artificial Social Intelligence Workshop and Challenge	programs that understand relations between people
 beyondsup	BSL	Workshop on Beyond Supervised Learning	teaching a computer to see without a person labelling every picture, for example letting it learn from raw video or from the way objects move
 bigdata3d	BigData3DCV	Workshop on Big Data in 3D Computer Vision	3D models from very many photos
-biscuit	BISCUIT	Workshop on Biomedical Image and Signal Computing for Unbiasedness, Interpretability and Trustworthiness	medical programs that doctors can trust
+bravo	BRAVO	Workshop on Robustness and Reliability of Autonomous Vehicles in the Open World	cars that drive themselves safely where they have not been before
 bxdf	BxDF4CV	Workshop on Data-Driven BxDF Models for Computer Vision Applications	how materials shine
 caivd	CAIVD	IEEE International Workshop on Content-Based Access of Image and Video Databases	finding pictures and video by what they show
 calipose	CALIPOSE	Workshop on Camera Calibration and Pose Estimation	finding where a camera stood and how it looked
 ccp	Converging Perspectives	IEEE International Workshop on Computer Vision for Converging Perspectives	joining very different views of the same place
-cdel	CDEL	Workshop on Curated Data for Efficient Learning	choosing a few good examples in place of many
 cdpath	CDPath	Workshop on Computational Challenges in Digital Pathology	reading images of tissue under the microscope
-cegis	CEGIS	Workshop on Critical Evaluation of Generative Models and Their Impact on Society	what generated pictures do to people
 chi	CHI	Workshop on Cross-Domain Human Identification	recognizing a person in photos of different kinds
 clvl	CLVL	Workshop on Closing the Loop Between Vision and Language	joining pictures and words
 corp	CORP	IEEE Workshop on Challenges and Opportunities in Robot Perception	how robots see
@@ -24,12 +20,12 @@ crowds	Crowds	Workshop on Modeling, Simulation and Visual Analysis of Large Crow
 cv4a11y	CV4A11y	Workshop on Vision Foundation Models and Generative AI for Accessibility	helping people with disabilities
 cv4biom	CV4BIOM	Workshop on Computer Vision for Biometrics, Identity and Behaviour	recognizing people by face, walk and habits
 cv4dc	CV4DC	Workshop on Computer Vision for Developing Countries	computer vision where money and data are few
+cvaad	CVAAD	Workshop on Computer Vision Aided Architectural Design	computer vision for architects
 cvab	CVAB	Workshop on Computer Vision for Accelerated Bioscience	computer vision for biologists
 cvac	CVAC	Workshop on Computer Vision for Affective Computing	recognizing feelings
 cvad	CVAD	Workshop on Computer Vision for Autonomous Driving	cars that drive themselves
 cvam	CVAM	Workshop on Computer Vision in Advertising and Marketing	making and judging advertisements
 cvamd	CVAMD	Workshop on Computer Vision for Automated Medical Diagnosis	finding diseases in medical images
-cvavm	CVAVM	Workshop on Computer Vision for Audio-Visual Media	computer vision for film and television
 cvbia	CVBIA	International Workshop on Computer Vision for Biomedical Image Applications	computer vision for medical images
 cvhrc	CVinHRC	Workshop on Computer Vision in Human-Robot Collaborative Factories of the Future	robots that work beside people
 cvrs	CVRS	IEEE/ISPRS Workshop on Computer Vision for Remote Sensing of the Environment	reading images from aircraft and satellites
@@ -41,8 +37,8 @@ diff3d	Diff3D	Workshop on Differentiable 3D Vision and Graphics	drawing programs
 dim3	3DIM	IEEE International Workshop on 3-D Digital Imaging and Modeling	measuring objects in 3D and making models of them
 dmod4	4DMOD	International Workshop on Dynamic Shape Capture and Analysis	recording things in 3D while they move
 drl4real	DRL4Real	International Workshop and Challenge on Disentangled Representation Learning for Controllable Generation	changing one feature of an image and keeping the others
-dsc	DSC	Workshop on Distributed Smart Cameras	many cameras that work together
 e2e3d	E2E3D	Workshop on End-to-End 3D Learning	one network from photos to a 3D model
+eclr	ECLR	Workshop on Efficient Computing under Limited Resources: Visual Computing	computer vision with little memory, power and data
 eheritage	e-Heritage	Workshop on e-Heritage (Electronic Cultural Heritage)	recording and restoring monuments and works of art by computer
 ercvad	ERCVAD	Workshop on Embedded and Real-World Computer Vision in Autonomous Driving	computer vision on the small computers of a car
 extreme	Extreme Imaging	Workshop on Extreme Imaging	images taken in unusual ways: very fast, very dark, around the corner
@@ -53,7 +49,6 @@ haci	HACI	Workshop on Understanding Human Activities: Context and Interactions	u
 hicv	HICV	IEEE Workshop on Human Interaction in Computer Vision	programs that work together with people and watch them
 hlk	HLK	IEEE International Workshop on Higher-Level Knowledge in 3D Modeling and Motion Analysis	using what is known about the world to build 3D models and follow motion
 htcv	HTCV	Workshop on Human-Centric Trustworthy Computer Vision: From Research to Applications	computer vision that people can trust
-humo	Human Motion	Workshop on Human Motion: Understanding, Modeling, Capture and Animation	how people move: recording, modelling and drawing it
 ibmad	Articulated Objects	Workshop on Image-Based Modeling of Articulated and Deformable Objects	models of things that bend and turn
 iccvfindings	ICCV Findings	Findings of ICCV Workshop	good papers that found no place in the main conference
 icv	ICV	IEEE Workshop on Interactive Computer Vision	programs in which a person helps the computer to see
@@ -72,21 +67,17 @@ lsvc	Visual Commerce	Workshop on Large Scale Visual Commerce	searching goods in 
 luai	LUAI	Workshop on Learning to Understand Aerial Images	reading images taken from the air
 mair2	MAIR2	Workshop on Multi-Agent Interaction and Relational Reasoning	how many people or cars influence each other
 manifold	Manifold Learning	Workshop on Manifold Learning: From Euclid to Riemann	learning on curved surfaces
-mars2	MARS2	Workshop on Multimodal Reasoning and Slow Thinking in the Large Model Era: Towards System 2 and Beyond	large models that think step by step
 matrixtensor	Matrix and Tensor Factorization	Workshop on Matrix and Tensor Factorization Methods in Computer Vision	tables of numbers taken apart into simpler ones
 mclcv	MCL	Workshop on Multimodal Continual Learning	learning new things from pictures and words without forgetting
 mdalc	MDALC	Workshop on Multi-Discipline Approach for Learning Concepts: Zero-Shot, One-Shot, Few-Shot and Beyond	learning a new thing from a few examples or from none
-melex	MELEX	Workshop: More Exploration, Less Exploitation	new directions in computer vision
 mfr	MFR	Masked Face Recognition Challenge and Workshop: Face Biometrics under COVID	recognizing faces in masks
 mira	MIRA	Workshop on Multispectral Imaging for Robotics and Automation	seeing more colours than the eye does
 mmragi	MMRAgI	Workshop on Multi-Modal Reasoning for Agentic Intelligence	programs that see, think and act by themselves
-mmvamtc	MMVAMTC	Workshop on Multi-Modal Video Analysis and Moments in Time Challenge	understanding short videos by picture and sound
 mmvra	MMVRA	Workshop on Multi-Modal Video Reasoning and Analyzing Competition	answering questions about a video
 mrr	MRR	Workshop on Multimodal Representation and Retrieval	searching pictures, video and text together
 msceleb	MS-Celeb-1M	Workshop on Recognizing One Million Celebrities in the Real World	a competition on recognizing very many faces
 mvr3d	MVR3D	Workshop on Multiview Relationships in 3D Data	how several views of one thing are related
 neurarch	NeurArch	Neural Architects Workshop (Neural Architectures: Past, Present and Future)	how to design a neural network
-neuslam	NeuSLAM	Neural SLAM Workshop	a robot that draws the map while it moves
 nivt	NIVT	Workshop on New Ideas in Vision Transformers	a kind of neural network called the transformer
 nrtl	NRTL	Workshop on Non-Rigid Registration and Tracking through Learning	following things that bend, by learning from examples
 oceanvision	OceanVision	Workshop on Computer Vision in the Ocean	seeing in the sea
@@ -103,7 +94,6 @@ rprmi	RPRMI	Workshop on Responsible Pattern Recognition and Machine Intelligence
 rr3d	3dRR	IEEE Workshop on 3D Representation and Recognition	recognizing objects by their 3D shape
 rslcv	RSL-CV	International Workshop on Robust Subspace Learning and Applications in Computer Vision	separating what moves from the background in noisy video
 rvs3d	Video and Sound	Workshop on 3D Reconstruction and Understanding with Video and Sound	building 3D models with the help of sound
-rw3d	3DRW	Workshop on 3D Reconstruction in the Wild	building 3D models from ordinary photos
 safemmai	SafeMM-AI	Workshop on Safe and Trustworthy Multimodal AI Systems	safe models of pictures and words
 sat2street	Satellite to Street	Workshop on Vision from Satellite to Street	joining views from space and from the street
 sdlcv	SDL-CV	International Workshop on Statistical Deep Learning in Computer Vision	statistics inside neural networks
@@ -117,12 +107,11 @@ subspace	Subspace	IEEE International Workshop on Subspace Methods	describing man
 subtlecues	Subtle Cues	Workshop on Decoding Subtle Cues from Social Interactions	small signs in how people talk to each other
 svu	SVU	Workshop on Short-Form Video Understanding	understanding very short videos
 themis	THEMIS	International Workshop on Tracking Humans for the Evaluation of their Motion in Image Sequences	following people in video to study how they move
-tradicv	TradiCV	Workshop on Traditional Computer Vision in the Age of Deep Learning	what the older methods still give
 underwater	Underwater Vision	Underwater Vision Workshop	seeing under water
-unlearnme	U&ME	Unlearning and Model Editing Workshop and Challenge	making a model forget or change one thing
 v4v	V4V	Vision for Vitals Workshop and Challenge	measuring pulse and breath by a camera
 vadh	VADH	Workshop on Vision-Based AI for Digital Health: From Pixels to Practice	computer vision in medicine
 vast3d	3D-VAST	Workshop From Street to Space: 3D Vision Across Altitudes	3D models from the ground, the air and space
+vcl	VCL	Workshop on Visual Continual Learning	programs that go on learning without forgetting
 videosum	Video Summarization	Workshop on Video Summarization for Large-Scale Analytics	making a long video short
 vipar	ViPAR	Workshop on Vision in Practice on Autonomous Robots	the eyes of robots that work alone
 viral	ViRaL	Workshop on Video Retrieval Methods and Their Limits	finding a video by words
@@ -133,7 +122,6 @@ vlsm	VLSM	International Workshop on Variational, Geometric and Level Set Methods
 voec	VOEC	IEEE International Workshop on Video-Oriented Object and Event Classification	recognizing objects and events in video
 vquala	VQualA	Visual Quality Assessment Competition Workshop	measuring how good an image or a video looks
 vrmi	VRMI	Workshop on Visual Recognition for Medical Images	finding diseases in medical images
-vrml	VRML	Workshop on Virtual Representations and Modeling of Large-Scale Environments	3D models of streets and cities
 vwm	Visual Wildlife Monitoring	Workshop on Visual Wildlife Monitoring	watching wild animals with cameras
 vxai	VXAI	Workshop on Interpreting and Explaining Visual Artificial Intelligence Models	explaining why a neural network decided so
 waami	WAAMI	Workshop on Analysis of Aerial Motion Imagery	motion in video taken from the air

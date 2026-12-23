@@ -1,8 +1,0 @@
-edition,year,kind,title,people,session,track,programme
-1,2025,paper,Genμ: The Generative Machine Unlearning Challenge,Kartik Thakral; Shreyansh Pathak; Tamar Glaser; Tal Hassner; Diego Garcia-Olano; Iacopo Masi; Richa Singh; Mayank Vatsa,,,unlearnme2025.txt
-1,2025,paper,QAQ: Quality Adaptive Quantization for LLM KV Cache,Wen Cheng; Shichen Dong; Jiayu Qin; Wei Wang,,,unlearnme2025.txt
-1,2025,paper,Guardians of Generation: Dynamic Inference-Time Copyright Shielding with Adaptive Guidance for AI Image Generation,Soham Roy; Abhishek Mishra; Aakash Sen Sharma; Shirish S. Karande; Murari Mandal,,,unlearnme2025.txt
-1,2025,paper,Segmentation by Merging Models Specialized to Each Class,Kazuya Shibata; Kazuhiro Hotta,,,unlearnme2025.txt
-1,2025,paper,Bias-Aware Machine Unlearning: Towards Fairer Vision Models via Controllable Forgetting,Sai Siddhartha Chary Aylapuram; Veeraraju Elluru; Shivang Agarwal,,,unlearnme2025.txt
-1,2025,session,Organizers,,,,unlearnme2025.txt
-1,2025,talk,Organizing committee,Kartik Thakral (organizer); Diego Garcia-Olano (organizer); Tal Hassner (organizer); Iacopo Masi (organizer); Mayank Vatsa (organizer),Organizers,,unlearnme2025.txt
