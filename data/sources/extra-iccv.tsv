@@ -1,0 +1,7 @@
+# Papers of ICCV that dblp lacks (columns of the dblp table: year, key, type, title, authors "Name#dblp id", pages, link, book).
+# Found by comparing every year with the records of the publisher at https://api.crossref.org/ and, for 2013-2025, with
+# https://openaccess.thecvf.com/ (read 2026-12-23).
+1988	doi:10.1109/ccv.1988.590026	inproceedings	Recognizing 3-D Objects Using Surface Descriptions	Ting-Jun Fan#43/2929;Gérard G. Medioni#02/3016;Ramakant Nevatia#n/RamakantNevatia	474-481	https://doi.org/10.1109/CCV.1988.590026	conf/iccv/1988
+2007	doi:10.1109/iccv.2007.4408962	inproceedings	A Hybrid Graph Model for Unsupervised Object Segmentation	Guangcan Liu#07/3768;Zhouchen Lin#l/ZhouchenLin;Xiaoou Tang#04/5226;Yong Yu 0001#43/5685-1	1-8	https://doi.org/10.1109/ICCV.2007.4408962	conf/iccv/2007
+2007	doi:10.1109/iccv.2007.4408971	inproceedings	A Novel High Breakdown M-estimator for Visual Data Segmentation	Reza Hoseinnezhad#42/2772;Alireza Bab-Hadiashar#14/4224	1-6	https://doi.org/10.1109/ICCV.2007.4408971	conf/iccv/2007
+2021	doi:10.1109/iccv48922.2021.01452	inproceedings	Gait Recognition in the Wild: A Benchmark	Zheng Zhu#29/4319;Xianda Guo#315/4454;Tian Yang#62/772;Junjie Huang 0005#85/774-5;Jiankang Deng#156/7808;Guan Huang 0003#93/10768-3;Dalong Du#159/2057;Jiwen Lu#09/6350;Jie Zhou 0001#00/5012-1	14769-14779	https://doi.org/10.1109/ICCV48922.2021.01452	conf/iccv/2021

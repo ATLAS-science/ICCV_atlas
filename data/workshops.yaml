@@ -1,0 +1,23 @@
+# All ICCV conferences. n = the number of the conference; it is held every second year (every odd year since 1999).
+# Days and places: the titles of the proceedings (dblp).
+# 1987: no open catalogue lists the papers of the first conference one by one (it had a printed book only): programme not found yet.
+- {n: 1, year: 1987, dates: "June 8-11, 1987", place: "London, UK", web: "https://dblp.org/db/conf/iccv/index.html", program: "", checked: true}
+- {n: 2, year: 1988, dates: "December 5-8, 1988", place: "Tampa, FL, USA", web: "https://dblp.org/db/conf/iccv/index.html", program: "iccv1988.txt", checked: true}
+- {n: 3, year: 1990, dates: "December 4-7, 1990", place: "Osaka, Japan", web: "https://dblp.org/db/conf/iccv/index.html", program: "iccv1990.txt", checked: true}
+- {n: 4, year: 1993, dates: "May 11-14, 1993", place: "Berlin, Germany", web: "https://dblp.org/db/conf/iccv/index.html", program: "iccv1993.txt", checked: true}
+- {n: 5, year: 1995, dates: "June 20-23, 1995", place: "Cambridge, MA, USA", web: "https://dblp.org/db/conf/iccv/index.html", program: "iccv1995.txt", checked: true}
+- {n: 6, year: 1998, dates: "January 4-7, 1998", place: "Bombay, India", web: "https://dblp.org/db/conf/iccv/index.html", program: "iccv1998.txt", checked: true}
+- {n: 7, year: 1999, dates: "September 20-25, 1999", place: "Kerkyra, Corfu, Greece", web: "https://dblp.org/db/conf/iccv/index.html", program: "iccv1999.txt", checked: true}
+- {n: 8, year: 2001, dates: "July 7-14, 2001", place: "Vancouver, Canada", web: "https://dblp.org/db/conf/iccv/index.html", program: "iccv2001.txt", checked: true}
+- {n: 9, year: 2003, dates: "October 14-17, 2003", place: "Nice, France", web: "https://dblp.org/db/conf/iccv/index.html", program: "iccv2003.txt", checked: true}
+- {n: 10, year: 2005, dates: "October 17-20, 2005", place: "Beijing, China", web: "https://dblp.org/db/conf/iccv/index.html", program: "iccv2005.txt", checked: true}
+- {n: 11, year: 2007, dates: "October 14-20, 2007", place: "Rio de Janeiro, Brazil", web: "https://dblp.org/db/conf/iccv/index.html", program: "iccv2007.txt", checked: true}
+- {n: 12, year: 2009, dates: "September 27 - October 4, 2009", place: "Kyoto, Japan", web: "https://dblp.org/db/conf/iccv/index.html", program: "iccv2009.txt", checked: true}
+- {n: 13, year: 2011, dates: "November 6-13, 2011", place: "Barcelona, Spain", web: "https://dblp.org/db/conf/iccv/index.html", program: "iccv2011.txt", checked: true}
+- {n: 14, year: 2013, dates: "December 1-8, 2013", place: "Sydney, Australia", web: "https://openaccess.thecvf.com/ICCV2013", program: "iccv2013.txt", checked: true}
+- {n: 15, year: 2015, dates: "December 7-13, 2015", place: "Santiago, Chile", web: "https://openaccess.thecvf.com/ICCV2015", program: "iccv2015.txt", checked: true}
+- {n: 16, year: 2017, dates: "October 22-29, 2017", place: "Venice, Italy", web: "https://openaccess.thecvf.com/ICCV2017", program: "iccv2017.txt", checked: true}
+- {n: 17, year: 2019, dates: "October 27 - November 2, 2019", place: "Seoul, South Korea", web: "https://openaccess.thecvf.com/ICCV2019", program: "iccv2019.txt", checked: true}
+- {n: 18, year: 2021, dates: "October 10-17, 2021", place: "online (planned in Montreal, Canada)", web: "https://openaccess.thecvf.com/ICCV2021", program: "iccv2021.txt", checked: true}
+- {n: 19, year: 2023, dates: "October 1-6, 2023", place: "Paris, France", web: "https://openaccess.thecvf.com/ICCV2023", program: "iccv2023.txt", checked: true}
+- {n: 20, year: 2025, dates: "October 19-25, 2025", place: "Honolulu, HI, USA", web: "https://openaccess.thecvf.com/ICCV2025", program: "iccv2025.txt", checked: true}
