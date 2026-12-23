@@ -1,7 +1,13 @@
 # BxDF4CV 2017, held with ICCV 2017
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://openaccess.thecvf.com/ICCV2017_workshops/ICCV2017_W2 (which papers belong to the workshop; read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet (programme not read).
+# source: https://iccv2017.thecvf.com/files/ICCV_2017_Workshops_Tutorials.pdf (read 2026-12-23)
+# GAP: no sessions of papers and no session chairs.
 A Variational Study on BRDF Reconstruction in a Structured Light Scanner | Jannik Boll Nielsen {Jannik Boll Nielsen Dblpbecxbjca}; Jonathan Dyssel Stets {Jonathan Dyssel Stets Dblpcaaxbabj}; Rasmus Ahrenkiel Lyngby {Rasmus Ahrenkiel Lyngby Dblpcbdxeacg}; Henrik Aanæs {Henrik Aanæs Dblpfaxchaa}; Anders Bjorholm Dahl {Anders Bjorholm Dahl Dblpaaxfgdc}; Jeppe Revall Frisvad {Jeppe Revall Frisvad Dblpjgxef}
 Efficient BRDF Sampling Using Projected Deviation Vector Parameterization | Tanaboon Tongbuasirilai {Tanaboon Tongbuasirilai Dblpbigxabfd}; Jonas Unger {Jonas Unger Dblpeexdjig}; Murat Kurt {Murat Kurt Dblpdgxcfed}
 Modeling the Anisotropic Reflectance of a Surface with Microstructure Engineered to Obtain Visible Contrast After Rotation | Andrea Luongo {Andrea Luongo Dblpcbdxeadd}; Viggo Falster {Viggo Falster Dblpbibxfeed}; Mads Brix Doest {Mads Brix Doest Dblpcbdxeaff}; Dongya Li {Dongya Li Dblpcbdxeaej}; Francesco Regi {Francesco Regi Dblpcbdxecab}; Yang Zhang {Yang Zhang Dblpagxghifyed}
+@session Talks and panels |
+@invited The Relentless Pursuit of Reflection | Paul Debevec {Paul Debevec Dblpdxpauledebevec}
+@invited Invited talk | Manmohan Chandraker {Manmohan Chandraker Dblphjxfij}
+@session Organizers |
+@talk Organizing committee | Henrik Aanæs {Henrik Aanæs Dblpfaxchaa} [organizer]; Jannik Boll Nielsen {Jannik Boll Nielsen Dblpbecxbjca} [organizer]; Jonas Unger {Jonas Unger Dblpeexdjig} [organizer]; Hendrik Lensch {Hendrik Lensch Dblpebdxeaac} [organizer]; Jeppe Revall Frisvad {Jeppe Revall Frisvad Dblpjgxef} [organizer]

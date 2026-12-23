@@ -2,8 +2,9 @@ person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,jou
 name:che-liu-dblpgfxjcjjyc,Che Liu,,2,0,0,0,0,0,0,2025,2025,2025,14,0,high,one spelling of the name
 name:rossella-arcucci-dblpbdaxfhhc,Rossella Arcucci,,2,0,0,0,0,0,0,2025,2025,2025,14,0,high,one spelling of the name
 name:yinda-chen-dblpdbdxfbhj,Yinda Chen,,2,0,0,0,0,0,0,2025,2025,2025,14,0,high,one spelling of the name
+name:bernhard-kainz-dblphgxffgc,Bernhard Kainz,,1,0,0,0,0,1,0,2025,2025,2025,3,6,high,one spelling of the name
+name:hadrien-reynaud-dblpcjgxdici,Hadrien Reynaud,,1,0,0,0,0,1,0,2025,2025,2025,3,6,high,one spelling of the name
 name:anand-shah-dblpjdxeccg,Anand Shah,,1,0,0,0,0,0,0,2025,2025,2025,9,0,high,one spelling of the name
-name:bernhard-kainz-dblphgxffgc,Bernhard Kainz,,1,0,0,0,0,0,0,2025,2025,2025,3,6,high,one spelling of the name
 name:brendan-huang-dblpecixiigj,Brendan Huang,,1,0,0,0,0,0,0,2025,2025,2025,8,1,high,one spelling of the name
 name:bumcheol-hwang-dblpecixigfc,Bumcheol Hwang,,1,0,0,0,0,0,0,2025,2025,2025,4,4,high,one spelling of the name
 name:byungmu-yoon-dblpdigxcbed,Byungmu Yoon,,1,0,0,0,0,0,0,2025,2025,2025,4,4,high,one spelling of the name
@@ -18,7 +19,6 @@ name:dongheon-lee-dblphixbabbiyc,Dongheon Lee,,1,0,0,0,0,0,0,2025,2025,2025,3,7,
 name:fabian-horst-dblpddbxfjai,Fabian Hörst,,1,0,0,0,0,0,0,2025,2025,2025,4,5,high,one spelling of the name
 name:franciskus-xaverius-erick-dblpdgcxcheg,Franciskus Xaverius Erick,,1,0,0,0,0,0,0,2025,2025,2025,3,6,high,one spelling of the name
 name:gustav-muller-franzes-dblpcggxhcbj,Gustav Müller-Franzes,,1,0,0,0,0,0,0,2025,2025,2025,8,1,high,one spelling of the name
-name:hadrien-reynaud-dblpcjgxdici,Hadrien Reynaud,,1,0,0,0,0,0,0,2025,2025,2025,3,6,high,one spelling of the name
 name:hamza-ahmed-dblpdaixhjhf,Hamza Ahmed,,1,0,0,0,0,0,0,2025,2025,2025,8,2,high,one spelling of the name
 name:hamza-kalisch-dblpdeexddhi,Hamza Kalisch,,1,0,0,0,0,0,0,2025,2025,2025,4,5,high,one spelling of the name
 name:hao-chih-lee-dblpbbhxbibi,Hao-Chih Lee,,1,0,0,0,0,0,0,2025,2025,2025,8,2,high,one spelling of the name
@@ -59,3 +59,40 @@ name:zahi-a-fayad-dblpbexiajf,Zahi A. Fayad,,1,0,0,0,0,0,0,2025,2025,2025,8,2,hi
 name:zelong-liu-dblpejxieii,Zelong Liu,,1,0,0,0,0,0,0,2025,2025,2025,8,2,high,one spelling of the name
 name:zhiwei-xiong-dblpfexgich,Zhiwei Xiong,,1,0,0,0,0,0,0,2025,2025,2025,7,0,high,one spelling of the name
 name:zihan-zhou-dblpaaxgfcf,Zihan Zhou,,1,0,0,0,0,0,0,2025,2025,2025,5,3,high,one spelling of the name
+name:alan-yuille-dblpyxalanlyuille,Alan Yuille,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:anjany-sekuboyina-dblpbjixaefi,Anjany Sekuboyina,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:ayse-gulnihan-simsek-dblpdeixgjhg,Ayse Gulnihan Simsek,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:benjamin-hou-dblpbjfxfhbe,Benjamin Hou,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:bjoern-menze-dblphexgfaf,Bjoern Menze,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:chaoyi-wu-dblpbgixgdfd,Chaoyi Wu,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:chenyu-wang-dblpjixbacbc,Chenyu Wang,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:chinmay-prabhakar-dblpdaaxieba,Chinmay Prabhakar,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:christian-bluethgen-dblpddaxjebb,Christian Bluethgen,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:daguang-xu-dblpbeaxdgae,Daguang Xu,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:dong-yang-dblpddxebcyf,Dong Yang,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:ezequiel-de-la-rosa-dblpcdaxeajj,Ezequiel De la Rosa,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:gulhan-ertan-akan,Gulhan Ertan Akan,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:ibrahim-ethem-hamamci-dblpdbixajgh,Ibrahim Ethem Hamamci,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:kayhan-batmanghelich-dblpdixbjd,Kayhan Batmanghelich,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:luyang-luo-dblpcecxjcgi,Luyang Luo,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:marc-edgar-dblpcecxjccc,Marc Edgar,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:mehmet-kemal-ozdemir-dblpbcaxibcb,Mehmet Kemal Ozdemir,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:melih-akan,Melih Akan,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:mohammed-baharoon-dblpdfjxbhjd,Mohammed Baharoon,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:muhammed-furkan-dasdelen-dblpdhcxgiej,Muhammed Furkan Dasdelen,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:murong-xu-dblpbibxdfbi,Murong Xu,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:neslihan-simsek,Neslihan Simsek,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:omer-faruk-durugol-dblpebfxgefi,Omer Faruk Durugol,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:pedro-r-a-s-bassi-dblpcgexfhed,Pedro R. A. S. Bassi,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:pengfei-guo-dblphgxhafi,Pengfei Guo,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:pranav-rajpurkar-dblpbgbxdhee,Pranav Rajpurkar,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:sevval-nil-esirgun-dblpdeixghic,Sevval Nil Esirgun,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:sezgin-er-dblpdecxegjj,Sezgin Er,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:suprosanna-shit-dblpbfexigbc,Suprosanna Shit,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:weicheng-dai-dblpdccxafde,Weicheng Dai,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:weidi-xie-dblpbjjxbhbi,Weidi Xie,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:wenxuan-li-dblpbgixahjc,Wenxuan Li,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:xiaoman-zhang-dblpbffxgeib,Xiaoman Zhang,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:yixiong-chen-dblpeixihbe,Yixiong Chen,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:zhiyong-lu-dblpggxggae,Zhiyong Lu,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:zongwei-zhou-dblpahxdabj,Zongwei Zhou,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"

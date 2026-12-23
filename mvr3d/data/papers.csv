@@ -10,3 +10,14 @@ edition,year,kind,title,people,session,track,programme
 1,2017,paper,Combining Exemplar-Based Approach and learning-Based Approach for Light Field Super-Resolution Using a Hybrid Imaging System,Haitian Zheng; Minghao Guo; Haoqian Wang; Yebin Liu; Lu Fang,,,mvr3d2017.txt
 1,2017,paper,A Content-Aware Metric for Stitched Panoramic Image Quality Assessment,Gene Cheung; Luyu Yang; Zhigang Tan; Zhe Huang,,,mvr3d2017.txt
 1,2017,paper,KPPF: Keypoint-Based Point-Pair-Feature for Scalable Automatic Global Registration of Large RGB-D Scans,Lucas Malleus; Thomas Fisichella; Diane Lingrand; Frédéric Precioso; N. Gros; Y. Noutary; L. Robert; Lirone Samoun,,,mvr3d2017.txt
+1,2017,session,Talks and panels,,,,mvr3d2017.txt
+1,2017,invited,The Importance of Good Matches for 3D Reconstruction,Christopher Zach,Talks and panels,,mvr3d2017.txt
+1,2017,invited,Invited talk,Vladlen Koltun,Talks and panels,,mvr3d2017.txt
+1,2017,invited,Optimization for Reconstruction Problem,Andrew Fitzgibbon,Talks and panels,,mvr3d2017.txt
+1,2017,invited,Image-Based Reconstruction of Semantically Interpreted 3D City Models,Konrad Schindler,Talks and panels,,mvr3d2017.txt
+1,2017,invited,Geometry and Learning in 3D Correspondence Problems,Alex Bronstein,Talks and panels,,mvr3d2017.txt
+1,2017,invited,Towards High-Resolution Reconstruction of People Using a Very Large Number of RGB and Depth Cameras,Radu Horaud,Talks and panels,,mvr3d2017.txt
+1,2017,invited,Continuous-Time SLAM for High-Precise Kinematic Mapping of 3D Point Clouds,Andreas Nüchter,Talks and panels,,mvr3d2017.txt
+1,2017,invited,Context Capture – Solving Industry Problems Using Multi-View Relationships,Luc Robert,Talks and panels,,mvr3d2017.txt
+1,2017,session,Organizers,,,,mvr3d2017.txt
+1,2017,talk,Organizing committee,Tolga Birdal (organizer); Emanuele Rodolà (organizer); Gül Varol (organizer); Slobodan Ilic (organizer); Umberto Castellani (organizer); Andrea Torsello (organizer),Organizers,,mvr3d2017.txt

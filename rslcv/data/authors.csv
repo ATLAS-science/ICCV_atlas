@@ -1,10 +1,10 @@
 person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
-name:thierry-bouwmans-dblpeixfdgh,Thierry Bouwmans,,5,0,0,0,0,0,0,2015,2021,2015 2019 2021,10,0,high,one spelling of the name
-name:rene-vidal-dblpvxrenevidal,René Vidal,,4,0,0,0,0,0,0,2015,2019,2015 2019,5,3,high,one spelling of the name
-name:sajid-javed-dblpbedxcjgb,Sajid Javed,,4,0,0,0,0,0,0,2015,2021,2015 2019 2021,8,0,high,one spelling of the name
-name:soon-ki-jung-dblpigxeggi,Soon Ki Jung,,4,0,0,0,0,0,0,2015,2021,2015 2019 2021,8,0,high,one spelling of the name
+name:thierry-bouwmans-dblpeixfdgh,Thierry Bouwmans,,5,0,0,0,0,2,0,2015,2021,2015 2017 2019 2021,10,0,high,one spelling of the name
+name:rene-vidal-dblpvxrenevidal,René Vidal,,4,0,0,0,0,2,0,2015,2019,2015 2017 2019,5,3,high,one spelling of the name
+name:soon-ki-jung-dblpigxeggi,Soon Ki Jung,,4,0,0,0,0,2,0,2015,2021,2015 2017 2019 2021,8,0,high,one spelling of the name
+name:sajid-javed-dblpbedxcjgb,Sajid Javed,,4,0,0,0,0,1,0,2015,2021,2015 2019 2021,8,0,high,one spelling of the name
+name:j-nathan-kutz-dblphexbfbg,J. Nathan Kutz,,3,0,0,0,0,1,0,2015,2017,2015 2017,5,6,high,one spelling of the name
 name:carl-olsson-dblpghxfeij,Carl Olsson,,3,0,0,0,0,0,0,2015,2021,2015 2017 2021,5,4,high,one spelling of the name
-name:j-nathan-kutz-dblphexbfbg,J. Nathan Kutz,,3,0,0,0,0,0,0,2015,2017,2015 2017,5,6,high,one spelling of the name
 name:manolis-c-tsakiris-dblpeixjiaa,Manolis C. Tsakiris,,3,0,0,0,0,0,0,2015,2019,2015 2019,5,3,high,one spelling of the name
 name:n-benjamin-erichson-dblpbhdxfbfd,N. Benjamin Erichson,,3,0,0,0,0,0,0,2015,2017,2015 2017,5,6,high,one spelling of the name
 name:steven-l-brunton-dblpbdgxgbdh,Steven L. Brunton,,3,0,0,0,0,0,0,2015,2017,2015 2017,5,6,high,one spelling of the name
@@ -21,6 +21,9 @@ name:marcus-carlsson-dblpchxjagc,Marcus Carlsson,,2,0,0,0,0,0,0,2017,2021,2017 2
 name:maryam-sultana-dblpcbaxbggb,Maryam Sultana,,2,0,0,0,0,0,0,2019,2021,2019 2021,4,0,high,one spelling of the name
 name:naoufel-werghi-dblpdgxfbbf,Naoufel Werghi,,2,0,0,0,0,0,0,2019,2021,2019 2021,4,0,high,one spelling of the name
 name:xin-li-dblpajxbdgfycc,Xin Li,,2,0,0,0,0,0,0,2017,2017,2017,2,24,high,one spelling of the name
+name:paul-rodriguez-dblpbcaxhbfc,Paul Rodriguez,Paul Rodríguez,1,0,0,0,0,3,0,2017,2019,2017 2019,1,29,high,one spelling of the name
+name:el-hadi-zahzah-dblpgjxcddj,El-Hadi Zahzah,El-hadi Zahzah,1,0,0,0,0,2,0,2015,2019,2015 2017 2019,4,0,high,one spelling of the name
+name:george-atia-dblpaexfdhg,George K. Atia,George Atia,1,0,0,0,0,1,0,2017,2017,2017,1,28,high,one spelling of the name
 name:aleksandr-y-aravkin-dblpifxbafeb,Aleksandr Y. Aravkin,,1,0,0,0,0,0,0,2017,2017,2017,3,14,high,one spelling of the name
 name:alessio-del-bue-dblphdxgbbh,Alessio Del Bue,,1,0,0,0,0,0,0,2017,2017,2017,3,10,high,one spelling of the name
 name:andres-r-masegosa-dblphaxciac,Andrés R. Masegosa,,1,0,0,0,0,0,0,2017,2017,2017,2,17,high,one spelling of the name
@@ -36,14 +39,12 @@ name:christian-wallraven-dblpjgxfej,Christian Wallraven,,1,0,0,0,0,0,0,2019,2019
 name:daniele-gerosa-dblpdahxifdb,Daniele Gerosa,,1,0,0,0,0,0,0,2021,2021,2021,2,4,high,one spelling of the name
 name:deanna-needell-dblpadxcgjb,Deanna Needell,,1,0,0,0,0,0,0,2021,2021,2021,3,12,high,one spelling of the name
 name:ebroul-izquierdo-dblpdbxijd,Ebroul Izquierdo,,1,0,0,0,0,0,0,2017,2017,2017,2,18,high,one spelling of the name
-name:el-hadi-zahzah-dblpgjxcddj,El-hadi Zahzah,,1,0,0,0,0,0,0,2015,2015,2015,4,0,high,one spelling of the name
 name:eli-saber-dblpefxedb,Eli Saber,,1,0,0,0,0,0,0,2021,2021,2021,4,7,high,one spelling of the name
 name:erik-bylow-dblpbdexdbfa,Erik Bylow,,1,0,0,0,0,0,0,2017,2017,2017,2,4,high,one spelling of the name
 name:fanghui-liu-dblpbbjxbadi,Fanghui Liu,,1,0,0,0,0,0,0,2015,2015,2015,3,13,high,one spelling of the name
 name:fanlong-zhang-dblpbebxhcjj,Fanlong Zhang,,1,0,0,0,0,0,0,2015,2015,2015,4,1,high,one spelling of the name
 name:francois-le-clerc-dblpffxffcd,François Le Clerc,,1,0,0,0,0,0,0,2015,2015,2015,3,16,high,one spelling of the name
 name:fredrik-kahl-dblpabxhabd,Fredrik Kahl,,1,0,0,0,0,0,0,2015,2015,2015,2,4,high,one spelling of the name
-name:george-k-atia-dblpaexfdhg,George K. Atia,,1,0,0,0,0,0,0,2017,2017,2017,1,28,high,one spelling of the name
 name:gustavo-chau-dblpdfhxcheg,Gustavo Chau,,1,0,0,0,0,0,0,2017,2017,2017,1,29,high,one spelling of the name
 name:hanqin-cai-dblpdjdxcaih,HanQin Cai,,1,0,0,0,0,0,0,2021,2021,2021,3,12,high,one spelling of the name
 name:hayato-itoh-dblpacxbabba,Hayato Itoh,,1,0,0,0,0,0,0,2017,2017,2017,2,11,high,one spelling of the name
@@ -89,7 +90,6 @@ name:muhammad-haris-khan-dblpbffxdahgya,Muhammad Haris Khan,,1,0,0,0,0,0,0,2021,
 name:muhammad-zaigham-zaheer-dblpcgaxecag,Muhammad Zaigham Zaheer,,1,0,0,0,0,0,0,2021,2021,2021,2,23,high,one spelling of the name
 name:panos-p-markopoulos-dblpbddxdfic,Panos P. Markopoulos,,1,0,0,0,0,0,0,2021,2021,2021,4,7,high,one spelling of the name
 name:patrick-perez-dblphbxbbgh,Patrick Pérez,,1,0,0,0,0,0,0,2015,2015,2015,3,16,high,one spelling of the name
-name:paul-rodriguez-dblpbcaxhbfc,Paul Rodríguez,,1,0,0,0,0,0,0,2017,2017,2017,1,29,high,one spelling of the name
 name:peng-zheng-dblpcfxbiiiyc,Peng Zheng,,1,0,0,0,0,0,0,2017,2017,2017,3,14,high,one spelling of the name
 name:peter-richtarik-dblpgcxiaab,Peter Richtárik,,1,0,0,0,0,0,0,2017,2017,2017,2,24,high,one spelling of the name
 name:ron-boger-dblpcgaxdbfc,Ron Boger,,1,0,0,0,0,0,0,2019,2019,2019,5,3,high,one spelling of the name
@@ -129,3 +129,5 @@ name:zhaoting-ye-dblpbhgxajci,Zhaoting Ye,,1,0,0,0,0,0,0,2015,2015,2015,3,15,hig
 name:zhengqin-xu-dblpceaxhbba,Zhengqin Xu,,1,0,0,0,0,0,0,2021,2021,2021,4,9,high,one spelling of the name
 name:zhixun-su-dblpjgxeecb,Zhixun Su,,1,0,0,0,0,0,0,2019,2019,2019,5,5,high,one spelling of the name
 name:zulin-wang-dblpdhxbaicj,Zulin Wang,,1,0,0,0,0,0,0,2015,2015,2015,3,15,high,one spelling of the name
+name:namrata-vaswani-dblpvxnamratavaswani,Namrata Vaswani,,0,0,0,0,0,3,0,2017,2019,2017 2019,0,-1,medium,"speaker or session chair only, known by name"
+name:brendt-wohlberg-dblpefxfeda,Brendt Wohlberg,,0,0,0,0,0,2,0,2017,2019,2017 2019,0,-1,medium,"speaker or session chair only, known by name"

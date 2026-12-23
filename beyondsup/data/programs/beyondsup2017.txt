@@ -1,0 +1,13 @@
+# BSL 2017, held with ICCV 2017
+# source: https://iccv2017.thecvf.com/files/ICCV_2017_Workshops_Tutorials.pdf (read 2026-12-23)
+# GAP: the programme names no papers of this workshop, and the books of the conference have none.
+@session Talks and panels |
+@invited Invited talk | Jitendra Malik {Jitendra Malik Dblpfixcjee}
+@invited The iCub Cognitive Humanoid Robot Project | Giorgio Metta {Giorgio Metta Dblpddxfdec}; Lorenzo Natale {Lorenzo Natale Dblpbhxeggh}
+@invited Invited talk | Vladlen Koltun {Vladlen Koltun Dblpggxfefi}
+@invited Invited talk | Abhinav Gupta {Abhinav Gupta Dblpdgxhaceyb}
+@invited Invited talk | Alexei A. Efros {Alexei A. Efros Dblpeaxgbfi}
+@invited Invited talk | Nando de Freitas {Nando de Freitas Dblpecxgdb}; Misha Denil {Misha Denil Dblpeixiajc}
+@panel Panel | Jitendra Malik {Jitendra Malik Dblpfixcjee}; Vladlen Koltun {Vladlen Koltun Dblpggxfefi}; Abhinav Gupta {Abhinav Gupta Dblpdgxhaceyb}; Alexei A. Efros {Alexei A. Efros Dblpeaxgbfi}; Misha Denil {Misha Denil Dblpeixiajc}; Lorenzo Natale {Lorenzo Natale Dblpbhxeggh}
+@session Organizers |
+@talk Organizing committee | Amir R. Zamir {Amir R. Zamir Dblphgxigba} [organizer]; Jitendra Malik {Jitendra Malik Dblpfixcjee} [organizer]; Abhinav Gupta {Abhinav Gupta Dblpdgxhaceyb} [organizer]; Silvio Savarese {Silvio Savarese Dblpfaxdfhi} [organizer]; Alexei A. Efros {Alexei A. Efros Dblpeaxgbfi} [organizer]

@@ -1,7 +1,8 @@
 # CV4A11y 2025, held with ICCV 2025
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://openaccess.thecvf.com/ICCV2025_workshops/CV4A11y (which papers belong to the workshop; read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet (programme not read).
+# source: https://iccv.thecvf.com/virtual/2025/events/workshop (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
 SignLLM: Sign Language Production Large Language Models | Sen Fang {Sen Fang Dblpcjaxafba}; Chen Chen {Chen Chen Dblpgfxeecdyb}; Lei Wang {Lei Wang Dblpbibxcibhybai}; Ce Zheng {Ce Zheng Dblpjjxgjgh}; Chunyu Sui {Chunyu Sui Dblpdcgxidbc}; Yapeng Tian {Yapeng Tian Dblpbhgxeaca}
 The Escalator Problem: Identifying Implicit Motion Blindness in AI for Accessibility | Xiantao Zhang {Xiantao Zhang Dblpfgxbbdg}
 Who's Asking? Investigating Bias Through the Lens of Disability-Framed Queries in LLMs | Vishnu Hari {Vishnu Hari Dblpebfxchda}; Kalpana Panda {Kalpana Panda Dblpebfxdchd}; Srikant Panda {Srikant Panda Dblpdjexgfba}; Amit Agarwal {Amit Agarwal Dblpghxdeayj}; Hitesh Laxmichand Patel {Hitesh Laxmichand Patel Dblpdhexgbib}
@@ -10,3 +11,5 @@ VisualSpeaker: Visually-Guided 3D Avatar Lip Synthesis | Alexandre Symeonidis-He
 Seeing in 2D, Thinking in 3D: 3D Hand Mesh-Guided Feature Learning for Continuous Fingerspelling | Katerina Papadimitriou {Katerina Papadimitriou Dblpbhcxjheg}; Panayiotis Paraskevas Filntisis {Panayiotis Paraskevas Filntisis Dblpcbaxbjch}; George Retsinas {George Retsinas Dblpbhbxfggj}; Gerasimos Potamianos {Gerasimos Potamianos Dblphixcfbg}; Petros Maragos {Petros Maragos Dblpccxeaad}
 Automated Context-Aware Navigation Support for Individuals with Visual Impairment Using Multimodal Language Models in Urban Environments | Alton Chao {Alton Chao Dblpecfxjdbe}; Erika Maquiling {Erika Maquiling Dblpeahxhigd}; Edmund Chao {Edmund Chao Dblpecixiibg}; Roshan Sanjeev {Roshan Sanjeev Dblpecixiicg}; Tonko E. W. Bossen {Tonko E. W. Bossen Dblpeafxegfg}; Ross Greer {Ross Greer Dblpchixifjh}
 Introduction to the First Workshop on Vision Foundation Models and Generative AI for Accessibility | Yapeng Tian {Yapeng Tian Dblpbhgxeaca}; Yuhang Zhao {Yuhang Zhao Dblpihxihaayb}; Jon E. Froehlich {Jon E. Froehlich Dblpbixcdfe}; Chu Li {Chu Li Dblpbiexjbfbyb}; Yuheng Wu {Yuheng Wu Dblphdxjgig}
+@session Organizers |
+@talk Organizing committee | Yapeng Tian {Yapeng Tian Dblpbhgxeaca} [organizer]; Yuhang Zhao {Yuhang Zhao Dblpihxihaayb} [organizer]; Jon E. Froehlich {Jon E. Froehlich Dblpbixcdfe} [organizer]; Chu Li {Chu Li Dblpbiexjbfbyb} [organizer]; Yuheng Wu {Yuheng Wu Dblphdxjgig} [organizer]

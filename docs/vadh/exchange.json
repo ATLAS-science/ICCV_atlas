@@ -22,6 +22,18 @@
  ],
  "people": [
   {
+   "id": "name:hui-zhang-dblpbibxciegybca",
+   "name": "Hui Zhang",
+   "aliases": [],
+   "dblp": [
+    "181/2846-120"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:bojian-hou-dblpdafxebha",
    "name": "Bojian Hou",
    "aliases": [],
@@ -39,18 +51,6 @@
    "aliases": [],
    "dblp": [
     "d/ChristosDavatzikos"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:hui-zhang-dblpbibxciegybca",
-   "name": "Hui Zhang",
-   "aliases": [],
-   "dblp": [
-    "181/2846-120"
    ],
    "orcid": "",
    "affiliations": [],
@@ -87,6 +87,18 @@
    "aliases": [],
    "dblp": [
     "18/6739-9"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guangchen-ruan-dblpgfxhgaa",
+   "name": "Guangchen Ruan",
+   "aliases": [],
+   "dblp": [
+    "65/7600"
    ],
    "orcid": "",
    "affiliations": [],
@@ -195,18 +207,6 @@
    "aliases": [],
    "dblp": [
     "428/8813"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:guangchen-ruan-dblpgfxhgaa",
-   "name": "Guangchen Ruan",
-   "aliases": [],
-   "dblp": [
-    "65/7600"
    ],
    "orcid": "",
    "affiliations": [],
@@ -440,6 +440,28 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bojian-ho",
+   "name": "Bojian Ho",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yuanfang-guan-dblpacxbbaba",
+   "name": "Yuanfang Guan",
+   "aliases": [],
+   "dblp": [
+    "02/11010"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -664,6 +686,45 @@
     {
      "id": "name:li-shen-dblpsxlishen",
      "as_printed": "Li Shen"
+    }
+   ]
+  },
+  {
+   "id": "vadh2025:006",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "vadh2025:007",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:hui-zhang-dblpbibxciegybca",
+     "as_printed": "Hui Zhang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:bojian-ho",
+     "as_printed": "Bojian Ho",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yuanfang-guan-dblpacxbbaba",
+     "as_printed": "Yuanfang Guan",
+     "role": "organizer"
+    },
+    {
+     "id": "name:guangchen-ruan-dblpgfxhgaa",
+     "as_printed": "Guangchen Ruan",
+     "role": "organizer"
     }
    ]
   }

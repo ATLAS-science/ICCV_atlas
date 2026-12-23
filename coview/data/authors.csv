@@ -1,4 +1,5 @@
 person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:kwanghoon-sohn-dblpcbxcdhd,Kwanghoon Sohn,,1,0,0,0,0,1,0,2019,2019,2019,3,1,high,one spelling of the name
 name:ahsan-iqbal-dblpbidxgifa,Ahsan Iqbal,,1,0,0,0,0,0,0,2019,2019,2019,2,2,high,one spelling of the name
 name:alexander-richard-dblphdxjihg,Alexander Richard,,1,0,0,0,0,0,0,2019,2019,2019,2,2,high,one spelling of the name
 name:bo-peng-dblpadxfjfe,Bo Peng,,1,0,0,0,0,0,0,2019,2019,2019,3,0,high,one spelling of the name
@@ -11,8 +12,11 @@ name:juergen-gall-dblpbdxgjca,Juergen Gall,,1,0,0,0,0,0,0,2019,2019,2019,2,2,hig
 name:jungin-park-dblpcdbxfbfhyb,Jungin Park,,1,0,0,0,0,0,0,2019,2019,2019,3,1,high,one spelling of the name
 name:junhyuk-hyun-dblpbgjxaied,Junhyuk Hyun,,1,0,0,0,0,0,0,2019,2019,2019,2,3,high,one spelling of the name
 name:kaixu-cui-dblpcfbxigbb,Kaixu Cui,,1,0,0,0,0,0,0,2019,2019,2019,3,0,high,one spelling of the name
-name:kwanghoon-sohn-dblpcbxcdhd,Kwanghoon Sohn,,1,0,0,0,0,0,0,2019,2019,2019,3,1,high,one spelling of the name
 name:minsu-cho-dblpjdxehec,Minsu Cho,,1,0,0,0,0,0,0,2019,2019,2019,2,4,high,one spelling of the name
 name:sangryul-jeon-dblpbjfxgajj,Sangryul Jeon,,1,0,0,0,0,0,0,2019,2019,2019,3,1,high,one spelling of the name
 name:woohyun-shim-dblpbdexfedf,Woohyun Shim,,1,0,0,0,0,0,0,2019,2019,2019,2,4,high,one spelling of the name
 name:yudong-jiang-dblpbfaxecfg,Yudong Jiang,,1,0,0,0,0,0,0,2019,2019,2019,3,0,high,one spelling of the name
+name:karteek-alahari-dblpaxkarteekalahari,Karteek Alahari,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:kuk-jin-yoon-dblpecxfghh,Kuk-Jin Yoon,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:ming-hsuan-yang-dblphjxdhbb,Ming-Hsuan Yang,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:yale-song-dblpdbxjgag,Yale Song,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"

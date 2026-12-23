@@ -13,3 +13,5 @@ edition,year,kind,title,people,session,track,programme
 1,2025,paper,Reasoning-Enhanced Prompt Strategies for Multi-Label Classification,Jinze Yu,,,cvam2025.txt
 1,2025,paper,From Pixels to Context: Adapting Generative Models for Advertising at Scale,Hyunhee Chung; Taeyoung Na,,,cvam2025.txt
 1,2025,paper,Toward Scalable Video Narration: A Training-Free Approach Using Multimodal Large Language Models,Tz-Ying Wu; Tahani Trigui; Sharath Nittur Sridhar; Anand V. Bodas; Subarna Tripathi,,,cvam2025.txt
+1,2025,session,Organizers,,,,cvam2025.txt
+1,2025,talk,Organizing committee,Alicja Kwasniewska (organizer); Subarna Tripathi (organizer); Maciej Szankin (organizer); Tz-Ying Wu (organizer); Mateusz Ruminski (organizer); Sayantan Mahinder (organizer),Organizers,,cvam2025.txt

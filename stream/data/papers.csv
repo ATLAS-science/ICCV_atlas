@@ -10,3 +10,5 @@ edition,year,kind,title,people,session,track,programme
 1,2025,paper,Extracting Uncertainty Estimates from Mixtures of Experts for Semantic Segmentation,Svetlana Pavlitska; Beyza Keskin; Alwin Faßbender; Christian Hubschneider; J. Marius Zöllner,,,stream2025.txt
 1,2025,paper,GenAI Confessions: Black-Box Membership Inference for Generative Image Models,Matyas Bohacek; Hany Farid,,,stream2025.txt
 1,2025,paper,Enhancing Vision-Language Models for Zero-Shot Video Action Recognition via Visual-Textual Refinement and Improved Interpretability,Adeel Yousaf; Mubarak Shah,,,stream2025.txt
+1,2025,session,Organizers,,,,stream2025.txt
+1,2025,talk,Organizing committee,Arun George Zachariah (organizer); Michael Boone (organizer); Ryo Hachiuma (organizer); Nikki Pope (organizer); Shivika Prasanna (organizer); Khulud Alsultan (organizer),Organizers,,stream2025.txt

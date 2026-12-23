@@ -236,6 +236,148 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ba-ao-xie",
+   "name": "Ba'ao Xie",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jianguo-huang-dblpeexcffb",
+   "name": "Jianguo Huang",
+   "aliases": [],
+   "dblp": [
+    "44/2551"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nicu-sebe-dblpcaxdfbj",
+   "name": "Nicu Sebe",
+   "aliases": [],
+   "dblp": [
+    "20/3519"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:qiuyu-chen-dblpcagxgfch",
+   "name": "Qiuyu Chen",
+   "aliases": [],
+   "dblp": [
+    "206/6527"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shuai-yang-dblphcxhfadyb",
+   "name": "Shuai Yang",
+   "aliases": [],
+   "dblp": [
+    "72/7503-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tao-yang-dblpghxbbcaydc",
+   "name": "Tao Yang",
+   "aliases": [],
+   "dblp": [
+    "67/1120-32"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:wenjun-zeng-dblpfhxbef",
+   "name": "Wenjun Zeng",
+   "aliases": [],
+   "dblp": [
+    "57/145"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:xihui-liu-dblpbiexdjbb",
+   "name": "Xihui Liu",
+   "aliases": [],
+   "dblp": [
+    "184/3911"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:xin-jin-dblpgixddeaybe",
+   "name": "Xin Jin",
+   "aliases": [],
+   "dblp": [
+    "68/3340-14"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yue-song-dblpbbxbdegyc",
+   "name": "Yue Song",
+   "aliases": [],
+   "dblp": [
+    "11/1346-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yuntao-wei-dblpcchxfcfh",
+   "name": "Yuntao Wei",
+   "aliases": [],
+   "dblp": [
+    "227/5257"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ziqiang-li-dblpbhxgbg",
+   "name": "Ziqiang Li",
+   "aliases": [],
+   "dblp": [
+    "17/616"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -368,6 +510,85 @@
     {
      "id": "name:haoran-jin-dblpccixdgdc",
      "as_printed": "Haoran Jin"
+    }
+   ]
+  },
+  {
+   "id": "drl4real2025:006",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "drl4real2025:007",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:xin-jin-dblpgixddeaybe",
+     "as_printed": "Xin Jin",
+     "role": "organizer"
+    },
+    {
+     "id": "name:qiuyu-chen-dblpcagxgfch",
+     "as_printed": "Qiuyu Chen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yue-song-dblpbbxbdegyc",
+     "as_printed": "Yue Song",
+     "role": "organizer"
+    },
+    {
+     "id": "name:xihui-liu-dblpbiexdjbb",
+     "as_printed": "Xihui Liu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:shuai-yang-dblphcxhfadyb",
+     "as_printed": "Shuai Yang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:tao-yang-dblpghxbbcaydc",
+     "as_printed": "Tao Yang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ziqiang-li-dblpbhxgbg",
+     "as_printed": "Ziqiang Li",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jianguo-huang-dblpeexcffb",
+     "as_printed": "Jianguo Huang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yuntao-wei-dblpcchxfcfh",
+     "as_printed": "Yuntao Wei",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ba-ao-xie",
+     "as_printed": "Ba'ao Xie",
+     "role": "organizer"
+    },
+    {
+     "id": "name:nicu-sebe-dblpcaxdfbj",
+     "as_printed": "Nicu Sebe",
+     "role": "organizer"
+    },
+    {
+     "id": "name:wenjun-zeng-dblpfhxbef",
+     "as_printed": "Wenjun Zeng",
+     "role": "organizer"
     }
    ]
   }

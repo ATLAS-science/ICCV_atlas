@@ -464,6 +464,88 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amir-zadeh-dblpbfaxfaba",
+   "name": "Amir Zadeh",
+   "aliases": [],
+   "dblp": [
+    "150/5010"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:li-liu-dblpddxefciyc",
+   "name": "Li Liu",
+   "aliases": [],
+   "dblp": [
+    "33/4528-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:liang-wang-dblpfgxeejjyb",
+   "name": "Liang Wang",
+   "aliases": [],
+   "dblp": [
+    "56/4499-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:louis-philippe-morency-dblpdbxhdj",
+   "name": "Louis-Philippe Morency",
+   "aliases": [],
+   "dblp": [
+    "31/739"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:matti-pietikainen-dblpjfxejff",
+   "name": "Matti Pietikäinen",
+   "aliases": [],
+   "dblp": [
+    "95/4955"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:qi-wu-dblpjgxdeegyb",
+   "name": "Qi Wu",
+   "aliases": [],
+   "dblp": [
+    "96/3446-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yan-huang",
+   "name": "Yan Huang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -712,6 +794,60 @@
     {
      "id": "name:subhasis-chaudhuri-dblpcxsubhasischaudhuri",
      "as_printed": "Subhasis Chaudhuri"
+    }
+   ]
+  },
+  {
+   "id": "cromol2019:010",
+   "edition": 1,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "cromol2019:011",
+   "edition": 1,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:yan-huang",
+     "as_printed": "Yan Huang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:amir-zadeh-dblpbfaxfaba",
+     "as_printed": "Amir Zadeh",
+     "role": "organizer"
+    },
+    {
+     "id": "name:qi-wu-dblpjgxdeegyb",
+     "as_printed": "Qi Wu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:li-liu-dblpddxefciyc",
+     "as_printed": "Li Liu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:louis-philippe-morency-dblpdbxhdj",
+     "as_printed": "Louis-Philippe Morency",
+     "role": "organizer"
+    },
+    {
+     "id": "name:liang-wang-dblpfgxeejjyb",
+     "as_printed": "Liang Wang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:matti-pietikainen-dblpjfxejff",
+     "as_printed": "Matti Pietikäinen",
+     "role": "organizer"
     }
    ]
   }

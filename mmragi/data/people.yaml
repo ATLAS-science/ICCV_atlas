@@ -10,4 +10,17 @@ same: []
 different: []
 info:
 # dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:amita-kamath-dblpcghxjicd, dblp: "267/9823"}
+  - {id: name:annie-s-chen-dblpchhxbfch, dblp: "277/1527"}
+  - {id: name:chen-feng-dblpabxbgbyc, dblp: "01/161-2"}
+  - {id: name:gordon-wetzstein-dblpbdxegga, dblp: "13/4660"}
+  - {id: name:iro-armeni-dblpbdcxfcbg, dblp: "132/5216"}
+  - {id: name:lei-bai-dblpbbjxbccdyb, dblp: "119/1223-1"}
+  - {id: name:mahtab-bigverdi-dblpdfaxdhgf, dblp: "350/3765"}
+  - {id: name:naji-khosravan-dblpbifxagea, dblp: "185/0640"}
+  - {id: name:philip-torr-dblptxphiliphstorr, dblp: "t/PhilipHSTorr"}
   - {id: name:prasanth-yadla-dblpecixihdd, dblp: "428/8733"}
+  - {id: name:yufang-liu-dblphcxhjcf, dblp: "72/7925"}
+  - {id: name:zhenfei-yin-dblpchbxaggj, dblp: "271/0669"}
+  - {id: name:zhuqiang-lu-dblpdfgxdfbj, dblp: "356/3519"}
+  - {id: name:zixian-ma-dblpdbbxdgic, dblp: "311/3682"}

@@ -22,54 +22,6 @@
  ],
  "people": [
   {
-   "id": "name:anders-bjorholm-dahl-dblpaaxfgdc",
-   "name": "Anders Bjorholm Dahl",
-   "aliases": [],
-   "dblp": [
-    "00/5632"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:andrea-luongo-dblpcbdxeadd",
-   "name": "Andrea Luongo",
-   "aliases": [],
-   "dblp": [
-    "213/4033"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:dongya-li-dblpcbdxeaej",
-   "name": "Dongya Li",
-   "aliases": [],
-   "dblp": [
-    "213/4049"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:francesco-regi-dblpcbdxecab",
-   "name": "Francesco Regi",
-   "aliases": [],
-   "dblp": [
-    "213/4201"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:henrik-aanaes-dblpfaxchaa",
    "name": "Henrik Aanæs",
    "aliases": [],
@@ -111,6 +63,54 @@
    "aliases": [],
    "dblp": [
     "44/3986"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anders-bjorholm-dahl-dblpaaxfgdc",
+   "name": "Anders Bjorholm Dahl",
+   "aliases": [],
+   "dblp": [
+    "00/5632"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrea-luongo-dblpcbdxeadd",
+   "name": "Andrea Luongo",
+   "aliases": [],
+   "dblp": [
+    "213/4033"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dongya-li-dblpcbdxeaej",
+   "name": "Dongya Li",
+   "aliases": [],
+   "dblp": [
+    "213/4049"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:francesco-regi-dblpcbdxecab",
+   "name": "Francesco Regi",
+   "aliases": [],
+   "dblp": [
+    "213/4201"
    ],
    "orcid": "",
    "affiliations": [],
@@ -200,6 +200,42 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hendrik-lensch-dblpebdxeaac",
+   "name": "Hendrik Lensch",
+   "aliases": [],
+   "dblp": [
+    "413/4002"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:manmohan-chandraker-dblphjxfij",
+   "name": "Manmohan Chandraker",
+   "aliases": [],
+   "dblp": [
+    "79/589"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:paul-debevec-dblpdxpauledebevec",
+   "name": "Paul Debevec",
+   "aliases": [],
+   "dblp": [
+    "d/PaulEDebevec"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -290,6 +326,87 @@
     {
      "id": "name:yang-zhang-dblpagxghifyed",
      "as_printed": "Yang Zhang"
+    }
+   ]
+  },
+  {
+   "id": "bxdf2017:003",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "bxdf2017:004",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "The Relentless Pursuit of Reflection",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:paul-debevec-dblpdxpauledebevec",
+     "as_printed": "Paul Debevec"
+    }
+   ]
+  },
+  {
+   "id": "bxdf2017:005",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:manmohan-chandraker-dblphjxfij",
+     "as_printed": "Manmohan Chandraker"
+    }
+   ]
+  },
+  {
+   "id": "bxdf2017:006",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "bxdf2017:007",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:henrik-aanaes-dblpfaxchaa",
+     "as_printed": "Henrik Aanæs",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jannik-boll-nielsen-dblpbecxbjca",
+     "as_printed": "Jannik Boll Nielsen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jonas-unger-dblpeexdjig",
+     "as_printed": "Jonas Unger",
+     "role": "organizer"
+    },
+    {
+     "id": "name:hendrik-lensch-dblpebdxeaac",
+     "as_printed": "Hendrik Lensch",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jeppe-revall-frisvad-dblpjgxef",
+     "as_printed": "Jeppe Revall Frisvad",
+     "role": "organizer"
     }
    ]
   }

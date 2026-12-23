@@ -1,7 +1,8 @@
 # ICCV Findings 2025, held with ICCV 2025
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://openaccess.thecvf.com/ICCV2025_workshops/Findings (which papers belong to the workshop; read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet (programme not read).
+# source: https://iccv.thecvf.com/virtual/2025/events/workshop (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
 Similarity-Aware Selective State-Space Modeling for Semantic Correspondence | Seungwook Kim {Seungwook Kim Dblpahxbabfayf}; Minsu Cho {Minsu Cho Dblpjdxehec}
 Video-MMLU: A Massive Multi-Discipline Lecture Understanding Benchmark | Enxin Song {Enxin Song Dblpdfdxcbja}; Wenhao Chai {Wenhao Chai Dblpdbhxedjc}; Weili Xu {Weili Xu Dblpbbjxgcch}; Jianwen Xie {Jianwen Xie Dblpjixhedg}; Yuxuan Liu {Yuxuan Liu Dblpecxhiee}; Gaoang Wang {Gaoang Wang Dblpbhgxhfcd}
 Zero-Shot Customized Video Editing with Diffusion Feature Transfer | Wei Chen {Wei Chen Dblpbibxcidcybce}; Huidong Liu {Huidong Liu Dblpbhexjiif}; Yang Liu {Yang Liu Dblpfbxdhba}; Chien-Chih Wang {Chien-Chih Wang Dblpjcxcdhg}; Moyan Li {Moyan Li Dblpcgcxdefi}; Hongdong Li {Hongdong Li Dblpfjxeifj}; Bryan Wang {Bryan Wang Dblpbihxjhdg}
@@ -33,3 +34,5 @@ DNF-Avatar: Distilling Neural Fields for Real-time Animatable Avatar Relighting 
 SPIE: Semantic and Structural Post-Training of Image Editing Diffusion Models with AI Feedback | Elior Benarous {Elior Benarous Dblpdgaxghjd}; Yilun Du {Yilun Du Dblpcaexedhj}; Heng Yang {Heng Yang Dblpidxebf}
 LOCAL: Latent Orthonormal Contrastive Learning for Paired Image Classification | Fei Dou {Fei Dou Dblpbdixeccb}; Jin Lu {Jin Lu Dblpddxigdyb}; Tan Zhu {Tan Zhu Dblpbhaxfdeh}; Jinbo Bi {Jinbo Bi Dblpcgxdeda}
 Tuning-Free Multi-Event Long Video Generation via Synchronized Coupled Sampling | Subin Kim {Subin Kim Dblpbidxjfcayb}; Seoung Wug Oh {Seoung Wug Oh Dblpbifxajcd}; Jui-Hsien Wang {Jui-Hsien Wang Dblpcaexaacj}; Joon-Young Lee {Joon-Young Lee Dblpjexjjij}; Jinwoo Shin {Jinwoo Shin Dblpdbxhagc}
+@session Organizers |
+@talk Organizing committee | Margrit Betke {Margrit Betke Dblpbxmargritbetke} [organizer]; Yonatan Bisk {Yonatan Bisk Dblpdixjcic} [organizer]; Juan C. Caicedo {Juan C. Caicedo Dblphbxfbge} [organizer]; Grigorios Chrysos {Grigorios Chrysos Dblphfxgbbhyc} [organizer]; Trevor Darrell {Trevor Darrell Dblpdxtrevordarrell} [organizer]; Deepti Ghadiyaram {Deepti Ghadiyaram Dblpbfixjddc} [organizer]; Boqing Gong {Boqing Gong Dblpcjxhefh} [organizer]; Derek Hoiem {Derek Hoiem Dblpaixgjei} [organizer]; Ziwei Liu {Ziwei Liu Dblpafxgdaayc} [organizer]; Bryan Plummer {Bryan Plummer Dblpbgdxcdda} [organizer]; Anna Rohrbach {Anna Rohrbach Dblpbfcxfbbe} [organizer]; Bryan Russell {Bryan Russell Dblpcghxcchc} [organizer]; Kate Saenko {Kate Saenko Dblpiixchfe} [organizer]; Humphrey Shi {Humphrey Shi Dblpbhgxffbg} [organizer]; Kevin Shih {Kevin Shih Dblpbfexghdi} [organizer]

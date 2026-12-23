@@ -18,3 +18,5 @@ edition,year,kind,title,people,session,track,programme
 1,2025,paper,AQUAH: Automatic Quantification and Unified Agent in Hydrology,Songkun Yan; Zhi Li; Siyu Zhu; Yixin Wen; Mofan Zhang; Mengye Chen; Jie Cao; Yang Hong,,,seaeo2025.txt
 1,2025,paper,BiodiverseNet: Multitask Learning on Fused Multispectral and Radar Data for Scalable Ecosystem Monitoring,Prasanth Yadla,,,seaeo2025.txt
 1,2025,paper,"Plantation Bench: A Multiscale, Multimodal Remote Sensing Benchmark for Plantation Mapping Under Distribution Shift",Angela Tsao; David B. Lobell,,,seaeo2025.txt
+1,2025,session,Organizers,,,,seaeo2025.txt
+1,2025,talk,Organizing committee,Zhuo Zheng (organizer); Junjue Wang (organizer); Xiaoyan Lu (organizer); Xinyu Dou (organizer); Gengchen Mai (organizer); Yanfei Zhong (organizer); Liangpei Zhang (organizer); Marshall Burke (organizer); David B. Lobell (organizer); Stefano Ermon (organizer),Organizers,,seaeo2025.txt

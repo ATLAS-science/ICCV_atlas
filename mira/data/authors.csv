@@ -1,4 +1,6 @@
 person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:shiho-kim-dblpiexgd,Shiho Kim,,1,0,0,0,0,1,0,2025,2025,2025,5,1,high,one spelling of the name
+name:yagiz-nalcakan-dblpcdfxicie,Yagiz Nalcakan,Yagiz Nalçakan,1,0,0,0,0,1,0,2025,2025,2025,5,1,high,one spelling of the name
 name:abdulkarim-atrash-dblpebixbegf,Abdulkarim Atrash,,1,0,0,0,0,0,0,2025,2025,2025,5,0,high,one spelling of the name
 name:alexandre-riffard-dblpecixigie,Alexandre Riffard,,1,0,0,0,0,0,0,2025,2025,2025,4,2,high,one spelling of the name
 name:christophe-cerin-dblpajxbcbj,Christophe Cérin,,1,0,0,0,0,0,0,2025,2025,2025,2,3,high,one spelling of the name
@@ -14,9 +16,14 @@ name:rohan-mehra-dblpecixihdc,Rohan Mehra,,1,0,0,0,0,0,0,2025,2025,2025,4,2,high
 name:romuald-aufrere-dblpadxbgfd,Romuald Aufrère,,1,0,0,0,0,0,0,2025,2025,2025,4,2,high,one spelling of the name
 name:sanghyeop-yeo-dblpeafxdheg,Sanghyeop Yeo,,1,0,0,0,0,0,0,2025,2025,2025,5,1,high,one spelling of the name
 name:seyda-ertekin-dblpfaxdiif,Seyda Ertekin,,1,0,0,0,0,0,0,2025,2025,2025,5,0,high,one spelling of the name
-name:shiho-kim-dblpiexgd,Shiho Kim,,1,0,0,0,0,0,0,2025,2025,2025,5,1,high,one spelling of the name
-name:yagiz-nalcakan-dblpcdfxicie,Yagiz Nalçakan,,1,0,0,0,0,0,0,2025,2025,2025,5,1,high,one spelling of the name
 name:yoann-dupas-dblpdijxdjcf,Yoann Dupas,,1,0,0,0,0,0,0,2025,2025,2025,2,3,high,one spelling of the name
 name:youngwan-jin-dblpdiixabda,Youngwan Jin,,1,0,0,0,0,0,0,2025,2025,2025,5,1,high,one spelling of the name
 name:yufan-chen-dblpjexicdbyb,Yufan Chen,,1,0,0,0,0,0,0,2025,2025,2025,5,0,high,one spelling of the name
 name:omur-ugur-dblpbfaxajhi,Ömür Ugur,,1,0,0,0,0,0,0,2025,2025,2025,5,0,high,one spelling of the name
+name:jun-won-choi-dblpidxhbbc,Jun Won Choi,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:kailun-yang-dblpbjaxjfcg,Kailun Yang,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:michal-kovac,Michal Kovac,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:rui-fan,Rui Fan,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:ukcheol-shin-dblpcefxjhcg,Ukcheol Shin,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:yal-n-bastanlar,Yalın Baştanlar,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:omer-sahin-tas-dblpbccxddda,Ömer Şahin Taş,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"

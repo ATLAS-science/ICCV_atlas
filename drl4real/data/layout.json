@@ -3,6 +3,10 @@
   -51.2,
   275.4
  ],
+ "name:ba-ao-xie": [
+  436.0,
+  0.0
+ ],
  "name:baicheng-chen-dblpbdexbcab": [
   -96.8,
   -46.2
@@ -23,6 +27,10 @@
   -286.3,
   102.1
  ],
+ "name:jianguo-huang-dblpeexcffb": [
+  377.6,
+  218.0
+ ],
  "name:jianxin-lin-dblpbgexjdde": [
   145.9,
   226.7
@@ -39,9 +47,37 @@
   -164.4,
   293.0
  ],
+ "name:nicu-sebe-dblpcaxdfbj": [
+  218.0,
+  377.6
+ ],
+ "name:qiuyu-chen-dblpcagxgfch": [
+  0.0,
+  436.0
+ ],
+ "name:shuai-yang-dblphcxhfadyb": [
+  -218.0,
+  377.6
+ ],
+ "name:tao-yang-dblpghxbbcaydc": [
+  -377.6,
+  218.0
+ ],
+ "name:wenjun-zeng-dblpfhxbef": [
+  -436.0,
+  0.0
+ ],
  "name:xiaohan-pan-dblpcbixcgjg": [
   268.1,
   244.7
+ ],
+ "name:xihui-liu-dblpbiexdjbb": [
+  -377.6,
+  -218.0
+ ],
+ "name:xin-jin-dblpgixddeaybe": [
+  -218.0,
+  -377.6
  ],
  "name:xin-li-dblpajxbdgfyic": [
   335.4,
@@ -59,9 +95,17 @@
   175.4,
   177.5
  ],
+ "name:yue-song-dblpbbxbdegyc": [
+  -0.0,
+  -436.0
+ ],
  "name:yuheng-chen-dblpbehxbddh": [
   -82.0,
   75.0
+ ],
+ "name:yuntao-wei-dblpcchxfcfh": [
+  218.0,
+  -377.6
  ],
  "name:zhibo-chen-dblpfexgfgb": [
   242.8,
@@ -70,5 +114,9 @@
  "name:zhongming-chen-dblpdcxeege": [
   -156.0,
   208.5
+ ],
+ "name:ziqiang-li-dblpbhxgbg": [
+  377.6,
+  -218.0
  ]
 }

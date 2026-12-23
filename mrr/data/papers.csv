@@ -10,3 +10,5 @@ edition,year,kind,title,people,session,track,programme
 1,2025,paper,Visual Adaptive Prompting for Compositional Zero-Shot Learning,Kyle Stein; Andrew Arash Mahyari; Guillermo Francia; Eman El-Sheikh,,,mrr2025.txt
 1,2025,paper,"Rate-Distortion Limits for Multimodal Retrieval: Theory, Optimal Codes, and Finite-Sample Guarantees",Thomas Y. Chen,,,mrr2025.txt
 1,2025,paper,MIND-RAG: Multimodal Context-Aware and Intent-Aware Retrieval-Augmented Generation for Educational Publications,Jiayang Yu; Yuxi Xie; Guixuan Zhang; Jie Liu; Zhi Zeng; Ying Huang; Shuwu Zhang,,,mrr2025.txt
+1,2025,session,Organizers,,,,mrr2025.txt
+1,2025,talk,Organizing committee,Xinliang Zhu (organizer); Arnab Dhua (organizer); Shengsheng Qian (organizer); Xin Wang (organizer); Rene Vidal (organizer); Douglas Gray (organizer),Organizers,,mrr2025.txt

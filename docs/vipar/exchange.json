@@ -236,6 +236,54 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eric-martinson-dblpfixbbbd",
+   "name": "Eric Martinson",
+   "aliases": [],
+   "dblp": [
+    "58/1113"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:keith-sullivan-dblpfaxgibi",
+   "name": "Keith Sullivan",
+   "aliases": [],
+   "dblp": [
+    "50/6818"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yezhou-yang-dblphixheff",
+   "name": "Yezhou Yang",
+   "aliases": [],
+   "dblp": [
+    "78/7455"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zoran-duric-dblpdgxgbaf",
+   "name": "Zoran Duric",
+   "aliases": [],
+   "dblp": [
+    "36/6105"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -368,6 +416,72 @@
     {
      "id": "name:florentin-worgotter-dblpdhxfdfd",
      "as_printed": "Florentin Wörgötter"
+    }
+   ]
+  },
+  {
+   "id": "vipar2017:006",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "vipar2017:007",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Active Perception Beyond Appearance, and its Robotic Applications",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:yezhou-yang-dblphixheff",
+     "as_printed": "Yezhou Yang"
+    }
+   ]
+  },
+  {
+   "id": "vipar2017:008",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Study and Simulation of Human Functional Movements",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:zoran-duric-dblpdgxgbaf",
+     "as_printed": "Zoran Duric"
+    }
+   ]
+  },
+  {
+   "id": "vipar2017:009",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "vipar2017:010",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:keith-sullivan-dblpfaxgibi",
+     "as_printed": "Keith Sullivan",
+     "role": "organizer"
+    },
+    {
+     "id": "name:eric-martinson-dblpfixbbbd",
+     "as_printed": "Eric Martinson",
+     "role": "organizer"
     }
    ]
   }

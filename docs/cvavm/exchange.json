@@ -200,6 +200,78 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jean-charles-bazin-dblpidxgaeg",
+   "name": "Jean-Charles Bazin",
+   "aliases": [],
+   "dblp": [
+    "83/6046"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:josh-mcdermott-dblpfjxjihg",
+   "name": "Josh McDermott",
+   "aliases": [],
+   "dblp": [
+    "59/9876"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rif-a-saurous-dblpbigxhjcd",
+   "name": "Rif A. Saurous",
+   "aliases": [],
+   "dblp": [
+    "186/7923"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:remi-ronfard-dblpcdxeaee",
+   "name": "Rémi Ronfard",
+   "aliases": [],
+   "dblp": [
+    "23/4044"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:william-t-freeman-dblpigxggfa",
+   "name": "William T. Freeman",
+   "aliases": [],
+   "dblp": [
+    "86/6650"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zhengyou-zhang-dblphdxfaed",
+   "name": "Zhengyou Zhang",
+   "aliases": [],
+   "dblp": [
+    "73/5043"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -310,6 +382,91 @@
     {
      "id": "name:gloria-haro-dblphxgloriaharo",
      "as_printed": "Gloria Haro"
+    }
+   ]
+  },
+  {
+   "id": "cvavm2017:005",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "cvavm2017:006",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:rif-a-saurous-dblpbigxhjcd",
+     "as_printed": "Rif A. Saurous"
+    }
+   ]
+  },
+  {
+   "id": "cvavm2017:007",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:remi-ronfard-dblpcdxeaee",
+     "as_printed": "Rémi Ronfard"
+    }
+   ]
+  },
+  {
+   "id": "cvavm2017:008",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:josh-mcdermott-dblpfjxjihg",
+     "as_printed": "Josh McDermott"
+    }
+   ]
+  },
+  {
+   "id": "cvavm2017:009",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "cvavm2017:010",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:jean-charles-bazin-dblpidxgaeg",
+     "as_printed": "Jean-Charles Bazin",
+     "role": "organizer"
+    },
+    {
+     "id": "name:zhengyou-zhang-dblphdxfaed",
+     "as_printed": "Zhengyou Zhang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:william-t-freeman-dblpigxggfa",
+     "as_printed": "William T. Freeman",
+     "role": "organizer"
     }
    ]
   }

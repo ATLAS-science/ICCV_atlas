@@ -11,6 +11,7 @@ different: []
 info:
 # dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
   - {id: name:aozhu-chen-dblpcdcxaabd, dblp: "232/0013"}
+  - {id: name:asad-a-butt-dblpgcxfhii, dblp: "62/5788"}
   - {id: name:benoit-huet-dblphxbenoithuet, dblp: "h/BenoitHuet"}
   - {id: name:changhu-wang-dblpdaxddjd, dblp: "30/3393"}
   - {id: name:chong-chen-dblpgdxhbd, dblp: "63/713"}
@@ -21,13 +22,19 @@ info:
   - {id: name:fan-hu-dblphbxhaeg, dblp: "71/7046"}
   - {id: name:fangming-zhou-dblpfexjbdf, dblp: "54/9135"}
   - {id: name:fei-su-dblpgaxdaagyb, dblp: "60/3006-1"}
+  - {id: name:george-awad-dblpdbxbfga, dblp: "31/1560"}
   - {id: name:guanyu-chen-dblpbjcxhgbj, dblp: "192/7619"}
+  - {id: name:ian-soboroff-dblpjexcigf, dblp: "94/2865"}
   - {id: name:jie-shao-dblpacxfbdjyg, dblp: "02/5139-6"}
+  - {id: name:keith-curtis-dblpbdgxcfeh, dblp: "136/2547"}
+  - {id: name:klaus-schoeffmann-dblpdixfffh, dblp: "38/5557"}
   - {id: name:lanfen-lin-dblpbdxddbf, dblp: "13/3315"}
+  - {id: name:luca-rossetto-dblpbfgxbgcd, dblp: "156/1623"}
   - {id: name:phuong-anh-nguyen-dblpjbxjfagyc, dblp: "91/9506-2"}
   - {id: name:rui-wang-dblpagxccjd, dblp: "06/2293"}
   - {id: name:vasileios-mezaris-dblpiaxgcbg, dblp: "80/6216"}
   - {id: name:wenhao-yang-dblpcddxegjj, dblp: "233/4699"}
+  - {id: name:werner-bailer-dblpfixdheg, dblp: "58/3746"}
   - {id: name:xinyu-li-dblpiixcdfj, dblp: "88/2359"}
   - {id: name:xirong-li-dblpfixfifg, dblp: "58/5856"}
   - {id: name:xuanlu-xiang-dblpcchxhcci, dblp: "227/7228"}

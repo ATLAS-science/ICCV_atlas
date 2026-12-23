@@ -4,3 +4,5 @@ edition,year,kind,title,people,session,track,programme
 1,2025,paper,Safety Without Semantic Disruptions: Editing-free Safe Image Generation via Context-preserving Dual Latent Reconstruction,Jordan Vice; Naveed Akhtar; Mubarak Shah; Richard I. Hartley; Ajmal Mian,,,safemmai2025.txt
 1,2025,paper,On the Importance of Conditioning for Privacy-Preserving Data Augmentation,Julian Lorenz; Katja Ludwig; Valentin Haug; Rainer Lienhart,,,safemmai2025.txt
 1,2025,paper,FrEVL: Leveraging Frozen Pretrained Embeddings for Efficient Vision-Language Understanding,Emmanuelle Bourigault; Pauline Bourigault,,,safemmai2025.txt
+1,2025,session,Organizers,,,,safemmai2025.txt
+1,2025,talk,Organizing committee,Carlos Hinojosa (organizer); Yinpeng Dong (organizer); Adel Bibi (organizer); Jindong Gu (organizer); Yichi Zhang (organizer); Wenxuan Zhang (organizer); Lama Alssum (organizer); Andres Villa (organizer); Juan Carlos L. Alcazar (organizer); Chen Zhao (organizer); Lingjuan Lyu (organizer); Mohamed Elhoseiny (organizer); Bernard Ghanem (organizer); Philip Torr (organizer),Organizers,,safemmai2025.txt

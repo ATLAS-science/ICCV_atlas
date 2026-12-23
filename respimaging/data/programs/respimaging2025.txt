@@ -1,8 +1,11 @@
 # Responsible Imaging 2025, held with ICCV 2025
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://openaccess.thecvf.com/ICCV2025_workshops/Responsible-Imaging (which papers belong to the workshop; read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet (programme not read).
+# source: https://iccv.thecvf.com/virtual/2025/events/workshop (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
 Lighten-MST: Low-Light Spectral Reconstruction via Illumination-Guided Spectral-Aware Transformer | Yanan Hu {Yanan Hu Dblpbdaxbidhye}; Xiaodong Wang {Xiaodong Wang Dblpahxbacbycg}; Zijun He {Zijun He Dblpbgcxjhdc}; Xin Yuan {Xin Yuan Dblphixhbdyc}
 See the Invisible with SWIR: Learning to Enhance via Synthetic Noise Modeling | Haiyang Jiang {Haiyang Jiang Dblpicxfcggyc}; Hongjun Wang {Hongjun Wang Dblpgfxdgch}; Yinqiang Zheng {Yinqiang Zheng Dblphjxfagi}
 Boosting Diffusion-Based Text Image Super-Resolution Model Towards Generalized Real-World Scenarios | Chenglu Pan {Chenglu Pan Dblpdgfxhacd}; Xiaogang Xu {Xiaogang Xu Dblpbbixccgiyj}; Ganggui Ding {Ganggui Ding Dblpdhixbgbc}; Yunke Zhang {Yunke Zhang Dblpcahxfdbj}; Wenbo Li {Wenbo Li Dblpfbxdbif}; Jiarong Xu {Jiarong Xu Dblpbhgxhejh}; Qingbiao Wu {Qingbiao Wu Dblpijxfdj}
 Learning to See Through Flare | Xiaopeng Peng {Xiaopeng Peng Dblpcjxhifcyb}; Heath Gemar {Heath Gemar Dblpebfxhcje}; Erin F. Fleet {Erin F. Fleet Dblpdhbxedjf}; Kyle Novak {Kyle Novak Dblpebfxhacd}; Abbie T. Watnik {Abbie T. Watnik Dblpdhbxebjc}; Grover A. Swartzlander {Grover A. Swartzlander Dblpbgjxhfia}
+@session Organizers |
+@talk Organizing committee | Zhixiang Wang {Zhixiang Wang Dblpbdexdhddyb} [organizer]; Jian Wang [organizer]; Yang Liu [organizer]; Brandon Y. Feng {Brandon Y. Feng Dblpciexcbjd} [organizer]; Zheng Wang {Zheng Wang Dblpwxzhengwangh} [organizer]; Yinqiang Zheng {Yinqiang Zheng Dblphjxfagi} [organizer]; Mingmin Zhao {Mingmin Zhao Dblpbfaxdcff} [organizer]; Mohan Kankanhalli {Mohan Kankanhalli Dblpajxdgbd} [organizer]; Laura Waller {Laura Waller Dblpbcaxgiec} [organizer]

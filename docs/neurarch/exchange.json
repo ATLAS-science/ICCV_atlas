@@ -1673,6 +1673,76 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrea-vedaldi-dblpjjxcicf",
+   "name": "Andrea Vedaldi",
+   "aliases": [],
+   "dblp": [
+    "99/2825"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:andrew-zisserman-dblpzxandrewzisserman",
+   "name": "Andrew Zisserman",
+   "aliases": [],
+   "dblp": [
+    "z/AndrewZisserman"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:barret-zoph-dblpbgjxdehe",
+   "name": "Barret Zoph",
+   "aliases": [],
+   "dblp": [
+    "169/3474"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jie-hu",
+   "name": "Jie Hu",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:li-shen-dblpjbxdgiayf",
+   "name": "Li Shen",
+   "aliases": [],
+   "dblp": [
+    "91/3680-5"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:samuel-albanie-dblpbiixfhgf",
+   "name": "Samuel Albanie",
+   "aliases": [],
+   "dblp": [
+    "188/5765"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -2303,6 +2373,55 @@
     {
      "id": "name:yulong-wu-dblpcaaxideh",
      "as_printed": "Yulong Wu"
+    }
+   ]
+  },
+  {
+   "id": "neurarch2019:023",
+   "edition": 1,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "neurarch2019:024",
+   "edition": 1,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:samuel-albanie-dblpbiixfhgf",
+     "as_printed": "Samuel Albanie",
+     "role": "organizer"
+    },
+    {
+     "id": "name:li-shen-dblpjbxdgiayf",
+     "as_printed": "Li Shen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jie-hu",
+     "as_printed": "Jie Hu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:barret-zoph-dblpbgjxdehe",
+     "as_printed": "Barret Zoph",
+     "role": "organizer"
+    },
+    {
+     "id": "name:andrea-vedaldi-dblpjjxcicf",
+     "as_printed": "Andrea Vedaldi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:andrew-zisserman-dblpzxandrewzisserman",
+     "as_printed": "Andrew Zisserman",
+     "role": "organizer"
     }
    ]
   },

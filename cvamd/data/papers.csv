@@ -118,3 +118,5 @@ edition,year,kind,title,people,session,track,programme
 3,2025,paper,Diffusion-Based Data Augmentation for Medical Image Segmentation,Maham Nazir; Muhammad Aqeel; Francesco Setti,,,cvamd2025.txt
 3,2025,paper,Autoregressive-Conditioned Diffusion for Semi-Supervised Thyroid Ultrasound Segmentation with Optical Flow-Based Pseudo Labels,Xiaorui Liu; Yijun Yang; Yingjing Xu; Lei Zhu,,,cvamd2025.txt
 3,2025,paper,UGPL: Uncertainty-Guided Progressive Learning for Evidence-Based Classification in Computed Tomography,Shravan Venkatraman; Pavan Kumar S; Rakesh Raj Madavan; Chandrakala S,,,cvamd2025.txt
+3,2025,session,Organizers,,,,cvamd2025.txt
+3,2025,talk,Organizing committee,Fuying Wang (organizer); Sheng Liu (organizer); Qingyue Wei (organizer); Yi Lin (organizer); Lequan Yu (organizer); Yuyin Zhou (organizer); Yuzhe Yang (organizer); Angelica Aviles-Rivero (organizer); Hao Chen (organizer); Tingying Peng (organizer); Yifan Peng (organizer); Atlas Wang (organizer),Organizers,,cvamd2025.txt

@@ -7,3 +7,5 @@ edition,year,kind,title,people,session,track,programme
 1,2025,paper,DAPS-AGF: Depth-Aware Perceptual Similarity with Adaptive Gradient Filtering for Enhanced Outdoor Scene Reconstruction,Aqsa Yousaf; Arkajyoti Mitra; Paul Agbaje; Afia Anjum; Habeeb Olufowobi,,,e2e3d2025.txt
 1,2025,paper,PointSeg: A Training-Free Paradigm for 3D Scene Segmentation via Foundation Models,Qingdong He; Jinlong Peng; Zhengkai Jiang; Xiaobin Hu; Jiangning Zhang,,,e2e3d2025.txt
 1,2025,paper,DeepCollide: Scalable Data-Driven High DoF Configuration Space Modeling Using Implicit Neural Representations,Gabriel Guo; Judah Goldfeder; Aniv Ray; Tony Dear; Hod Lipson,,,e2e3d2025.txt
+1,2025,session,Organizers,,,,e2e3d2025.txt
+1,2025,talk,Organizing committee,Zhiwen Fan (organizer); Qianqian Wang (organizer); Yuanbo Xiangli (organizer); Wenyan Cong (organizer); Yiqing Liang (organizer); Jiachen Li (organizer); Zhengzhong Tu (organizer); Georgios Pavlakos (organizer); Yan Wang (organizer); Achuta Kadambi (organizer),Organizers,,e2e3d2025.txt

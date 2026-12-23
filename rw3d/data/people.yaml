@@ -12,6 +12,7 @@ info:
 # dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
   - {id: name:abbhinav-venkat-dblpccgxehha, dblp: "226/4770"}
   - {id: name:adrian-hilton-dblpgdxde, dblp: "63/34"}
+  - {id: name:akihiro-sugimoto-dblpdgxedbi, dblp: "36/4318"}
   - {id: name:akin-caliskan-dblpbijxdjbg, dblp: "189/3916"}
   - {id: name:armin-mustafa-dblpedxbabgj, dblp: "43/10169"}
   - {id: name:avinash-sharma-dblpaixeibbyb, dblp: "08/4811-1"}
@@ -30,6 +31,7 @@ info:
   - {id: name:hichem-abdellali-dblpcdexecge, dblp: "234/4264"}
   - {id: name:hideaki-uchiyama-dblpbexbcbc, dblp: "14/1212"}
   - {id: name:ian-cherabier-dblpbjcxaaab, dblp: "192/0001"}
+  - {id: name:jan-michael-frahm-dblpbjxgabb, dblp: "19/6011"}
   - {id: name:jin-sun-dblpjdxbfcaybb, dblp: "93/1520-11"}
   - {id: name:kai-zhang-dblpffxjfhyef, dblp: "55/957-45"}
   - {id: name:kristina-prokopetc-dblpbgexahac, dblp: "164/0702"}
@@ -50,6 +52,7 @@ info:
   - {id: name:salman-h-khan-dblpdcxbbfdfyb, dblp: "32/11535-1"}
   - {id: name:takeshi-masuda-dblpjgxcbbdyb, dblp: "96/2113-1"}
   - {id: name:theerasit-issaranon-dblpbjcxbfaa, dblp: "192/1500"}
+  - {id: name:tomas-pajdla-dblppxtomaspajdla, dblp: "p/TomasPajdla"}
   - {id: name:vincent-lepetit-dblpiaxfffg, dblp: "80/5556"}
   - {id: name:yudhik-agrawal-dblpcehxfjfi, dblp: "247/5958"}
   - {id: name:zoltan-kato-dblpkxzkato, dblp: "k/ZKato"}

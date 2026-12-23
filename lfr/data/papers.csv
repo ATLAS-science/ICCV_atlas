@@ -11,3 +11,5 @@ edition,year,kind,title,people,session,track,programme
 1,2019,paper,A Progressive Learning Framework for Unconstrained Face Recognition,Zhenhua Chai; Shengxi Li; Huanhuan Meng; Shenqi Lai; Xiaoming Wei; Jianwei Zhang,,,lfr2019.txt
 1,2019,paper,A Graph Based Unsupervised Feature Aggregation for Face Recognition,Yu Cheng; Yanfeng Li; Qiankun Liu; Yuan Yao; Venkata Sai Vijay Kumar Pedapudi; Xiaotian Fan; Chi Su; Shengmei Shen,,,lfr2019.txt
 1,2019,paper,ShuffleFaceNet: A Lightweight Face Architecture for Efficient and Highly-Accurate Face Recognition,Yoanna Martínez-Díaz; Luis S. Luevano; Heydi Mendez Vazquez; Miguel Nicolás-Díaz; Leonardo Chang; Miguel González-Mendoza,,,lfr2019.txt
+1,2019,session,Organizers,,,,lfr2019.txt
+1,2019,talk,Organizing committee,Jiankang Deng (organizer); Jia Guo (organizer); Debing Zhang (organizer); Yafeng Deng (organizer); Shi Song (organizer); Xiangju Lu (organizer),Organizers,,lfr2019.txt

@@ -248,6 +248,146 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:emily-kim-dblpceexdfdh",
+   "name": "Emily Kim",
+   "aliases": [],
+   "dblp": [
+    "244/3537"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:gul-varol-dblpbecxdagg",
+   "name": "Gül Varol",
+   "aliases": [],
+   "dblp": [
+    "142/3066"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jing-liu",
+   "name": "Jing Liu",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nicu-sebe-dblpcaxdfbj",
+   "name": "Nicu Sebe",
+   "aliases": [],
+   "dblp": [
+    "20/3519"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rafael-wampfler-dblpabxcjda",
+   "name": "Rafael Wampfler",
+   "aliases": [],
+   "dblp": [
+    "01/2930"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shixiang-tang-dblpcgaxghfh",
+   "name": "Shixiang Tang",
+   "aliases": [],
+   "dblp": [
+    "260/6757"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shiyao-xu-dblpcbixadff",
+   "name": "Shiyao Xu",
+   "aliases": [],
+   "dblp": [
+    "218/0355"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:taku-komura-dblpjhxgidc",
+   "name": "Taku Komura",
+   "aliases": [],
+   "dblp": [
+    "97/6832"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:wanli-ouyang-dblpbhxhjjc",
+   "name": "Wanli Ouyang",
+   "aliases": [],
+   "dblp": [
+    "17/7992"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:xiaowei-zhou-dblpdaxbchdyb",
+   "name": "Xiaowei Zhou",
+   "aliases": [],
+   "dblp": [
+    "30/1273-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:xin-chen",
+   "name": "Xin Chen",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yizhou-wang-dblphbxddihyb",
+   "name": "Yizhou Wang",
+   "aliases": [],
+   "dblp": [
+    "71/3387-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -354,6 +494,85 @@
     {
      "id": "name:stefanos-zafeiriou-dblpcfxbiif",
      "as_printed": "Stefanos Zafeiriou"
+    }
+   ]
+  },
+  {
+   "id": "ihfm2025:003",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "ihfm2025:004",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:shixiang-tang-dblpcgaxghfh",
+     "as_printed": "Shixiang Tang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yizhou-wang-dblphbxddihyb",
+     "as_printed": "Yizhou Wang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:xin-chen",
+     "as_printed": "Xin Chen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:wanli-ouyang-dblpbhxhjjc",
+     "as_printed": "Wanli Ouyang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:shiyao-xu-dblpcbixadff",
+     "as_printed": "Shiyao Xu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jing-liu",
+     "as_printed": "Jing Liu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:emily-kim-dblpceexdfdh",
+     "as_printed": "Emily Kim",
+     "role": "organizer"
+    },
+    {
+     "id": "name:xiaowei-zhou-dblpdaxbchdyb",
+     "as_printed": "Xiaowei Zhou",
+     "role": "organizer"
+    },
+    {
+     "id": "name:taku-komura-dblpjhxgidc",
+     "as_printed": "Taku Komura",
+     "role": "organizer"
+    },
+    {
+     "id": "name:gul-varol-dblpbecxdagg",
+     "as_printed": "Gül Varol",
+     "role": "organizer"
+    },
+    {
+     "id": "name:nicu-sebe-dblpcaxdfbj",
+     "as_printed": "Nicu Sebe",
+     "role": "organizer"
+    },
+    {
+     "id": "name:rafael-wampfler-dblpabxcjda",
+     "as_printed": "Rafael Wampfler",
+     "role": "organizer"
     }
    ]
   }

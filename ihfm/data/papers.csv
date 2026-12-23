@@ -2,3 +2,5 @@ edition,year,kind,title,people,session,track,programme
 1,2025,paper,Superior and Pragmatic Talking Face Generation with Teacher-Student Framework,Chao Liang; Jianwen Jiang; Tianyun Zhong; Gaojie Lin; Zhengkun Rong; Yongming Zhu; Jiaqi Yang; Xin Chen,,,ihfm2025.txt
 1,2025,paper,Causal Motion Tokenizer for Streaming Motion Generation,Biao Jiang; Xin Chen; Ailing Zeng; Xinru Sun; Fukun Yin; Xianfang Zeng; Xuanyang Zhang; Gang Yu; Tao Chen,,,ihfm2025.txt
 1,2025,paper,"ID-Consistent, Precise Expression Generation with Blendshape-Guided Diffusion",Foivos Paraperas Papantoniou; Stefanos Zafeiriou,,,ihfm2025.txt
+1,2025,session,Organizers,,,,ihfm2025.txt
+1,2025,talk,Organizing committee,Shixiang Tang (organizer); Yizhou Wang (organizer); Xin Chen (organizer); Wanli Ouyang (organizer); Shiyao Xu (organizer); Jing Liu (organizer); Emily Kim (organizer); Xiaowei Zhou (organizer); Taku Komura (organizer); Gül Varol (organizer); Nicu Sebe (organizer); Rafael Wampfler (organizer),Organizers,,ihfm2025.txt

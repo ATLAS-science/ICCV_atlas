@@ -34,6 +34,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:marc-pollefeys-dblppxmarcpollefeys",
+   "name": "Marc Pollefeys",
+   "aliases": [],
+   "dblp": [
+    "p/MarcPollefeys"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:aidyn-ubingazhibov-dblpdcgxcfea",
    "name": "Aidyn Ubingazhibov",
    "aliases": [],
@@ -118,18 +130,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:marc-pollefeys-dblppxmarcpollefeys",
-   "name": "Marc Pollefeys",
-   "aliases": [],
-   "dblp": [
-    "p/MarcPollefeys"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:mubariz-zaffar-dblpbhjxaacj",
    "name": "Mubariz Zaffar",
    "aliases": [],
@@ -176,6 +176,66 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hermann-blum-dblpcaexihfj",
+   "name": "Hermann Blum",
+   "aliases": [],
+   "dblp": [
+    "204/8759"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:linfei-pan-dblpciexbfbb",
+   "name": "Linfei Pan",
+   "aliases": [],
+   "dblp": [
+    "284/1511"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mihai-dusmanu-dblpcafxijgg",
+   "name": "Mihai Dusmanu",
+   "aliases": [],
+   "dblp": [
+    "205/8966"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:qunjie-zhou-dblpcbjxjhgb",
+   "name": "Qunjie Zhou",
+   "aliases": [],
+   "dblp": [
+    "219/9761"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zuria-bauer-dblpccixbhia",
+   "name": "Zuria Bauer",
+   "aliases": [],
+   "dblp": [
+    "228/1780"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -272,6 +332,55 @@
     {
      "id": "name:magnus-oskarsson-dblpedxcjaf",
      "as_printed": "Magnus Oskarsson"
+    }
+   ]
+  },
+  {
+   "id": "crocodl2025:004",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "crocodl2025:005",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:zuria-bauer-dblpccixbhia",
+     "as_printed": "Zuria Bauer",
+     "role": "organizer"
+    },
+    {
+     "id": "name:hermann-blum-dblpcaexihfj",
+     "as_printed": "Hermann Blum",
+     "role": "organizer"
+    },
+    {
+     "id": "name:mihai-dusmanu-dblpcafxijgg",
+     "as_printed": "Mihai Dusmanu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:linfei-pan-dblpciexbfbb",
+     "as_printed": "Linfei Pan",
+     "role": "organizer"
+    },
+    {
+     "id": "name:qunjie-zhou-dblpcbjxjhgb",
+     "as_printed": "Qunjie Zhou",
+     "role": "organizer"
+    },
+    {
+     "id": "name:marc-pollefeys-dblppxmarcpollefeys",
+     "as_printed": "Marc Pollefeys",
+     "role": "organizer"
     }
    ]
   }

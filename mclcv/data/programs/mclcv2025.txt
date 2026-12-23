@@ -1,7 +1,10 @@
 # MCL 2025, held with ICCV 2025
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://openaccess.thecvf.com/ICCV2025_workshops/MCL (which papers belong to the workshop; read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet (programme not read).
+# source: https://iccv.thecvf.com/virtual/2025/events/workshop (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
 Forecasting and Visualizing Air Quality from Sky Images with Vision-Language Models | Mohammad Saleh Vahdatpour {Mohammad Saleh Vahdatpour Dblpccexgghi}; Maryam Eyvazi {Maryam Eyvazi Dblpebhxicbb}; Yan-Qing Zhang {Yan-Qing Zhang Dblpzxyanqingzhang}
 PerFairX: Is There a Balance Between Fairness and Personality in Large Language Model Recommendations? | Chandan Kumar Sah {Chandan Kumar Sah Dblpdecxgbfh}
 MCL for MLLMs: Benchmarking Forgetting in Task-Incremental Multimodal Learning | Zichao Li {Zichao Li Dblpjfxbeh}
+@session Organizers |
+@talk Organizing committee | Yunhui Guo {Yunhui Guo Dblpbgfxdbaf} [organizer]; Yapeng Tian {Yapeng Tian Dblpbhgxeaca} [organizer]; Mingrui Liu [organizer]; Sayna Ebrahimi {Sayna Ebrahimi Dblpcahxhfie} [organizer]; Henry Gouk {Henry Gouk Dblpbhcxajed} [organizer]; Sarthak Maharana {Sarthak Maharana Dblpcjgxefgg} [organizer]

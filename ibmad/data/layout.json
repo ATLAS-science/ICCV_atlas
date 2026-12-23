@@ -1,4 +1,12 @@
 {
+ "name:alla-sheffer-dblpgfxdhdf": [
+  373.2,
+  0.0
+ ],
+ "name:andrew-fitzgibbon-dblpfxandrewwfitzgibbon": [
+  323.2,
+  186.6
+ ],
  "name:christian-theobalt-dblpffxddeg": [
   38.5,
   98.0
@@ -11,17 +19,53 @@
   -6.1,
   4.6
  ],
+ "name:emanuele-rodola-dblpfexieab": [
+  186.6,
+  323.2
+ ],
  "name:emel-kupcu-dblpcbdxeagd": [
   200.0,
   25.6
+ ],
+ "name:fiora-pirri-dblppxfiorapirri": [
+  0.0,
+  373.2
  ],
  "name:franziska-mueller-dblpbgjxehgjyb": [
   -82.0,
   75.0
  ],
+ "name:hao-li": [
+  -186.6,
+  323.2
+ ],
+ "name:lourdes-agapito-dblphaxdgjh": [
+  -323.2,
+  186.6
+ ],
+ "name:marco-fratarcangeli-dblpfcxdeg": [
+  -373.2,
+  0.0
+ ],
+ "name:matan-sela-dblpbhcxiead": [
+  -323.2,
+  -186.6
+ ],
+ "name:michael-bronstein-dblpahxcggi": [
+  -186.6,
+  -323.2
+ ],
+ "name:niloy-mitra-dblpefxbfhf": [
+  -0.0,
+  -373.2
+ ],
  "name:oleksandr-sotnychenko-dblpbjaxheje": [
   96.8,
   -9.5
+ ],
+ "name:silvia-zuffi-dblpbexbhje": [
+  186.6,
+  -323.2
  ],
  "name:somenath-das-dblpeexffhe": [
   162.4,
@@ -34,6 +78,10 @@
  "name:suchendra-m-bhandarkar-dblpbxsuchendrambhandarkar": [
   275.5,
   126.0
+ ],
+ "name:valsamis-ntouskos-dblpaixbbede": [
+  323.2,
+  -186.6
  ],
  "name:yucel-yemez-dblpyxyucelyemez": [
   313.1,

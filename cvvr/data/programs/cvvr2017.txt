@@ -1,0 +1,15 @@
+# CV4VR 2017, held with ICCV 2017
+# source: https://iccv2017.thecvf.com/files/ICCV_2017_Workshops_Tutorials.pdf (read 2026-12-23)
+# GAP: the programme names no papers of this workshop, and the books of the conference have none.
+@session Talks and panels |
+@invited Invited talk | Brian Cabral {Brian Cabral Dblphjxgfhf}
+@invited Invited talk | Michael Goesele {Michael Goesele Dblpjexbae}
+@invited Invited talk | Brian Curless {Brian Curless Dblpcxbriancurless}
+@invited Invited talk | Tom Funkhouser {Tom Funkhouser Dblpfxtafunkhouser}
+@invited Invited talk | Amir Zamir {Amir Zamir Dblphgxigba}
+@invited Invited talk | Yasutaka Furukawa {Yasutaka Furukawa Dblpdhxbhca}
+@invited Invited talk | Andrew Davison {Andrew Davison Dblpdxandrewjdavison}
+@invited Invited talk | Richard Newcombe {Richard Newcombe Dblpdfxfdec}
+@invited Invited talk | Marc Pollefeys {Marc Pollefeys Dblppxmarcpollefeys}
+@session Organizers |
+@talk Organizing committee | Frank Dellaert {Frank Dellaert Dblpdxfrankdellaert} [organizer]; Richard Newcombe {Richard Newcombe Dblpdfxfdec} [organizer]

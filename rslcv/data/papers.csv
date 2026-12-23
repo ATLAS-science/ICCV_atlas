@@ -11,7 +11,7 @@ edition,year,kind,title,people,session,track,programme
 1,2015,paper,Multi-resolution Dynamic Mode Decomposition for Foreground/Background Separation and Object Tracking,J. Nathan Kutz; Xing Fu; Steven L. Brunton; N. Benjamin Erichson,,,rslcv2015.txt
 1,2015,paper,Background Subtraction via Superpixel-Based Online Matrix Decomposition with Structured Foreground Constraints,Sajid Javed; Seon Ho Oh; Andrews Sobral; Thierry Bouwmans; Soon Ki Jung,,,rslcv2015.txt
 1,2015,paper,Adaptive Low Rank Approximation for Tensors,Xiaofei Wang; Carmeliza Navasca,,,rslcv2015.txt
-1,2015,paper,Online Stochastic Tensor Decomposition for Background Subtraction in Multispectral Video Sequences,Andrews Sobral; Sajid Javed; Soon Ki Jung; Thierry Bouwmans; El-hadi Zahzah,,,rslcv2015.txt
+1,2015,paper,Online Stochastic Tensor Decomposition for Background Subtraction in Multispectral Video Sequences,Andrews Sobral; Sajid Javed; Soon Ki Jung; Thierry Bouwmans; El-Hadi Zahzah,,,rslcv2015.txt
 2,2017,paper,Learning Robust Representations for Computer Vision,Peng Zheng; Aleksandr Y. Aravkin; Jayaraman J. Thiagarajan; Karthikeyan Natesan Ramamurthy,,,rslcv2017.txt
 2,2017,paper,Variational Robust Subspace Clustering with Mean Update Algorithm,Sergej Dogadov; Andrés R. Masegosa; Shinichi Nakajima,,,rslcv2017.txt
 2,2017,paper,Manifold Constrained Low-Rank Decomposition,Chen Chen; Baochang Zhang; Alessio Del Bue; Vittorio Murino,,,rslcv2017.txt
@@ -19,12 +19,19 @@ edition,year,kind,title,people,session,track,programme
 2,2017,paper,Robust and Scalable Column/Row Sampling from Corrupted Big Data,Mostafa Rahmani; George K. Atia,,,rslcv2017.txt
 2,2017,paper,Fast Approximate Karhunen-Loève Transform for Three-Way Array Data,Hayato Itoh; Atsushi Imiya; Tomoya Sakai,,,rslcv2017.txt
 2,2017,paper,A Batch-Incremental Video Background Estimation Model Using Weighted Low-Rank Approximation of Matrices,Xin Li; Aritra Dutta; Peter Richtárik,,,rslcv2017.txt
-2,2017,paper,Panning and Jitter Invariant Incremental Principal Component Pursuit for Video Background Modeling,Paul Rodríguez; Gustavo Chau,,,rslcv2017.txt
+2,2017,paper,Panning and Jitter Invariant Incremental Principal Component Pursuit for Video Background Modeling,Paul Rodriguez; Gustavo Chau,,,rslcv2017.txt
 2,2017,paper,Weighted Low Rank Approximation for Background Estimation Problems,Xin Li; Aritra Dutta,,,rslcv2017.txt
 2,2017,paper,Dynamic Mode Decomposition for Background Modeling,Seth D. Pendergrass; Steven L. Brunton; J. Nathan Kutz; N. Benjamin Erichson; Travis Askham,,,rslcv2017.txt
 2,2017,paper,Background Subtraction via Fast Robust Matrix Completion,Behnaz Rezaei; Sarah Ostadabbas,,,rslcv2017.txt
 2,2017,paper,Compressed Singular Value Decomposition for Image and Video Processing,N. Benjamin Erichson; Steven L. Brunton; J. Nathan Kutz,,,rslcv2017.txt
 2,2017,paper,UHD Video Super-Resolution Using Low-Rank and Sparse Decomposition,Salehe Erfanian Ebadi; Valia Guerra-Ones; Ebroul Izquierdo,,,rslcv2017.txt
+2,2017,session,Talks and panels,,,,rslcv2017.txt
+2,2017,invited,Dynamic Robust PCA and Applications in Video Analytics,Namrata Vaswani,Talks and panels,,rslcv2017.txt
+2,2017,invited,Innovation Pursuit: A New Geometrical Approach for Subspace Clustering,George K. Atia,Talks and panels,,rslcv2017.txt
+2,2017,invited,Incremental Robust Principal Component Analysis for Video Background Modeling via Projections Onto the L1-Ball,Paul Rodriguez,Talks and panels,,rslcv2017.txt
+2,2017,invited,Dynamic Mode Decomposition for Background Modeling,J. Nathan Kutz,Talks and panels,,rslcv2017.txt
+2,2017,session,Organizers,,,,rslcv2017.txt
+2,2017,talk,Organizing committee,Thierry Bouwmans (organizer); Soon Ki Jung (organizer); Paul Rodriguez (organizer); Namrata Vaswani (organizer); René Vidal (organizer); Brendt Wohlberg (organizer); El-Hadi Zahzah (organizer),Organizers,,rslcv2017.txt
 3,2019,paper,Learning Disentangled Representations via Independent Subspaces,Maren Awiszus; Hanno Ackermann; Bodo Rosenhahn,,,rslcv2019.txt
 3,2019,paper,Uncalibrated Non-Rigid Factorisation by Independent Subspace Analysis,Sami Sebastian Brandt; Hanno Ackermann; Stella Grasshof,,,rslcv2019.txt
 3,2019,paper,"Robust Discrimination and Generation of Faces using Compact, Disentangled Embeddings",Björn Browatzki; Christian Wallraven,,,rslcv2019.txt
@@ -39,6 +46,8 @@ edition,year,kind,title,people,session,track,programme
 3,2019,paper,Complete Moving Object Detection in the Context of Robust Subspace Learning,Maryam Sultana; Arif Mahmood; Thierry Bouwmans; Soon Ki Jung,,,rslcv2019.txt
 3,2019,paper,Classifying and Comparing Approaches to Subspace Clustering with Missing Data,Connor Lane; Ron Boger; Chong You; Manolis C. Tsakiris; Benjamin D. Haeffele; René Vidal,,,rslcv2019.txt
 3,2019,paper,Adaptive Online k-Subspaces with Cooperative Re-Initialization,Connor Lane; Benjamin D. Haeffele; René Vidal,,,rslcv2019.txt
+3,2019,session,Organizers,,,,rslcv2019.txt
+3,2019,talk,Organizing committee,Thierry Bouwmans (organizer); Sajid Javed (organizer); Soon Ki Jung (organizer); Paul Rodriguez (organizer); Namrata Vaswani (organizer); René Vidal (organizer); Brendt Wohlberg (organizer); El-Hadi Zahzah (organizer),Organizers,,rslcv2019.txt
 4,2021,paper,Relaxations for Non-Separable Cardinality/Rank Penalties,Carl Olsson; Daniele Gerosa; Marcus Carlsson,,,rslcv2021.txt
 4,2021,paper,Double-Weighted Low-Rank Matrix Recovery Based on Rank Estimation,Zhengqin Xu; Huasong Xing; Shun Fang; Shiqian Wu; Shoulie Xie,,,rslcv2021.txt
 4,2021,paper,Background/Foreground Separation: Guided Attention based Adversarial Modeling (GAAM) versus Robust Subspace Learning Methods,Maryam Sultana; Arif Mahmood; Thierry Bouwmans; Muhammad Haris Khan; Soon Ki Jung,,,rslcv2021.txt

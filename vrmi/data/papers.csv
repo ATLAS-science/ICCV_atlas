@@ -17,3 +17,5 @@ edition,year,kind,title,people,session,track,programme
 1,2019,paper,Photometric Transformer Networks and Label Adjustment for Breast Density Prediction,Jaehwan Lee; Donggeun Yoo; Hyo-Eun Kim,,,vrmi2019.txt
 1,2019,paper,Branding - Fusion of Meta Data and Musculoskeletal Radiographs for Multi-Modal Diagnostic Recognition,Obioma Pelka; Felix Nensa; Christoph M. Friedrich,,,vrmi2019.txt
 1,2019,paper,WhiteNNer-Blind Image Denoising via Noise Whiteness Priors,Saeed Izadi; Zahra Mirikharaji; Mengliu Zhao; Ghassan Hamarneh,,,vrmi2019.txt
+1,2019,session,Organizers,,,,vrmi2019.txt
+1,2019,talk,Organizing committee,Hoo-Chang Shin (organizer); Kyunghyun Cho (organizer); Donggeun Yoo (organizer),Organizers,,vrmi2019.txt

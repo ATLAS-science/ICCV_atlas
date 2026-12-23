@@ -3,3 +3,5 @@ edition,year,kind,title,people,session,track,programme
 1,2025,paper,The Overlooked Value of Test-Time Reference Sets in Visual Place Recognition,Mubariz Zaffar; Liangliang Nan; Sebastian Scherer; Julian F. P. Kooij,,,crocodl2025.txt
 1,2025,paper,LightGlueStick: A Fast and Robust Glue for Joint Point-Line Matching,Aidyn Ubingazhibov; Rémi Pautrat; Iago Suárez; Shaohui Liu; Marc Pollefeys; Viktor Larsson,,,crocodl2025.txt
 1,2025,paper,Triangulation of 3D Target Points from Radar Range and Bearing Data,Magnus Oskarsson,,,crocodl2025.txt
+1,2025,session,Organizers,,,,crocodl2025.txt
+1,2025,talk,Organizing committee,Zuria Bauer (organizer); Hermann Blum (organizer); Mihai Dusmanu (organizer); Linfei Pan (organizer); Qunjie Zhou (organizer); Marc Pollefeys (organizer),Organizers,,crocodl2025.txt

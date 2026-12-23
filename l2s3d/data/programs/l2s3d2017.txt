@@ -1,0 +1,14 @@
+# L2S3D 2017, held with ICCV 2017
+# source: https://iccv2017.thecvf.com/files/ICCV_2017_Workshops_Tutorials.pdf (read 2026-12-23)
+# GAP: the programme names no papers of this workshop, and the books of the conference have none.
+@session Talks and panels |
+@keynote Keynote | Matthias Niessner {Matthias Niessner Dblpiexiccb}
+@keynote Keynote | Boqing Gong {Boqing Gong Dblpcjxhefh}
+@keynote Keynote | Thomas Brox {Thomas Brox Dblpjhxefig}
+@keynote Keynote | Kate Saenko {Kate Saenko Dblpiixchfe}
+@keynote Keynote | Jitendra Malik {Jitendra Malik Dblpfixcjee}
+@keynote Keynote | Thomas Funkhouser {Thomas Funkhouser Dblpfxtafunkhouser}
+@keynote Keynote | Andreas Geiger {Andreas Geiger Dblpeaxficfyb}
+@keynote Keynote | Jianxiong Xiao {Jianxiong Xiao Dblpfhxfcei}
+@session Organizers |
+@talk Organizing committee | Hao Su {Hao Su Dblpajxejefyb} [organizer]; Manolis Savva {Manolis Savva Dblpcbxjjce} [organizer]; Fisher Yu {Fisher Yu Dblpbbhxgdbe} [organizer]; Qixing Huang {Qixing Huang Dblpicxceb} [organizer]; Silvio Savarese {Silvio Savarese Dblpfaxdfhi} [organizer]; Leonidas Guibas {Leonidas Guibas Dblpgxleonidasjguibas} [organizer]; Thomas Funkhouser {Thomas Funkhouser Dblpfxtafunkhouser} [organizer]

@@ -22,6 +22,18 @@
  ],
  "people": [
   {
+   "id": "name:kwanghoon-sohn-dblpcbxcdhd",
+   "name": "Kwanghoon Sohn",
+   "aliases": [],
+   "dblp": [
+    "21/2373"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:ahsan-iqbal-dblpbidxgifa",
    "name": "Ahsan Iqbal",
    "aliases": [],
@@ -166,18 +178,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:kwanghoon-sohn-dblpcbxcdhd",
-   "name": "Kwanghoon Sohn",
-   "aliases": [],
-   "dblp": [
-    "21/2373"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:minsu-cho-dblpjdxehec",
    "name": "Minsu Cho",
    "aliases": [],
@@ -224,6 +224,54 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:karteek-alahari-dblpaxkarteekalahari",
+   "name": "Karteek Alahari",
+   "aliases": [],
+   "dblp": [
+    "a/KarteekAlahari"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kuk-jin-yoon-dblpecxfghh",
+   "name": "Kuk-Jin Yoon",
+   "aliases": [],
+   "dblp": [
+    "42/5677"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ming-hsuan-yang-dblphjxdhbb",
+   "name": "Ming-Hsuan Yang",
+   "aliases": [],
+   "dblp": [
+    "79/3711"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yale-song-dblpdbxjgag",
+   "name": "Yale Song",
+   "aliases": [],
+   "dblp": [
+    "31/9606"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -342,6 +390,50 @@
     {
      "id": "name:changliang-xu-dblpbdfxfbej",
      "as_printed": "Changliang Xu"
+    }
+   ]
+  },
+  {
+   "id": "coview2019:005",
+   "edition": 1,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "coview2019:006",
+   "edition": 1,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:kuk-jin-yoon-dblpecxfghh",
+     "as_printed": "Kuk-Jin Yoon",
+     "role": "organizer"
+    },
+    {
+     "id": "name:kwanghoon-sohn-dblpcbxcdhd",
+     "as_printed": "Kwanghoon Sohn",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ming-hsuan-yang-dblphjxdhbb",
+     "as_printed": "Ming-Hsuan Yang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:karteek-alahari-dblpaxkarteekalahari",
+     "as_printed": "Karteek Alahari",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yale-song-dblpdbxjgag",
+     "as_printed": "Yale Song",
+     "role": "organizer"
     }
    ]
   }

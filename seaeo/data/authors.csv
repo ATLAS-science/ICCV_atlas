@@ -1,4 +1,6 @@
 person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:david-b-lobell-dblpaaxbbdcc,David B. Lobell,David Lobell,1,0,0,0,0,1,0,2025,2025,2025,1,13,high,one spelling of the name
+name:xiaoyan-lu-dblpabxhhec,Xiaoyan Lu,,1,0,0,0,0,1,0,2025,2025,2025,1,15,high,one spelling of the name
 name:abhiroop-chatterjee-dblpdfexgdhb,Abhiroop Chatterjee,,1,0,0,0,0,0,0,2025,2025,2025,2,8,high,one spelling of the name
 name:adhemar-de-senneville-dblpebdxeeje,Adhemar de Senneville,,1,0,0,0,0,0,0,2025,2025,2025,6,1,high,one spelling of the name
 name:aladine-chetouani-dblpaaxhcgj,Aladine Chetouani,,1,0,0,0,0,0,0,2025,2025,2025,2,9,high,one spelling of the name
@@ -12,7 +14,6 @@ name:bin-luo-dblpdgxecfgyb,Bin Luo,,1,0,0,0,0,0,0,2025,2025,2025,6,2,high,one sp
 name:chang-liu-dblpfcxfhbgyig,Chang Liu,,1,0,0,0,0,0,0,2025,2025,2025,6,3,high,one spelling of the name
 name:chris-h-q-ding-dblpdxchqding,Chris H. Q. Ding,,1,0,0,0,0,0,0,2025,2025,2025,6,2,high,one spelling of the name
 name:csaba-benedek-dblpbfxdfhj,Csaba Benedek,,1,0,0,0,0,0,0,2025,2025,2025,6,3,high,one spelling of the name
-name:david-b-lobell-dblpaaxbbdcc,David B. Lobell,,1,0,0,0,0,0,0,2025,2025,2025,1,13,high,one spelling of the name
 name:douglas-morton-dblpecexhhff,Douglas Morton,,1,0,0,0,0,0,0,2025,2025,2025,3,7,high,one spelling of the name
 name:gabriel-guerra-trigo-dblpeahxgfea,Gabriel Guerra Trigo,,1,0,0,0,0,0,0,2025,2025,2025,4,5,high,one spelling of the name
 name:gabriele-facciolo-dblpbcxhcch,Gabriele Facciolo,,1,0,0,0,0,0,0,2025,2025,2025,6,1,high,one spelling of the name
@@ -69,8 +70,15 @@ name:vijaykrishnan-narayanan-dblpvxnarayananvijaykrishnan,Vijaykrishnan Narayana
 name:vishal-gaur-dblpdfxhcia,Vishal Gaur,,1,0,0,0,0,0,0,2025,2025,2025,6,4,high,one spelling of the name
 name:wei-lu-dblpjixggbdydc,Wei Lu,,1,0,0,0,0,0,0,2025,2025,2025,6,2,high,one spelling of the name
 name:xavier-bou-dblpcexjdbj,Xavier Bou,,1,0,0,0,0,0,0,2025,2025,2025,6,1,high,one spelling of the name
-name:xiaoyan-lu-dblpabxhhec,Xiaoyan Lu,,1,0,0,0,0,0,0,2025,2025,2025,1,15,high,one spelling of the name
 name:yahya-ibrahim-dblpgfxbhcg,Yahya Ibrahim,,1,0,0,0,0,0,0,2025,2025,2025,6,3,high,one spelling of the name
 name:yang-hong-dblphcxgiihyb,Yang Hong,,1,0,0,0,0,0,0,2025,2025,2025,7,0,high,one spelling of the name
 name:yixin-wen-dblpbedxaafj,Yixin Wen,,1,0,0,0,0,0,0,2025,2025,2025,7,0,high,one spelling of the name
 name:zhi-li-dblpedxdbggygg,Zhi Li,,1,0,0,0,0,0,0,2025,2025,2025,7,0,high,one spelling of the name
+name:gengchen-mai-dblpbfbxffid,Gengchen Mai,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:junjue-wang-dblpbegxabae,Junjue Wang,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:liangpei-zhang-dblpbcxeieg,Liangpei Zhang,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:marshall-burke-dblpbgjxjhfd,Marshall Burke,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:stefano-ermon-dblpehxibdf,Stefano Ermon,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:xinyu-dou-dblpbfgxicig,Xinyu Dou,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:yanfei-zhong-dblpcexcceh,Yanfei Zhong,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:zhuo-zheng-dblpcbhxeafa,Zhuo Zheng,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"

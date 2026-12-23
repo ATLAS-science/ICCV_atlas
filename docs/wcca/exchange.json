@@ -22,6 +22,20 @@
  ],
  "people": [
   {
+   "id": "name:young-joon-yoo-dblpbegxeadb",
+   "name": "Young Joon Yoo",
+   "aliases": [
+    "Youngjoon Yoo"
+   ],
+   "dblp": [
+    "146/4031"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:soyoung-lee-dblpihxedbc",
    "name": "Soyoung Lee",
    "aliases": [],
@@ -34,11 +48,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:young-joon-yoo-dblpbegxeadb",
-   "name": "Young Joon Yoo",
+   "id": "name:daiwon-hyun-dblpecixihha",
+   "name": "Daiwon Hyun",
    "aliases": [],
    "dblp": [
-    "146/4031"
+    "428/8770"
    ],
    "orcid": "",
    "affiliations": [],
@@ -46,11 +60,23 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:daiwon-hyun-dblpecixihha",
-   "name": "Daiwon Hyun",
+   "id": "name:nojun-kwak-dblpejxciag",
+   "name": "Nojun Kwak",
    "aliases": [],
    "dblp": [
-    "428/8770"
+    "49/2806"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:taehoon-kim-dblpbhxedag",
+   "name": "Taehoon Kim",
+   "aliases": [],
+   "dblp": [
+    "17/4306"
    ],
    "orcid": "",
    "affiliations": [],
@@ -262,18 +288,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:nojun-kwak-dblpejxciag",
-   "name": "Nojun Kwak",
-   "aliases": [],
-   "dblp": [
-    "49/2806"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:sabbir-ahmed-dblpdjxfajg",
    "name": "Sabbir Ahmed",
    "aliases": [],
@@ -382,18 +396,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:taehoon-kim-dblpbhxedag",
-   "name": "Taehoon Kim",
-   "aliases": [],
-   "dblp": [
-    "17/4306"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:wonhark-park-dblpdfgxcgje",
    "name": "Wonhark Park",
    "aliases": [],
@@ -464,6 +466,28 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:everine-jo",
+   "name": "Everine Jo",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sangdoo-yun-dblpbcexdaaj",
+   "name": "Sangdoo Yun",
+   "aliases": [],
+   "dblp": [
+    "124/3009"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -720,6 +744,55 @@
     {
      "id": "name:taehoon-kim-dblpbhxedag",
      "as_printed": "Taehoon Kim"
+    }
+   ]
+  },
+  {
+   "id": "wcca2025:010",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "wcca2025:011",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:taehoon-kim-dblpbhxedag",
+     "as_printed": "Taehoon Kim",
+     "role": "organizer"
+    },
+    {
+     "id": "name:daiwon-hyun-dblpecixihha",
+     "as_printed": "Daiwon Hyun",
+     "role": "organizer"
+    },
+    {
+     "id": "name:nojun-kwak-dblpejxciag",
+     "as_printed": "Nojun Kwak",
+     "role": "organizer"
+    },
+    {
+     "id": "name:young-joon-yoo-dblpbegxeadb",
+     "as_printed": "Youngjoon Yoo",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sangdoo-yun-dblpbcexdaaj",
+     "as_printed": "Sangdoo Yun",
+     "role": "organizer"
+    },
+    {
+     "id": "name:everine-jo",
+     "as_printed": "Everine Jo",
+     "role": "organizer"
     }
    ]
   }

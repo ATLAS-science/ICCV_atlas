@@ -512,6 +512,138 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aude-oliva-dblpjjxffdi",
+   "name": "Aude Oliva",
+   "aliases": [],
+   "dblp": [
+    "99/5538"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:bolei-zhou-dblpegxiagg",
+   "name": "Bolei Zhou",
+   "aliases": [],
+   "dblp": [
+    "46/8066"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:carl-vondrick-dblpcgxigba",
+   "name": "Carl Vondrick",
+   "aliases": [],
+   "dblp": [
+    "26/8610"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dan-gutfreund-dblpgxdangutfreund",
+   "name": "Dan Gutfreund",
+   "aliases": [],
+   "dblp": [
+    "g/DanGutfreund"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:david-harwath-dblpbcaxhbhh",
+   "name": "David Harwath",
+   "aliases": [],
+   "dblp": [
+    "120/7177"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dhiraj-joshi-dblpicxfdfb",
+   "name": "Dhiraj Joshi",
+   "aliases": [],
+   "dblp": [
+    "82/5351"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hang-zhou-dblpcgxdhahyj",
+   "name": "Hang Zhou",
+   "aliases": [],
+   "dblp": [
+    "26/3707-9"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kandan-ramakrishnan-dblpjaxbbddi",
+   "name": "Kandan Ramakrishnan",
+   "aliases": [],
+   "dblp": [
+    "90/11338"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mathew-monfort-dblpbgaxjjjb",
+   "name": "Mathew Monfort",
+   "aliases": [],
+   "dblp": [
+    "160/9991"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rogerio-feris-dblpfxrogerioschmidtferis",
+   "name": "Rogério Feris",
+   "aliases": [],
+   "dblp": [
+    "f/RogerioSchmidtFeris"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zhicheng-yan-dblpcfxhcjfyb",
+   "name": "Zhicheng Yan",
+   "aliases": [],
+   "dblp": [
+    "25/7295-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -766,6 +898,80 @@
     {
      "id": "name:elisenda-bou-balust-dblpbexjeci",
      "as_printed": "Elisenda Bou-Balust"
+    }
+   ]
+  },
+  {
+   "id": "mmvamtc2019:009",
+   "edition": 1,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "mmvamtc2019:010",
+   "edition": 1,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:dhiraj-joshi-dblpicxfdfb",
+     "as_printed": "Dhiraj Joshi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:mathew-monfort-dblpbgaxjjjb",
+     "as_printed": "Mathew Monfort",
+     "role": "organizer"
+    },
+    {
+     "id": "name:kandan-ramakrishnan-dblpjaxbbddi",
+     "as_printed": "Kandan Ramakrishnan",
+     "role": "organizer"
+    },
+    {
+     "id": "name:rogerio-feris-dblpfxrogerioschmidtferis",
+     "as_printed": "Rogério Feris",
+     "role": "organizer"
+    },
+    {
+     "id": "name:david-harwath-dblpbcaxhbhh",
+     "as_printed": "David Harwath",
+     "role": "organizer"
+    },
+    {
+     "id": "name:dan-gutfreund-dblpgxdangutfreund",
+     "as_printed": "Dan Gutfreund",
+     "role": "organizer"
+    },
+    {
+     "id": "name:carl-vondrick-dblpcgxigba",
+     "as_printed": "Carl Vondrick",
+     "role": "organizer"
+    },
+    {
+     "id": "name:bolei-zhou-dblpegxiagg",
+     "as_printed": "Bolei Zhou",
+     "role": "organizer"
+    },
+    {
+     "id": "name:hang-zhou-dblpcgxdhahyj",
+     "as_printed": "Hang Zhou",
+     "role": "organizer"
+    },
+    {
+     "id": "name:zhicheng-yan-dblpcfxhcjfyb",
+     "as_printed": "Zhicheng Yan",
+     "role": "organizer"
+    },
+    {
+     "id": "name:aude-oliva-dblpjjxffdi",
+     "as_printed": "Aude Oliva",
+     "role": "organizer"
     }
    ]
   }

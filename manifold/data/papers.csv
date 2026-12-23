@@ -4,3 +4,11 @@ edition,year,kind,title,people,session,track,programme
 1,2017,paper,Margin Based Semi-Supervised Elastic Embedding for Face Image Analysis,Fadi Dornaika; Youssof El Traboulsi,,,manifold2017.txt
 1,2017,paper,Coupled Manifold Learning for Retrieval Across Modalities,Anees Kazi; Sailesh Conjeti; Amin Katouzian; Nassir Navab,,,manifold2017.txt
 1,2017,paper,Learning Invariant Riemannian Geometric Representations Using Deep Nets,Suhas Lohit; Pavan K. Turaga,,,manifold2017.txt
+1,2017,session,Talks and panels,,,,manifold2017.txt
+1,2017,invited,Fitting Composite Bézier Curves on Manifolds and Their Applications in Computer Vision,Pierre Absil,Talks and panels,,manifold2017.txt
+1,2017,invited,Deep Structured Models for Visual Recognition,Cristian Sminchisescu,Talks and panels,,manifold2017.txt
+1,2017,invited,Infinite-Dimensional Covariance Operators and Their Applications in Computer Vision,Minh Ha Quang,Talks and panels,,manifold2017.txt
+1,2017,invited,Geometric Methods in Modeling Dynamical Phenomenon: Applications in Video Analysis,Pavan K. Turaga,Talks and panels,,manifold2017.txt
+1,2017,invited,Efficiently Training Bilinear Networks With Spectral Normalization Layers With Applications to Fine-Grained Recognition,Subhransu Maji,Talks and panels,,manifold2017.txt
+1,2017,session,Organizers,,,,manifold2017.txt
+1,2017,talk,Organizing committee,Mohamed Daoudi (organizer); Mehrtash Harandi (organizer); Vittorio Murino (organizer); Richard Hartley (organizer),Organizers,,manifold2017.txt

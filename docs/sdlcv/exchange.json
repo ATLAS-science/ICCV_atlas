@@ -22,6 +22,18 @@
  ],
  "people": [
   {
+   "id": "name:lei-huang-dblpbixbhgdybf",
+   "name": "Lei Huang",
+   "aliases": [],
+   "dblp": [
+    "18/1763-15"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:aashish-kumar-dblpcfexbjcb",
    "name": "Aashish Kumar",
    "aliases": [],
@@ -279,18 +291,6 @@
    "aliases": [],
    "dblp": [
     "163/5657"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:lei-huang-dblpbixbhgdybf",
-   "name": "Lei Huang",
-   "aliases": [],
-   "dblp": [
-    "18/1763-15"
    ],
    "orcid": "",
    "affiliations": [],
@@ -716,6 +716,138 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alan-l-yuille-dblpyxalanlyuille",
+   "name": "Alan L. Yuille",
+   "aliases": [],
+   "dblp": [
+    "y/AlanLYuille"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chaochao-lu-dblpbecxchja",
+   "name": "Chaochao Lu",
+   "aliases": [],
+   "dblp": [
+    "142/2790"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hongyang-li-dblpjfxieddyb",
+   "name": "Hongyang Li",
+   "aliases": [],
+   "dblp": [
+    "95/8433-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lizhong-zheng-dblpeexbhfd",
+   "name": "Lizhong Zheng",
+   "aliases": [],
+   "dblp": [
+    "44/1753"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mete-ozay-dblpcgxffbf",
+   "name": "Mete Ozay",
+   "aliases": [],
+   "dblp": [
+    "26/5515"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ping-luo-dblpfexejijyc",
+   "name": "Ping Luo",
+   "aliases": [],
+   "dblp": [
+    "54/4989-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:wenqi-shao-dblpcchxdbcc",
+   "name": "Wenqi Shao",
+   "aliases": [],
+   "dblp": [
+    "227/3122"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:wenyan-wu-dblpfhxbdibyf",
+   "name": "Wenyan Wu",
+   "aliases": [],
+   "dblp": [
+    "57/1381-5"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:xianfeng-gu-dblpgxxianfenggu",
+   "name": "Xianfeng Gu",
+   "aliases": [],
+   "dblp": [
+    "g/XianfengGu"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:xiaogang-wang-dblpjbxgcdgyb",
+   "name": "Xiaogang Wang",
+   "aliases": [],
+   "dblp": [
+    "91/6236-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yi-ma-dblpgjxbbbcyb",
+   "name": "Yi Ma",
+   "aliases": [],
+   "dblp": [
+    "69/1112-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -1098,6 +1230,85 @@
     {
      "id": "name:harikrishna-muralidhara-dblpcfexcagb",
      "as_printed": "Harikrishna Muralidhara"
+    }
+   ]
+  },
+  {
+   "id": "sdlcv2019:015",
+   "edition": 1,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "sdlcv2019:016",
+   "edition": 1,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:ping-luo-dblpfexejijyc",
+     "as_printed": "Ping Luo",
+     "role": "organizer"
+    },
+    {
+     "id": "name:mete-ozay-dblpcgxffbf",
+     "as_printed": "Mete Ozay",
+     "role": "organizer"
+    },
+    {
+     "id": "name:hongyang-li-dblpjfxieddyb",
+     "as_printed": "Hongyang Li",
+     "role": "organizer"
+    },
+    {
+     "id": "name:chaochao-lu-dblpbecxchja",
+     "as_printed": "Chaochao Lu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:lei-huang-dblpbixbhgdybf",
+     "as_printed": "Lei Huang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:wenqi-shao-dblpcchxdbcc",
+     "as_printed": "Wenqi Shao",
+     "role": "organizer"
+    },
+    {
+     "id": "name:xianfeng-gu-dblpgxxianfenggu",
+     "as_printed": "Xianfeng Gu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:alan-l-yuille-dblpyxalanlyuille",
+     "as_printed": "Alan L. Yuille",
+     "role": "organizer"
+    },
+    {
+     "id": "name:xiaogang-wang-dblpjbxgcdgyb",
+     "as_printed": "Xiaogang Wang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yi-ma-dblpgjxbbbcyb",
+     "as_printed": "Yi Ma",
+     "role": "organizer"
+    },
+    {
+     "id": "name:lizhong-zheng-dblpeexbhfd",
+     "as_printed": "Lizhong Zheng",
+     "role": "organizer"
+    },
+    {
+     "id": "name:wenyan-wu-dblpfhxbdibyf",
+     "as_printed": "Wenyan Wu",
+     "role": "organizer"
     }
    ]
   }

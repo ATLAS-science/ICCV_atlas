@@ -4,3 +4,5 @@ edition,year,kind,title,people,session,track,programme
 1,2025,paper,3DGS-to-PC: 3D Gaussian Splatting to Dense Point Clouds,Lewis A G. Stuart; Andrew Morton; Ian Stavness; Michael P. Pound,,,vast3d2025.txt
 1,2025,paper,MIRAGE: Unsupervised Single Image to Novel View Generation with Cross Attention Guidance,Llukman Cerkezi; Aram Davtyan; Sepehr Sameni; Paolo Favaro,,,vast3d2025.txt
 1,2025,paper,Adapting Stereo Vision from Objects to 3D Lunar Surface Reconstruction with the StereoLunar Dataset,Clementine Grethen; Simone Gasparini; Géraldine Morin; Jérémy Lebreton; Lucas Marti; Manuel Sanchez-Gestido,,,vast3d2025.txt
+1,2025,session,Organizers,,,,vast3d2025.txt
+1,2025,talk,Organizing committee,Yujiao Shi (organizer); Yuanbo Xiangli (organizer); Zuzana Kukelova (organizer); Bo Dai (organizer); Richard Hartley (organizer); Hongdong Li (organizer),Organizers,,vast3d2025.txt

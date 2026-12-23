@@ -22,7 +22,7 @@ The papers of 19 of the 20 conferences, from 1988 to 2025. The exact numbers of 
 From the programmes of the conferences: the sessions of 2003, 2009, 2017, 2019, 2023 and 2025, the session chairs of 2017 and
 2019, keynotes, panels and tutorials with their organizers.
 
-**Workshops**: 137 workshops that were held only together with ICCV (1998-2025) are atlases of their own, because each has its
+**Workshops**: 141 workshops that were held only together with ICCV (1998-2025) are atlases of their own, because each has its
 own organizers and programme committee: see the list in [WORKSHOPS.md](WORKSHOPS.md). Their papers are not counted as ICCV
 papers. Workshops that were also held with other conferences are in
 [CV-Workshops_atlas](https://github.com/ATLAS-science/CV-Workshops_atlas).
@@ -42,6 +42,10 @@ papers. Workshops that were also held with other conferences are in
   [2017](https://iccv2017.thecvf.com/files/ICCV_2017_Main_Conference.pdf) and
   [2019](https://iccv2019.thecvf.com/files/guides/ICCV_2019_Main_Conference.pdf), and the
   [table of contents](https://www.proceedings.com/content/007/007915webtoc.pdf) of the 2009 book; read on 2026-12-23.
+- The organizers and invited talks of the workshops: the printed guides of
+  [2017](https://iccv2017.thecvf.com/files/ICCV_2017_Workshops_Tutorials.pdf) and
+  [2019](https://iccv2019.thecvf.com/files/guides/ICCV_2019_Workshops_Tutorials.pdf) and the
+  [list of workshops of 2025](https://iccv.thecvf.com/virtual/2025/events/workshop).
 
 ## What is missing
 
@@ -49,7 +53,7 @@ papers. Workshops that were also held with other conferences are in
 - The programmes (sessions, session chairs, invited talks, tutorials) of 1988-2001, 2005, 2007 and 2011. Known only in part:
   2003 and 2009 (sessions without chairs), 2013 and 2015 (the keynote; no sessions), 2021 (the keynote and the panels),
   2023 and 2025 (no session chairs).
-- The programmes of the workshops: organizers and invited talks.
+- The programmes of the workshops: organizers are known for 2017, 2019 and 2025, invited talks only for 2017.
 - Workshops whose papers are not in the books of ICCV or in dblp. The books of 2007, 2009 and 2011 do not name the workshop
   of a paper: there the papers are told apart by their order, pages and topics.
 - Two short papers of 2019 whose workshop is not known (pages 4581-4586 of the book of the workshops).

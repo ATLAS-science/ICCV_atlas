@@ -30,3 +30,5 @@ edition,year,kind,title,people,session,track,programme
 1,2025,paper,SPIE: Semantic and Structural Post-Training of Image Editing Diffusion Models with AI Feedback,Elior Benarous; Yilun Du; Heng Yang,,,iccvfindings2025.txt
 1,2025,paper,LOCAL: Latent Orthonormal Contrastive Learning for Paired Image Classification,Fei Dou; Jin Lu; Tan Zhu; Jinbo Bi,,,iccvfindings2025.txt
 1,2025,paper,Tuning-Free Multi-Event Long Video Generation via Synchronized Coupled Sampling,Subin Kim; Seoung Wug Oh; Jui-Hsien Wang; Joon-Young Lee; Jinwoo Shin,,,iccvfindings2025.txt
+1,2025,session,Organizers,,,,iccvfindings2025.txt
+1,2025,talk,Organizing committee,Margrit Betke (organizer); Yonatan Bisk (organizer); Juan C. Caicedo (organizer); Grigorios Chrysos (organizer); Trevor Darrell (organizer); Deepti Ghadiyaram (organizer); Boqing Gong (organizer); Derek Hoiem (organizer); Ziwei Liu (organizer); Bryan Plummer (organizer); Anna Rohrbach (organizer); Bryan Russell (organizer); Kate Saenko (organizer); Humphrey Shi (organizer); Kevin Shih (organizer),Organizers,,iccvfindings2025.txt

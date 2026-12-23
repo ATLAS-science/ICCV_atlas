@@ -10,9 +10,13 @@ same: []
 different: []
 info:
 # dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:anima-anandkumar-dblpcfxbfcj, dblp: "25/1529"}
   - {id: name:baoyuan-liu-dblpbdfxejcc, dblp: "135/4922"}
+  - {id: name:furong-huang-dblphcxifbd, dblp: "72/8513"}
   - {id: name:hassan-foroosh-dblpffxbbbj, dblp: "55/1119"}
+  - {id: name:jean-kossaifi-dblpbffxghgg, dblp: "155/6766"}
   - {id: name:mahesh-subedar-dblpbexbdhi, dblp: "14/1378"}
+  - {id: name:mihalis-nicolaou-dblpdcxigbf, dblp: "32/8615"}
   - {id: name:min-wang-dblpbibxcgjf, dblp: "181/2695"}
   - {id: name:nilesh-a-ahuja-dblpggxbbdc, dblp: "66/1132"}
   - {id: name:omesh-tickoo-dblpicxcbhd, dblp: "82/2173"}
@@ -20,6 +24,7 @@ info:
   - {id: name:prashanth-kumar-g-dblpcbdxebbc, dblp: "213/4112"}
   - {id: name:rajiv-ranjan-sahay-dblpidxbjid, dblp: "83/1983"}
   - {id: name:stefanos-zafeiriou-dblpcfxbiif, dblp: "25/1885"}
+  - {id: name:vagelis-papalexakis-dblpeixjace, dblp: "48/9024"}
   - {id: name:vahan-hovhannisyan-dblpbgixigbb, dblp: "168/8611"}
   - {id: name:yannis-panagakis-dblpjjxidah, dblp: "99/8307"}
   - {id: name:yeongseon-lee-dblpijxhicc, dblp: "89/7822"}

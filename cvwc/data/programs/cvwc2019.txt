@@ -1,7 +1,8 @@
 # CVWC 2019, held with ICCV 2019
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://openaccess.thecvf.com/ICCV2019_workshops/ICCV2019_CVWC (which papers belong to the workshop; read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet (programme not read).
+# source: https://iccv2019.thecvf.com/files/guides/ICCV_2019_Workshops_Tutorials.pdf (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
 Count, Crop and Recognise: Fine-Grained Recognition in the Wild | Max Bain {Max Bain Dblpcejxchcj}; Arsha Nagrani {Arsha Nagrani Dblpcacxbjcc}; Daniel Schofield {Daniel Schofield Dblpcejxcieh}; Andrew Zisserman {Andrew Zisserman Dblpzxandrewzisserman}
 Geo-Aware Networks for Fine-Grained Recognition | Grace Chu {Grace Chu Dblpifxjajj}; Brian Potetz {Brian Potetz Dblpbdxcafa}; Weijun Wang {Weijun Wang Dblpecxfbc}; Andrew Howard {Andrew Howard Dblpbdjxajih}; Yang Song {Yang Song Dblpcexeehayj}; Fernando Brucher {Fernando Brucher Dblphfxhefg}; Thomas Leung {Thomas Leung Dblpdjxcfjd}; Hartwig Adam {Hartwig Adam Dblphfxjei}
 Great Ape Detection in Challenging Jungle Camera Trap Footage via Attention-Based Spatial and Temporal Feature Blending | Xinyu Yang {Xinyu Yang Dblpijxehdyd}; Majid Mirmehdi {Majid Mirmehdi Dblphjxcdhf}; Tilo Burghardt {Tilo Burghardt Dblpbfhxdgbc}
@@ -13,3 +14,5 @@ A Hybrid Approach to Tiger Re-Identification | Ankita Shukla {Ankita Shukla Dblp
 A Strong Baseline for Tiger Re-ID and its Bag of Tricks | Jiwen Yu {Jiwen Yu Dblpcfjxechh}; Haibo Su {Haibo Su Dblpghxeeeh}; Junnan Liu {Junnan Liu Dblpcagxifad}; Zhizheng Yang {Zhizheng Yang Dblpcfhxbbij}; Zhouyangzi Zhang {Zhouyangzi Zhang Dblpcgaxdbcj}; Yixin Zhu {Yixin Zhu Dblpjbxbbad}; Lu Yang {Lu Yang Dblpfixcijd}; Bingliang Jiao {Bingliang Jiao Dblpcdjxedff}
 Fast and Efficient Model for Real-Time Tiger Detection In The Wild | Orest Kupyn {Orest Kupyn Dblpcbaxbadd}; Dmitry Pranchuk {Dmitry Pranchuk Dblpceixhjca}
 Part-Pose Guided Amur Tiger Re-Identification | Cen Liu {Cen Liu Dblpcgaxdcjg}; Rong Zhang {Rong Zhang Dblpbdxfdggyh}; Lijun Guo {Lijun Guo Dblpdfxddgc}
+@session Organizers |
+@talk Organizing committee | Jianguo Li {Jianguo Li Dblphaxgcdhyc} [organizer]; Weiyao Lin {Weiyao Lin Dblpecxgajf} [organizer]; Hanlin Tang {Hanlin Tang Dblpbhjxddii} [organizer]; Greg Mori {Greg Mori Dblpmxgregmori} [organizer]; Joachim Denzler {Joachim Denzler Dblpdxjoachimdenzler} [organizer]

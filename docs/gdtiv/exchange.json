@@ -140,6 +140,78 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrew-melnik-dblpcbixffhb",
+   "name": "Andrew Melnik",
+   "aliases": [],
+   "dblp": [
+    "218/5571"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chen-geng-dblpbcgxhibbyb",
+   "name": "Chen Geng",
+   "aliases": [],
+   "dblp": [
+    "126/7811-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jiayi-liu-dblpajxcehyg",
+   "name": "Jiayi Liu",
+   "aliases": [],
+   "dblp": [
+    "09/247-6"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lei-ke-dblpcgxfccf",
+   "name": "Lei Ke",
+   "aliases": [],
+   "dblp": [
+    "26/5225"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:qirui-wu-dblpchbxdbdg",
+   "name": "Qirui Wu",
+   "aliases": [],
+   "dblp": [
+    "271/3136"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yujin-chen-dblpcbbxidfj",
+   "name": "Yujin Chen",
+   "aliases": [],
+   "dblp": [
+    "211/8359"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -214,6 +286,55 @@
     {
      "id": "name:vincent-lepetit-dblpiaxfffg",
      "as_printed": "Vincent Lepetit"
+    }
+   ]
+  },
+  {
+   "id": "gdtiv2025:003",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "gdtiv2025:004",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:andrew-melnik-dblpcbixffhb",
+     "as_printed": "Andrew Melnik",
+     "role": "organizer"
+    },
+    {
+     "id": "name:chen-geng-dblpbcgxhibbyb",
+     "as_printed": "Chen Geng",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yujin-chen-dblpcbbxidfj",
+     "as_printed": "Yujin Chen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:lei-ke-dblpcgxfccf",
+     "as_printed": "Lei Ke",
+     "role": "organizer"
+    },
+    {
+     "id": "name:qirui-wu-dblpchbxdbdg",
+     "as_printed": "Qirui Wu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jiayi-liu-dblpajxcehyg",
+     "as_printed": "Jiayi Liu",
+     "role": "organizer"
     }
    ]
   }

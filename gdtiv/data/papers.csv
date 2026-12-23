@@ -2,3 +2,5 @@ edition,year,kind,title,people,session,track,programme
 1,2025,paper,3D Gaussian Representations with Motion Trajectory Field for Monocular Dynamic Scene Reconstruction,Xuesong Li; Lars Petersson; Vivien Rolland,,,gdtiv2025.txt
 1,2025,paper,Improving Viewpoint Consistency in 3D Generation via Structure Feature and CLIP Guidance,Qing Zhang; Jinguang Tong; Jing Zhang; Jie Hong; Xuesong Li,,,gdtiv2025.txt
 1,2025,paper,Articulated Object Understanding from a Single Video Sequence,Arslan Artykov; Clémentin Boittiaux; Vincent Lepetit,,,gdtiv2025.txt
+1,2025,session,Organizers,,,,gdtiv2025.txt
+1,2025,talk,Organizing committee,Andrew Melnik (organizer); Chen Geng (organizer); Yujin Chen (organizer); Lei Ke (organizer); Qirui Wu (organizer); Jiayi Liu (organizer),Organizers,,gdtiv2025.txt

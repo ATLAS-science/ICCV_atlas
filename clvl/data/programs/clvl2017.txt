@@ -1,0 +1,10 @@
+# CLVL 2017, held with ICCV 2017
+# source: https://iccv2017.thecvf.com/files/ICCV_2017_Workshops_Tutorials.pdf (read 2026-12-23)
+# GAP: the programme names no papers of this workshop, and the books of the conference have none.
+@session Talks and panels |
+@keynote Keynote | Larry Zitnick {Larry Zitnick Dblpbaxgiii}
+@keynote Keynote | Antonio Torralba {Antonio Torralba Dblptxantoniobtorralba}
+@invited Invited talk | Dhruv Batra {Dhruv Batra Dblpghxgfig}
+@invited Invited talk | Sanja Fidler {Sanja Fidler Dblpaixggah}
+@session Organizers |
+@talk Organizing committee | Mohamed Elhoseiny [organizer]; Devi Parikh {Devi Parikh Dblpgexcbcb} [organizer]; Leonid Sigal {Leonid Sigal Dblpajxejjb} [organizer]; Manohar Paluri {Manohar Paluri Dblpbbgxihjd} [organizer]; Ahmed Elgammal {Ahmed Elgammal Dblpexahmedmelgammal} [organizer]; Ishan Misra {Ishan Misra Dblpbcxbajfe} [organizer]; Justin Johnson {Justin Johnson Dblpaexddjgyb} [organizer]; Ting-Hao Kenneth Huang {Ting-Hao Kenneth Huang Dblpcbfxefib} [organizer]; Frank O Ferraro {Frank O Ferraro Dblpjdxbahib} [organizer]; Margaret Mitchell {Margaret Mitchell Dblpfgxcifg} [organizer]

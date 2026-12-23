@@ -73,18 +73,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:sajid-javed-dblpbedxcjgb",
-   "name": "Sajid Javed",
-   "aliases": [],
-   "dblp": [
-    "143/2961"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:soon-ki-jung-dblpigxeggi",
    "name": "Soon Ki Jung",
    "aliases": [],
@@ -97,11 +85,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:carl-olsson-dblpghxfeij",
-   "name": "Carl Olsson",
+   "id": "name:sajid-javed-dblpbedxcjgb",
+   "name": "Sajid Javed",
    "aliases": [],
    "dblp": [
-    "67/5489"
+    "143/2961"
    ],
    "orcid": "",
    "affiliations": [],
@@ -114,6 +102,18 @@
    "aliases": [],
    "dblp": [
     "74/1516"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:carl-olsson-dblpghxfeij",
+   "name": "Carl Olsson",
+   "aliases": [],
+   "dblp": [
+    "67/5489"
    ],
    "orcid": "",
    "affiliations": [],
@@ -313,6 +313,48 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:paul-rodriguez-dblpbcaxhbfc",
+   "name": "Paul Rodriguez",
+   "aliases": [
+    "Paul Rodríguez"
+   ],
+   "dblp": [
+    "120/7152"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:el-hadi-zahzah-dblpgjxcddj",
+   "name": "El-Hadi Zahzah",
+   "aliases": [
+    "El-hadi Zahzah"
+   ],
+   "dblp": [
+    "69/2339"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:george-atia-dblpaexfdhg",
+   "name": "George K. Atia",
+   "aliases": [
+    "George Atia"
+   ],
+   "dblp": [
+    "04/5376"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:aleksandr-y-aravkin-dblpifxbafeb",
    "name": "Aleksandr Y. Aravkin",
    "aliases": [],
@@ -493,18 +535,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:el-hadi-zahzah-dblpgjxcddj",
-   "name": "El-hadi Zahzah",
-   "aliases": [],
-   "dblp": [
-    "69/2339"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:eli-saber-dblpefxedb",
    "name": "Eli Saber",
    "aliases": [],
@@ -570,18 +600,6 @@
    "aliases": [],
    "dblp": [
     "01/7013"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:george-k-atia-dblpaexfdhg",
-   "name": "George K. Atia",
-   "aliases": [],
-   "dblp": [
-    "04/5376"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1129,18 +1147,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:paul-rodriguez-dblpbcaxhbfc",
-   "name": "Paul Rodríguez",
-   "aliases": [],
-   "dblp": [
-    "120/7152"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:peng-zheng-dblpcfxbiiiyc",
    "name": "Peng Zheng",
    "aliases": [],
@@ -1607,6 +1613,30 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:namrata-vaswani-dblpvxnamratavaswani",
+   "name": "Namrata Vaswani",
+   "aliases": [],
+   "dblp": [
+    "v/NamrataVaswani"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:brendt-wohlberg-dblpefxfeda",
+   "name": "Brendt Wohlberg",
+   "aliases": [],
+   "dblp": [
+    "45/5430"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -2045,7 +2075,7 @@
      "as_printed": "Mostafa Rahmani"
     },
     {
-     "id": "name:george-k-atia-dblpaexfdhg",
+     "id": "name:george-atia-dblpaexfdhg",
      "as_printed": "George K. Atia"
     }
    ]
@@ -2219,6 +2249,125 @@
     {
      "id": "name:ebroul-izquierdo-dblpdbxijd",
      "as_printed": "Ebroul Izquierdo"
+    }
+   ]
+  },
+  {
+   "id": "rslcv2017:013",
+   "edition": 2,
+   "year": 2017,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "rslcv2017:014",
+   "edition": 2,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Dynamic Robust PCA and Applications in Video Analytics",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:namrata-vaswani-dblpvxnamratavaswani",
+     "as_printed": "Namrata Vaswani"
+    }
+   ]
+  },
+  {
+   "id": "rslcv2017:015",
+   "edition": 2,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Innovation Pursuit: A New Geometrical Approach for Subspace Clustering",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:george-atia-dblpaexfdhg",
+     "as_printed": "George Atia"
+    }
+   ]
+  },
+  {
+   "id": "rslcv2017:016",
+   "edition": 2,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Incremental Robust Principal Component Analysis for Video Background Modeling via Projections Onto the L1-Ball",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:paul-rodriguez-dblpbcaxhbfc",
+     "as_printed": "Paul Rodriguez"
+    }
+   ]
+  },
+  {
+   "id": "rslcv2017:017",
+   "edition": 2,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Dynamic Mode Decomposition for Background Modeling",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:j-nathan-kutz-dblphexbfbg",
+     "as_printed": "J. Nathan Kutz"
+    }
+   ]
+  },
+  {
+   "id": "rslcv2017:018",
+   "edition": 2,
+   "year": 2017,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "rslcv2017:019",
+   "edition": 2,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:thierry-bouwmans-dblpeixfdgh",
+     "as_printed": "Thierry Bouwmans",
+     "role": "organizer"
+    },
+    {
+     "id": "name:soon-ki-jung-dblpigxeggi",
+     "as_printed": "Soon Ki Jung",
+     "role": "organizer"
+    },
+    {
+     "id": "name:paul-rodriguez-dblpbcaxhbfc",
+     "as_printed": "Paul Rodriguez",
+     "role": "organizer"
+    },
+    {
+     "id": "name:namrata-vaswani-dblpvxnamratavaswani",
+     "as_printed": "Namrata Vaswani",
+     "role": "organizer"
+    },
+    {
+     "id": "name:rene-vidal-dblpvxrenevidal",
+     "as_printed": "René Vidal",
+     "role": "organizer"
+    },
+    {
+     "id": "name:brendt-wohlberg-dblpefxfeda",
+     "as_printed": "Brendt Wohlberg",
+     "role": "organizer"
+    },
+    {
+     "id": "name:el-hadi-zahzah-dblpgjxcddj",
+     "as_printed": "El-Hadi Zahzah",
+     "role": "organizer"
     }
    ]
   },
@@ -2543,6 +2692,65 @@
     {
      "id": "name:rene-vidal-dblpvxrenevidal",
      "as_printed": "René Vidal"
+    }
+   ]
+  },
+  {
+   "id": "rslcv2019:014",
+   "edition": 3,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "rslcv2019:015",
+   "edition": 3,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:thierry-bouwmans-dblpeixfdgh",
+     "as_printed": "Thierry Bouwmans",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sajid-javed-dblpbedxcjgb",
+     "as_printed": "Sajid Javed",
+     "role": "organizer"
+    },
+    {
+     "id": "name:soon-ki-jung-dblpigxeggi",
+     "as_printed": "Soon Ki Jung",
+     "role": "organizer"
+    },
+    {
+     "id": "name:paul-rodriguez-dblpbcaxhbfc",
+     "as_printed": "Paul Rodriguez",
+     "role": "organizer"
+    },
+    {
+     "id": "name:namrata-vaswani-dblpvxnamratavaswani",
+     "as_printed": "Namrata Vaswani",
+     "role": "organizer"
+    },
+    {
+     "id": "name:rene-vidal-dblpvxrenevidal",
+     "as_printed": "René Vidal",
+     "role": "organizer"
+    },
+    {
+     "id": "name:brendt-wohlberg-dblpefxfeda",
+     "as_printed": "Brendt Wohlberg",
+     "role": "organizer"
+    },
+    {
+     "id": "name:el-hadi-zahzah-dblpgjxcddj",
+     "as_printed": "El-Hadi Zahzah",
+     "role": "organizer"
     }
    ]
   },

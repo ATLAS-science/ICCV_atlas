@@ -596,6 +596,76 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arnab-dhua-dblpjgxchga",
+   "name": "Arnab Dhua",
+   "aliases": [],
+   "dblp": [
+    "96/2760"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:douglas-gray-dblphixchib",
+   "name": "Douglas Gray",
+   "aliases": [],
+   "dblp": [
+    "78/2781"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rene-vidal-dblpvxrenevidal",
+   "name": "Rene Vidal",
+   "aliases": [],
+   "dblp": [
+    "v/ReneVidal"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shengsheng-qian-dblpbdixecej",
+   "name": "Shengsheng Qian",
+   "aliases": [],
+   "dblp": [
+    "138/4249"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:xin-wang",
+   "name": "Xin Wang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:xinliang-zhu-dblpbgaxjjgi",
+   "name": "Xinliang Zhu",
+   "aliases": [],
+   "dblp": [
+    "160/9968"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -898,6 +968,55 @@
     {
      "id": "name:shuwu-zhang-dblpadxcdag",
      "as_printed": "Shuwu Zhang"
+    }
+   ]
+  },
+  {
+   "id": "mrr2025:011",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "mrr2025:012",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:xinliang-zhu-dblpbgaxjjgi",
+     "as_printed": "Xinliang Zhu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:arnab-dhua-dblpjgxchga",
+     "as_printed": "Arnab Dhua",
+     "role": "organizer"
+    },
+    {
+     "id": "name:shengsheng-qian-dblpbdixecej",
+     "as_printed": "Shengsheng Qian",
+     "role": "organizer"
+    },
+    {
+     "id": "name:xin-wang",
+     "as_printed": "Xin Wang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:rene-vidal-dblpvxrenevidal",
+     "as_printed": "Rene Vidal",
+     "role": "organizer"
+    },
+    {
+     "id": "name:douglas-gray-dblphixchib",
+     "as_printed": "Douglas Gray",
+     "role": "organizer"
     }
    ]
   }

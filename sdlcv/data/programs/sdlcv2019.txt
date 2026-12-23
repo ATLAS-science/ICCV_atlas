@@ -1,7 +1,8 @@
 # SDL-CV 2019, held with ICCV 2019
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://openaccess.thecvf.com/ICCV2019_workshops/ICCV2019_SDL-CV (which papers belong to the workshop; read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet (programme not read).
+# source: https://iccv2019.thecvf.com/files/guides/ICCV_2019_Workshops_Tutorials.pdf (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
 Squeezed Bilinear Pooling for Fine-Grained Visual Categorization | Qiyu Liao {Qiyu Liao Dblpbdgxfeje}; Dadong Wang {Dadong Wang Dblpagxcbig}; Hamish Holewa {Hamish Holewa Dblpbhexchjd}; Min Xu {Min Xu Dblpajxayb}
 Learning to Find Correlated Features by Maximizing Information Flow in Convolutional Neural Networks | Wei Shen {Wei Shen Dblphbxdgjc}; Fei Li {Fei Li Dblpihxdfdeyf}; Rujie Liu {Rujie Liu Dblpbixbdfd}
 Exploring Dynamic Routing As A Pooling Layer | Lei Zhao {Lei Zhao Dblpihxhde}; Lei Huang {Lei Huang Dblpbixbhgdybf}
@@ -17,3 +18,5 @@ OpenVINO Deep Learning Workbench: Comprehensive Analysis and Tuning of Neural Ne
 Stochastic Relational Network | Kang Min Yoo {Kang Min Yoo Dblpbgdxfgfh}; Hyun Soo Jo {Hyun Soo Jo Dblpcgaxchdb}; Hanbit Lee {Hanbit Lee Dblpbgixbbed}; Jeeseung Han {Jeeseung Han Dblpcebxehei}; Sang-goo Lee {Sang-goo Lee Dblpghxffbb}
 On the Geometry of Rectifier Convolutional Neural Networks | Matteo Gamba {Matteo Gamba Dblpcgaxddci}; Hossein Azizpour {Hossein Azizpour Dblpbbjxbdch}; Stefan Carlsson {Stefan Carlsson Dblpbhxhaj}; Mårten Björkman {Mårten Björkman Dblpffxghib}
 Attack Agnostic Statistical Method for Adversarial Detection | Sambuddha Saha {Sambuddha Saha Dblpcfexcbbi}; Aashish Kumar {Aashish Kumar Dblpcfexbjcb}; Pratyush Sahay {Pratyush Sahay Dblpbcgxaijj}; George Jose {George Jose Dblpcfexcbdg}; Srinivas S. Kruthiventi {Srinivas S. Kruthiventi Dblpbgcxgbid}; Harikrishna Muralidhara {Harikrishna Muralidhara Dblpcfexcagb}
+@session Organizers |
+@talk Organizing committee | Ping Luo {Ping Luo Dblpfexejijyc} [organizer]; Mete Ozay {Mete Ozay Dblpcgxffbf} [organizer]; Hongyang Li {Hongyang Li Dblpjfxieddyb} [organizer]; Chaochao Lu {Chaochao Lu Dblpbecxchja} [organizer]; Lei Huang {Lei Huang Dblpbixbhgdybf} [organizer]; Wenqi Shao {Wenqi Shao Dblpcchxdbcc} [organizer]; Xianfeng Gu {Xianfeng Gu Dblpgxxianfenggu} [organizer]; Alan L. Yuille {Alan L. Yuille Dblpyxalanlyuille} [organizer]; Xiaogang Wang {Xiaogang Wang Dblpjbxgcdgyb} [organizer]; Yi Ma {Yi Ma Dblpgjxbbbcyb} [organizer]; Lizhong Zheng {Lizhong Zheng Dblpeexbhfd} [organizer]; Wenyan Wu {Wenyan Wu Dblpfhxbdibyf} [organizer]

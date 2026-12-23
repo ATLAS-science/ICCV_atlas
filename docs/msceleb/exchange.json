@@ -368,6 +368,78 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lei-zhang-dblpzxleizhang",
+   "name": "Lei Zhang",
+   "aliases": [],
+   "dblp": [
+    "z/LeiZhang"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rong-xiao-dblphfxffgayd",
+   "name": "Rong Xiao",
+   "aliases": [],
+   "dblp": [
+    "75/5560-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:xiaogang-wang-dblpjbxgcdgyb",
+   "name": "Xiaogang Wang",
+   "aliases": [],
+   "dblp": [
+    "91/6236-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yafeng-deng-dblpcjxbgbf",
+   "name": "Yafeng Deng",
+   "aliases": [],
+   "dblp": [
+    "29/1615"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yandong-guo-dblpcixechc",
+   "name": "Yandong Guo",
+   "aliases": [],
+   "dblp": [
+    "28/4272"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yuxiao-hu-dblpgjxeacayb",
+   "name": "Yuxiao Hu",
+   "aliases": [],
+   "dblp": [
+    "69/4020-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -572,6 +644,82 @@
     {
      "id": "name:hyunjung-shim-dblphcxegca",
      "as_printed": "Hyunjung Shim"
+    }
+   ]
+  },
+  {
+   "id": "msceleb2017:006",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "msceleb2017:007",
+   "edition": 1,
+   "year": 2017,
+   "kind": "keynote",
+   "title": "Story After Surpassing Human Eyes' Performance: From Academia to Industrial Applications",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:xiaogang-wang-dblpjbxgcdgyb",
+     "as_printed": "Xiaogang Wang"
+    }
+   ]
+  },
+  {
+   "id": "msceleb2017:008",
+   "edition": 1,
+   "year": 2017,
+   "kind": "keynote",
+   "title": "Toward Reliable Face Recognition System",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:yafeng-deng-dblpcjxbgbf",
+     "as_printed": "Yafeng Deng"
+    }
+   ]
+  },
+  {
+   "id": "msceleb2017:009",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "msceleb2017:010",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:yandong-guo-dblpcixechc",
+     "as_printed": "Yandong Guo",
+     "role": "organizer"
+    },
+    {
+     "id": "name:lei-zhang-dblpzxleizhang",
+     "as_printed": "Lei Zhang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yuxiao-hu-dblpgjxeacayb",
+     "as_printed": "Yuxiao Hu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:rong-xiao-dblphfxffgayd",
+     "as_printed": "Rong Xiao",
+     "role": "organizer"
     }
    ]
   }

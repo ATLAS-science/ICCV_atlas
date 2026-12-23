@@ -14,3 +14,5 @@ edition,year,kind,title,people,session,track,programme
 1,2019,paper,Free-Lunch Saliency via Attention in Atari Agents,Dmitry Nikulin; Anastasia Ianina; Vladimir Aliev; Sergey I. Nikolenko,,,vxai2019.txt
 1,2019,paper,Interpreting Undesirable Pixels for Image Classification on Black-Box Models,Sin-Han Kang; Honggyu Jung; Seong-Whan Lee,,,vxai2019.txt
 1,2019,paper,Class Feature Pyramids for Video Explanation,Alexandros Stergiou; Georgios Kapidis; Grigorios Kalliatakis; Christos Chrysoulas; Ronald Poppe; Remco C. Veltkamp,,,vxai2019.txt
+1,2019,session,Organizers,,,,vxai2019.txt
+1,2019,talk,Organizing committee,Jaesik Choi (organizer); Seong-Whan Lee (organizer); Klaus-Robert Müller (organizer); Seongju Hwang (organizer); Bohyung Han (organizer); David Bau (organizer); Ludwig Schubert (organizer); Yong Man Ro (organizer),Organizers,,vxai2019.txt

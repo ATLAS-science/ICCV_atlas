@@ -1,8 +1,20 @@
 # Articulated Objects 2017, held with ICCV 2017
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://openaccess.thecvf.com/ICCV2017_workshops/ICCV2017_W19 (which papers belong to the workshop; read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet (programme not read).
+# source: https://iccv2017.thecvf.com/files/ICCV_2017_Workshops_Tutorials.pdf (read 2026-12-23)
+# GAP: no sessions of papers and no session chairs.
 # front matter or no authors, left out: MoFA: Model-Based Deep Convolutional Face Autoencoder for Unsupervised Monocular Reconstruction
 Local Geometry Inclusive Global Shape Representation | Somenath Das {Somenath Das Dblpeexffhe}; Suchendra M. Bhandarkar {Suchendra M. Bhandarkar Dblpbxsuchendrambhandarkar}
 Reliable Isometric Point Correspondence from Depth | Emel Küpçü {Emel Küpçü Dblpcbdxeagd}; Yucel Yemez {Yucel Yemez Dblpyxyucelyemez}
 Real-Time Hand Tracking Under Occlusion from an Egocentric RGB-D Sensor | Franziska Mueller {Franziska Mueller Dblpbgjxehgjyb}; Dushyant Mehta {Dushyant Mehta Dblpbhhxihjb}; Oleksandr Sotnychenko {Oleksandr Sotnychenko Dblpbjaxheje}; Srinath Sridhar {Srinath Sridhar Dblphixbegdyc}; Dan Casas {Dan Casas Dblpaaxbadjg}; Christian Theobalt {Christian Theobalt Dblpffxddeg}
+@session Talks and panels |
+@invited Invited talk | Hao Li
+@invited Invited talk | Lourdes Agapito {Lourdes Agapito Dblphaxdgjh}
+@invited A New Background Term for Model Fitting With Smooth Surfaces | Andrew Fitzgibbon {Andrew Fitzgibbon Dblpfxandrewwfitzgibbon}
+@invited Factoring Scene Elements in Cluttered Environments | Niloy Mitra {Niloy Mitra Dblpefxbfhf}
+@invited Facial Geometry Reconstruction: From Axiomatic to Learning Methodologies | Matan Sela {Matan Sela Dblpbhcxiead}
+@invited Invited talk | Alla Sheffer {Alla Sheffer Dblpgfxdhdf}
+@invited Modeling the 3D Shape of Animals | Silvia Zuffi {Silvia Zuffi Dblpbexbhje}
+@invited Interactive Deformable Dynamic Geometries | Marco Fratarcangeli {Marco Fratarcangeli Dblpfcxdeg}
+@session Organizers |
+@talk Organizing committee | Valsamis Ntouskos {Valsamis Ntouskos Dblpaixbbede} [organizer]; Emanuele Rodolà {Emanuele Rodolà Dblpfexieab} [organizer]; Fiora Pirri {Fiora Pirri Dblppxfiorapirri} [organizer]; Michael Bronstein {Michael Bronstein Dblpahxcggi} [organizer]

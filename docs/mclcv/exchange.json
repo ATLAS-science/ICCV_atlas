@@ -80,6 +80,76 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:henry-gouk-dblpbhcxajed",
+   "name": "Henry Gouk",
+   "aliases": [],
+   "dblp": [
+    "172/0943"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mingrui-liu",
+   "name": "Mingrui Liu",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sarthak-maharana-dblpcjgxefgg",
+   "name": "Sarthak Maharana",
+   "aliases": [],
+   "dblp": [
+    "296/4566"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sayna-ebrahimi-dblpcahxhfie",
+   "name": "Sayna Ebrahimi",
+   "aliases": [],
+   "dblp": [
+    "207/7584"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yapeng-tian-dblpbhgxeaca",
+   "name": "Yapeng Tian",
+   "aliases": [],
+   "dblp": [
+    "176/4020"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yunhui-guo-dblpbgfxdbaf",
+   "name": "Yunhui Guo",
+   "aliases": [],
+   "dblp": [
+    "165/3105"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -130,6 +200,55 @@
     {
      "id": "name:zichao-li-dblpjfxbeh",
      "as_printed": "Zichao Li"
+    }
+   ]
+  },
+  {
+   "id": "mclcv2025:003",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "mclcv2025:004",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:yunhui-guo-dblpbgfxdbaf",
+     "as_printed": "Yunhui Guo",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yapeng-tian-dblpbhgxeaca",
+     "as_printed": "Yapeng Tian",
+     "role": "organizer"
+    },
+    {
+     "id": "name:mingrui-liu",
+     "as_printed": "Mingrui Liu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sayna-ebrahimi-dblpcahxhfie",
+     "as_printed": "Sayna Ebrahimi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:henry-gouk-dblpbhcxajed",
+     "as_printed": "Henry Gouk",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sarthak-maharana-dblpcjgxefgg",
+     "as_printed": "Sarthak Maharana",
+     "role": "organizer"
     }
    ]
   }

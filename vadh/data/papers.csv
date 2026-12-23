@@ -5,3 +5,5 @@ edition,year,kind,title,people,session,track,programme
 1,2025,paper,"Patient-Centric Statistical Multi-Modal Fusion for Medical Diagnosis: Integrating DICOM, Radiomics, and Patient Attributes",Seo-Yeon Choi; Kyungsu Lee,,,vadh2025.txt
 1,2025,paper,Multi-Modal Deep Clustering Survival Machines for Alzheimer's Disease Subtype Discovery,Zixuan Wen; Bojian Hou; Weiqing He; Shu Yang; Jason H. Moore; Andrew J. Saykin; Heng Huang; Paul M. Thompson; Marylyn D. Ritchie; Christos Davatzikos; Li Shen,,,vadh2025.txt
 1,2025,paper,Adapting Vision-Language Models for 3D CT/MRI Understanding on PMBB via Slice Selection and Explanation Analysis,Hongzhuo Chen; Rahul Shukla; Ruiming Wu; Shu Yang; Duy Duong-Tran; Duy Minh Ho Nguyen; Mathias Niepert; Cameron Beeche; James C. Gee; Jeffrey T. Duda; Rakesh Sharma; Christos Davatzikos; Walter R. Witschey; Bojian Hou; Li Shen,,,vadh2025.txt
+1,2025,session,Organizers,,,,vadh2025.txt
+1,2025,talk,Organizing committee,Hui Zhang (organizer); Bojian Ho (organizer); Yuanfang Guan (organizer); Guangchen Ruan (organizer),Organizers,,vadh2025.txt

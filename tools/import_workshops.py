@@ -104,7 +104,26 @@ def write_people(sub, pid_of):
     path.write_text(head + MARK + "\n" + "\n".join(body) + "\n", encoding="utf-8")
 
 
-def write_programme(path, label, year, host, recs, who, page):
+def talk_lines(items, who):
+    """the talks, panels and organizers of a workshop, from the rows of workshop-items.tsv"""
+    lines = collections.defaultdict(list)
+    for kind, title, authors, _, _ in items:
+        people = who(authors) if kind != "paper" else []
+        if kind == "organizer" and people:
+            lines[kind].append(f"@talk {clean_title(title)} | {'; '.join(p + ' [organizer]' for p in people)}")
+        elif people:
+            lines[kind].append(f"@{kind} {clean_title(title)} | {'; '.join(people)}")
+    out = [ln for k in ("keynote", "invited", "talk", "panel") for ln in lines[k]]
+    out = ["@session Talks and panels |"] + out if out else []
+    return out + (["@session Organizers |"] + lines["organizer"] if lines["organizer"] else [])
+
+
+def item_sources(items):
+    """the pages where the talks and the organizers were read"""
+    return [f"# source: {link} (read {READ})" for link in sorted({i[4] for i in items if i[4].startswith("http")})]
+
+
+def write_programme(path, label, year, host, recs, who, page, given=()):
     body, left, seen = [], [], set()
     for f in sorted(recs, key=first_page):
         title, people = clean_title(f[3]), who(f[4])
@@ -125,45 +144,35 @@ def write_programme(path, label, year, host, recs, who, page):
     elif any(re.fullmatch(r"conf/iccvw?/20\d\dw?", f[7]) for f in recs):
         head.append("# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by"
                     " their order, pages and topics (data/sources/workshop-papers.tsv).")
-    head.append("# GAP: no sessions, session chairs or invited talks yet (programme not read).")
-    path.write_text("\n".join(head + left + body) + "\n", encoding="utf-8")
+    head += item_sources(given)
+    talks = talk_lines(given, who)
+    if any(ln.startswith(("@keynote", "@invited", "@talk", "@panel")) and "[organizer]" not in ln for ln in talks):
+        head.append("# GAP: no sessions of papers and no session chairs.")
+    else:
+        head.append("# GAP: no sessions, session chairs or invited talks yet" + (" (programme not read)." if not talks else "."))
+    path.write_text("\n".join(head + left + body + talks) + "\n", encoding="utf-8")
     return True
 
 
 def write_items(path, label, year, host, items, who):
-    """the programme of a workshop from the table workshop-items.tsv: the papers, the talks and panels, the organizers"""
-    lines, left, seen = collections.defaultdict(list), [], set()
+    """a workshop known only from workshop-items.tsv: the papers, the talks and panels, the organizers"""
+    papers, left, seen = [], [], set()
     for kind, title, authors, _, _ in items:
         title, people = clean_title(title), who(authors)
-        if FRONT.search(title) and kind == "paper" or not people:
+        if not people or kind == "paper" and FRONT.search(title):
             left.append(f"# front matter or no authors, left out: {title}")
         elif kind == "paper" and title_key(title) in seen:
             left.append(f"# listed twice, kept once: {title}")
-        elif kind == "organizer":
-            lines[kind].append(f"@talk {title} | {'; '.join(p + ' [organizer]' for p in people)}")
-        else:
-            if kind == "paper":
-                seen.add(title_key(title))
-            lines[kind].append(f"{'' if kind == 'paper' else '@' + kind + ' '}{title} | {'; '.join(people)}")
-    if not lines:
-        return 0
-    head = [f"# {label} {year}, held with {host} {year}"]
-    for link in sorted({i[4] for i in items if "neurips.cc" in i[4]}):
-        head.append(f"# source: {link} (read {READ})")
+        elif kind == "paper":
+            seen.add(title_key(title))
+            papers.append(f"{title} | {'; '.join(people)}")
+    head = [f"# {label} {year}, held with {host} {year}"] + item_sources(items)
     if any(i[3] for i in items):
         head.append(f"# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read {READ})")
-    if year < 2020 and not any(i[3] for i in items):
-        head.append("# GAP: the page of the workshop names only the titles of the talks and papers, without the people. Here are the"
-                    " organizers and the papers whose title is in dblp.")
-    elif not lines["paper"]:
-        head.append("# GAP: the page of the workshop names no papers.")
-    body = lines["paper"]
-    if lines["invited"] or lines["talk"] or lines["panel"]:
-        body = body + ["@session Talks and panels |"] + lines["invited"] + lines["talk"] + lines["panel"]
-    if lines["organizer"]:
-        body = body + ["@session Organizers |"] + lines["organizer"]
-    path.write_text("\n".join(head + left + body) + "\n", encoding="utf-8")
-    return len(lines["paper"])
+    if not papers:
+        head.append("# GAP: the programme names no papers of this workshop, and the books of the conference have none.")
+    path.write_text("\n".join(head + left + papers + talk_lines(items, who)) + "\n", encoding="utf-8")
+    return len(papers)
 
 
 def write_meta(sub, wid, short, name, about, eds, repo, hosts):
@@ -173,7 +182,7 @@ def write_meta(sub, wid, short, name, about, eds, repo, hosts):
         held[e["host"]].add(e["year"])
     held_text = " and ".join(f"{hosts[h][0]}, the {hosts[h][1]} ({spans(y)})" for h, y in held.items())
     common = repo == "CV-Workshops_atlas"
-    gaps = "Not complete yet: the programmes (sessions, session chairs, invited talks) of the workshops"
+    gaps = "Not complete yet: the programmes of the workshops (sessions, session chairs, and for many years the invited talks)"
     if common:
         gaps += ", and the workshops held with other conferences than " + " and ".join(hosts[h][0] for h in held)
     where = f"the folder {wid}/ of {'the atlas of computer vision workshops' if common else 'the ICCV atlas'}"
@@ -188,7 +197,7 @@ def write_meta(sub, wid, short, name, about, eds, repo, hosts):
         f"repo: https://github.com/ATLAS-science/{repo}\n"
         f"site: https://atlas-science.github.io/{repo}/{wid}/\n"
         "intro: >-\n"
-        f"  Every circle is a person who gave a paper at {label}, the {name.split(' (')[0].removeprefix('The ')}.\n"
+        f"  Every circle is a person who took part in {label}, the {name.split(' (')[0].removeprefix('The ')}.\n"
         f"  It is about {about}.\n"
         f"  It was held together with {held_text}, and has its own organizers and programme committee.\n"
         "  A line joins two people who wrote a paper together; a thicker line means more joint papers.\n"
@@ -199,7 +208,7 @@ def write_meta(sub, wid, short, name, about, eds, repo, hosts):
         f"contact_code: {CONTACT}\n"
         f"gaps: >-\n  {gaps}.\n"
         "talks_note: >-\n"
-        "  Demonstrations and posters are shown with a label and counted apart from the papers; choose what to\n"
+        "  Invited talks, organizers, demonstrations and posters are shown with a label and counted apart from the papers; choose what to\n"
         "  see in the list “Show”.\n", encoding="utf-8")
     lines = [f"# All {label} workshops known here, each held together with a conference, at the same place.",
              "#",
@@ -319,12 +328,12 @@ def main():
             prog = f"{wid}{year}{'' if sum(1 for y, _ in held[wid] if y == year) == 1 else conf}.txt"
             page = pages.get((conf, year, wid), "")
             given = items.get((wid, year, conf))
-            if given:
+            if given and not fs:
                 total += write_items(sub / "programs" / prog, short.split(" (")[0], year, hosts[conf][0], given, who)
                 eds.append({"year": year, "host": conf, "dates": when[conf, year][0], "place": when[conf, year][1],
                             "web": given[0][4], "program": prog})
                 continue
-            if write_programme(sub / "programs" / prog, short.split(" (")[0], year, hosts[conf][0], fs, who, page):
+            if write_programme(sub / "programs" / prog, short.split(" (")[0], year, hosts[conf][0], fs, who, page, given or ()):
                 eds.append({"year": year, "host": conf, "dates": when[conf, year][0], "place": when[conf, year][1],
                             "web": page or f"https://dblp.org/db/conf/{conf}/", "program": prog})
                 total += len(fs)

@@ -512,6 +512,78 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arun-george-zachariah-dblpdghxgjhc",
+   "name": "Arun George Zachariah",
+   "aliases": [],
+   "dblp": [
+    "367/6972"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:khulud-alsultan-dblpccfxcbfi",
+   "name": "Khulud Alsultan",
+   "aliases": [],
+   "dblp": [
+    "225/2158"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michael-boone-dblpdjjxbjgj",
+   "name": "Michael Boone",
+   "aliases": [],
+   "dblp": [
+    "399/1969"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nikki-pope-dblpecdxhdii",
+   "name": "Nikki Pope",
+   "aliases": [],
+   "dblp": [
+    "423/7388"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ryo-hachiuma-dblpcaaxabhh",
+   "name": "Ryo Hachiuma",
+   "aliases": [],
+   "dblp": [
+    "200/0177"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shivika-prasanna-dblpcjcxffeg",
+   "name": "Shivika Prasanna",
+   "aliases": [],
+   "dblp": [
+    "292/5546"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -794,6 +866,55 @@
     {
      "id": "name:mubarak-shah-dblpsxmubarakshah",
      "as_printed": "Mubarak Shah"
+    }
+   ]
+  },
+  {
+   "id": "stream2025:011",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "stream2025:012",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:arun-george-zachariah-dblpdghxgjhc",
+     "as_printed": "Arun George Zachariah",
+     "role": "organizer"
+    },
+    {
+     "id": "name:michael-boone-dblpdjjxbjgj",
+     "as_printed": "Michael Boone",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ryo-hachiuma-dblpcaaxabhh",
+     "as_printed": "Ryo Hachiuma",
+     "role": "organizer"
+    },
+    {
+     "id": "name:nikki-pope-dblpecdxhdii",
+     "as_printed": "Nikki Pope",
+     "role": "organizer"
+    },
+    {
+     "id": "name:shivika-prasanna-dblpcjcxffeg",
+     "as_printed": "Shivika Prasanna",
+     "role": "organizer"
+    },
+    {
+     "id": "name:khulud-alsultan-dblpccfxcbfi",
+     "as_printed": "Khulud Alsultan",
+     "role": "organizer"
     }
    ]
   }

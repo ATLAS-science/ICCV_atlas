@@ -46,6 +46,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:seong-whan-lee-dblplxseongwhanlee",
+   "name": "Seong-Whan Lee",
+   "aliases": [],
+   "dblp": [
+    "l/SeongWhanLee"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:alexandros-stergiou-dblpcahxaehh",
    "name": "Alexandros Stergiou",
    "aliases": [],
@@ -526,18 +538,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:seong-whan-lee-dblplxseongwhanlee",
-   "name": "Seong-Whan Lee",
-   "aliases": [],
-   "dblp": [
-    "l/SeongWhanLee"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:sergey-i-nikolenko-dblpfaxbiha",
    "name": "Sergey I. Nikolenko",
    "aliases": [],
@@ -740,6 +740,90 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bohyung-han-dblphdxeiia",
+   "name": "Bohyung Han",
+   "aliases": [],
+   "dblp": [
+    "73/4880"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:david-bau-dblpehxdgbe",
+   "name": "David Bau",
+   "aliases": [],
+   "dblp": [
+    "47/3614"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jaesik-choi-dblpbdxbeac",
+   "name": "Jaesik Choi",
+   "aliases": [],
+   "dblp": [
+    "13/1402"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:klaus-robert-muller-dblpmxkrmuller",
+   "name": "Klaus-Robert Müller",
+   "aliases": [],
+   "dblp": [
+    "m/KRMuller"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ludwig-schubert-dblpbdbxbgja",
+   "name": "Ludwig Schubert",
+   "aliases": [],
+   "dblp": [
+    "131/1690"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:seongju-hwang-dblpdffxccbg",
+   "name": "Seongju Hwang",
+   "aliases": [],
+   "dblp": [
+    "355/2216"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yong-man-ro-dblpacxbccb",
+   "name": "Yong Man Ro",
+   "aliases": [],
+   "dblp": [
+    "02/1221"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -1138,6 +1222,65 @@
     {
      "id": "name:remco-c-veltkamp-dblpvxremcocveltkamp",
      "as_printed": "Remco C. Veltkamp"
+    }
+   ]
+  },
+  {
+   "id": "vxai2019:015",
+   "edition": 1,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "vxai2019:016",
+   "edition": 1,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:jaesik-choi-dblpbdxbeac",
+     "as_printed": "Jaesik Choi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:seong-whan-lee-dblplxseongwhanlee",
+     "as_printed": "Seong-Whan Lee",
+     "role": "organizer"
+    },
+    {
+     "id": "name:klaus-robert-muller-dblpmxkrmuller",
+     "as_printed": "Klaus-Robert Müller",
+     "role": "organizer"
+    },
+    {
+     "id": "name:seongju-hwang-dblpdffxccbg",
+     "as_printed": "Seongju Hwang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:bohyung-han-dblphdxeiia",
+     "as_printed": "Bohyung Han",
+     "role": "organizer"
+    },
+    {
+     "id": "name:david-bau-dblpehxdgbe",
+     "as_printed": "David Bau",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ludwig-schubert-dblpbdbxbgja",
+     "as_printed": "Ludwig Schubert",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yong-man-ro-dblpacxbccb",
+     "as_printed": "Yong Man Ro",
+     "role": "organizer"
     }
    ]
   }

@@ -56,6 +56,90 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fabio-tosi-dblpcafxdjhf",
+   "name": "Fabio Tosi",
+   "aliases": [],
+   "dblp": [
+    "205/3975"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:martin-r-oswald-dblpdhxhchc",
+   "name": "Martin R. Oswald",
+   "aliases": [],
+   "dblp": [
+    "37/7272"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:matteo-poggi-dblpbghxahcc",
+   "name": "Matteo Poggi",
+   "aliases": [],
+   "dblp": [
+    "167/0722"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vladimir-yugay-dblpddbxcfab",
+   "name": "Vladimir Yugay",
+   "aliases": [],
+   "dblp": [
+    "331/2501"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yiyi-liao-dblpbdjxahgb",
+   "name": "Yiyi Liao",
+   "aliases": [],
+   "dblp": [
+    "139/0761"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:youmin-zhang-dblpbbjxfjbhyi",
+   "name": "Youmin Zhang",
+   "aliases": [],
+   "dblp": [
+    "119/5917-8"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yue-li-dblpgbxfaaydg",
+   "name": "Yue Li",
+   "aliases": [],
+   "dblp": [
+    "61/500-36"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -78,6 +162,60 @@
     {
      "id": "name:christoph-schnorr-dblpfjxfccg",
      "as_printed": "Christoph Schnörr"
+    }
+   ]
+  },
+  {
+   "id": "neuslam2025:001",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "neuslam2025:002",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:martin-r-oswald-dblpdhxhchc",
+     "as_printed": "Martin R. Oswald",
+     "role": "organizer"
+    },
+    {
+     "id": "name:matteo-poggi-dblpbghxahcc",
+     "as_printed": "Matteo Poggi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:fabio-tosi-dblpcafxdjhf",
+     "as_printed": "Fabio Tosi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:youmin-zhang-dblpbbjxfjbhyi",
+     "as_printed": "Youmin Zhang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yiyi-liao-dblpbdjxahgb",
+     "as_printed": "Yiyi Liao",
+     "role": "organizer"
+    },
+    {
+     "id": "name:vladimir-yugay-dblpddbxcfab",
+     "as_printed": "Vladimir Yugay",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yue-li-dblpgbxfaaydg",
+     "as_printed": "Yue Li",
+     "role": "organizer"
     }
    ]
   }

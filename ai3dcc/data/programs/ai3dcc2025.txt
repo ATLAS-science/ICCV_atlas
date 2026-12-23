@@ -1,0 +1,5 @@
+# AI3DCC 2025, held with ICCV 2025
+# source: https://iccv.thecvf.com/virtual/2025/events/workshop (read 2026-12-23)
+# GAP: the programme names no papers of this workshop, and the books of the conference have none.
+@session Organizers |
+@talk Organizing committee | Hezhen Hu {Hezhen Hu Dblpchdxdgga} [organizer]; Georgios Pavlakos {Georgios Pavlakos Dblpbefxddgb} [organizer]; Despoina Paschalidou {Despoina Paschalidou Dblpbiixbbdi} [organizer]; Nikos Kolotouros {Nikos Kolotouros Dblpcebxfcdc} [organizer]; Davis Rempe {Davis Rempe Dblpbjjxhiae} [organizer]; Angel X. Chang {Angel X. Chang Dblpegxbaeij} [organizer]; Kai Wang [organizer]; Amlan Kar {Amlan Kar Dblpbjaxhahd} [organizer]; Kaichun Mo {Kaichun Mo Dblpbhcxbcid} [organizer]; Daniel Ritchie {Daniel Ritchie Dblpbhxhbii} [organizer]; Leonidas Guibas {Leonidas Guibas Dblpgxleonidasjguibas} [organizer]

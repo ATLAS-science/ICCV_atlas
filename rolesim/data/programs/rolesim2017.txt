@@ -1,0 +1,14 @@
+# ROSIM 2017, held with ICCV 2017
+# source: https://iccv2017.thecvf.com/files/ICCV_2017_Workshops_Tutorials.pdf (read 2026-12-23)
+# GAP: the programme names no papers of this workshop, and the books of the conference have none.
+@session Talks and panels |
+@invited Invited talk | Abhinav Gupta {Abhinav Gupta Dblpdgxhaceyb}
+@invited Invited talk | Daniel Cremers {Daniel Cremers Dblpcxdanielcremers}
+@invited Invited talk | Debadeepta Dey {Debadeepta Dey Dblphgxbaaja}
+@invited Invited talk | Devi Parikh {Devi Parikh Dblpgexcbcb}
+@invited Invited talk | Pushmeet Kohli {Pushmeet Kohli Dblpjexcei}
+@invited Invited talk | Vladlen Koltun {Vladlen Koltun Dblpggxfefi}
+@invited Invited talk | Davide Scaramuzza {Davide Scaramuzza Dblpgcxddbi}
+@invited Invited talk | Alan Yuille {Alan Yuille Dblpyxalanlyuille}
+@session Organizers |
+@talk Organizing committee | Sanja Fidler {Sanja Fidler Dblpaixggah} [organizer]; Ashish Kapoor {Ashish Kapoor Dblpjdxbgb} [organizer]; Raquel Urtasun {Raquel Urtasun Dblpuxraquelurtasun} [organizer]; Antonio Torralba {Antonio Torralba Dblptxantoniobtorralba} [organizer]

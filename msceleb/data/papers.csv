@@ -5,3 +5,8 @@ edition,year,kind,title,people,session,track,programme
 1,2017,paper,Know You at One Glance: A Compact Vector Representation for Low-Shot Learning,Yu Cheng; Jian Zhao; Zhecan Wang; Yan Xu; Jayashree Karlekar; Shengmei Shen; Jiashi Feng,,,msceleb2017.txt
 1,2017,paper,Low-Shot Face Recognition with Hybrid Classifiers,Yue Wu; Hongfu Liu; Yun Fu,,,msceleb2017.txt
 1,2017,paper,Face Generation for Low-Shot Learning Using Generative Adversarial Networks,Junsuk Choe; Song Park; Kyungmin Kim; Joo-Hyun Park; Dongseob Kim; Hyunjung Shim,,,msceleb2017.txt
+1,2017,session,Talks and panels,,,,msceleb2017.txt
+1,2017,keynote,Story After Surpassing Human Eyes' Performance: From Academia to Industrial Applications,Xiaogang Wang,Talks and panels,,msceleb2017.txt
+1,2017,keynote,Toward Reliable Face Recognition System,Yafeng Deng,Talks and panels,,msceleb2017.txt
+1,2017,session,Organizers,,,,msceleb2017.txt
+1,2017,talk,Organizing committee,Yandong Guo (organizer); Lei Zhang (organizer); Yuxiao Hu (organizer); Rong Xiao (organizer),Organizers,,msceleb2017.txt

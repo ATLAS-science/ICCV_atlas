@@ -9,3 +9,5 @@ edition,year,kind,title,people,session,track,programme
 1,2017,paper,Coral-Segmentation: Training Dense Labeling Models with Sparse Ground Truth,Iñigo Alonso; Ana B. Cambra; Adolfo Muñoz; Tali Treibitz; Ana C. Murillo,,,vwm2017.txt
 1,2017,paper,A Computer Vision Framework for Detecting and Preventing Human-Elephant Collisions,Ankush Mittal; Isha Dua; Pushkar Shukla; Balasubramanian Raman,,,vwm2017.txt
 1,2017,paper,Active Learning for the Classification of Species in Underwater Images from a Fixed Observatory,Ingunn Nilssen; Torben Möller; Tim W. Nattkemper,,,vwm2017.txt
+1,2017,session,Organizers,,,,vwm2017.txt
+1,2017,talk,Organizing committee,Saket Anand (organizer); Ryan Farrell (organizer); Sai Ravela (organizer),Organizers,,vwm2017.txt

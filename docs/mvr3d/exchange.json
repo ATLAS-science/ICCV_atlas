@@ -22,6 +22,18 @@
  ],
  "people": [
   {
+   "id": "name:tolga-birdal-dblpbedxhafg",
+   "name": "Tolga Birdal",
+   "aliases": [],
+   "dblp": [
+    "143/7056"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:arindam-saha-dblpfaxdcgf",
    "name": "Arindam Saha",
    "aliases": [],
@@ -382,18 +394,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:tolga-birdal-dblpbedxhafg",
-   "name": "Tolga Birdal",
-   "aliases": [],
-   "dblp": [
-    "143/7056"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:tomislav-petkovic-dblpejxjccb",
    "name": "Tomislav Petkovic",
    "aliases": [],
@@ -476,6 +476,162 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alex-bronstein-dblphhxdbji",
+   "name": "Alex Bronstein",
+   "aliases": [],
+   "dblp": [
+    "77/3198"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:andrea-torsello-dblpbbxcejb",
+   "name": "Andrea Torsello",
+   "aliases": [],
+   "dblp": [
+    "11/2491"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:andreas-nuchter-dblpbfxciea",
+   "name": "Andreas Nüchter",
+   "aliases": [],
+   "dblp": [
+    "15/2840"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:andrew-fitzgibbon-dblpfxandrewwfitzgibbon",
+   "name": "Andrew Fitzgibbon",
+   "aliases": [],
+   "dblp": [
+    "f/AndrewWFitzgibbon"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:christopher-zach-dblpjdxeice",
+   "name": "Christopher Zach",
+   "aliases": [],
+   "dblp": [
+    "93/4824"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:emanuele-rodola-dblpfexieab",
+   "name": "Emanuele Rodolà",
+   "aliases": [],
+   "dblp": [
+    "54/8401"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:gul-varol-dblpbecxdagg",
+   "name": "Gül Varol",
+   "aliases": [],
+   "dblp": [
+    "142/3066"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:konrad-schindler-dblphdxeii",
+   "name": "Konrad Schindler",
+   "aliases": [],
+   "dblp": [
+    "73/488"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:luc-robert-dblphhxeifj",
+   "name": "Luc Robert",
+   "aliases": [],
+   "dblp": [
+    "77/4859"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:radu-horaud-dblpfjxcajh",
+   "name": "Radu Horaud",
+   "aliases": [],
+   "dblp": [
+    "59/2097"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:slobodan-ilic-dblphgxca",
+   "name": "Slobodan Ilic",
+   "aliases": [],
+   "dblp": [
+    "76/20"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:umberto-castellani-dblpcjxggea",
+   "name": "Umberto Castellani",
+   "aliases": [],
+   "dblp": [
+    "29/6640"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vladlen-koltun-dblpggxfefi",
+   "name": "Vladlen Koltun",
+   "aliases": [],
+   "dblp": [
+    "66/5458"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -738,6 +894,176 @@
     {
      "id": "name:lirone-samoun-dblpcbdxebij",
      "as_printed": "Lirone Samoun"
+    }
+   ]
+  },
+  {
+   "id": "mvr3d2017:011",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "mvr3d2017:012",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "The Importance of Good Matches for 3D Reconstruction",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:christopher-zach-dblpjdxeice",
+     "as_printed": "Christopher Zach"
+    }
+   ]
+  },
+  {
+   "id": "mvr3d2017:013",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:vladlen-koltun-dblpggxfefi",
+     "as_printed": "Vladlen Koltun"
+    }
+   ]
+  },
+  {
+   "id": "mvr3d2017:014",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Optimization for Reconstruction Problem",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:andrew-fitzgibbon-dblpfxandrewwfitzgibbon",
+     "as_printed": "Andrew Fitzgibbon"
+    }
+   ]
+  },
+  {
+   "id": "mvr3d2017:015",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Image-Based Reconstruction of Semantically Interpreted 3D City Models",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:konrad-schindler-dblphdxeii",
+     "as_printed": "Konrad Schindler"
+    }
+   ]
+  },
+  {
+   "id": "mvr3d2017:016",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Geometry and Learning in 3D Correspondence Problems",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:alex-bronstein-dblphhxdbji",
+     "as_printed": "Alex Bronstein"
+    }
+   ]
+  },
+  {
+   "id": "mvr3d2017:017",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Towards High-Resolution Reconstruction of People Using a Very Large Number of RGB and Depth Cameras",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:radu-horaud-dblpfjxcajh",
+     "as_printed": "Radu Horaud"
+    }
+   ]
+  },
+  {
+   "id": "mvr3d2017:018",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Continuous-Time SLAM for High-Precise Kinematic Mapping of 3D Point Clouds",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:andreas-nuchter-dblpbfxciea",
+     "as_printed": "Andreas Nüchter"
+    }
+   ]
+  },
+  {
+   "id": "mvr3d2017:019",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Context Capture – Solving Industry Problems Using Multi-View Relationships",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:luc-robert-dblphhxeifj",
+     "as_printed": "Luc Robert"
+    }
+   ]
+  },
+  {
+   "id": "mvr3d2017:020",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "mvr3d2017:021",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:tolga-birdal-dblpbedxhafg",
+     "as_printed": "Tolga Birdal",
+     "role": "organizer"
+    },
+    {
+     "id": "name:emanuele-rodola-dblpfexieab",
+     "as_printed": "Emanuele Rodolà",
+     "role": "organizer"
+    },
+    {
+     "id": "name:gul-varol-dblpbecxdagg",
+     "as_printed": "Gül Varol",
+     "role": "organizer"
+    },
+    {
+     "id": "name:slobodan-ilic-dblphgxca",
+     "as_printed": "Slobodan Ilic",
+     "role": "organizer"
+    },
+    {
+     "id": "name:umberto-castellani-dblpcjxggea",
+     "as_printed": "Umberto Castellani",
+     "role": "organizer"
+    },
+    {
+     "id": "name:andrea-torsello-dblpbbxcejb",
+     "as_printed": "Andrea Torsello",
+     "role": "organizer"
     }
    ]
   }

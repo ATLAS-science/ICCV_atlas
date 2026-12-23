@@ -1,7 +1,8 @@
 # MRR 2025, held with ICCV 2025
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
-# GAP: no sessions, session chairs or invited talks yet (programme not read).
+# source: https://iccv.thecvf.com/virtual/2025/events/workshop (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
 Document Haystack: A Long Context Multimodal Image/Document Understanding Vision LLM Benchmark | Goeric Huybrechts {Goeric Huybrechts Dblpccixdjbc}; Srikanth Ronanki {Srikanth Ronanki Dblpbiaxcieb}; Sai Muralidhar Jayanthi {Sai Muralidhar Jayanthi Dblpcabxhedf}; Jack FitzGerald {Jack FitzGerald Dblpdbixjaeb}; Srinivasan Veeravanallur {Srinivasan Veeravanallur Dblpebdxeeah}
 Refining Skewed Perceptions in Vision-Language Contrastive Models through Visual Representations | Haocheng Dai {Haocheng Dai Dblpcihxfabf}; Sarang C. Joshi {Sarang C. Joshi Dblpbfxcgfa}
 Med-GRIM: Enhanced Zero-Shot Medical VQA Using Prompt-Embedded Multimodal Graph RAG | Rakesh Raj Madavan {Rakesh Raj Madavan Dblpdjdxbfhg}; Akshat Kaimal {Akshat Kaimal Dblpdjdxdcae}; Hashim Faisal {Hashim Faisal Dblpebfxagde}; Chandrakala Shanmuganathan {Chandrakala Shanmuganathan Dblpdjdxcecc}
@@ -13,3 +14,5 @@ IRR-LMM: Improving On-Demand Retail Recommendation with Large Multi-Modal Models
 Visual Adaptive Prompting for Compositional Zero-Shot Learning | Kyle Stein {Kyle Stein Dblpdfexffff}; Andrew Arash Mahyari {Andrew Arash Mahyari Dblpdjbxaifh}; Guillermo Francia {Guillermo Francia Dblpfaxffca}; Eman El-Sheikh {Eman El-Sheikh Dblpchxdgee}
 Rate-Distortion Limits for Multimodal Retrieval: Theory, Optimal Codes, and Finite-Sample Guarantees | Thomas Y. Chen {Thomas Y. Chen Dblpdbcxeghh}
 MIND-RAG: Multimodal Context-Aware and Intent-Aware Retrieval-Augmented Generation for Educational Publications | Jiayang Yu {Jiayang Yu Dblpcaexfehb}; Yuxi Xie {Yuxi Xie Dblpbihxfjie}; Guixuan Zhang {Guixuan Zhang Dblpbggxgeeh}; Jie Liu {Jie Liu Dblpadxcbdeyci}; Zhi Zeng {Zhi Zeng Dblpebxgdih}; Ying Huang {Ying Huang Dblpgcxcjge}; Shuwu Zhang {Shuwu Zhang Dblpadxcdag}
+@session Organizers |
+@talk Organizing committee | Xinliang Zhu {Xinliang Zhu Dblpbgaxjjgi} [organizer]; Arnab Dhua {Arnab Dhua Dblpjgxchga} [organizer]; Shengsheng Qian {Shengsheng Qian Dblpbdixecej} [organizer]; Xin Wang [organizer]; Rene Vidal {Rene Vidal Dblpvxrenevidal} [organizer]; Douglas Gray {Douglas Gray Dblphixchib} [organizer]

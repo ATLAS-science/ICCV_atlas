@@ -512,6 +512,124 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:achuta-kadambi-dblpbdcxefae",
+   "name": "Achuta Kadambi",
+   "aliases": [],
+   "dblp": [
+    "132/4504"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:georgios-pavlakos-dblpbefxddgb",
+   "name": "Georgios Pavlakos",
+   "aliases": [],
+   "dblp": [
+    "145/3361"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jiachen-li-dblpbdhxidbgyb",
+   "name": "Jiachen Li",
+   "aliases": [],
+   "dblp": [
+    "137/8316-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:qianqian-wang-dblpbbixghdfyc",
+   "name": "Qianqian Wang",
+   "aliases": [],
+   "dblp": [
+    "118/6735-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:wenyan-cong-dblpcehxjehb",
+   "name": "Wenyan Cong",
+   "aliases": [],
+   "dblp": [
+    "247/9471"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yan-wang",
+   "name": "Yan Wang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yiqing-liang-dblpigxigic",
+   "name": "Yiqing Liang",
+   "aliases": [],
+   "dblp": [
+    "86/8682"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yuanbo-xiangli-dblpbigxeefa",
+   "name": "Yuanbo Xiangli",
+   "aliases": [],
+   "dblp": [
+    "186/4450"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zhengzhong-tu-dblpcbixbehd",
+   "name": "Zhengzhong Tu",
+   "aliases": [],
+   "dblp": [
+    "218/1473"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zhiwen-fan-dblpcbdxeiga",
+   "name": "Zhiwen Fan",
+   "aliases": [],
+   "dblp": [
+    "213/4860"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -756,6 +874,75 @@
     {
      "id": "name:hod-lipson-dblplxhodlipson",
      "as_printed": "Hod Lipson"
+    }
+   ]
+  },
+  {
+   "id": "e2e3d2025:008",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "e2e3d2025:009",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:zhiwen-fan-dblpcbdxeiga",
+     "as_printed": "Zhiwen Fan",
+     "role": "organizer"
+    },
+    {
+     "id": "name:qianqian-wang-dblpbbixghdfyc",
+     "as_printed": "Qianqian Wang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yuanbo-xiangli-dblpbigxeefa",
+     "as_printed": "Yuanbo Xiangli",
+     "role": "organizer"
+    },
+    {
+     "id": "name:wenyan-cong-dblpcehxjehb",
+     "as_printed": "Wenyan Cong",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yiqing-liang-dblpigxigic",
+     "as_printed": "Yiqing Liang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jiachen-li-dblpbdhxidbgyb",
+     "as_printed": "Jiachen Li",
+     "role": "organizer"
+    },
+    {
+     "id": "name:zhengzhong-tu-dblpcbixbehd",
+     "as_printed": "Zhengzhong Tu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:georgios-pavlakos-dblpbefxddgb",
+     "as_printed": "Georgios Pavlakos",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yan-wang",
+     "as_printed": "Yan Wang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:achuta-kadambi-dblpbdcxefae",
+     "as_printed": "Achuta Kadambi",
+     "role": "organizer"
     }
    ]
   }

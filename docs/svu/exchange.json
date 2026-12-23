@@ -284,6 +284,78 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chen-yi-lu-dblpdfexecde",
+   "name": "Chen-Yi Lu",
+   "aliases": [],
+   "dblp": [
+    "354/4234"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dinesh-manocha-dblpmxdineshmanocha",
+   "name": "Dinesh Manocha",
+   "aliases": [],
+   "dblp": [
+    "m/DineshManocha"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ishita-dasgupta-dblpbgjxgcbiyc",
+   "name": "Ishita Dasgupta",
+   "aliases": [],
+   "dblp": [
+    "169/6218-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kunjal-panchal-dblpchhxgdic",
+   "name": "Kunjal Panchal",
+   "aliases": [],
+   "dblp": [
+    "277/6382"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mehrab-tanjim-dblpechxdiei",
+   "name": "Mehrab Tanjim",
+   "aliases": [],
+   "dblp": [
+    "427/3848"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:uttaran-bhattacharya-dblpccaxhhee",
+   "name": "Uttaran Bhattacharya",
+   "aliases": [],
+   "dblp": [
+    "220/7744"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -420,6 +492,55 @@
     {
      "id": "name:sinisa-todorovic-dblpabxgijc",
      "as_printed": "Sinisa Todorovic"
+    }
+   ]
+  },
+  {
+   "id": "svu2025:004",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "svu2025:005",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:uttaran-bhattacharya-dblpccaxhhee",
+     "as_printed": "Uttaran Bhattacharya",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ishita-dasgupta-dblpbgjxgcbiyc",
+     "as_printed": "Ishita Dasgupta",
+     "role": "organizer"
+    },
+    {
+     "id": "name:mehrab-tanjim-dblpechxdiei",
+     "as_printed": "Mehrab Tanjim",
+     "role": "organizer"
+    },
+    {
+     "id": "name:chen-yi-lu-dblpdfexecde",
+     "as_printed": "Chen-Yi Lu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:kunjal-panchal-dblpchhxgdic",
+     "as_printed": "Kunjal Panchal",
+     "role": "organizer"
+    },
+    {
+     "id": "name:dinesh-manocha-dblpmxdineshmanocha",
+     "as_printed": "Dinesh Manocha",
+     "role": "organizer"
     }
    ]
   }

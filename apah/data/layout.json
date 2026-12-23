@@ -27,6 +27,14 @@
   123.1,
   74.1
  ],
+ "name:anwesa-choudhuri-dblpdajxggdb": [
+  604.1,
+  0.0
+ ],
+ "name:benjamin-planche-dblpbfdxggbb": [
+  302.0,
+  523.1
+ ],
  "name:beomseok-park-dblpdjdxfhjb": [
   155.0,
   379.4
@@ -123,6 +131,10 @@
   144.9,
   479.8
  ],
+ "name:meng-zheng-dblpdbxhjbayc": [
+  -302.0,
+  523.1
+ ],
  "name:mohammad-farid-azampour-dblpcajxdhab": [
   -369.7,
   85.4
@@ -171,6 +183,10 @@
   45.6,
   419.7
  ],
+ "name:terrence-chen-dblpfbxecec": [
+  -604.1,
+  0.0
+ ],
  "name:ujwal-bonde-dblpbdaxbidb": [
   279.3,
   448.2
@@ -214,5 +230,13 @@
  "name:zhihong-chen-dblphixdhcg": [
   138.6,
   -6.6
+ ],
+ "name:zhongpai-gao-dblpbejxejec": [
+  -302.0,
+  -523.1
+ ],
+ "name:ziyan-wu-dblpgjxhciiyb": [
+  302.0,
+  -523.1
  ]
 }

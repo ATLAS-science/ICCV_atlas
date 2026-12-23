@@ -22,6 +22,32 @@
  ],
  "people": [
   {
+   "id": "name:shiho-kim-dblpiexgd",
+   "name": "Shiho Kim",
+   "aliases": [],
+   "dblp": [
+    "84/63"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yagiz-nalcakan-dblpcdfxicie",
+   "name": "Yagiz Nalcakan",
+   "aliases": [
+    "Yagiz Nalçakan"
+   ],
+   "dblp": [
+    "235/8284"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:abdulkarim-atrash-dblpebixbegf",
    "name": "Abdulkarim Atrash",
    "aliases": [],
@@ -202,30 +228,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:shiho-kim-dblpiexgd",
-   "name": "Shiho Kim",
-   "aliases": [],
-   "dblp": [
-    "84/63"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:yagiz-nalcakan-dblpcdfxicie",
-   "name": "Yagiz Nalçakan",
-   "aliases": [],
-   "dblp": [
-    "235/8284"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:yoann-dupas-dblpdijxdjcf",
    "name": "Yoann Dupas",
    "aliases": [],
@@ -272,6 +274,84 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jun-won-choi-dblpidxhbbc",
+   "name": "Jun Won Choi",
+   "aliases": [],
+   "dblp": [
+    "83/7112"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kailun-yang-dblpbjaxjfcg",
+   "name": "Kailun Yang",
+   "aliases": [],
+   "dblp": [
+    "190/9526"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michal-kovac",
+   "name": "Michal Kovac",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rui-fan",
+   "name": "Rui Fan",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ukcheol-shin-dblpcefxjhcg",
+   "name": "Ukcheol Shin",
+   "aliases": [],
+   "dblp": [
+    "245/9726"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yal-n-bastanlar",
+   "name": "Yalın Baştanlar",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:omer-sahin-tas-dblpbccxddda",
+   "name": "Ömer Şahin Taş",
+   "aliases": [],
+   "dblp": [
+    "122/3330"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -406,6 +486,70 @@
     {
      "id": "name:shiho-kim-dblpiexgd",
      "as_printed": "Shiho Kim"
+    }
+   ]
+  },
+  {
+   "id": "mira2025:005",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "mira2025:006",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:shiho-kim-dblpiexgd",
+     "as_printed": "Shiho Kim",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yagiz-nalcakan-dblpcdfxicie",
+     "as_printed": "Yagiz Nalcakan",
+     "role": "organizer"
+    },
+    {
+     "id": "name:rui-fan",
+     "as_printed": "Rui Fan",
+     "role": "organizer"
+    },
+    {
+     "id": "name:kailun-yang-dblpbjaxjfcg",
+     "as_printed": "Kailun Yang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yal-n-bastanlar",
+     "as_printed": "Yalın Baştanlar",
+     "role": "organizer"
+    },
+    {
+     "id": "name:omer-sahin-tas-dblpbccxddda",
+     "as_printed": "Ömer Şahin Taş",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jun-won-choi-dblpidxhbbc",
+     "as_printed": "Jun Won Choi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ukcheol-shin-dblpcefxjhcg",
+     "as_printed": "Ukcheol Shin",
+     "role": "organizer"
+    },
+    {
+     "id": "name:michal-kovac",
+     "as_printed": "Michal Kovac",
+     "role": "organizer"
     }
    ]
   }

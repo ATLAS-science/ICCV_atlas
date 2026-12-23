@@ -1,6 +1,9 @@
 # MMRAgI 2025, held with ICCV 2025
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://openaccess.thecvf.com/ICCV2025_workshops/MMRAgI (which papers belong to the workshop; read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet (programme not read).
+# source: https://iccv.thecvf.com/virtual/2025/events/workshop (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
 Temporal Multimodal Memory Banks for Agentic Reasoning | Prasanth Yadla {Prasanth Yadla Dblpecixihdd}
 Collaborative Multimodal Agent Networks: Dynamic Specialization and Emergent Communication for Complex Scene Understanding | Prasanth Yadla {Prasanth Yadla Dblpecixihdd}
+@session Organizers |
+@talk Organizing committee | Zhenfei Yin {Zhenfei Yin Dblpchbxaggj} [organizer]; Naji Khosravan {Naji Khosravan Dblpbifxagea} [organizer]; Tao Ji [organizer]; Yin Wang [organizer]; Roozbeh Mottagi [organizer]; Iro Armeni {Iro Armeni Dblpbdcxfcbg} [organizer]; Zhuqiang Lu {Zhuqiang Lu Dblpdfgxdfbj} [organizer]; Annie S. Chen {Annie S. Chen Dblpchhxbfch} [organizer]; Yufang Liu {Yufang Liu Dblphcxhjcf} [organizer]; Zixian Ma {Zixian Ma Dblpdbbxdgic} [organizer]; Mahtab Bigverdi {Mahtab Bigverdi Dblpdfaxdhgf} [organizer]; Amita Kamath {Amita Kamath Dblpcghxjicd} [organizer]; Chen Feng {Chen Feng Dblpabxbgbyc} [organizer]; Lei Bai {Lei Bai Dblpbbjxbccdyb} [organizer]; Gordon Wetzstein {Gordon Wetzstein Dblpbdxegga} [organizer]; Philip Torr {Philip Torr Dblptxphiliphstorr} [organizer]

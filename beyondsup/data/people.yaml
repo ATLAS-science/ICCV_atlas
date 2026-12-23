@@ -1,0 +1,22 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:abhinav-gupta-dblpdgxhaceyb, dblp: "36/7024-1"}
+  - {id: name:alexei-a-efros-dblpeaxgbfi, dblp: "40/6158"}
+  - {id: name:amir-r-zamir-dblphgxigba, dblp: "76/8610"}
+  - {id: name:giorgio-metta-dblpddxfdec, dblp: "33/5342"}
+  - {id: name:jitendra-malik-dblpfixcjee, dblp: "58/2944"}
+  - {id: name:lorenzo-natale-dblpbhxeggh, dblp: "17/4667"}
+  - {id: name:misha-denil-dblpeixiajc, dblp: "48/8092"}
+  - {id: name:nando-de-freitas-dblpecxgdb, dblp: "42/631"}
+  - {id: name:silvio-savarese-dblpfaxdfhi, dblp: "50/3578"}
+  - {id: name:vladlen-koltun-dblpggxfefi, dblp: "66/5458"}

@@ -1,7 +1,8 @@
 # E2E3D 2025, held with ICCV 2025
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://openaccess.thecvf.com/ICCV2025_workshops/E2E3D (which papers belong to the workshop; read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet (programme not read).
+# source: https://iccv.thecvf.com/virtual/2025/events/workshop (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
 Total-Editing: Head Avatar with Editable Appearance, Motion, and Lighting | Yizhou Zhao {Yizhou Zhao Dblpcfdxhije}; Chunjiang Liu {Chunjiang Liu Dblpefxhhba}; Haoyu Chen {Haoyu Chen Dblpbegxibhaybc}; Bhiksha Raj {Bhiksha Raj Dblpgaxdjjg}; Min Xu {Min Xu Dblpajxayj}; Tadas Baltrusaitis {Tadas Baltrusaitis Dblpcdxjgag}; Mitch Rundle {Mitch Rundle Dblpchaxbgcb}; HsiangTao Wu {HsiangTao Wu Dblpchaxbfda}; Kamran Ghasedi {Kamran Ghasedi Dblpfaxbaiid}
 EVA-Gaussian: 3D Gaussian-Based Real-Time Human Novel View Synthesis Under Diverse Multi-View Camera Settings | Yingdong Hu {Yingdong Hu Dblpcbjxijbg}; Zhening Liu {Zhening Liu Dblpjgxfhjcyb}; Jiawei Shao {Jiawei Shao Dblpcfbxjehj}; Zehong Lin {Zehong Lin Dblpbfdxgfcb}; Jun Zhang {Jun Zhang Dblpzxjunzhange}
 PU-Gaussian: Point Cloud Upsampling using 3D Gaussian Representation | Mahmoud Khater {Mahmoud Khater Dblpebhxiibd}; Mona Strauss {Mona Strauss Dblpebhxjdgj}; Philipp von Olshausen {Philipp von Olshausen Dblpebhxigif}; Alexander Reiterer {Alexander Reiterer Dblpcgxcebh}
@@ -10,3 +11,5 @@ Artist-Created Mesh Generation from Raw Observation | Yao He {Yao He Dblpfgxegd}
 DAPS-AGF: Depth-Aware Perceptual Similarity with Adaptive Gradient Filtering for Enhanced Outdoor Scene Reconstruction | Aqsa Yousaf {Aqsa Yousaf Dblpebaxggei}; Arkajyoti Mitra {Arkajyoti Mitra Dblpcgdxaaji}; Paul Agbaje {Paul Agbaje Dblpdcdxdfie}; Afia Anjum {Afia Anjum Dblpcffxgdgb}; Habeeb Olufowobi {Habeeb Olufowobi Dblpcahxgeaa}
 PointSeg: A Training-Free Paradigm for 3D Scene Segmentation via Foundation Models | Qingdong He {Qingdong He Dblpcghxbgfd}; Jinlong Peng {Jinlong Peng Dblpcbfxjiia}; Zhengkai Jiang {Zhengkai Jiang Dblpcdcxbjcbyb}; Xiaobin Hu {Xiaobin Hu Dblpjaxideg}; Jiangning Zhang {Jiangning Zhang Dblpcebxjfjd}
 DeepCollide: Scalable Data-Driven High DoF Configuration Space Modeling Using Implicit Neural Representations | Gabriel Guo {Gabriel Guo Dblpcfcxdcdd}; Judah Goldfeder {Judah Goldfeder Dblpceaxidfb}; Aniv Ray {Aniv Ray Dblpdgexiafa}; Tony Dear {Tony Dear Dblpbfdxhiei}; Hod Lipson {Hod Lipson Dblplxhodlipson}
+@session Organizers |
+@talk Organizing committee | Zhiwen Fan {Zhiwen Fan Dblpcbdxeiga} [organizer]; Qianqian Wang {Qianqian Wang Dblpbbixghdfyc} [organizer]; Yuanbo Xiangli {Yuanbo Xiangli Dblpbigxeefa} [organizer]; Wenyan Cong {Wenyan Cong Dblpcehxjehb} [organizer]; Yiqing Liang {Yiqing Liang Dblpigxigic} [organizer]; Jiachen Li {Jiachen Li Dblpbdhxidbgyb} [organizer]; Zhengzhong Tu {Zhengzhong Tu Dblpcbixbehd} [organizer]; Georgios Pavlakos {Georgios Pavlakos Dblpbefxddgb} [organizer]; Yan Wang [organizer]; Achuta Kadambi {Achuta Kadambi Dblpbdcxefae} [organizer]

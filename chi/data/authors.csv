@@ -1,12 +1,13 @@
 person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
 name:guillermo-sapiro-dblpicxfbhf,Guillermo Sapiro,,2,0,0,0,0,0,0,2017,2017,2017,4,0,high,one spelling of the name
 name:qiang-qiu-dblpjhxdgayb,Qiang Qiu,,2,0,0,0,0,0,0,2017,2017,2017,4,0,high,one spelling of the name
+name:ioannis-a-kakadiaris-dblpcjxbaii,Ioannis A. Kakadiaris,,1,0,0,0,0,1,0,2017,2017,2017,1,6,high,one spelling of the name
+name:shaogang-gong-dblpbhxedij,Shaogang Gong,,1,0,0,0,0,1,0,2017,2017,2017,2,4,high,one spelling of the name
 name:ankan-bansal-dblpbggxbfjf,Ankan Bansal,,1,0,0,0,0,0,0,2017,2017,2017,3,2,high,one spelling of the name
 name:carlos-domingo-castillo-dblpcxcarlosdcastillo,Carlos Domingo Castillo,,1,0,0,0,0,0,0,2017,2017,2017,3,2,high,one spelling of the name
 name:chen-chen-dblpgfxeecdydg,Chen Chen,,1,0,0,0,0,0,0,2017,2017,2017,3,3,high,one spelling of the name
 name:gerhard-rigoll-dblphixcidf,Gerhard Rigoll,,1,0,0,0,0,0,0,2017,2017,2017,1,5,high,one spelling of the name
 name:ha-a-le-dblpcagxgfhh,Ha A. Le,,1,0,0,0,0,0,0,2017,2017,2017,1,6,high,one spelling of the name
-name:ioannis-a-kakadiaris-dblpcjxbaii,Ioannis A. Kakadiaris,,1,0,0,0,0,0,0,2017,2017,2017,1,6,high,one spelling of the name
 name:jae-han-park-dblpdcxcfjg,Jae-Han Park,,1,0,0,0,0,0,0,2017,2017,2017,4,1,high,one spelling of the name
 name:jordan-hashemi-dblpbcaxhdae,Jordan Hashemi,,1,0,0,0,0,0,0,2017,2017,2017,2,0,high,one spelling of the name
 name:jure-sokolic-dblpbghxeajc,Jure Sokolic,,1,0,0,0,0,0,0,2017,2017,2017,3,0,high,one spelling of the name
@@ -17,10 +18,21 @@ name:miguel-r-d-rodrigues-dblpcbxghgd,Miguel R. D. Rodrigues,,1,0,0,0,0,0,0,2017
 name:min-cao-dblpjcxfdedyf,Min Cao,,1,0,0,0,0,0,0,2017,2017,2017,3,3,high,one spelling of the name
 name:rajeev-ranjan-dblpihxgidayd,Rajeev Ranjan,,1,0,0,0,0,0,0,2017,2017,2017,3,2,high,one spelling of the name
 name:rama-chellappa-dblpcxramachellappa,Rama Chellappa,,1,0,0,0,0,0,0,2017,2017,2017,3,2,high,one spelling of the name
-name:shaogang-gong-dblpbhxedij,Shaogang Gong,,1,0,0,0,0,0,0,2017,2017,2017,2,4,high,one spelling of the name
 name:silong-peng-dblpaexhhg,Silong Peng,,1,0,0,0,0,0,0,2017,2017,2017,3,3,high,one spelling of the name
 name:su-a-kim-dblpcahxhgbi,Su-A. Kim,,1,0,0,0,0,0,0,2017,2017,2017,4,1,high,one spelling of the name
 name:xiatian-zhu-dblpbcixhjdf,Xiatian Zhu,,1,0,0,0,0,0,0,2017,2017,2017,2,4,high,one spelling of the name
 name:xiyuan-hu-dblpidxhgbe,Xiyuan Hu,,1,0,0,0,0,0,0,2017,2017,2017,3,3,high,one spelling of the name
 name:yanbei-chen-dblpcbdxeaei,Yanbei Chen,,1,0,0,0,0,0,0,2017,2017,2017,2,4,high,one spelling of the name
 name:yeong-jun-cho-dblpcdbxfgij,Yeong-Jun Cho,,1,0,0,0,0,0,0,2017,2017,2017,4,1,high,one spelling of the name
+name:amit-k-roy-chowdhury-dblpcxamitkroychowdhury,Amit K. Roy Chowdhury,,0,0,0,0,0,1,0,2017,2017,2017,0,-1,medium,"speaker or session chair only, known by name"
+name:chunhua-shen-dblpfgxbghd,Chunhua Shen,,0,0,0,0,0,1,0,2017,2017,2017,0,-1,medium,"speaker or session chair only, known by name"
+name:erik-g-learned-miller-dblplxerikglearnedmiller,Erik G. Learned-Miller,,0,0,0,0,0,1,0,2017,2017,2017,0,-1,medium,"speaker or session chair only, known by name"
+name:gerard-medioni-dblpacxdabg,Gerard Medioni,,0,0,0,0,0,1,0,2017,2017,2017,0,-1,medium,"speaker or session chair only, known by name"
+name:giuseppe-lisanti-dblpbexigbi,Giuseppe Lisanti,,0,0,0,0,0,1,0,2017,2017,2017,0,-1,medium,"speaker or session chair only, known by name"
+name:hailin-shi-dblpbhcxbbbc,Hailin Shi,,0,0,0,0,0,1,0,2017,2017,2017,0,-1,medium,"speaker or session chair only, known by name"
+name:iacopo-masi-dblpjjxigbh,Iacopo Masi,,0,0,0,0,0,1,0,2017,2017,2017,0,-1,medium,"speaker or session chair only, known by name"
+name:shengca-liao,Shengca Liao,,0,0,0,0,0,1,0,2017,2017,2017,0,-1,medium,"speaker or session chair only, known by name"
+name:stan-z-li-dblplxstanzli,Stan Z. Li,,0,0,0,0,0,1,0,2017,2017,2017,0,-1,medium,"speaker or session chair only, known by name"
+name:tal-hassner-dblpgcxg,Tal Hassner,,0,0,0,0,0,1,0,2017,2017,2017,0,-1,medium,"speaker or session chair only, known by name"
+name:wanli-ouyang-dblpbhxhjjc,Wanli Ouyang,,0,0,0,0,0,1,0,2017,2017,2017,0,-1,medium,"speaker or session chair only, known by name"
+name:yang-yang,Yang Yang,,0,0,0,0,0,1,0,2017,2017,2017,0,-1,medium,"speaker or session chair only, known by name"

@@ -67,6 +67,10 @@
   311.6,
   0.8
  ],
+ "name:gengchen-mai-dblpbfbxffid": [
+  -151.7,
+  555.7
+ ],
  "name:hidetaka-saomoto-dblpecixihhb": [
   279.1,
   456.0
@@ -111,9 +115,17 @@
   -441.1,
   -30.2
  ],
+ "name:junjue-wang-dblpbegxabae": [
+  -145.0,
+  523.7
+ ],
  "name:khaled-r-ahmed-dblpbdxgie": [
   -443.5,
   48.1
+ ],
+ "name:liangpei-zhang-dblpbcxeieg": [
+  -140.7,
+  534.4
  ],
  "name:lu-zhang-dblpicxbagajyhg": [
   541.1,
@@ -126,6 +138,10 @@
  "name:mark-moussa-dblpdfjxjdcb": [
   -298.7,
   -286.7
+ ],
+ "name:marshall-burke-dblpbgjxjhfd": [
+  -145.1,
+  508.5
  ],
  "name:marta-belenyesi-dblpecixigih": [
   20.0,
@@ -223,6 +239,10 @@
   -77.6,
   81.7
  ],
+ "name:stefano-ermon-dblpehxibdf": [
+  -164.1,
+  551.7
+ ],
  "name:subin-varghese-dblpdfbxdbbf": [
   275.8,
   -173.1
@@ -283,9 +303,17 @@
   -138.9,
   517.6
  ],
+ "name:xinyu-dou-dblpbfgxicig": [
+  -161.1,
+  535.4
+ ],
  "name:yahya-ibrahim-dblpgfxbhcg": [
   -64.0,
   430.4
+ ],
+ "name:yanfei-zhong-dblpcexcceh": [
+  -185.2,
+  510.1
  ],
  "name:yang-hong-dblphcxgiihyb": [
   18.5,
@@ -298,5 +326,9 @@
  "name:zhi-li-dblpedxdbggygg": [
   3.1,
   -2.7
+ ],
+ "name:zhuo-zheng-dblpcbhxeafa": [
+  -160.8,
+  538.4
  ]
 }

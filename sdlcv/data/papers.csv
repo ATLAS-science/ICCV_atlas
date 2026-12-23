@@ -14,3 +14,5 @@ edition,year,kind,title,people,session,track,programme
 1,2019,paper,Stochastic Relational Network,Kang Min Yoo; Hyun Soo Jo; Hanbit Lee; Jeeseung Han; Sang-goo Lee,,,sdlcv2019.txt
 1,2019,paper,On the Geometry of Rectifier Convolutional Neural Networks,Matteo Gamba; Hossein Azizpour; Stefan Carlsson; Mårten Björkman,,,sdlcv2019.txt
 1,2019,paper,Attack Agnostic Statistical Method for Adversarial Detection,Sambuddha Saha; Aashish Kumar; Pratyush Sahay; George Jose; Srinivas S. Kruthiventi; Harikrishna Muralidhara,,,sdlcv2019.txt
+1,2019,session,Organizers,,,,sdlcv2019.txt
+1,2019,talk,Organizing committee,Ping Luo (organizer); Mete Ozay (organizer); Hongyang Li (organizer); Chaochao Lu (organizer); Lei Huang (organizer); Wenqi Shao (organizer); Xianfeng Gu (organizer); Alan L. Yuille (organizer); Xiaogang Wang (organizer); Yi Ma (organizer); Lizhong Zheng (organizer); Wenyan Wu (organizer),Organizers,,sdlcv2019.txt

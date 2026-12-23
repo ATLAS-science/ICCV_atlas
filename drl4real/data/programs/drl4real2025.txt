@@ -1,10 +1,13 @@
 # DRL4Real 2025, held with ICCV 2025
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://openaccess.thecvf.com/ICCV2025_workshops/DRL4Real (which papers belong to the workshop; read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet (programme not read).
+# source: https://iccv.thecvf.com/virtual/2025/events/workshop (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
 DiViD: Disentangled Video Diffusion for Static-Dynamic Factorization | Marzieh Gheisari {Marzieh Gheisari Dblpbgexeahi}; Auguste Genovesio {Auguste Genovesio Dblpgdxddcb}
 FusionGen: Feature Fusion-Based Few-Shot EEG Data Generation | Yuheng Chen {Yuheng Chen Dblpbehxbddh}; Dingkun Liu {Dingkun Liu Dblpcebxdfjc}; Xinyao Yang {Xinyao Yang Dblpdbhxjfgf}; Xinping Xu {Xinping Xu Dblpbixbbcbi}; Baicheng Chen {Baicheng Chen Dblpbdexbcab}; Dongrui Wu {Dongrui Wu Dblpfcxcgdb}
 Textual Semantics Matters: Unsupervised Representation Disentanglement in Realistic Scenarios with Language Inductive Bias | Junhao Geng {Junhao Geng Dblpbgxhghd}; Lexiang Lv {Lexiang Lv Dblpebhxfdaj}; Jianxin Lin {Jianxin Lin Dblpbgexjdde}
 Why Compress what you can Generate? When GPT-4o Generation Ushers in Image Compression Fields | Yixin Gao {Yixin Gao Dblpijxibbh}; Xiaohan Pan {Xiaohan Pan Dblpcbixcgjg}; Xin Li {Xin Li Dblpajxbdgfyic}; Zhibo Chen {Zhibo Chen Dblpfexgfgb}
 A Guided Fine-Tuning Framework for Diffusion Models With Disentangled Semantic Priors for Multi-Factor Image Editing | Baorui Peng {Baorui Peng Dblpebhxfdaf}; Zhongming Chen {Zhongming Chen Dblpdcxeege}
 Controllable Generation with Disentangled Representative Learning of Multiple Perspectives in Autonomous Driving | Haoran Jin {Haoran Jin Dblpccixdgdc}
+@session Organizers |
+@talk Organizing committee | Xin Jin {Xin Jin Dblpgixddeaybe} [organizer]; Qiuyu Chen {Qiuyu Chen Dblpcagxgfch} [organizer]; Yue Song {Yue Song Dblpbbxbdegyc} [organizer]; Xihui Liu {Xihui Liu Dblpbiexdjbb} [organizer]; Shuai Yang {Shuai Yang Dblphcxhfadyb} [organizer]; Tao Yang {Tao Yang Dblpghxbbcaydc} [organizer]; Ziqiang Li {Ziqiang Li Dblpbhxgbg} [organizer]; Jianguo Huang {Jianguo Huang Dblpeexcffb} [organizer]; Yuntao Wei {Yuntao Wei Dblpcchxfcfh} [organizer]; Ba'ao Xie [organizer]; Nicu Sebe {Nicu Sebe Dblpcaxdfbj} [organizer]; Wenjun Zeng {Wenjun Zeng Dblpfhxbef} [organizer]

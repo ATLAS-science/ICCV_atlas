@@ -9,3 +9,5 @@ edition,year,kind,title,people,session,track,programme
 1,2019,paper,Aesthetic Image Captioning From Weakly-Labelled Photographs,Koustav Ghosal; Aakanksha Rana; Aljosa Smolic,,,cromol2019.txt
 1,2019,paper,Joint Wasserstein Autoencoders for Aligning Multimodal Embeddings,Shweta Mahajan; Teresa Botschen; Iryna Gurevych; Stefan Roth,,,cromol2019.txt
 1,2019,paper,An Adversarial Approach to Discriminative Modality Distillation for Remote Sensing Image Classification,Shivam Pande; Avinandan Banerjee; Saurabh Kumar; Biplab Banerjee; Subhasis Chaudhuri,,,cromol2019.txt
+1,2019,session,Organizers,,,,cromol2019.txt
+1,2019,talk,Organizing committee,Yan Huang (organizer); Amir Zadeh (organizer); Qi Wu (organizer); Li Liu (organizer); Louis-Philippe Morency (organizer); Liang Wang (organizer); Matti Pietikäinen (organizer),Organizers,,cromol2019.txt

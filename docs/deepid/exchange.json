@@ -22,6 +22,66 @@
  ],
  "people": [
   {
+   "id": "name:amir-mohammadi-dblpadxehic",
+   "name": "Amir Mohammadi",
+   "aliases": [],
+   "dblp": [
+    "03/4782"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christophe-ecabert-dblpcdbxcgcf",
+   "name": "Christophe Ecabert",
+   "aliases": [],
+   "dblp": [
+    "231/2625"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nevena-shamoska-dblpecixihhc",
+   "name": "Nevena Shamoska",
+   "aliases": [],
+   "dblp": [
+    "428/8772"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pavel-korshunov-dblpiexfd",
+   "name": "Pavel Korshunov",
+   "aliases": [],
+   "dblp": [
+    "84/53"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sebastien-marcel-dblpdbxfaeg",
+   "name": "Sébastien Marcel",
+   "aliases": [],
+   "dblp": [
+    "31/5046"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:ajinkya-hase-dblpecixihdj",
    "name": "Ajinkya Hase",
    "aliases": [],
@@ -70,18 +130,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:amir-mohammadi-dblpadxehic",
-   "name": "Amir Mohammadi",
-   "aliases": [],
-   "dblp": [
-    "03/4782"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:amit-shukla-dblpsxamitshuklac",
    "name": "Amit Shukla",
    "aliases": [],
@@ -123,18 +171,6 @@
    "aliases": [],
    "dblp": [
     "91/7421"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:christophe-ecabert-dblpcdbxcgcf",
-   "name": "Christophe Ecabert",
-   "aliases": [],
-   "dblp": [
-    "231/2625"
    ],
    "orcid": "",
    "affiliations": [],
@@ -250,35 +286,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:nevena-shamoska-dblpecixihhc",
-   "name": "Nevena Shamoska",
-   "aliases": [],
-   "dblp": [
-    "428/8772"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:pallav-dwivedi-dblpeagxeagb",
    "name": "Pallav Dwivedi",
    "aliases": [],
    "dblp": [
     "406/4061"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:pavel-korshunov-dblpiexfd",
-   "name": "Pavel Korshunov",
-   "aliases": [],
-   "dblp": [
-    "84/53"
    ],
    "orcid": "",
    "affiliations": [],
@@ -370,18 +382,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:sebastien-marcel-dblpdbxfaeg",
-   "name": "Sébastien Marcel",
-   "aliases": [],
-   "dblp": [
-    "31/5046"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:tamas-endrei-dblpebaxgbij",
    "name": "Tamás Endrei",
    "aliases": [],
@@ -428,6 +428,38 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:magdalena-polac",
+   "name": "Magdalena Połać",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vedrana-krivokuca-dblpbcexcheg",
+   "name": "Vedrana Krivokuca",
+   "aliases": [],
+   "dblp": [
+    "124/2746"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vidit",
+   "name": "Vidit",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -574,6 +606,65 @@
     {
      "id": "name:pallav-dwivedi-dblpeagxeagb",
      "as_printed": "Pallav Dwivedi"
+    }
+   ]
+  },
+  {
+   "id": "deepid2025:001",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "deepid2025:002",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:pavel-korshunov-dblpiexfd",
+     "as_printed": "Pavel Korshunov",
+     "role": "organizer"
+    },
+    {
+     "id": "name:nevena-shamoska-dblpecixihhc",
+     "as_printed": "Nevena Shamoska",
+     "role": "organizer"
+    },
+    {
+     "id": "name:magdalena-polac",
+     "as_printed": "Magdalena Połać",
+     "role": "organizer"
+    },
+    {
+     "id": "name:vedrana-krivokuca-dblpbcexcheg",
+     "as_printed": "Vedrana Krivokuca",
+     "role": "organizer"
+    },
+    {
+     "id": "name:vidit",
+     "as_printed": "Vidit",
+     "role": "organizer"
+    },
+    {
+     "id": "name:amir-mohammadi-dblpadxehic",
+     "as_printed": "Amir Mohammadi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:christophe-ecabert-dblpcdbxcgcf",
+     "as_printed": "Christophe Ecabert",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sebastien-marcel-dblpdbxfaeg",
+     "as_printed": "Sébastien Marcel",
+     "role": "organizer"
     }
    ]
   }

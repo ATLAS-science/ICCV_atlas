@@ -296,6 +296,78 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bo-dai-dblpgexcjadyc",
+   "name": "Bo Dai",
+   "aliases": [],
+   "dblp": [
+    "64/2903-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hongdong-li-dblpfjxeifj",
+   "name": "Hongdong Li",
+   "aliases": [],
+   "dblp": [
+    "59/4859"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:richard-hartley-dblphxrihartley",
+   "name": "Richard Hartley",
+   "aliases": [],
+   "dblp": [
+    "h/RIHartley"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yuanbo-xiangli-dblpbigxeefa",
+   "name": "Yuanbo Xiangli",
+   "aliases": [],
+   "dblp": [
+    "186/4450"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yujiao-shi-dblpbfjxcfegyc",
+   "name": "Yujiao Shi",
+   "aliases": [],
+   "dblp": [
+    "159/2546-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zuzana-kukelova-dblpbhxefid",
+   "name": "Zuzana Kukelova",
+   "aliases": [],
+   "dblp": [
+    "17/4583"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -438,6 +510,55 @@
     {
      "id": "name:manuel-sanchez-gestido-dblpebcxffeh",
      "as_printed": "Manuel Sanchez-Gestido"
+    }
+   ]
+  },
+  {
+   "id": "vast3d2025:005",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "vast3d2025:006",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:yujiao-shi-dblpbfjxcfegyc",
+     "as_printed": "Yujiao Shi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yuanbo-xiangli-dblpbigxeefa",
+     "as_printed": "Yuanbo Xiangli",
+     "role": "organizer"
+    },
+    {
+     "id": "name:zuzana-kukelova-dblpbhxefid",
+     "as_printed": "Zuzana Kukelova",
+     "role": "organizer"
+    },
+    {
+     "id": "name:bo-dai-dblpgexcjadyc",
+     "as_printed": "Bo Dai",
+     "role": "organizer"
+    },
+    {
+     "id": "name:richard-hartley-dblphxrihartley",
+     "as_printed": "Richard Hartley",
+     "role": "organizer"
+    },
+    {
+     "id": "name:hongdong-li-dblpfjxeifj",
+     "as_printed": "Hongdong Li",
+     "role": "organizer"
     }
    ]
   }

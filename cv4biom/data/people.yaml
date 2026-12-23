@@ -10,6 +10,7 @@ same: []
 different: []
 info:
 # dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:abhijit-das-dblphdxbihbyb, dblp: "73/1871-1"}
   - {id: name:akshay-agarwal-dblpbfcxdghcyb, dblp: "152/3672-1"}
   - {id: name:aman-bhatta-dblpdccxdhdh, dblp: "322/3737"}
   - {id: name:andre-dorsch-dblpdahxebhh, dblp: "307/4177"}
@@ -18,6 +19,7 @@ info:
   - {id: name:anil-egin-dblpechxacfa, dblp: "427/0250"}
   - {id: name:antitza-dantcheva-dblpbdxcjig, dblp: "13/2986"}
   - {id: name:anubhooti-jain-dblpdgdxhejg, dblp: "363/7496"}
+  - {id: name:arun-ross-dblprxarunross, dblp: "r/ArunRoss"}
   - {id: name:benjamin-tams-dblpecxhifa, dblp: "42/7850"}
   - {id: name:christian-rathgeb-dblphixdhdb, dblp: "78/3731"}
   - {id: name:christoph-busch-dblpejxgchd, dblp: "49/6273"}
@@ -36,6 +38,8 @@ info:
   - {id: name:michael-c-king-dblpcbexdcia, dblp: "214/3280"}
   - {id: name:naser-damer-dblpjixbaagf, dblp: "98/10065"}
   - {id: name:peter-munch-dblpcefxchbg, dblp: "245/2716"}
+  - {id: name:raghavendra-ramachandra-dblpjcxbageh, dblp: "92/10647"}
   - {id: name:richa-singh-dblphfxdfbc, dblp: "75/3512"}
   - {id: name:sara-abdulaziz-dblpebdxchgh, dblp: "413/2767"}
   - {id: name:susim-mukul-roy-dblpdihxddfc, dblp: "387/3352"}
+  - {id: name:vitomir-struc-dblpehxehjg, dblp: "47/4796"}

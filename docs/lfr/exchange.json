@@ -34,6 +34,54 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:debing-zhang-dblpcjxbbaje",
+   "name": "Debing Zhang",
+   "aliases": [],
+   "dblp": [
+    "29/11094"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jia-guo-dblpfhxebecyd",
+   "name": "Jia Guo",
+   "aliases": [],
+   "dblp": [
+    "57/4142-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jiankang-deng-dblpbfgxhiai",
+   "name": "Jiankang Deng",
+   "aliases": [],
+   "dblp": [
+    "156/7808"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yafeng-deng-dblpcjxbgbf",
+   "name": "Yafeng Deng",
+   "aliases": [],
+   "dblp": [
+    "29/1615"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:baoyun-peng-dblpbdhxafic",
    "name": "Baoyun Peng",
    "aliases": [],
@@ -75,18 +123,6 @@
    "aliases": [],
    "dblp": [
     "230/4327"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:debing-zhang-dblpcjxbbaje",
-   "name": "Debing Zhang",
-   "aliases": [],
-   "dblp": [
-    "29/11094"
    ],
    "orcid": "",
    "affiliations": [],
@@ -207,30 +243,6 @@
    "aliases": [],
    "dblp": [
     "260/2811"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:jia-guo-dblpfhxebecyd",
-   "name": "Jia Guo",
-   "aliases": [],
-   "dblp": [
-    "57/4142-3"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:jiankang-deng-dblpbfgxhiai",
-   "name": "Jiankang Deng",
-   "aliases": [],
-   "dblp": [
-    "156/7808"
    ],
    "orcid": "",
    "affiliations": [],
@@ -610,18 +622,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:yafeng-deng-dblpcjxbgbf",
-   "name": "Yafeng Deng",
-   "aliases": [],
-   "dblp": [
-    "29/1615"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:yanfeng-li-dblpbbxdeaa",
    "name": "Yanfeng Li",
    "aliases": [],
@@ -788,6 +788,18 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shi-song-dblpdahxbgfj",
+   "name": "Shi Song",
+   "aliases": [],
+   "dblp": [
+    "307/1659"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -1168,6 +1180,55 @@
     {
      "id": "name:miguel-gonzalez-mendoza-dblpffxgbja",
      "as_printed": "Miguel González-Mendoza"
+    }
+   ]
+  },
+  {
+   "id": "lfr2019:012",
+   "edition": 1,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "lfr2019:013",
+   "edition": 1,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:jiankang-deng-dblpbfgxhiai",
+     "as_printed": "Jiankang Deng",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jia-guo-dblpfhxebecyd",
+     "as_printed": "Jia Guo",
+     "role": "organizer"
+    },
+    {
+     "id": "name:debing-zhang-dblpcjxbbaje",
+     "as_printed": "Debing Zhang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yafeng-deng-dblpcjxbgbf",
+     "as_printed": "Yafeng Deng",
+     "role": "organizer"
+    },
+    {
+     "id": "name:shi-song-dblpdahxbgfj",
+     "as_printed": "Shi Song",
+     "role": "organizer"
+    },
+    {
+     "id": "name:xiangju-lu-dblpcbxedeg",
+     "as_printed": "Xiangju Lu",
+     "role": "organizer"
     }
    ]
   }

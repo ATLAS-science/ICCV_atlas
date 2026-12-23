@@ -1,8 +1,15 @@
 # Matrix and Tensor Factorization 2017, held with ICCV 2017
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://openaccess.thecvf.com/ICCV2017_workshops/ICCV2017_W10 (which papers belong to the workshop; read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet (programme not read).
+# source: https://iccv2017.thecvf.com/files/ICCV_2017_Workshops_Tutorials.pdf (read 2026-12-23)
+# GAP: no sessions of papers and no session chairs.
 Multilevel Approximate Robust Principal Component Analysis | Vahan Hovhannisyan {Vahan Hovhannisyan Dblpbgixigbb}; Yannis Panagakis {Yannis Panagakis Dblpjjxidah}; Stefanos Zafeiriou {Stefanos Zafeiriou Dblpcfxbiif}; Panos Parpas {Panos Parpas Dblpbexfbfb}
 Factorized Convolutional Neural Networks | Min Wang {Min Wang Dblpbibxcgjf}; Baoyuan Liu {Baoyuan Liu Dblpbdfxejcc}; Hassan Foroosh {Hassan Foroosh Dblpffxbbbj}
 A Factorization Approach for Enabling Structure-from-Motion/SLAM Using Integer Arithmetic | Nilesh A. Ahuja {Nilesh A. Ahuja Dblpggxbbdc}; Mahesh Subedar {Mahesh Subedar Dblpbexbdhi}; Omesh Tickoo {Omesh Tickoo Dblpicxcbhd}; Yeongseon Lee {Yeongseon Lee Dblpijxhicc}
 Accurate Structure Recovery via Weighted Nuclear Norm: A Low Rank Approach to Shape-from-Focus | Prashanth Kumar G. {Prashanth Kumar G. Dblpcbdxebbc}; Rajiv Ranjan Sahay {Rajiv Ranjan Sahay Dblpidxbjid}
+@session Talks and panels |
+@invited Tensor Decompositions for Big Multi-Aspect Data Analytics | Vagelis Papalexakis {Vagelis Papalexakis Dblpeixjace}
+@invited Convolutional Dictionary Learning Through Tensor Factorization | Furong Huang {Furong Huang Dblphcxifbd}
+@invited Shared Space Component Analysis | Mihalis Nicolaou {Mihalis Nicolaou Dblpdcxigbf}
+@session Organizers |
+@talk Organizing committee | Yannis Panagakis {Yannis Panagakis Dblpjjxidah} [organizer]; Stefanos Zafeiriou {Stefanos Zafeiriou Dblpcfxbiif} [organizer]; Anima Anandkumar {Anima Anandkumar Dblpcfxbfcj} [organizer]; Jean Kossaifi {Jean Kossaifi Dblpbffxghgg} [organizer]

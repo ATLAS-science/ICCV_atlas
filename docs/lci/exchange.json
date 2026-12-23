@@ -95,6 +95,30 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:brendt-wohlberg-dblpefxfeda",
+   "name": "Brendt Wohlberg",
+   "aliases": [],
+   "dblp": [
+    "45/5430"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:saiprasad-ravishankar-dblpegxbfdc",
+   "name": "Saiprasad Ravishankar",
+   "aliases": [],
+   "dblp": [
+    "46/1532"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:aaron-t-kuan-dblpcgaxcgfd",
    "name": "Aaron T. Kuan",
    "aliases": [],
@@ -220,18 +244,6 @@
    "aliases": [],
    "dblp": [
     "61/8802"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:brendt-wohlberg-dblpefxfeda",
-   "name": "Brendt Wohlberg",
-   "aliases": [],
-   "dblp": [
-    "45/5430"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1031,18 +1043,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:saiprasad-ravishankar-dblpegxbfdc",
-   "name": "Saiprasad Ravishankar",
-   "aliases": [],
-   "dblp": [
-    "46/1532"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:sergey-a-bibikov-dblpebxijde",
    "name": "Sergey A. Bibikov",
    "aliases": [],
@@ -1497,6 +1497,30 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bihan-wen-dblpbfixjiea",
+   "name": "Bihan Wen",
+   "aliases": [],
+   "dblp": [
+    "158/9840"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jong-chul-ye-dblpbfxfgbd",
+   "name": "Jong Chul Ye",
+   "aliases": [],
+   "dblp": [
+    "15/5613"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -2027,6 +2051,45 @@
     {
      "id": "name:michael-elad-dblpexmichaelelad",
      "as_printed": "Michael Elad"
+    }
+   ]
+  },
+  {
+   "id": "lci2019:021",
+   "edition": 1,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "lci2019:022",
+   "edition": 1,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:bihan-wen-dblpbfixjiea",
+     "as_printed": "Bihan Wen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:saiprasad-ravishankar-dblpegxbfdc",
+     "as_printed": "Saiprasad Ravishankar",
+     "role": "organizer"
+    },
+    {
+     "id": "name:brendt-wohlberg-dblpefxfeda",
+     "as_printed": "Brendt Wohlberg",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jong-chul-ye-dblpbfxfgbd",
+     "as_printed": "Jong Chul Ye",
+     "role": "organizer"
     }
    ]
   },

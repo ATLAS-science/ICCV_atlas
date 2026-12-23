@@ -10,21 +10,34 @@ same: []
 different: []
 info:
 # dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:adel-bibi-dblpbhgxajge, dblp: "176/0964"}
   - {id: name:ajmal-mian-dblpgdxiah, dblp: "63/807"}
+  - {id: name:andres-villa-dblpchbxegfe, dblp: "271/4654"}
   - {id: name:asfandyar-azhar-dblpeajxcbfd, dblp: "409/2153"}
+  - {id: name:bernard-ghanem-dblpdhxcfbg, dblp: "37/2516"}
+  - {id: name:carlos-hinojosa-dblpcdcxgdii, dblp: "232/6388"}
+  - {id: name:chen-zhao-dblpibxdyc, dblp: "81/3-2"}
   - {id: name:emmanuelle-bourigault-dblpdafxhajj, dblp: "305/7099"}
   - {id: name:eylon-mizrahi-dblpdjjxgfih, dblp: "399/6587"}
+  - {id: name:jindong-gu-dblpcdcxcbci, dblp: "232/2128"}
   - {id: name:jordan-vice-dblpcfjxjjaa, dblp: "259/9900"}
   - {id: name:julian-lorenz-dblpajxcjje, dblp: "09/2994"}
   - {id: name:katja-ludwig-dblpcgdxaibj, dblp: "263/0819"}
+  - {id: name:lama-alssum-dblpbegxhhfa, dblp: "146/7750"}
+  - {id: name:lingjuan-lyu-dblpbhixjihg, dblp: "178/9876"}
+  - {id: name:mohamed-elhoseiny-dblpbcfxcijeyb, dblp: "125/2894-1"}
   - {id: name:moshe-sipper-dblpsxmoshesipper, dblp: "s/MosheSipper"}
   - {id: name:mubarak-shah-dblpsxmubarakshah, dblp: "s/MubarakShah"}
   - {id: name:naveed-akhtar-dblpbehxchef, dblp: "147/2745"}
   - {id: name:nidhish-shah-dblpdjexhcac, dblp: "394/7202"}
   - {id: name:pauline-bourigault-dblpdehxcggg, dblp: "347/2666"}
+  - {id: name:philip-torr-dblptxphiliphstorr, dblp: "t/PhilipHSTorr"}
   - {id: name:rainer-lienhart-dblplxrainerlienhart, dblp: "l/RainerLienhart"}
   - {id: name:raz-lapid-dblpdccxjcad, dblp: "322/9203"}
   - {id: name:richard-i-hartley-dblphxrihartley, dblp: "h/RIHartley"}
   - {id: name:shaurjya-mandal-dblpdebxifdc, dblp: "341/8532"}
   - {id: name:valentin-haug-dblpeafxbiib, dblp: "405/1881"}
+  - {id: name:wenxuan-zhang-dblpifxbbhhyd, dblp: "85/1177-3"}
+  - {id: name:yichi-zhang-dblpigxhafeybc, dblp: "86/7054-12"}
+  - {id: name:yinpeng-dong-dblpbidxajia, dblp: "183/0980"}
   - {id: name:yongjie-jessica-zhang-dblpecxefieyb, dblp: "42/4584-1"}

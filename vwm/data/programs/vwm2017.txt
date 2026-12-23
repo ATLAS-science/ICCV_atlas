@@ -1,7 +1,8 @@
 # Visual Wildlife Monitoring 2017, held with ICCV 2017
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://openaccess.thecvf.com/ICCV2017_workshops/ICCV2017_W41 (which papers belong to the workshop; read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet (programme not read).
+# source: https://iccv2017.thecvf.com/files/ICCV_2017_Workshops_Tutorials.pdf (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
 Towards Automated Recognition of Facial Expressions in Animal Models | Gaddi Blumrosen {Gaddi Blumrosen Dblpdaxhgfh}; David Hawellek {David Hawellek Dblpcbdxeaie}; Bijan Pesaran {Bijan Pesaran Dblpfhxbbccc}
 Towards Automated Visual Monitoring of Individual Gorillas in the Wild | Clemens-Alexander Brust {Clemens-Alexander Brust Dblpbfjxbiga}; Tilo Burghardt {Tilo Burghardt Dblpbfhxdgbc}; Milou Groenenberg {Milou Groenenberg Dblpcbdxebai}; Christoph Käding {Christoph Käding Dblpaixbbdae}; Hjalmar S. Kühl {Hjalmar S. Kühl Dblpbiexided}; Marie L. Manguette {Marie L. Manguette Dblpcbdxeabf}; Joachim Denzler {Joachim Denzler Dblpdxjoachimdenzler}
 Integral Curvature Representation and Matching Algorithms for Identification of Dolphins and Whales | Hendrik J. Weideman {Hendrik J. Weideman Dblpcafxcjgd}; Zachary M. Jablons {Zachary M. Jablons Dblpcafxcfji}; Jason Holmberg {Jason Holmberg Dblpbehxhjfj}; Kiirsten Flynn {Kiirsten Flynn Dblpcafxcgeg}; John Calambokidis {John Calambokidis Dblpbehxhjgd}; Reny B. Tyson {Reny B. Tyson Dblpcafxdbcb}; Jason B. Allen {Jason B. Allen Dblpcafxcidi}; Randall S. Wells {Randall S. Wells Dblpcafxchic}; Krista Hupman {Krista Hupman Dblpbeaxiaae}; Kim Urian {Kim Urian Dblpcafxcjhe}; Charles V. Stewart {Charles V. Stewart Dblpedxehb}
@@ -12,3 +13,5 @@ Deep Census: AUV-Based Scallop Population Monitoring | Christopher Rasmussen {Ch
 Coral-Segmentation: Training Dense Labeling Models with Sparse Ground Truth | Iñigo Alonso {Iñigo Alonso Dblpdgaxjigb}; Ana B. Cambra {Ana B. Cambra Dblpcjxbahic}; Adolfo Muñoz {Adolfo Muñoz Dblpfdxdhfeyb}; Tali Treibitz {Tali Treibitz Dblpffxeaf}; Ana C. Murillo {Ana C. Murillo Dblpfixejhh}
 A Computer Vision Framework for Detecting and Preventing Human-Elephant Collisions | Ankush Mittal {Ankush Mittal Dblphixgaei}; Isha Dua {Isha Dua Dblpcbdxdjgg}; Pushkar Shukla {Pushkar Shukla Dblpbjjxided}; Balasubramanian Raman {Balasubramanian Raman Dblpfhxggeb}
 Active Learning for the Classification of Species in Underwater Images from a Fixed Observatory | Ingunn Nilssen {Ingunn Nilssen Dblpbjdxejha}; Torben Möller {Torben Möller Dblpbgfxjeib}; Tim W. Nattkemper {Tim W. Nattkemper Dblpbgxfaga}
+@session Organizers |
+@talk Organizing committee | Saket Anand {Saket Anand Dblpbbxeheh} [organizer]; Ryan Farrell {Ryan Farrell Dblpibxjfd} [organizer]; Sai Ravela {Sai Ravela Dblpcfxgihg} [organizer]
