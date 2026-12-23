@@ -1,0 +1,93 @@
+# ICCV 1988
+# source: https://dblp.org/db/conf/iccv/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://www.crossref.org/ (read 2026-12-23): 1 papers that dblp lacks (data/sources/extra-iccv.tsv)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Color From Black And White | Brian V. Funt {Brian V. Funt Dblpfxbrianvfunt}; Jian Ho {Jian Ho Dblpgdxegjj}
+A Novel Approach To Colour Constancy | David A. Forsyth {David A. Forsyth Dblpfxdavidaforsyth}
+Recovering Shape Deformation By An Extended Circular Image Representation | Evangelos E. Milios {Evangelos E. Milios Dblpmxevangelosemilios}
+Efficiently Computing And Representing Aspect Graphs Of Polyhedral Objects | Ziv Gigus {Ziv Gigus Dblpeexejg}; John F. Canny {John F. Canny Dblpcxjohnfcanny}; Raimund Seidel {Raimund Seidel Dblpsxraimundseidel}
+Representing Oriented Piecewise C2 Surfaces | Vishvjit S. Nalwa {Vishvjit S. Nalwa Dblpfaxeii}
+How the Delaunay Triangulation Can Be used For Representing Stereo Data | Elisabeth Le Bras-Mehlman {Elisabeth Le Bras-Mehlman Dblpigxbahje}; Michel Schmitt {Michel Schmitt Dblpdcxfccj}; Olivier D. Faugeras {Olivier D. Faugeras Dblpeixebed}; Jean-Daniel Boissonnat {Jean-Daniel Boissonnat Dblpbdxchbi}
+Two-view Matching | Juyang Weng {Juyang Weng Dblpwxjuyangweng}; Narendra Ahuja {Narendra Ahuja Dblpdaxdfhc}; Thomas S. Huang {Thomas S. Huang Dblphxthomasshuang}
+A New Model-based Stereo Approach For 3D Surface Reconstruction Using Contours On The Surface Pattern | David B. Cooper {David B. Cooper Dblpdhxbaif}; Yi-Ping Hung {Yi-Ping Hung Dblpcbxbddb}; Gabriel Taubin {Gabriel Taubin Dblpabxeaai}
+Determining The Optimal Weights In Multiple Objective Function Optimization | Michael A. Gennert {Michael A. Gennert Dblpgxmichaelagennert}; Alan L. Yuille {Alan L. Yuille Dblpyxalanlyuille}
+Optimal Corner Detector | Krishnan Rangarajan {Krishnan Rangarajan Dblpecxbaeh}; Mubarak Shah {Mubarak Shah Dblpsxmubarakshah}; David Van Brackle {David Van Brackle Dblpfgxcbhj}
+Using Dynamic Programming For Minimizing The Energy Of Active Contours In The Presence Of Hard Constraints | Amir A. Amini {Amir A. Amini Dblphjxebid}; Saeid Tehrani {Saeid Tehrani Dblpifxbahjc}; Terry E. Weymouth {Terry E. Weymouth Dblpjdxbaac}
+Evolution Properties Of Space Curves | Farzin Mokhtarian {Farzin Mokhtarian Dblpdgxdbgg}
+Morphological Algorithms For Computing Non-planar Point Neighborhoods On Cellular Automata | Michael M. Skolnick {Michael M. Skolnick Dblpbcxefgb}; Sam Kim {Sam Kim Dblpcjxccje}; Robert M. O'Bara {Robert M. O'Bara Dblpbdxfegj}
+Morphological Feature Detection | J. Alison Noble {J. Alison Noble Dblpnxjalisonnoble}
+Synergistic Smooth Surface Stereo | Terrance E. Boult {Terrance E. Boult Dblpaixgefi}; Liang-Hua Chen {Liang-Hua Chen Dblpifxgdbb}
+Self-calibration Of Stereo Cameras | Hironobu Takahashi {Hironobu Takahashi Dblpebxfdbb}; Fumiaki Tomita {Fumiaki Tomita Dblpcfxdfbe}
+Towards Real-time Trinocular Stereo | Charles D. Hansen {Charles D. Hansen Dblpnxcharlesdhansen}; Nicholas Ayache {Nicholas Ayache Dblpaxnicholasayache}; Francis Lustman {Francis Lustman Dblpcdxcbee}
+The Trinocular General Support Algorithm: A Three-camera Stereo Algorithm For Overcoming Binocular Matching Errors | Charles V. Stewart {Charles V. Stewart Dblpedxehb}; Charles R. Dyer {Charles R. Dyer Dblpdxcharlesrdyer}
+Brightness-based Stereo Matching | Michael A. Gennert {Michael A. Gennert Dblpgxmichaelagennert}
+Application Of Qualitative Depth And Shape From Stereo | Daphna Weinshall {Daphna Weinshall Dblpjdxbfgi}
+Parallel Depth Recovery By Changing Camera Parameters | Murali Subbarao {Murali Subbarao Dblpahxeggi}
+Structure And Motion From Two Perspective Views Via Planar Patch | Chia-Hoang Lee {Chia-Hoang Lee Dblpjdxbchi}
+A Theory On Optical Velocity Fields And Ambiguous Motion Of Curves | Fredrik Bergholm {Fredrik Bergholm Dblpfexfjbb}
+Analysis Of A Sequence Of Stereo Scenes Containing Multiple Moving Objects Using Rigidity Constraints | Zhengyou Zhang {Zhengyou Zhang Dblphdxfaed}; Olivier D. Faugeras {Olivier D. Faugeras Dblpeixebed}; Nicholas Ayache {Nicholas Ayache Dblpaxnicholasayache}
+Using Flow Field Divergence For Obstacle Avoidance: Towards Qualitative Vision | Randal C. Nelson {Randal C. Nelson Dblpnxrandalcnelson}
+Polynomial Methods For Structure From Motion | Charles Jerian {Charles Jerian Dblpiexbcad}; Ramesh C. Jain {Ramesh C. Jain Dblpjxrameshjain}
+Estimating Motion From Sparse Range Data Without Correspondence | Richard Szeliski {Richard Szeliski Dblpegxcbig}
+The Combinatorics Of Object Recognition In Cluttered Environments Using Constrained Search | W. Eric L. Grimson {W. Eric L. Grimson Dblpgxwericlgrimson}
+Applying Sensor Models To Automatic Generation Of Object Recognition Programs | Katsushi Ikeuchi {Katsushi Ikeuchi Dblpeexehhb}; Takeo Kanade {Takeo Kanade Dblpkxtakeokanade}
+Geometric Hashing: A General And Efficient Model-based Recognition Scheme | Yehezkel Lamdan {Yehezkel Lamdan Dblpcgxbahje}; Haim J. Wolfson {Haim J. Wolfson Dblphgxef}
+On The Congruence Of Noisy Images To Line Segment Models | Ingemar J. Cox {Ingemar J. Cox Dblpcxingemarjcox}; Joseph B. Kruskal {Joseph B. Kruskal Dblpgjxgjfb}
+Aligning A Model To An Image Using Minimal Information | Doron Shoham {Doron Shoham Dblpihxegg}; Shimon Ullman {Shimon Ullman Dblpjdxcbfi}
+Learnable And Non-learnable Visual Concepts | Haim Shvaytser {Haim Schweitzer Dblpsxhaimschweitzer}
+Image Description Via The Multiresolution Intensity Axis Of Symmetry | John M. Gauch {John M. Gauch Dblphaxfieh}; Stephen M. Pizer {Stephen M. Pizer Dblpjcxeb}
+Towards The Automatic Generation Of Recognition Strategies | Charles D. Hansen {Charles D. Hansen Dblpnxcharlesdhansen}; Thomas C. Henderson {Thomas C. Henderson Dblphxthomaschenderson}
+A System For 3-D Workplaces Recognition | Guido Pasquariello {Guido Pasquariello Dblpjfxeeed}; Massimiliano Iannotta {Massimiliano Iannotta Dblpbhxgheb}; Sergio Losito {Sergio Losito Dblpjbxfdhb}; G. Sylos-Labini {G. Sylos-Labini Dblpcjxbahjf}
+Occlusion-sensitive Matchiing | William B. Thompson {William B. Thompson Dblptxwilliambthompson}; Rand P. Whillock {Rand P. Whillock Dblpacxbahjf}
+Color Image Analysis With An Intrinsic Reflection Model | Gudrun Klinker {Gudrun Klinker Dblpkxgudrunklinker}; Steven A. Shafer {Steven A. Shafer Dblpjcxcdei}; Takeo Kanade {Takeo Kanade Dblpkxtakeokanade}
+Detecting Specular Reflections Using Lambertian Constraints | Gavin Brelstaff {Gavin Brelstaff Dblpjdxbgae}; Andrew Blake {Andrew Blake Dblpbxandrewblakeyb}
+Unsupervised Bayesian Estimation For Segmenting Textured Images | Paul Cohen {Paul Cohen Dblpiixcaje}; Hong H. Nguyen {Hong H. Nguyen Dblpbgdxeaac}
+An Adaptive Clustering Algorithm For Image Segmentation | Thrasyvoulos N. Pappas {Thrasyvoulos N. Pappas Dblpddxghfj}; Nikil S. Jayant {Nikil S. Jayant Dblpjxnjayant}
+Multiple Shape-from-texture Into Texture Analysis And Surface Segmentation | Mark L. Moerdler {Mark L. Moerdler Dblpbexgiii}
+Structural Saliency: The Detection Of Globally Salient Structures using A Locally Connected Network | Amnon Shashua {Amnon Shashua Dblpehxbejc}; Shimon Ullman {Shimon Ullman Dblpjdxcbfi}
+Admissibility Of Constraint Functions In Relaxation Labeling | H. Isil Bozma {H. Isil Bozma Dblpiexfecc}; James S. Duncan {James S. Duncan Dblpjgxeeij}
+Surface Reconstruction From Image Sequences | H. Harlyn Baker {H. Harlyn Baker Dblpdaxdaca}
+The Motion Coherence Theory | Alan L. Yuille {Alan L. Yuille Dblpyxalanlyuille}; Norberto M. Grzywacz {Norberto M. Grzywacz Dblpdgxcgeg}
+Multigrid Bayesian Estimation Of Image Motion Using Stochastic Relaxation | Janusz Konrad {Janusz Konrad Dblpbhxcdib}; Eric Dubois {Eric Dubois Dblpdxericduboisc}
+Optic Acceleration | Jens Arnspang {Jens Arnspang Dblpeexeddi}
+Temporal Edges: The Detection Of Motion And The Computation Of Optical Flow | James H. Duncan {James H. Duncan Dblpcjxgib}; Tsai-Chia Chou {Tsai-Chia Chou Dblpgaxbcea}
+Perceiving Structure From Motion: Failure Of Shape Constancy | Jack M. Loomis {Jack M. Loomis Dblpcgxejcb}; David W. Eby {David W. Eby Dblpifxhjig}
+Geometry From Specularities | Andrew Blake {Andrew Blake Dblpbxandrewblakeyb}; Gavin Brelstaff {Gavin Brelstaff Dblpjdxbgae}
+Shape Information From Shading: A Theory About Human Perception | Alex Pentland {Alex Pentland Dblppxalexpentland}
+Using Symmetries For Analysis Of Shape From Contour | Fatih Ulupinar {Fatih Ulupinar Dblphexdbbf}; Ramakant Nevatia {Ramakant Nevatia Dblpnxramakantnevatia}
+Space-time Sampling With Motion Uncertainty: Constraints On Space-time Filtering | Radu S. Jasinschi {Radu S. Jasinschi Dblpdgxgcgh}
+Egomotion And The Stabilized World | David J. Heeger {David J. Heeger Dblpghxfeac}; Greg Hager {Gregory D. Hager Dblpbcxfibe}
+Translating Optical Flow Into Token Matches And Depth From Looming | Lance R. Williams {Lance R. Williams Dblpeexbgcf}; Allen R. Hanson {Allen R. Hanson Dblphxallenrhanson}
+Optimal Computing Of Structure From Motion Using Point Correspondences In Two Frames | Minas E. Spetsakis {Minas E. Spetsakis Dblphhxbjdj}; John Aloimonos {Yiannis Aloimonos Dblpaxyiannisaloimonos}
+Parallel Optical Flow Using Local Voting | James J. Little {James J. Little Dblpbixccih}; Heinrich H. Bülthoff {Heinrich H. Bülthoff Dblphfxhja}; Tomaso A. Poggio {Tomaso A. Poggio Dblpbcxffee}
+A Color Reflectance Model And Its Use For Segmentation | Glenn Healey {Glenn Healey Dblpejxdieb}
+Reconstruction Of Surfaces Of 3-D Objects By M-array Pattern Projection Method | Hiroyoshi Morita {Hiroyoshi Morita Dblpihxgjj}; Kaanyasn Yajima {Kaanyasn Yajima Dblphdxbahje}; Shojiro Sakata {Shojiro Sakata Dblpddxiia}
+Recognizing 3-D Objects Using Surface Descriptions | Ting-Jun Fan {Ting-Jun Fan Dblpedxcjcj}; Gérard G. Medioni {Gérard G. Medioni Dblpacxdabg}; Ramakant Nevatia {Ramakant Nevatia Dblpnxramakantnevatia}
+The Alignment Of Objects With Smooth Surfaces | Ronen Basri {Ronen Basri Dblpbxronenbasri}; Shimon Ullman {Shimon Ullman Dblpjdxcbfi}
+Recognize The Similarity Between Shapes Under Affine Transformation | Jiawei Hong {Jiawei Hong Dblpjdxdeie}; Xiaonan Tan {Xiaonan Tan Dblphexbifi}
+Creating The Perspective Projection Aspect Graph Of Polyhedral Objects | John H. Stewman {John H. Stewman Dblpajxfjg}; Kevin W. Bowyer {Kevin W. Bowyer Dblpbxkevinwbowyer}
+Aspect Graphs And Nonlinear Optimization In 3-D Object Recognition | Louise Stark {Louise Stark Dblpdjxgfie}; David W. Eggert {David W. Eggert Dblphgxejea}; Kevin W. Bowyer {Kevin W. Bowyer Dblpbxkevinwbowyer}
+Reconstruction Of Consistent Shape From Inconsistent Data: Optimization Of 21/2d Sketches | Ken-ichi Kanatani {Ken-ichi Kanatani Dblpkxkenichikanatani}
+Modal Control Of An Attentive Vision System | James J. Clark {James J. Clark Dblpgaxeecf}; Nicola J. Ferrier {Nicola J. Ferrier Dblpbfxgaie}
+Eye Fixation And Early Vision: Kinetic Depth | Dana H. Ballard {Dana H. Ballard Dblpgixgecj}; Altan Ozcandarli {Altan Ozcandarli Dblpdgxbahjf}
+Surface Reconstruction By Dynamic Integration Of Focus, Camera Vergence, And Stereo | A. Lynn Abbott {A. Lynn Abbott Dblpehxgaec}; Narendra Ahuja {Narendra Ahuja Dblpdaxdfhc}
+Coping With Discontinuities In Computer Vision: Their Detection, Classification, And Measurement | David Lee {David Lee Dblphgxbgdayb}
+Organization Of Smooth Image Curves At Multiple Scales | David G. Lowe {David G. Lowe Dblpeexiec}
+The Organization Of Curve Detection: Coarse Tangent Fields And Fine Spline Coverings | Steven W. Zucker {Steven W. Zucker Dblpeaxbaeb}; Chantal David {Chantal David Dblpeaxgibf}; Allan Dobbins {Allan Dobbins Dblpffxbahjf}; Lee Iverson {Lee Iverson Dblpdixeejg}
+Pyramid Implementation Of Optimal Step Conjugate Search Algorithms For Some Computer Vision Problems | Tal Simchony {Tal Simchony Dblphcxfehc}; Rama Chellappa {Rama Chellappa Dblpcxramachellappa}; Ze'ev Lichtenstein {Ze'ev Lichtenstein Dblpfjxcfia}
+Robust Window Operators | Paul J. Besl {Paul J. Besl Dblpbhxdbjf}; Jeffrey B. Birch {Jeffrey B. Birch Dblpfjxdfed}; Layne T. Watson {Layne T. Watson Dblpwxlaynetwatson}
+A constraint-based system for interpretation of aerial imagery | Darwin Kuan {Darwin Kuan Dblpgfxjgeh}; Hormoz Shariat {Hormoz Shariat Dblpeixefci}; Kalyan Dutta {Kalyan Dutta Dblpdcxbahjf}; Pat Ransil {Pat Ransil Dblpeixbahjf}
+Computational Aspects Of Determining Optical Flow | David Lee {David Lee Dblphgxbgdayb}; Anargyros Papageorgiou {Anargyros Papageorgiou Dblpihxchdi}; Grzegorz W. Wasilkowski {Grzegorz W. Wasilkowski Dblpdjxbgbi}
+A Nonlinear Approach To The Motion Correspondence Problem | Sergei Fogel {Sergei Fogel Dblpidxbjci}
+Information In The Geometric Structure Of Retinal Flow Fields | Stefan Carlsson {Stefan Carlsson Dblpbhxhaj}
+Motion And Depth From Binocular Orthographic Views | Homer H. Chen {Homer H. Chen Dblpbjxjic}
+Robust Depth Estimation From Optical Flow | Behzad Shahraray {Behzad Shahraray Dblpabxbefh}; Michael K. Brown {Michael K. Brown Dblpefxdafb}
+The Feasibility Of Motion And Structure Computations | John L. Barron {John L. Barron Dblpbxjohnlbarron}; Allan D. Jepson {Allan D. Jepson Dblpjdxeceb}; John K. Tsotsos {John K. Tsotsos Dblptxjohnktsotsos}
+Measuring Image Flow By Tracking Edge-lines | James L. Crowley {James L. Crowley Dblpfaxdcij}; Patrick Stelmaszyk {Patrick Stelmaszyk Dblphixcjfb}; Christophe Discours {Christophe Discours Dblpffxbahje}
+Singularities Of Principal Direction Fields From 3-D Images | Peter T. Sander {Peter T. Sander Dblpefxfibg}; Steven W. Zucker {Steven W. Zucker Dblpeaxbaeb}
+Shape From Angles Under Perspective Projection | Takeshi Shakunaga {Takeshi Shakunaga Dblphjxcfaj}; Hiroshi Kaneko {Hiroshi Kaneko Dblpbixcech}
+Matching Perspective Images Using Geometric Constraints And Perceptual Grouping | Long Quan {Long Quan Dblpaexfhf}; Roger Mohr {Roger Mohr Dblpmxrogermohr}
+The Creation Of Structure In Dynamic Shape | Alan L. Yuille {Alan L. Yuille Dblpyxalanlyuille}
+Error Of Fit Measures For Recovering Parametric Solids | Ari D. Gross {Ari D. Gross Dblpiaxfjda}; Terrance E. Boult {Terrance E. Boult Dblpaixgefi}
+Optimal Morphological Approaches To Image Matching And Object Detection | Petros Maragos {Petros Maragos Dblpccxeaad}
+On The Sensitivity Of The Hough Transform For Object Recognition | W. Eric L. Grimson {W. Eric L. Grimson Dblpgxwericlgrimson}; Daniel P. Huttenlocher {Daniel P. Huttenlocher Dblphxdphuttenlocher}

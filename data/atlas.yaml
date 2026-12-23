@@ -1,0 +1,25 @@
+# Settings of this atlas. The tools and the web page are the same in every conference atlas;
+# only this file and the data differ. See CONFERENCE-ATLAS.md for the shared format.
+id: iccv                       # short id, lower case; ids of papers start with it ("iccv2025:004")
+short: ICCV
+name: IEEE/CVF International Conference on Computer Vision
+edition_word: conference       # "workshop" or "symposium" or "conference"
+repo: https://github.com/ATLAS-science/ICCV_atlas
+site: https://atlas-science.github.io/ICCV_atlas/
+intro: >-
+  Every circle is a person who took part in ICCV (the IEEE/CVF International Conference on Computer Vision), held since 1987
+  and every second year since 1999: how a computer can understand pictures and video. For example, a phone finds the faces
+  in a photo, or a car sees where the road goes and where a person is about to cross it.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  Circles that touch nothing are people who wrote alone at ICCV.
+  The papers and their authors come from dblp, the computer science bibliography, which gives every
+  author an id of their own, so two people with the same name stay two circles.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Missing: the papers of the first conference (London, 1987), which no open catalogue lists one by one; the programmes
+  (sessions, session chairs, invited talks, tutorials). They are being added.
+talks_note: >-
+  Invited talks, tutorials, panels and session chairs are shown with a label and counted apart from the papers; choose what
+  to see in the list “Show”.
