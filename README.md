@@ -19,6 +19,9 @@ Type a name or a word of a title in the search box.
 The papers of 19 of the 20 conferences, from 1988 to 2025. The exact numbers of the current build are in
 [`data/stats.json`](data/stats.json).
 
+From the programmes of the conferences: the sessions of 2003, 2009, 2017, 2019, 2023 and 2025, the session chairs of 2017 and
+2019, keynotes, panels and tutorials with their organizers.
+
 **Workshops**: 137 workshops that were held only together with ICCV (1998-2025) are atlases of their own, because each has its
 own organizers and programme committee: see the list in [WORKSHOPS.md](WORKSHOPS.md). Their papers are not counted as ICCV
 papers. Workshops that were also held with other conferences are in
@@ -32,11 +35,21 @@ papers. Workshops that were also held with other conferences are in
   2026-12-23, and the four papers dblp lacks (1988, 2007, 2021) were added (`data/sources/extra-iccv.tsv`).
 - The [open archive of the Computer Vision Foundation](https://openaccess.thecvf.com/): the years 2013-2025 were compared
   with it as well.
+- The programmes: the web pages of [2003](https://lear.inrialpes.fr/people/triggs/events/iccv03/program.php.html),
+  [2013](https://www.pamitc.org/iccv13/keynote.html), [2015](https://www.pamitc.org/iccv15/plenary.html),
+  [2021](https://iccv2021.thecvf.com/node/63), [2023](https://iccv2023.thecvf.com/main.conference.program-107.php) and
+  [2025](https://iccv.thecvf.com/virtual/2025/calendar), the printed programmes of
+  [2017](https://iccv2017.thecvf.com/files/ICCV_2017_Main_Conference.pdf) and
+  [2019](https://iccv2019.thecvf.com/files/guides/ICCV_2019_Main_Conference.pdf), and the
+  [table of contents](https://www.proceedings.com/content/007/007915webtoc.pdf) of the 2009 book; read on 2026-12-23.
 
 ## What is missing
 
 - The papers of the first conference (London, June 8-11, 1987): no open catalogue lists them one by one.
-- The programmes: sessions, session chairs, invited talks and tutorials, of the conference and of the workshops.
+- The programmes (sessions, session chairs, invited talks, tutorials) of 1988-2001, 2005, 2007 and 2011. Known only in part:
+  2003 and 2009 (sessions without chairs), 2013 and 2015 (the keynote; no sessions), 2021 (the keynote and the panels),
+  2023 and 2025 (no session chairs).
+- The programmes of the workshops: organizers and invited talks.
 - Workshops whose papers are not in the books of ICCV or in dblp. The books of 2007, 2009 and 2011 do not name the workshop
   of a paper: there the papers are told apart by their order, pages and topics.
 - Two short papers of 2019 whose workshop is not known (pages 4581-4586 of the book of the workshops).

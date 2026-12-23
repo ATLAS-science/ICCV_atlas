@@ -1,0 +1,22 @@
+{
+ "year": 2013,
+ "source": "https://www.pamitc.org/iccv13/keynote.html",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Keynote",
+     "authors": [
+      "Brian P. Schmidt"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {}
+}

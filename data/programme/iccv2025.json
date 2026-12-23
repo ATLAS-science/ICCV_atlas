@@ -1,0 +1,642 @@
+{
+ "year": 2025,
+ "source": "https://iccv.thecvf.com/virtual/2025/calendar",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Taking pictures and making movies of black holes",
+     "authors": [
+      "Sheperd Doeleman"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "On Perseverance: Virtually Unwrapping the Herculaneum Scrolls",
+     "authors": [
+      "Brent Seales {W. Brent Seales Dblpcfxgdhh}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "The efficiency of learner generated experiences",
+     "authors": [
+      "Linda B. Smith {Linda B. Smith Dblpicxgdbc}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Multi-modal learning (Oral Session 1A)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "GT-Loc: Unifying When and Where in Images Through a Joint Embedding Space",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scaling Laws for Native Multimodal Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FixTalk: Taming Identity Leakage for High-Quality Talking Head Generation in Extreme Cases",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Differentiable Room Acoustic Rendering with Multi-View Vision Priors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Token Activation Map to Visually Explain Multimodal LLMs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Structure and Motion (Oral Session 1B)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Multi-View 3D Point Tracking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Uncalibrated Structure from Motion on a Sphere",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Removing Cost Volumes from Optical Flow Estimators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Image as an Imu: Estimating Camera Motion From a Single Motion-Blurred Image",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TrajectoryCrafter: Redirecting Camera Trajectory for Monocular Videos via Diffusion Models",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "View Synthesis and Scene Reconstruction (Oral Session 2A)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Rayzer: a Self-Supervised Large View Synthesis Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "EVER: Exact Volumetric Ellipsoid Rendering for Real-Time View Synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Ensembling Gaussian Splatting for Few-Shot Novel View Synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Back on Track: Bundle Adjustment for Dynamic Scene Reconstruction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SceneSplat: Gaussian Splatting-Based Scene Understanding with Vision-Language Pretraining",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Efficient Learning (Oral Session 2B)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Variance-Based Pruning for Accelerating and Compressing Trained Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Importance-Based Token Merging for Efficient Image and Video Generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Knowledge Distillation for Learned Image Compression",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distilling Diffusion Models to Efficient 3D LiDAR Scene Completion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Heavy Labels Out! Dataset Distillation with Label Space Lightening",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Foundation models and representation learning (Oral Session 3A)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "RS-vHeat: Heat Conduction Guided Efficient Remote Sensing Foundation Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards a Unified Copernicus Foundation Model for Earth Vision",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Streaming Video Representation via Multitask Training",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LoftUp: Learning a Coordinate-Based Feature Upsampler for Vision Foundation Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Visual Hierarchies in Hyperbolic Space for Image Retrieval",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GMMamba: Group Masking Mamba for Whole Slide Image Classification",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Human Modeling (Oral Session 3B)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "NullSwap: Proactive Identity Cloaking Against Deepfake Face Swapping",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MaskControl: Spatio-Temporal Control for Masked Motion Synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HairCUP: Hair Compositional Universal Prior for 3D Gaussian Avatars",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Understanding Co-Speech Gestures in-the-Wild",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DPoser-X: Diffusion Model as Robust 3D Whole-Body Human Pose Prior",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Teeth Reconstruction and Performance Capture Using a Phone Camera",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Vision + graphics (Oral Session 4A)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dynamic Typography: Bringing Text to Life via Video Diffusion Prior",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Generating Physically Stable and Buildable Brick Structures from Text",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "WIR3D: Visually-Informed and Geometry-Aware 3D Shape Abstraction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SparseFlex: High-Resolution and Arbitrary-Topology 3D Shape Modeling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Recammaster: Camera-Controlled Generative Rendering From a Single Video",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "3D Pose Understanding (Oral Session 4B)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Forecasting Continuous Non-Conservative Dynamical Systems in So(3)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Certifiably Optimal Anisotropic Rotation Averaging",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deterministic Object Pose Confidence Region Estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RePoseD: Efficient Relative Pose Estimation With Known Depth Information",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Diving into the Fusion of Monocular Priors for Generalized Stereo Matching",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Content Generation (Oral Session 5A)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "LaRender: Training-Free Occlusion Control in Image Generation via Latent Rendering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MikuDance: Animating Character Art With Mixed Motion Dynamics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Diffusion Transformer Meets Multi-Level Wavelet Spectrum for Single Image Super-Resolution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LOTS of Fashion! Multi-Conditioning for Image Generation via Sketch-Text Pairing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Flowedit: Inversion-Free Text-Based Editing Using Pre-Trained Flow Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LayerTracer: Cognitive-Aligned Layered SVG Synthesis via Diffusion Transformer",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Applications and evaluation (Oral Session 5B)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ROAR: Reducing Inversion Error in Generative Image Watermarking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Moto: Latent Motion Token as the Bridging Language for Learning Robot Manipulation from Videos",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automated Model Evaluation for Object Detection Via Prediction Consistency and Reliability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Counting Stacked Objects",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MIORe & VAR-MIORe: Benchmarks to Push the Boundaries of Restoration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Soft Local Completeness: Rethinking Completeness in XAI",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Physical Scene Perception (Oral Session 6A)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SuperDec: 3D Scene Decomposition with Superquadric Primitives",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Diffusion Image Prior",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Spatially-Varying Autofocus",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Foundational Models for Single-Chip Radar",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Event-Based Visual Vibrometry",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Segmentation and grouping (Oral Session 6B)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CorrCLIP: Reconstructing Patch Correlations in CLIP for Open-Vocabulary Semantic Segmentation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "E-SAM: Training-Free Segment Every Entity Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online Reasoning Video Segmentation with Just-in-Time Digital Twins",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Easy3D: A Simple Yet Effective Method for 3D Interactive Segmentation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ForestFormer3D: A Unified Framework for End-to-End Segmentation of Forest LiDAR 3D Point Clouds",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Towards Comprehensive Reasoning in Vision-Language Models",
+     "authors": [
+      "Yujun Cai {Yujun Cai Dblpcchxedjj} [organizer]",
+      "Yiwei Wang [organizer]",
+      "Kai-Wei Chang {Kai-Wei Chang Dblpbixceciyb} [organizer]",
+      "Junsong Yuan {Junsong Yuan Dblpecxdddc} [organizer]",
+      "Ziwei Liu {Ziwei Liu Dblpafxgdaayc} [organizer]",
+      "Chi Zhang [organizer]",
+      "Jun Liu [organizer]",
+      "Ming-Hsuan Yang {Ming-Hsuan Yang Dblphjxdhbb} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Beyond Self-Driving: Exploring Three Levels of Driving Automation",
+     "authors": [
+      "Zhiyu Huang {Zhiyu Huang Dblpaixbaaid} [organizer]",
+      "Zewei Zhou {Zewei Zhou Dblpddcxggbd} [organizer]",
+      "Zhihao Zhao {Zhihao Zhao Dblpbeexacdd} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Learning Deep Low-Dimensional Models from High-Dimensional Data: From Theory to Practice",
+     "authors": [
+      "Qing Qu {Qing Qu Dblpbchxgiheyb} [organizer]",
+      "Zhihui Zhu {Zhihui Zhu Dblphbxiaib} [organizer]",
+      "Sam Buchanan {Sam Buchanan Dblpccgxfhja} [organizer]",
+      "Liyue Shen {Liyue Shen Dblpbfjxcadg} [organizer]",
+      "Peihao Wang {Peihao Wang Dblpcdjxeahf} [organizer]",
+      "Yi Ma {Yi Ma Dblpgjxbbbcyb} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Foundation Models in Visual Anomaly Detection: Advances, Challenges, and Applications",
+     "authors": [
+      "Jiawen Zhu [organizer]",
+      "Chengjie Wang {Chengjie Wang Dblpbecxaaaiyb} [organizer]",
+      "Guansong Pang {Guansong Pang Dblpahxbbbfa} [organizer]",
+      "Peng Wu {Peng Wu Dblpbfxgbegybf} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: 3D Human Motion Generation and Simulation",
+     "authors": [
+      "Huaizu Jiang {Huaizu Jiang Dblpbcixhija} [organizer]",
+      "chuan guo {Chuan Guo Dblpbehxfdegyc} [organizer]",
+      "Yiming Xie {Yiming Xie Dblpcdjxcjfg} [organizer]",
+      "Lingjie Liu {Lingjie Liu Dblpcaexaafc} [organizer]",
+      "Zhiyang Dou {Zhiyang Dou Dblpcfbxdcce} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: A Tour Through AI-powered Photography and Imaging",
+     "authors": [
+      "Marcos Conde {Marcos Conde Dblpcadxccdc} [organizer]",
+      "Radu Timofte {Radu Timofte Dblpcexigbg} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Foundation Models for 3D Asset Synthesis.",
+     "authors": [
+      "Yangguang Li {Yangguang Li Dblpbdcxeicjyb} [organizer]",
+      "Angela Dai {Angela Dai Dblpbejxbcac} [organizer]",
+      "Minghao Chen [organizer]",
+      "Zhaoxi Chen {Zhaoxi Chen Dblpbbixifbcyj} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Benchmarking Egocentric Visual-Inertial SLAM at City Scale",
+     "authors": [
+      "Shaohui Liu [organizer]",
+      "Anusha Krishnan {Anusha Krishnan Dblpebixbfcc} [organizer]",
+      "Jakob Engel {Jakob Engel Dblpdaxbbegb} [organizer]",
+      "Marc Pollefeys {Marc Pollefeys Dblppxmarcpollefeys} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Responsible Vision-Language Generative Models",
+     "authors": [
+      "Changhoon Kim {Changhoon Kim Dblpffxedib} [organizer]",
+      "Yezhou Yang {Yezhou Yang Dblphixheff} [organizer]",
+      "Sijia Liu {Sijia Liu Dblpbcixgjhcyb} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Foundations of Interpretable AI",
+     "authors": [
+      "Aditya Chattopadhyay {Aditya Chattopadhyay Dblpcahxifhe} [organizer]",
+      "Rene Vidal {René Vidal Dblpvxrenevidal} [organizer]",
+      "Jeremias Sulam {Jeremias Sulam Dblpbfgxdaci} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Fourth Hands-on Egocentric Research Tutorial with Project Aria, from Meta",
+     "authors": [
+      "James Fort {James Fort Dblpeafxedaa} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: CANCELED: From Segment Anything to Generalized Visual Grounding",
+     "authors": [
+      "Andrew Westbury {Andrew Westbury Dblpdacxaggi} [organizer]",
+      "Shoubhik Debnath {Shoubhik Debnath Dblpbfaxhfab} [organizer]",
+      "Weiyao Wang {Weiyao Wang Dblpcagxgbidyb} [organizer]",
+      "Laura Gustafson {Laura Gustafson Dblpcedxgjde} [organizer]",
+      "Daniel Bolya {Daniel Bolya Dblpcdjxebig} [organizer]",
+      "Xitong Yang {Xitong Yang Dblpbgixiifb} [organizer]",
+      "Kate Saenko {Kate Saenko Dblpiixchfe} [organizer]",
+      "Chaitanya Ryali {Chaitanya Ryali Dblpcdbxhghc} [organizer]",
+      "Haitham Khedr {Haitham Khedr Dblpccjxebfh} [organizer]",
+      "Christoph Feichtenhofer {Christoph Feichtenhofer Dblpbchxbjdh} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Foundation Models Meet Embodied Agents",
+     "authors": [
+      "Manling Li {Manling Li Dblpbhixdgca} [organizer]",
+      "Yunzhu Li {Yunzhu Li Dblpbicxbidb} [organizer]",
+      "Jiayuan Mao {Jiayuan Mao Dblpcaaxicid} [organizer]",
+      "Wenlong Huang {Wenlong Huang Dblpicxcihc} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Towards Safe Multi-Modal Learning: Unique Challenges and Future Directions",
+     "authors": [
+      "Xi Li {Xi Li Dblpegxcdbbyb} [organizer]",
+      "Muchao Ye {Muchao Ye Dblpcfbxdedd} [organizer]",
+      "Manling Li {Manling Li Dblpbhixdgca} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: RANSAC in 2025",
+     "authors": [
+      "Daniel Barath {Daniel Barath Dblpbggxehij} [organizer]"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpafxgdaayc": "05/6300-2",
+  "Dblpahxbbbfa": "07/11150",
+  "Dblpaixbaaid": "08/10083",
+  "Dblpbbixifbcyj": "118/8512-9",
+  "Dblpbchxbjdh": "127/1937",
+  "Dblpbchxgiheyb": "127/6874-1",
+  "Dblpbcixgjhcyb": "128/6972-1",
+  "Dblpbcixhija": "128/7890",
+  "Dblpbdcxeicjyb": "132/4829-1",
+  "Dblpbecxaaaiyb": "142/0008-1",
+  "Dblpbeexacdd": "144/0233",
+  "Dblpbehxfdegyc": "147/5346-2",
+  "Dblpbejxbcac": "149/1202",
+  "Dblpbfaxhfab": "150/7501",
+  "Dblpbfgxdaci": "156/3028",
+  "Dblpbfjxcadg": "159/2036",
+  "Dblpbfxgbegybf": "15/6146-15",
+  "Dblpbggxehij": "166/4789",
+  "Dblpbgixiifb": "168/8851",
+  "Dblpbhixdgca": "178/3620",
+  "Dblpbicxbidb": "182/1831",
+  "Dblpbixceciyb": "18/2428-1",
+  "Dblpcaaxicid": "200/8283",
+  "Dblpcadxccdc": "203/2232",
+  "Dblpcaexaafc": "204/0052",
+  "Dblpcagxgbidyb": "206/6183-1",
+  "Dblpcahxifhe": "207/8574",
+  "Dblpccgxfhja": "226/5790",
+  "Dblpcchxedjj": "227/4399",
+  "Dblpccjxebfh": "229/4157",
+  "Dblpcdbxhghc": "231/7672",
+  "Dblpcdjxcjfg": "239/2956",
+  "Dblpcdjxeahf": "239/4075",
+  "Dblpcdjxebig": "239/4186",
+  "Dblpcedxgjde": "243/6934",
+  "Dblpcexigbg": "24/8616",
+  "Dblpcfbxdcce": "251/3224",
+  "Dblpcfbxdedd": "251/3433",
+  "Dblpcfxgdhh": "25/6377",
+  "Dblpdacxaggi": "302/0668",
+  "Dblpdaxbbegb": "30/11461",
+  "Dblpddcxggbd": "332/6613",
+  "Dblpeafxedaa": "405/4300",
+  "Dblpebixbfcc": "418/1522",
+  "Dblpecxdddc": "42/3332",
+  "Dblpegxcdbbyb": "46/2311-1",
+  "Dblpffxedib": "55/4381",
+  "Dblpgjxbbbcyb": "69/1112-1",
+  "Dblphbxiaib": "71/8081",
+  "Dblphixheff": "78/7455",
+  "Dblphjxdhbb": "79/3711",
+  "Dblpicxcihc": "82/2872",
+  "Dblpicxgdbc": "82/6312",
+  "Dblpiixchfe": "88/2754",
+  "Dblppxmarcpollefeys": "p/MarcPollefeys",
+  "Dblpvxrenevidal": "v/ReneVidal"
+ }
+}

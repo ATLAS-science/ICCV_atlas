@@ -1,6 +1,8 @@
 # ICCV 2013
 # source: https://dblp.org/db/conf/iccv/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://www.pamitc.org/iccv13/keynote.html (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 0 papers of the proceedings placed in their sessions, 1 talks only in the programme, 454 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
 HOGgles: Visualizing Object Detection Features | Carl Vondrick {Carl Vondrick Dblpcgxigba}; Aditya Khosla {Aditya Khosla Dblpabxidbf}; Tomasz Malisiewicz {Tomasz Malisiewicz Dblpdfxbjac}; Antonio Torralba {Antonio Torralba Dblptxantoniobtorralba}
 How Do You Tell a Blackbird from a Crow? | Thomas Berg {Thomas Berg Dblpebxebgh}; Peter N. Belhumeur {Peter N. Belhumeur Dblpbcxfffi}
 Regionlets for Generic Object Detection | Xiaoyu Wang {Xiaoyu Wang Dblpfixehhfyc}; Ming Yang {Ming Yang Dblpjixcgaeyh}; Shenghuo Zhu {Shenghuo Zhu Dblpibxedeb}; Yuanqing Lin {Yuanqing Lin Dblpjhxcgee}
@@ -455,3 +457,5 @@ Viewing Real-World Faces in 3D | Tal Hassner {Tal Hassner Dblpgcxg}
 Accurate and Robust 3D Facial Capture Using a Single RGBD Camera | Yen-Lin Chen {Yen-Lin Chen Dblpbfxebed}; Hsiang-Tao Wu {Hsiang-Tao Wu Dblpigxidbj}; Fuhao Shi {Fuhao Shi Dblpjfxibag}; Xin Tong {Xin Tong Dblpigxcbhgyb}; Jinxiang Chai {Jinxiang Chai Dblpgcxbfig}
 Visual Semantic Complex Network for Web Images | Shi Qiu {Shi Qiu Dblpjhxijii}; Xiaogang Wang {Xiaogang Wang Dblpjbxgcdgyb}; Xiaoou Tang {Xiaoou Tang Dblpaexfccg}
 What Do You Do? Occupation Recognition in a Photo via Social Context | Ming Shao {Ming Shao Dblpejxfghb}; Liangyue Li {Liangyue Li Dblpbcgxahbd}; Yun Fu {Yun Fu Dblpaaxfibfyb}
+@session Keynote | 
+@keynote Keynote | Brian P. Schmidt

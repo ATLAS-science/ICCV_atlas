@@ -1,0 +1,97 @@
+{
+ "year": 2021,
+ "source": "https://iccv2021.thecvf.com/node/63",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Keynote",
+     "authors": [
+      "Judith Donath {Judith Donath Dblpgexiidf}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Panels",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Old School/New School Panel",
+     "authors": [
+      "Serge Belongie {Serge J. Belongie Dblpbxsjbelongie} [moderator]",
+      "Andrew Davison {Andrew J. Davison Dblpdxandrewjdavison}",
+      "Alexei Efros {Alexei A. Efros Dblpeaxgbfi}",
+      "Svetlana Lazebnik {Svetlana Lazebnik Dblpffxfbia}",
+      "Jitendra Malik {Jitendra Malik Dblpfixcjee}",
+      "Aude Oliva {Aude Oliva Dblpjjxffdi}",
+      "Richard Szeliski {Richard Szeliski Dblpegxcbig}"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "Deepfakes and Data Security",
+     "authors": [
+      "Tal Hassner {Tal Hassner Dblpgcxg} [moderator]",
+      "Hany Farid {Hany Farid Dblpfaxgjjd}",
+      "Cristian Canton Ferrer {Cristian Canton Dblpedxjfa}",
+      "Sam Gregory {Sam Gregory Dblpbbhxgjif}",
+      "Mei Ngan",
+      "Luisa Verdoliva {Luisa Verdoliva Dblpgcxjc}"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "Fireside Chat",
+     "authors": [
+      "CJ Taylor {Camillo J. Taylor Dblptxcamillojtaylor} [moderator]",
+      "Negar Rostamzadeh {Negar Rostamzadeh Dblpbcgxajic} [moderator]",
+      "Caroline Sinders {Caroline Sinders Dblpchfxdfcf}"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "Industry and Computer Vision Panel",
+     "authors": [
+      "John Tsotsos {John K. Tsotsos Dblptxjohnktsotsos} [moderator]",
+      "Sanja Fidler {Sanja Fidler Dblpaixggah}",
+      "Rita Cucchiara {Rita Cucchiara Dblpcxritacucchiara}",
+      "David Forsyth {David A. Forsyth Dblpfxdavidaforsyth}",
+      "Vladlen Koltun {Vladlen Koltun Dblpggxfefi}",
+      "Georgia Gkioxari {Georgia Gkioxari Dblpbdfxeijf}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaixggah": "08/6607",
+  "Dblpbbhxgjif": "117/6985",
+  "Dblpbcgxajic": "126/0982",
+  "Dblpbdfxeijf": "135/4895",
+  "Dblpbxsjbelongie": "b/SJBelongie",
+  "Dblpchfxdfcf": "275/3525",
+  "Dblpcxritacucchiara": "c/RitaCucchiara",
+  "Dblpdxandrewjdavison": "d/AndrewJDavison",
+  "Dblpeaxgbfi": "40/6158",
+  "Dblpedxjfa": "43/950",
+  "Dblpegxcbig": "46/2186",
+  "Dblpfaxgjjd": "50/6993",
+  "Dblpffxfbia": "55/5180",
+  "Dblpfixcjee": "58/2944",
+  "Dblpfxdavidaforsyth": "f/DavidAForsyth",
+  "Dblpgcxg": "62/6",
+  "Dblpgcxjc": "62/92",
+  "Dblpgexiidf": "64/8835",
+  "Dblpggxfefi": "66/5458",
+  "Dblpjjxffdi": "99/5538",
+  "Dblptxcamillojtaylor": "t/CamilloJTaylor",
+  "Dblptxjohnktsotsos": "t/JohnKTsotsos"
+ }
+}
