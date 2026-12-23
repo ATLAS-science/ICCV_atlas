@@ -1,0 +1,7 @@
+# MELEX 2021, held with ICCV 2021
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2021_workshops/MELEX (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+MGGAN: Solving Mode Collapse Using Manifold-Guided Training | Duhyeon Bang {Duhyeon Bang Dblpbicxafej}; Hyunjung Shim {Hyunjung Shim Dblphcxegca}
+Analyzing and Mitigating JPEG Compression Defects in Deep Learning | Max Ehrlich {Max Ehrlich Dblpbhhxijji}; Larry Davis {Larry Davis Dblpdxlarrysdavis}; Ser-Nam Lim {Ser-Nam Lim Dblpaexggdd}; Abhinav Shrivastava {Abhinav Shrivastava Dblpgfxbafhc}
+Addressing Target Shift in Zero-shot Learning using Grouped Adversarial Learning | Saneem A. Chemmengath {Saneem A. Chemmengath Dblpcahxiadg}; Soumava Paul {Soumava Paul Dblpcgaxacje}; Samarth Bharadwaj {Samarth Bharadwaj Dblpiaxifcc}; Suranjana Samanta {Suranjana Samanta Dblpbfxhgdb}; Karthik Sankaranarayanan {Karthik Sankaranarayanan Dblphexejcd}

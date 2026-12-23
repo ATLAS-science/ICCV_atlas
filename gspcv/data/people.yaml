@@ -1,0 +1,39 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alper-yilmaz-dblpbbxbdbfyb, dblp: "11/1315-1"}
+  - {id: name:ananda-s-chowdhury-dblpcxanandaschowdhury, dblp: "c/AnandaSChowdhury"}
+  - {id: name:andreas-m-kunz-dblpjixbede, dblp: "98/1434"}
+  - {id: name:anindya-mondal-dblpdabxhiih, dblp: "301/7887"}
+  - {id: name:bo-jiang-dblpdexcaafyc, dblp: "34/2005-2"}
+  - {id: name:george-chogovadze-dblpdabxjajd, dblp: "301/9093"}
+  - {id: name:haolan-chen-dblpbfaxafge, dblp: "150/0564"}
+  - {id: name:jhony-h-giraldo-dblpbhaxaaie, dblp: "170/0084"}
+  - {id: name:jin-wang-dblpjcxbdhf, dblp: "92/1375"}
+  - {id: name:john-tencer-dblpcghxbeah, dblp: "267/1407"}
+  - {id: name:kevin-potter-dblpbiixihia, dblp: "188/8780"}
+  - {id: name:lingxi-xie-dblpbcdxcigj, dblp: "123/2869"}
+  - {id: name:maosen-li-dblpcchxhcdi, dblp: "227/7238"}
+  - {id: name:matthew-smith-dblpiixfiai, dblp: "88/5808"}
+  - {id: name:naina-dhingra-dblpcebxeiid, dblp: "241/4883"}
+  - {id: name:qi-tian-dblphixbeghyb, dblp: "78/1467-1"}
+  - {id: name:shashant-r-dblpdadxahfc, dblp: "303/0752"}
+  - {id: name:shehan-perera-dblpfexdech, dblp: "54/3427"}
+  - {id: name:shitong-luo-dblpchbxaddj, dblp: "271/0339"}
+  - {id: name:siheng-chen-dblpbdgxejef, dblp: "136/4945"}
+  - {id: name:steven-sleder-dblpcjaxgacf, dblp: "290/6025"}
+  - {id: name:thierry-bouwmans-dblpeixfdgh, dblp: "48/5367"}
+  - {id: name:wei-hu-dblpfcxbhdyd, dblp: "52/173-3"}
+  - {id: name:xiang-gao-dblpbexdiibybe, dblp: "14/3881-14"}
+  - {id: name:ya-zhang-dblpifxdhbeyc, dblp: "85/3714-2"}
+  - {id: name:zihui-liu-dblpjcxecff, dblp: "92/4255"}
+  - {id: name:zijing-zhang-dblpbeexaehi, dblp: "144/0478"}

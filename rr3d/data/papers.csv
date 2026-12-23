@@ -1,0 +1,34 @@
+edition,year,kind,title,people,session,track,programme
+1,2009,paper,Active view selection for object and pose recognition,Zhaoyin Jia; Yao-Jen Chang; Tsuhan Chen,,,rr3d2009.txt
+1,2009,paper,Shading cues for object class detection,Michael Stark; Michael Goesele; Bernt Schiele,,,rr3d2009.txt
+1,2009,paper,Road scene labeling using SfM module and 3D bag of textons,Yousun Kang; Koichiro Yamaguchi; Takashi Naito; Yoshiki Ninomiya,,,rr3d2009.txt
+1,2009,paper,Semantic classification by covariance descriptors within a randomized forest,Stefan Kluckner; Horst Bischof,,,rr3d2009.txt
+1,2009,paper,3D pose estimation for planes,Changhai Xu; Benjamin Kuipers; Aniket Murarka,,,rr3d2009.txt
+1,2009,paper,Image composition for object pop-out,Hongwen Kang; Alexei A. Efros; Martial Hebert; Takeo Kanade,,,rr3d2009.txt
+1,2009,paper,Intrinsic shape signatures: A shape descriptor for 3D object recognition,Yu Zhong,,,rr3d2009.txt
+1,2009,paper,Scale and orientation invariant 3D interest point extraction using HK curvatures,Erdem Akagündüz; Ülkay Ulusoy,,,rr3d2009.txt
+1,2009,paper,2.5D Elastic Graph Matching algorithms,Stefanos Zafeiriou; Maria Petrou; Vasileios Argyriou,,,rr3d2009.txt
+2,2011,paper,Automatic alignment of paintings and photographs depicting a 3D scene,Bryan C. Russell; Josef Sivic; Jean Ponce; Helene Dessales,,,rr3d2011.txt
+2,2011,paper,"A hypothesize-and-bound algorithm for simultaneous object classification, pose estimation and 3D reconstruction from a single 2D image",Diego Rother; René Vidal,,,rr3d2011.txt
+2,2011,paper,A compositional approach to learning part-based models of objects,Roozbeh Mottaghi; Ananth Ranganathan; Alan L. Yuille,,,rr3d2011.txt
+2,2011,paper,Revisiting 3D geometric models for accurate object shape and pose,M. Zeeshan Zia; Michael Stark; Bernt Schiele; Konrad Schindler,,,rr3d2011.txt
+2,2011,paper,Projectable classifiers for multi-view object class recognition,Oscar M. Danielsson; Stefan Carlsson,,,rr3d2011.txt
+2,2011,paper,CAD-model recognition and 6DOF pose estimation using 3D cues,Aitor Aldoma; Markus Vincze; Nico Blodow; David Gossow; Suat Gedikli; Radu Bogdan Rusu; Gary R. Bradski,,,rr3d2011.txt
+2,2011,paper,Holistic 3D reconstruction of urban structures from low-rank textures,Hossein Mobahi; Zihan Zhou; Allen Y. Yang; Yi Ma,,,rr3d2011.txt
+2,2011,paper,Indoor scene segmentation using a structured light sensor,Nathan Silberman; Rob Fergus,,,rr3d2011.txt
+2,2011,paper,Scale-space representation of scalar functions on 2D manifolds,Andrei Zaharescu; Edmond Boyer; Radu Horaud,,,rr3d2011.txt
+2,2011,paper,Scale and rotation invariant color features for weakly-supervised object Learning in 3D space,Asako Kanezaki; Tatsuya Harada; Yasuo Kuniyoshi,,,rr3d2011.txt
+2,2011,paper,Trainable 3D recognition using stereo matching,Carlos Domingo Castillo; David W. Jacobs,,,rr3d2011.txt
+3,2013,paper,Cubistic Representation for Real-Time 3D Shape and Pose Estimation of Unknown Rigid Object,Hiromasa Yoshimoto; Yuichi Nakamura,,,rr3d2013.txt
+3,2013,paper,Object Detection by 3D Aspectlets and Occlusion Reasoning,Yu Xiang; Silvio Savarese,,,rr3d2013.txt
+3,2013,paper,Efficient Object Localization and Pose Estimation with 3D Wireframe Models,Erdem Yörük; René Vidal,,,rr3d2013.txt
+3,2013,paper,Behind the Scenes: What Moving Targets Reveal about Static Scene Geometry,Geoffrey Taylor; Fei Mai,,,rr3d2013.txt
+3,2013,paper,3D Object Representations for Fine-Grained Categorization,Jonathan Krause; Michael Stark; Jia Deng; Li Fei-Fei,,,rr3d2013.txt
+3,2013,paper,The Mesh-LBP: Computing Local Binary Patterns on Discrete Manifolds,Naoufel Werghi; Stefano Berretti; Alberto Del Bimbo; Pietro Pala,,,rr3d2013.txt
+3,2013,paper,Multiscale TILT Feature Detection with Application to Geometric Image Segmentation,Chi-Pang Lam; Allen Y. Yang; Ehsan Elhamifar; S. Shankar Sastry,,,rr3d2013.txt
+3,2013,paper,Which Edges Matter?,Aayush Bansal; Adarsh Kowdle; Devi Parikh; Andrew C. Gallagher; Larry Zitnick,,,rr3d2013.txt
+4,2015,paper,3-D Volumetric Shape Abstraction from a Single 2-D Image,Pablo Sala; Sven J. Dickinson,,,rr3d2015.txt
+4,2015,paper,Building the View Graph of a Category by Exploiting Image Realism,Attila Szabó; Andrea Vedaldi; Paolo Favaro,,,rr3d2015.txt
+4,2015,paper,Dense Rigid Reconstruction from Unstructured Discontinuous Video,Karel Lebeda; Simon Hadfield; Richard Bowden,,,rr3d2015.txt
+4,2015,paper,Reconstruction of Articulated Objects from a Moving Camera,Kaan Yücer; Oliver Wang; Alexander Sorkine-Hornung; Olga Sorkine-Hornung,,,rr3d2015.txt
+4,2015,paper,Geodesic Convolutional Neural Networks on Riemannian Manifolds,Jonathan Masci; Davide Boscaini; Michael M. Bronstein; Pierre Vandergheynst,,,rr3d2015.txt

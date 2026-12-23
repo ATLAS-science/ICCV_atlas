@@ -1,0 +1,11 @@
+# CLVL 2021, held with ICCV 2021
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2021_workshops/CLVL (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Egocentric Biochemical Video-and-Language Dataset | Taichi Nishimura {Taichi Nishimura Dblpcecxehbd}; Kojiro Sakoda {Kojiro Sakoda Dblpdahxidcg}; Atsushi Hashimoto {Atsushi Hashimoto Dblpijxghddyb}; Yoshitaka Ushiku {Yoshitaka Ushiku Dblpcexiied}; Natsuko Tanaka {Natsuko Tanaka Dblpajxfhff}; Fumihito Ono {Fumihito Ono Dblpdahxjbie}; Hirotaka Kameko {Hirotaka Kameko Dblpbgjxdefc}; Shinsuke Mori {Shinsuke Mori Dblpeexgicg}
+CIGLI: Conditional Image Generation from Language & Image | Xiaopeng Lu {Xiaopeng Lu Dblpchfxddjg}; Lynnette Hui Xian Ng {Lynnette Hui Xian Ng Dblpchhxagid}; Jared Fernandez {Jared Fernandez Dblpcafxjaej}; Hao Zhu {Hao Zhu Dblpbaxdfca}
+Semi-Autoregressive Transformer for Image Captioning | Yuanen Zhou {Yuanen Zhou Dblpccgxgfhh}; Yong Zhang {Yong Zhang Dblpggxegbfyde}; Zhenzhen Hu {Zhenzhen Hu Dblpbdgxaijjye}; Meng Wang {Meng Wang Dblpjdxghgfyb}
+Latent Variable Models for Visual Question Answering | Zixu Wang {Zixu Wang Dblpccaxhagi}; Yishu Miao {Yishu Miao Dblpbccxdche}; Lucia Specia {Lucia Specia Dblpcdxcjaa}
+What You Say Is Not What You Do: Studying Visio-Linguistic Models for TV Series Summarization | Alison Reboud {Alison Reboud Dblpchdxdjff}; Raphaël Troncy {Raphaël Troncy Dblpabxbhgi}
+Visual Question Answering with Textual Representations for Images | Yusuke Hirota {Yusuke Hirota Dblpcfxhjj}; Noa Garcia {Noa Garcia Dblpcagxggha}; Mayu Otani {Mayu Otani Dblphcxbbeic}; Chenhui Chu {Chenhui Chu Dblpbcgxihff}; Yuta Nakashima {Yuta Nakashima Dblpadxcdcdyb}; Ittetsu Taniguchi {Ittetsu Taniguchi Dblpjaxjgb}; Takao Onoye {Takao Onoye Dblpdjxfjef}
+Language-guided Multi-Modal Fusion for Video Action Recognition | Jenhao Hsiao {Jenhao Hsiao Dblpbidxaaja}; Yikang Li {Yikang Li Dblpbhexgicjyb}; Chiuman Ho {Chiuman Ho Dblpdahxiidh}

@@ -1,0 +1,18 @@
+# CVAM 2025, held with ICCV 2025
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2025_workshops/CVAM (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+AI vs. Human Moderators: A Comparative Evaluation of Multimodal LLMs in Content Moderation for Brand Safety | Adi Levi {Adi Levi Dblpebexjhag}; Or Levi {Or Levi Dblpbiixdhjj}; Sardhendu Mishra {Sardhendu Mishra Dblpebexjfda}; Jonathan Morra {Jonathan Morra Dblpebfxaahb}
+A Survey of Human Synergy in Influencer Marketing Through Authenticity-Preserving Content Generation Approaches | Nafi Diallo {Nafi Diallo Dblpbghxacah}; Pegah Ojaghi {Pegah Ojaghi Dblpcgdxgchb}
+CLASP: Adaptive Spectral Clustering for Unsupervised Per-Image Segmentation | Max Curie {Max Curie Dblpdhixfbga}; Paulo da Costa {Paulo da Costa Dblpebixbghj}
+Seeing the Signs: A Survey of Edge-Deployable OCR Models for Billboard Visibility Analysis | Maciej Szankin {Maciej Szankin Dblpccexhdba}; Vidhyananth Venkatasamy {Vidhyananth Venkatasamy Dblpebdxcjjf}; Lihang Ying {Lihang Ying Dblpejxijj}
+Privacy-Preserving Audience Analytics: Lightweight Thermal Face Recognition for Real-Time Marketing Intelligence at the Edge | Maciej Szankin {Maciej Szankin Dblpccexhdba}; Jacek Ruminski {Jacek Ruminski Dblpfcxciji}
+Align Before You Recommend: Parameter Efficient Personalization via Cross-Attentive Fusion of Hierarchical Language Models | Alicja Kwasniewska {Alicja Kwasniewska Dblpcaixdedg}; Marcin Bednarz {Marcin Bednarz Dblpdfbxacfj}; Chad Neal {Chad Neal Dblpecixihcj}
+Training-Free Diffusion Framework for Stylized Image Generation with Identity Preservation | Mohammad Ali Rezaei {Mohammad Ali Rezaei Dblphbxbbdhf}; Helia Hajikazem {Helia Hajikazem Dblpeajxjgdd}; Saeed Khanehgir {Saeed Khanehgir Dblpeajxjbig}; Mahdi Javanmardi {Mahdi Javanmardi Dblpbhgxcdda}
+A Multi-Stage Pipeline for Accurate Handwritten Information Extraction from Financial Forms | Guanghui Wang {Guanghui Wang Dblpeexcdcdybg}; Jinze Yu {Jinze Yu Dblpbdjxadje}; Xing Zhang {Xing Zhang Dblpfcxfcgeybe}; Tomal Deb {Tomal Deb Dblpdfbxdgib}; Xuefeng Liu {Xuefeng Liu Dblpjgxgaa}; Peiyang He {Peiyang He Dblpcihxejhb}
+MGT: Extending Virtual Try-Off to Multi-Garment Scenarios | Riza Velioglu {Riza Velioglu Dblpcicxbdib}; Petra Bevandic {Petra Bevandic Dblpcccxbfea}; Robin Chan {Robin Chan Dblpcdexigie}; Barbara Hammer {Barbara Hammer Dblphxbarbarahammer}
+Cross-Lingual Visual Text Stylization and Synthesis Incorporating Text Rendering and Diffusion Model | Minmin Shen {Minmin Shen Dblpefxcebb}; Caren Chen {Caren Chen Dblpebfxhefa}
+ByDeWay: Boost Your Multimodal LLM with DEpth Prompting in a Training-Free Way | Rajarshi Roy {Rajarshi Roy Dblpebcxjdae}; Devleena Das {Devleena Das Dblpcdexbgad}; Ankesh Banerjee {Ankesh Banerjee Dblpebcxihjg}; Arjya Bhattacharjee {Arjya Bhattacharjee Dblpebcxiebc}; Kousik Dasgupta {Kousik Dasgupta Dblpbegxifdi}; Subarna Tripathi {Subarna Tripathi Dblpidxdcid}
+Reasoning-Enhanced Prompt Strategies for Multi-Label Classification | Jinze Yu {Jinze Yu Dblpbdjxadje}
+From Pixels to Context: Adapting Generative Models for Advertising at Scale | Hyunhee Chung {Hyunhee Chung Dblpddcxgdjj}; Taeyoung Na {Taeyoung Na Dblpjixdfcj}
+Toward Scalable Video Narration: A Training-Free Approach Using Multimodal Large Language Models | Tz-Ying Wu {Tz-Ying Wu Dblpcahxiaii}; Tahani Trigui {Tahani Trigui Dblpdhbxbhcj}; Sharath Nittur Sridhar {Sharath Nittur Sridhar Dblpbiixgbdi}; Anand V. Bodas {Anand V. Bodas Dblpdhbxbhdf}; Subarna Tripathi {Subarna Tripathi Dblpidxdcid}

@@ -1,0 +1,7 @@
+# Video and Sound 2015, held with ICCV 2015
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2015_workshops/ICCV2015_W20 (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Seeing the Sound: A New Multimodal Imaging Device for Computer Vision | Andrea Zunino {Andrea Zunino Dblpbhgxbace}; Marco Crocco {Marco Crocco Dblpdixiifj}; Samuele Martelli {Samuele Martelli Dblpjixifhi}; Andrea Trucco {Andrea Trucco Dblpbixgfei}; Alessio Del Bue {Alessio Del Bue Dblphdxgbbh}; Vittorio Murino {Vittorio Murino Dblpgcxghja}
+Tracking the Active Speaker Based on a Joint Audio-Visual Observation Model | Israel D. Gebru {Israel D. Gebru Dblpbfexedag}; Sileye O. Ba {Sileye O. Ba Dblpadxcgja}; Georgios D. Evangelidis {Georgios D. Evangelidis Dblpafxddjcyc}; Radu Horaud {Radu Horaud Dblpfjxcajh}
+Person Tracking Using Audio and Depth Cues | Qingju Liu {Qingju Liu Dblpfbxifaj}; Teofilo de Campos {Teofilo de Campos Dblpjexefaj}; Wenwu Wang {Wenwu Wang Dblpgbxffdhyb}; Philip J. B. Jackson {Philip J. B. Jackson Dblpaixegea}; Adrian Hilton {Adrian Hilton Dblpgdxde}

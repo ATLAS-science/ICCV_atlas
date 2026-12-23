@@ -1,0 +1,30 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:ajmal-mian-dblpgdxiah, dblp: "63/807"}
+  - {id: name:asfandyar-azhar-dblpeajxcbfd, dblp: "409/2153"}
+  - {id: name:emmanuelle-bourigault-dblpdafxhajj, dblp: "305/7099"}
+  - {id: name:eylon-mizrahi-dblpdjjxgfih, dblp: "399/6587"}
+  - {id: name:jordan-vice-dblpcfjxjjaa, dblp: "259/9900"}
+  - {id: name:julian-lorenz-dblpajxcjje, dblp: "09/2994"}
+  - {id: name:katja-ludwig-dblpcgdxaibj, dblp: "263/0819"}
+  - {id: name:moshe-sipper-dblpsxmoshesipper, dblp: "s/MosheSipper"}
+  - {id: name:mubarak-shah-dblpsxmubarakshah, dblp: "s/MubarakShah"}
+  - {id: name:naveed-akhtar-dblpbehxchef, dblp: "147/2745"}
+  - {id: name:nidhish-shah-dblpdjexhcac, dblp: "394/7202"}
+  - {id: name:pauline-bourigault-dblpdehxcggg, dblp: "347/2666"}
+  - {id: name:rainer-lienhart-dblplxrainerlienhart, dblp: "l/RainerLienhart"}
+  - {id: name:raz-lapid-dblpdccxjcad, dblp: "322/9203"}
+  - {id: name:richard-i-hartley-dblphxrihartley, dblp: "h/RIHartley"}
+  - {id: name:shaurjya-mandal-dblpdebxifdc, dblp: "341/8532"}
+  - {id: name:valentin-haug-dblpeafxbiib, dblp: "405/1881"}
+  - {id: name:yongjie-jessica-zhang-dblpecxefieyb, dblp: "42/4584-1"}

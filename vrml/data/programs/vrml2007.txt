@@ -1,0 +1,12 @@
+# VRML 2007, held with ICCV 2007
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Improving Stereo Sub-Pixel Accuracy for Long Range Stereo | Stefan K. Gehrig {Stefan K. Gehrig Dblpbhxgjaa}; Uwe Franke {Uwe Franke Dblpfgxcaif}
+Semiautomatic registration between ground-level panoramas and an orthorectified aerial image for building modeling | Lu Wang {Lu Wang Dblpejxdiaaybd}; Suya You {Suya You Dblpjixdefb}; Ulrich Neumann {Ulrich Neumann Dblpfcxeijh}
+Automatic Camera Network Localization using Object Image Tracks | Marci Meingast {Marci Meingast Dblpdexb}; Songhwai Oh {Songhwai Oh Dblpbhxdbhd}; Shankar Sastry {Shankar Sastry Dblpsxshankarsastry}
+A systematic approach for 2D-image to 3D-range registration in urban environments | Lingyun Liu {Lingyun Liu Dblphgxdhcg}; Ioannis Stamos {Ioannis Stamos Dblpedxbjaf}
+Towards Wiki-based Dense City Modeling | Arnold Irschara {Arnold Irschara Dblpjgxfbbd}; Christopher Zach {Christopher Zach Dblpjdxeice}; Horst Bischof {Horst Bischof Dblpgjxdhjd}
+Simplifying the Reconstruction of 3D Models using Parameter Elimination | Daniel G. Aliaga {Daniel G. Aliaga Dblpaxdanielgaliaga}; Ji Zhang {Ji Zhang Dblpigxbjfd}; Mireille Boutin {Mireille Boutin Dblpdcxggfc}
+Evaluation of Large Scale Scene Reconstruction | Paul Merrell {Paul Merrell Dblpbdxbgef}; Philippos Mordohai {Philippos Mordohai Dblpbaxgbi}; Jan-Michael Frahm {Jan-Michael Frahm Dblpbjxgabb}; Marc Pollefeys {Marc Pollefeys Dblppxmarcpollefeys}
+3-D Reconstruction from Sparse Views using Monocular Vision | Ashutosh Saxena {Ashutosh Saxena Dblpicxgbij}; Min Sun {Min Sun Dblpgcxchfa}; Andrew Y. Ng {Andrew Y. Ng Dblpnxandrewyng}

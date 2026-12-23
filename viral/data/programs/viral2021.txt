@@ -1,0 +1,7 @@
+# ViRaL 2021, held with ICCV 2021
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2021_workshops/ViRaL (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Hard-Negatives or Non-Negatives? A Hard-Negative Selection Strategy for Cross-Modal Retrieval Using the Improved Marginal Ranking Loss | Damianos Galanopoulos {Damianos Galanopoulos Dblpecxbbeec}; Vasileios Mezaris {Vasileios Mezaris Dblpiaxgcbg}
+What Matters for Ad-hoc Video Search? A Large-scale Evaluation on TRECVID | Aozhu Chen {Aozhu Chen Dblpcdcxaabd}; Fan Hu {Fan Hu Dblphbxhaeg}; Zihan Wang {Zihan Wang Dblpbfcxfahh}; Fangming Zhou {Fangming Zhou Dblpfexjbdf}; Xirong Li {Xirong Li Dblpfixfifg}
+Instance Search via Fusing Hierarchical Multi-level Retrieval and Human-object Interaction Detection | Wenhao Yang {Wenhao Yang Dblpcddxegjj}; Yinan Song {Yinan Song Dblpcjgxehcd}; Zhicheng Zhao {Zhicheng Zhao Dblpffxhfehyb}; Fei Su {Fei Su Dblpgaxdaagyb}

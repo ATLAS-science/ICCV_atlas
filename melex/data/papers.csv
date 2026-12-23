@@ -1,0 +1,4 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,MGGAN: Solving Mode Collapse Using Manifold-Guided Training,Duhyeon Bang; Hyunjung Shim,,,melex2021.txt
+1,2021,paper,Analyzing and Mitigating JPEG Compression Defects in Deep Learning,Max Ehrlich; Larry Davis; Ser-Nam Lim; Abhinav Shrivastava,,,melex2021.txt
+1,2021,paper,Addressing Target Shift in Zero-shot Learning using Grouped Adversarial Learning,Saneem A. Chemmengath; Soumava Paul; Samarth Bharadwaj; Suranjana Samanta; Karthik Sankaranarayanan,,,melex2021.txt

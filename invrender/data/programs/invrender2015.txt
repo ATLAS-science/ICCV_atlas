@@ -1,0 +1,9 @@
+# Inverse Rendering 2015, held with ICCV 2015
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2015_workshops/ICCV2015_W10 (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Joint Estimation of Depth, Reflectance and Illumination for Depth Refinement | Kichang Kim {Kichang Kim Dblpgaxcgib}; Akihiko Torii {Akihiko Torii Dblpbcxejbi}; Masatoshi Okutomi {Masatoshi Okutomi Dblpbhxffif}
+Bilayer Blind Deconvolution with the Light Field Camera | Meiguang Jin {Meiguang Jin Dblpbecxaadg}; Paramanand Chandramouli {Paramanand Chandramouli Dblpidxgagf}; Paolo Favaro {Paolo Favaro Dblpacxebgc}
+Multi-Shot Deblurring for 3D Scenes | M. Arun {M. Arun Dblphjxigdd}; A. N. Rajagopalan {A. N. Rajagopalan Dblphdxdehd}; Gunasekaran S. Seetharaman {Gunasekaran S. Seetharaman Dblpdixfajj}
+Efficient and Robust Inverse Lighting of a Single Face Image Using Compressive Sensing | Miguel Heredia Conde {Miguel Heredia Conde Dblpbfixihic}; Davoud Shahlaei {Davoud Shahlaei Dblpbgfxibhb}; Volker Blanz {Volker Blanz Dblpbxvolkerblanz}; Otmar Loffeld {Otmar Loffeld Dblpedxbfai}
+Scene Intrinsics and Depth from a Single Image | Evan Shelhamer {Evan Shelhamer Dblpbfaxgfeb}; Jonathan T. Barron {Jonathan T. Barron Dblpdaxjjii}; Trevor Darrell {Trevor Darrell Dblpdxtrevordarrell}

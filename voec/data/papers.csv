@@ -1,0 +1,21 @@
+edition,year,kind,title,people,session,track,programme
+1,2009,paper,Human action recognition from a single clip per action,Weilong Yang; Yang Wang; Greg Mori,,,voec2009.txt
+1,2009,paper,Evaluation of threshold model HMMS and Conditional Random Fields for recognition of spatiotemporal gestures in sign language,Daniel Kelly; John Mc Donald; Charles Markham,,,voec2009.txt
+1,2009,paper,Action exemplar based real-time action detection,Sang-Hack Jung; Yanlin Guo; Harpreet S. Sawhney; Rakesh Kumar,,,voec2009.txt
+1,2009,paper,Effective Codebooks for human action categorization,Lamberto Ballan; Marco Bertini; Alberto Del Bimbo; Lorenzo Seidenari; Giuseppe Serra,,,voec2009.txt
+1,2009,paper,Trajectons: Action recognition through the motion analysis of tracked features,Pyry Matikainen; Martial Hebert; Rahul Sukthankar,,,voec2009.txt
+1,2009,paper,Human action detection by boosting efficient motion features,Ming Yang; Fengjun Lv; Wei Xu; Kai Yu; Yihong Gong,,,voec2009.txt
+1,2009,paper,Action recognition using Randomised Ferns,Olusegun Oshin; Andrew Gilbert; John Illingworth; Richard Bowden,,,voec2009.txt
+1,2009,paper,Boosted Exemplar Learning for human action recognition,Tianzhu Zhang; Jing Liu; Si Liu; Yi Ouyang; Hanqing Lu,,,voec2009.txt
+1,2009,paper,Efficient human action recognition by cascaded linear classification,Peter M. Roth; Thomas Mauthner; Inayat Khan; Horst Bischof,,,voec2009.txt
+1,2009,paper,Event detection and semantic identification using Bayesian belief network,Maheshkumar H. Kolekar; Kannappan Palaniappan; Somnath Sengupta; Guna Seetharaman,,,voec2009.txt
+1,2009,paper,ICA mixture hidden conditional random field model for sports event classification,Xiaofeng Wang; Xiao-Ping (Steven) Zhang,,,voec2009.txt
+1,2009,paper,Video-based raindrop detection for improved image registration,Martin Roser; Andreas Geiger,,,voec2009.txt
+1,2009,paper,Automatic identification of fusion events in TIRF microscopy image sequences,Katarina Mele; Adelle Coster; James G. Burchfield; Jamie Lopez; David E. James; William E. Hughes; Pascal Vallotton,,,voec2009.txt
+1,2009,paper,Workflow monitoring based on 3D motion features,Nicolas Padoy; Diana Mateus; Daniel Weinland; Marie-Odile Berger; Nassir Navab,,,voec2009.txt
+1,2009,paper,Acquiring 3D motion trajectories of large numbers of swarming animals,Hai Shan Wu; Qi Zhao; Danping Zou; Yan Qiu Chen,,,voec2009.txt
+1,2009,paper,Quantitative comparison of metrics for change detection in video patrolling applications,Benjamin Soibam; Shishir K. Shah; Ali Z. Chaudhry; Jayan Eledath,,,voec2009.txt
+1,2009,paper,Transfer pedestrian detector towards view-adaptiveness and efficiency,Junbiao Pang; Qingming Huang; Shuqiang Jiang; Zhipeng Wu,,,voec2009.txt
+1,2009,paper,Feature-Cut: Video object segmentation through local feature correspondences,Dan Ring; Anil C. Kokaram,,,voec2009.txt
+1,2009,paper,Semantic segmentation of street scenes by superpixel co-occurrence and 3D geometry,Branislav Micusík; Jana Kosecká,,,voec2009.txt
+1,2009,paper,(Multiscale) Local Phase Quantisation histogram discriminant analysis with score normalisation for robust face recognition,Chi-Ho Chan; Josef Kittler; Norman Poh; Timo Ahonen; Matti Pietikäinen,,,voec2009.txt

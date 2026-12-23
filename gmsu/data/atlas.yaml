@@ -1,0 +1,24 @@
+# Settings of the GMSU atlas. It has no repository of its own: it lives in
+# the folder gmsu/ of the ICCV atlas, and its page is docs/gmsu/
+# (build: ATLAS_SUB=gmsu). Made by tools/import_workshops.py.
+id: gmsu
+short: "GMSU"
+name: "Workshop on Graphical Models for Scene Understanding: Challenges and Perspectives"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ICCV_atlas
+site: https://atlas-science.github.io/ICCV_atlas/gmsu/
+intro: >-
+  Every circle is a person who gave a paper at GMSU, the Workshop on Graphical Models for Scene Understanding: Challenges and Perspectives.
+  It is about understanding a whole scene with networks of probabilities.
+  It was held together with ICCV, the IEEE/CVF International Conference on Computer Vision (2013), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own, and from the open archive of the
+  Computer Vision Foundation.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes (sessions, session chairs, invited talks) of the workshops.
+talks_note: >-
+  Demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

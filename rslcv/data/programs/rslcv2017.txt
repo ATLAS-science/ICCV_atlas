@@ -1,0 +1,17 @@
+# RSL-CV 2017, held with ICCV 2017
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2017_workshops/ICCV2017_W25 (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Learning Robust Representations for Computer Vision | Peng Zheng {Peng Zheng Dblpcfxbiiiyc}; Aleksandr Y. Aravkin {Aleksandr Y. Aravkin Dblpifxbafeb}; Jayaraman J. Thiagarajan {Jayaraman J. Thiagarajan Dblpbgxhiad}; Karthikeyan Natesan Ramamurthy {Karthikeyan Natesan Ramamurthy Dblpfixhiaa}
+Variational Robust Subspace Clustering with Mean Update Algorithm | Sergej Dogadov {Sergej Dogadov Dblpcbdxeaga}; Andrés R. Masegosa {Andrés R. Masegosa Dblphaxciac}; Shinichi Nakajima {Shinichi Nakajima Dblpjhxgbbf}
+Manifold Constrained Low-Rank Decomposition | Chen Chen {Chen Chen Dblpgfxeecdyb}; Baochang Zhang {Baochang Zhang Dblpiaxdiihyb}; Alessio Del Bue {Alessio Del Bue Dblphdxgbbh}; Vittorio Murino {Vittorio Murino Dblpgcxghja}
+A Non-convex Relaxation for Fixed-Rank Approximation | Carl Olsson {Carl Olsson Dblpghxfeij}; Marcus Carlsson {Marcus Carlsson Dblpchxjagc}; Erik Bylow {Erik Bylow Dblpbdexdbfa}
+Robust and Scalable Column/Row Sampling from Corrupted Big Data | Mostafa Rahmani {Mostafa Rahmani Dblpbfexgdgb}; George K. Atia {George K. Atia Dblpaexfdhg}
+Fast Approximate Karhunen-Loève Transform for Three-Way Array Data | Hayato Itoh {Hayato Itoh Dblpacxbabba}; Atsushi Imiya {Atsushi Imiya Dblpfdxbabb}; Tomoya Sakai {Tomoya Sakai Dblphfxehdeyc}
+A Batch-Incremental Video Background Estimation Model Using Weighted Low-Rank Approximation of Matrices | Xin Li {Xin Li Dblpajxbdgfycc}; Aritra Dutta {Aritra Dutta Dblpbijxjcgc}; Peter Richtárik {Peter Richtárik Dblpgcxiaab}
+Panning and Jitter Invariant Incremental Principal Component Pursuit for Video Background Modeling | Paul Rodríguez {Paul Rodríguez Dblpbcaxhbfc}; Gustavo Chau {Gustavo Chau Dblpdfhxcheg}
+Weighted Low Rank Approximation for Background Estimation Problems | Xin Li {Xin Li Dblpajxbdgfycc}; Aritra Dutta {Aritra Dutta Dblpbijxjcgc}
+Dynamic Mode Decomposition for Background Modeling | Seth D. Pendergrass {Seth D. Pendergrass Dblpbjcxbice}; Steven L. Brunton {Steven L. Brunton Dblpbdgxgbdh}; J. Nathan Kutz {J. Nathan Kutz Dblphexbfbg}; N. Benjamin Erichson {N. Benjamin Erichson Dblpbhdxfbfd}; Travis Askham {Travis Askham Dblpbfexeehc}
+Background Subtraction via Fast Robust Matrix Completion | Behnaz Rezaei {Behnaz Rezaei Dblpbicxbjji}; Sarah Ostadabbas {Sarah Ostadabbas Dblpcixbdej}
+Compressed Singular Value Decomposition for Image and Video Processing | N. Benjamin Erichson {N. Benjamin Erichson Dblpbhdxfbfd}; Steven L. Brunton {Steven L. Brunton Dblpbdgxgbdh}; J. Nathan Kutz {J. Nathan Kutz Dblphexbfbg}
+UHD Video Super-Resolution Using Low-Rank and Sparse Decomposition | Salehe Erfanian Ebadi {Salehe Erfanian Ebadi Dblpbhcxjgga}; Valia Guerra-Ones {Valia Guerra-Ones Dblpcgxgbfb}; Ebroul Izquierdo {Ebroul Izquierdo Dblpdbxijd}

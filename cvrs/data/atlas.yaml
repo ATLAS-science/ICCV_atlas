@@ -1,0 +1,23 @@
+# Settings of the CVRS atlas. It has no repository of its own: it lives in
+# the folder cvrs/ of the ICCV atlas, and its page is docs/cvrs/
+# (build: ATLAS_SUB=cvrs). Made by tools/import_workshops.py.
+id: cvrs
+short: "CVRS"
+name: "IEEE/ISPRS Workshop on Computer Vision for Remote Sensing of the Environment"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ICCV_atlas
+site: https://atlas-science.github.io/ICCV_atlas/cvrs/
+intro: >-
+  Every circle is a person who gave a paper at CVRS, the IEEE/ISPRS Workshop on Computer Vision for Remote Sensing of the Environment.
+  It is about reading images from aircraft and satellites.
+  It was held together with ICCV, the IEEE/CVF International Conference on Computer Vision (2011), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes (sessions, session chairs, invited talks) of the workshops.
+talks_note: >-
+  Demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

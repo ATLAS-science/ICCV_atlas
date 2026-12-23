@@ -1,0 +1,9 @@
+# Video Summarization 2015, held with ICCV 2015
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2015_workshops/ICCV2015_W1 (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Hierarchical Union-of-Subspaces Model for Human Activity Summarization | Tong Wu {Tong Wu Dblphfxfafgyi}; Prudhvi Gurram {Prudhvi Gurram Dblpegxggcj}; Raghuveer M. Rao {Raghuveer M. Rao Dblprxraghuveermrao}; Waheed U. Bajwa {Waheed U. Bajwa Dblpcgxccdd}
+A Scalable Architecture for Operational FMV Exploitation | William R. Thissell {William R. Thissell Dblpbhgxajgg}; Robert Czajkowski {Robert Czajkowski Dblpbhgxbaeg}; Frank Schrenk {Frank Schrenk Dblpbhgxajjf}; Timothy Selway {Timothy Selway Dblpbhgxbafg}; Anthony J. Ries {Anthony J. Ries Dblpegxiche}; Shamoli Patel {Shamoli Patel Dblpbhgxajhb}; Patricia L. McDermott {Patricia L. McDermott Dblpaaxbbad}; Rod Moten {Rod Moten Dblpbdixaeic}; Ron Rudnicki {Ron Rudnicki Dblpedxjaef}; Guna Seetharaman {Guna Seetharaman Dblpdixfajj}; Ilker Ersoy {Ilker Ersoy Dblpfjxciaa}; Kannappan Palaniappan {Kannappan Palaniappan Dblpcbxhaa}
+Video Summarization via Segments Summary Graphs | Mahmut Demir {Mahmut Demir Dblpbhgxajfb}; H. Isil Bozma {H. Isil Bozma Dblpiexfecc}
+Towards Large-Scale Face Recognition Based on Videos | Meltem Yalcin {Meltem Yalcin Dblpbhgxajeh}; Hakan Cevikalp {Hakan Cevikalp Dblpbexgcba}; Hasan Serhan Yavuz {Hasan Serhan Yavuz Dblpbixffii}
+Fast Structure from Motion for Sequential and Wide Area Motion Imagery | Hadi Aliakbarpour {Hadi Aliakbarpour Dblpcjxibce}; Kannappan Palaniappan {Kannappan Palaniappan Dblpcbxhaa}; Guna Seetharaman {Guna Seetharaman Dblpdixfajj}

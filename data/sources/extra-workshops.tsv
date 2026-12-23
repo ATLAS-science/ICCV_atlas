@@ -1,0 +1,3 @@
+# Workshop papers that dblp lacks (columns of the dblp table: year, key, type, title, authors "Name#dblp id", pages, link; then the workshop).
+# Source: https://openaccess.thecvf.com/ (read 2026-12-23). The id of an author is given only when dblp has one person of this name.
+2019	oa:Mataev_DeepRED_Deep_Image_Prior_Powered_by_RED_ICCVW_2019	inproceedings	DeepRED: Deep Image Prior Powered by RED	Gary Mataev#238/0336;Peyman Milanfar#48/6882;Michael Elad#e/MichaelElad		https://openaccess.thecvf.com/content_ICCVW_2019/html/LCI/Mataev_DeepRED_Deep_Image_Prior_Powered_by_RED_ICCVW_2019_paper.html	lci

@@ -1,0 +1,5 @@
+# Visual Commerce 2013, held with ICCV 2013
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2013_workshops/ICCV2013_W13 (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Discovering Pictorial Brand Associations from Large-Scale Online Image Data | Gunhee Kim {Gunhee Kim Dblpefxbbf}; Eric P. Xing {Eric P. Xing Dblpdgxdiff}

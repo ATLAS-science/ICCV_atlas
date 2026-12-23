@@ -1,0 +1,9 @@
+# CV4DC 2025, held with ICCV 2025
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2025_workshops/CV4DC (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+WavePaint: Resource-Efficient Token-Mixer for Self-Supervised Inpainting | Pranav Jeevan {Pranav Jeevan Dblpcjgxdhch}; Dharshan Sampath Kumar {Dharshan Sampath Kumar Dblpdfbxbfaa}; Amit Sethi {Amit Sethi Dblpdcxeff}
+FLD+: Data-Efficient Evaluation Metric for Generative Models | Pranav Jeevan {Pranav Jeevan Dblpcjgxdhch}; Neeraj Nixon {Neeraj Nixon Dblpdiixcddi}; Amit Sethi {Amit Sethi Dblpdcxeff}
+V-RoAst: Visual Road Assessment Can VLM be a Road Safety Assessor using the iRAP Standard? | Natchapon Jongwiriyanurak {Natchapon Jongwiriyanurak Dblpdffxjich}; Zichao Zeng {Zichao Zeng Dblpdffxfedh}; June Moh Goo {June Moh Goo Dblpdgexgidh}; Xinglei Wang {Xinglei Wang Dblpcdjxfafd}; Ilya Ilyankou {Ilya Ilyankou Dblpdhexihbj}; Kerkritt Srirrongvikrai {Kerkritt Srirrongvikrai Dblpdifxifjh}; Nicola Christie {Nicola Christie Dblpciexibjb}; Meihui Wang {Meihui Wang Dblpddaxecai}; Huanfa Chen {Huanfa Chen Dblpbjfxddfb}; James Haworth {James Haworth Dblpbbjxbdgi}
+Simulating Refractive Distortions and Weather-Induced Artifacts for Resource-Constrained Autonomous Perception | Moseli Mots'oehli {Moseli Mots'oehli Dblpdcixjhie}; Feimei Chen {Feimei Chen Dblpebcxjbbb}; Hok Wai Chan {Hok Wai Chan Dblpebcxigce}; Itumeleng Tlali {Itumeleng Tlali Dblpebcxideg}; Thulani Babeli {Thulani Babeli Dblpebcxifjd}; Kyungim Baek {Kyungim Baek Dblpjfxcgdh}; Huaijin Chen {Huaijin Chen Dblpbjbxegbb}
+Nayana: A Foundation for Document-Centric Vision-Language Models via Multi-Task, Multimodal, and Multilingual Data Synthesis | Adithya S. Kolavi {Adithya S. Kolavi Dblpecexgijd}; Samarth P {Samarth P Dblpeaixdhgf}; Vyoman Jain {Vyoman Jain Dblpebdxddda}

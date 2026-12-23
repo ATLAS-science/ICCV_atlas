@@ -1,0 +1,35 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,EENA: Efficient Evolution of Neural Architecture,Hui Zhu; Zhulin An; Chuanguang Yang; Kaiqiang Xu; Erhu Zhao; Yongjun Xu,,,neurarch2019.txt
+1,2019,paper,Sequentially Aggregated Convolutional Networks,Yiwen Huang; Pinglai Ou; Rihui Wu; Ziyong Feng,,,neurarch2019.txt
+1,2019,paper,Resource Efficient 3D Convolutional Neural Networks,Okan Köpüklü; Neslihan Kose; Ahmet Gunduz; Gerhard Rigoll,,,neurarch2019.txt
+1,2019,paper,Cross-Granularity Attention Network for Semantic Segmentation,Lingyu Zhu; Tinghuai Wang; Emre Aksu; Joni-Kristian Kamarainen,,,neurarch2019.txt
+1,2019,paper,Understanding the Effects of Pre-Training for Object Detectors via Eigenspectrum,Yosuke Shinya; Edgar Simo-Serra; Taiji Suzuki,,,neurarch2019.txt
+1,2019,paper,HM-NAS: Efficient Neural Architecture Search via Hierarchical Masking,Shen Yan; Biyi Fang; Faen Zhang; Yu Zheng; Xiao Zeng; Mi Zhang; Hui Xu,,,neurarch2019.txt
+1,2019,paper,BinaryDenseNet: Developing an Architecture for Binary Neural Networks,Joseph Bethge; Haojin Yang; Marvin Bornstein; Christoph Meinel,,,neurarch2019.txt
+1,2019,paper,Efficient Structured Pruning and Architecture Searching for Group Convolution,Ruizhe Zhao; Wayne Luk,,,neurarch2019.txt
+1,2019,paper,GCNet: Non-Local Networks Meet Squeeze-Excitation Networks and Beyond,Yue Cao; Jiarui Xu; Stephen Lin; Fangyun Wei; Han Hu,,,neurarch2019.txt
+1,2019,paper,Attention Routing Between Capsules,Jaewoong Choi; Hyun Seo; Suii Im; Myungjoo Kang,,,neurarch2019.txt
+1,2019,paper,4-Connected Shift Residual Networks,Andrew Brown; Pascal Mettes; Marcel Worring,,,neurarch2019.txt
+1,2019,paper,Adaptive Convolutional Kernels,Julio Zamora-Esquivel; Jesus Adan Cruz Vargas; Paulo Lopez-Meyer; Omesh Tickoo,,,neurarch2019.txt
+1,2019,paper,Adaptive Activation Functions Using Fractional Calculus,Julio Zamora-Esquivel; Jesus Adan Cruz Vargas; José Rodrigo Camacho Pérez; Paulo Lopez-Meyer; Héctor A. Cordourier; Omesh Tickoo,,,neurarch2019.txt
+1,2019,paper,SqueezeNAS: Fast Neural Architecture Search for Faster Semantic Segmentation,Albert E. Shaw; Daniel Hunter; Forrest Landola; Sammy Sidhu,,,neurarch2019.txt
+1,2019,paper,Matrix Nets: A New Deep Architecture for Object Detection,Abdullah Rashwan; Agastya Kalra; Pascal Poupart,,,neurarch2019.txt
+1,2019,paper,Localizing Occluders with Compositional Convolutional Networks,Adam Kortylewski; Qing Liu; Huiyu Wang; Zhishuai Zhang; Alan L. Yuille,,,neurarch2019.txt
+1,2019,paper,MSNet: Structural Wired Neural Architecture Search for Internet of Things,Hsin-Pai Cheng; Tunhou Zhang; Yukun Yang; Feng Yan; Harris Teague; Yiran Chen; Hai Li,,,neurarch2019.txt
+1,2019,paper,HoloGAN: Unsupervised Learning of 3D Representations From Natural Images,Thu Nguyen-Phuoc; Chuan Li; Lucas Theis; Christian Richardt; Yong-Liang Yang,,,neurarch2019.txt
+1,2019,paper,Searching for Accurate Binary Neural Architectures,Mingzhu Shen; Kai Han; Chunjing Xu; Yunhe Wang,,,neurarch2019.txt
+1,2019,paper,AdvGAN++: Harnessing Latent Layers for Adversary Generation,Surgan Jandial; Puneet Mangla; Sakshi Varshney; Vineeth Balasubramanian,,,neurarch2019.txt
+1,2019,paper,Layer-Wise Invertibility for Extreme Memory Cost Reduction of CNN Training,Tristan Hascoet; Quentin Febvre; Weihao Zhuang; Yasuo Ariki; Tetsuya Takiguchi,,,neurarch2019.txt
+1,2019,paper,Investigating Convolutional Neural Networks using Spatial Orderness,Rohan Ghosh; Anupam K. Gupta; Mehul Motani,,,neurarch2019.txt
+1,2019,paper,Why Does Data-Driven Beat Theory-Driven Computer Vision?,John K. Tsotsos; Iuliia Kotseruba; Alexander Andreopoulos; Yulong Wu,,,neurarch2019.txt
+2,2021,paper,SCARLET-NAS: Bridging the Gap between Stability and Scalability in Weight-sharing Neural Architecture Search,Xiangxiang Chu; Bo Zhang; Qingyuan Li; Ruijun Xu; Xudong Li,,,neurarch2021.txt
+2,2021,paper,CONet: Channel Optimization for Convolutional Neural Networks,Mahdi S. Hosseini; Jia Shu Zhang; Zhe Liu; Andre Fu; Jingxuan Su; Mathieu Tuli; Konstantinos N. Plataniotis,,,neurarch2021.txt
+2,2021,paper,Russian Doll Network: Learning Nested Networks for Sample-Adaptive Dynamic Inference,Borui Jiang; Yadong Mu,,,neurarch2021.txt
+2,2021,paper,Tiled Squeeze-and-Excite: Channel Attention With Local Spatial Context,Niv Vosco; Alon Shenkler; Mark Grobman,,,neurarch2021.txt
+2,2021,paper,DDUNet: Dense Dense U-Net with Applications in Image Denoising,Fan Jia; Wing Hong Wong; Tieyong Zeng,,,neurarch2021.txt
+2,2021,paper,PP-NAS: Searching for Plug-and-Play Blocks on Convolutional Neural Network,Biluo Shen; Anqi Xiao; Jie Tian; Zhenhua Hu,,,neurarch2021.txt
+2,2021,paper,Single-DARTS: Towards Stable Architecture Search,Pengfei Hou; Ying Jin; Yukang Chen,,,neurarch2021.txt
+2,2021,paper,Convolutional Filter Approximation Using Fractional Calculus,Julio Zamora-Esquivel; Jesus Adan Cruz Vargas; Anthony D. Rhodes; Lama Nachman; Narayan Sundararajan,,,neurarch2021.txt
+2,2021,paper,Graph-based Neural Architecture Search with Operation Embeddings,Michail Chatzianastasis; George Dasoulas; Georgios Siolas; Michalis Vazirgiannis,,,neurarch2021.txt
+2,2021,paper,Contextual Convolutional Neural Networks,Ionut Cosmin Duta; Mariana-Iuliana Georgescu; Radu Tudor Ionescu,,,neurarch2021.txt
+2,2021,paper,Leveraging Batch Normalization for Vision Transformers,Zhuliang Yao; Yue Cao; Yutong Lin; Ze Liu; Zheng Zhang; Han Hu,,,neurarch2021.txt

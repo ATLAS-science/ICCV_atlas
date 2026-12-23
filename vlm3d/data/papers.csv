@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,T3D: Advancing 3D Medical Vision-Language Pre-Training by Learning Multi-View Visual Consistency,Che Liu; Cheng Ouyang; Yinda Chen; César Quilodrán Casas; Lei Ma; Jie Fu; Yike Guo; Anand Shah; Wenjia Bai; Rossella Arcucci,,,vlm3d2025.txt
+1,2025,paper,GTGM: Generative Text-Guided 3D Vision-Language Pretraining for Medical Image Segmentation,Yinda Chen; Che Liu; Wei Huang; Xiaoyu Liu; Haoyuan Shi; Sibo Cheng; Rossella Arcucci; Zhiwei Xiong,,,vlm3d2025.txt
+1,2025,paper,Unified Supervision for Vision-Language Modeling in 3D Computed Tomography,Hao-Chih Lee; Zelong Liu; Hamza Ahmed; Spencer Kim; Sean Huver; Vishwesh Nath; Zahi A. Fayad; Timothy Deyer; Xueyan Mei,,,vlm3d2025.txt
+1,2025,paper,Prediction Degeneracy in Medical Vision-Language Models: Implications for Robustness and Interpretability,Martin Goetze; Dennis Eschweiler; Brendan Huang; Gustav Müller-Franzes; Carolina Ramirez; Madeline Hess; Lavinia Goldermann; Sharmila Majumdar; Daniel Truhn,,,vlm3d2025.txt
+1,2025,paper,RadZero3D: Bridging Self-Supervised Video Models and Medical Vision-Language Alignment for Zero-Shot Chest CT Interpretation,Jonggwon Park; Kyoyun Choi; Byungmu Yoon; Hong Geun Cho; Bumcheol Hwang,,,vlm3d2025.txt
+1,2025,paper,CTFlow: Video-Inspired Latent Flow Matching for 3D CT Synthesis,Jiayi Wang; Hadrien Reynaud; Franciskus Xaverius Erick; Bernhard Kainz,,,vlm3d2025.txt
+1,2025,paper,Foundation Models for Multimodal MRI Synthesis with Language Guidance,Mahmut Yurt; Xiaozhi Cao; Zihan Zhou; Kawin Setsompop; Shreyas Vasanawala; John M. Pauly,,,vlm3d2025.txt
+1,2025,paper,Patch-Wise Intensity Mapping for Individualized Brain Abnormality Detection in Alzheimer's Disease,Yangshuang Xu; Rongjie Liu; Chao Huang,,,vlm3d2025.txt
+1,2025,paper,CT-GRAPH: Hierarchical Graph Attention Network for Anatomy-Guided CT Report Generation,Hamza Kalisch; Fabian Hörst; Jens Kleesiek; Ken Herrmann; Constantin Seibold,,,vlm3d2025.txt
+1,2025,paper,Preprocessing-Architecture Co-Design for Multi-Label Classification in 3D Chest CT Scans,Jung Jun Ah; Juhui Lee; Jihye Heo; Dongheon Lee,,,vlm3d2025.txt

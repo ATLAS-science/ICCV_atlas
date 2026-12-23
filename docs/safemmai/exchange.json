@@ -1,0 +1,365 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "safemmai",
+  "short": "SafeMM-AI",
+  "name": "Workshop on Safe and Trustworthy Multimodal AI Systems",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ICCV_atlas",
+  "site": "https://atlas-science.github.io/ICCV_atlas/safemmai/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2025,
+   "dates": "October 19-25, 2025",
+   "place": "Honolulu, HI, USA",
+   "web": "https://openaccess.thecvf.com/ICCV2025_workshops/SafeMM-AI",
+   "programme": true,
+   "host": "iccv"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:ajmal-mian-dblpgdxiah",
+   "name": "Ajmal Mian",
+   "aliases": [],
+   "dblp": [
+    "63/807"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:asfandyar-azhar-dblpeajxcbfd",
+   "name": "Asfandyar Azhar",
+   "aliases": [],
+   "dblp": [
+    "409/2153"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:emmanuelle-bourigault-dblpdafxhajj",
+   "name": "Emmanuelle Bourigault",
+   "aliases": [],
+   "dblp": [
+    "305/7099"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eylon-mizrahi-dblpdjjxgfih",
+   "name": "Eylon Mizrahi",
+   "aliases": [],
+   "dblp": [
+    "399/6587"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jordan-vice-dblpcfjxjjaa",
+   "name": "Jordan Vice",
+   "aliases": [],
+   "dblp": [
+    "259/9900"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:julian-lorenz-dblpajxcjje",
+   "name": "Julian Lorenz",
+   "aliases": [],
+   "dblp": [
+    "09/2994"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:katja-ludwig-dblpcgdxaibj",
+   "name": "Katja Ludwig",
+   "aliases": [],
+   "dblp": [
+    "263/0819"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:moshe-sipper-dblpsxmoshesipper",
+   "name": "Moshe Sipper",
+   "aliases": [],
+   "dblp": [
+    "s/MosheSipper"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mubarak-shah-dblpsxmubarakshah",
+   "name": "Mubarak Shah",
+   "aliases": [],
+   "dblp": [
+    "s/MubarakShah"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:naveed-akhtar-dblpbehxchef",
+   "name": "Naveed Akhtar",
+   "aliases": [],
+   "dblp": [
+    "147/2745"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nidhish-shah-dblpdjexhcac",
+   "name": "Nidhish Shah",
+   "aliases": [],
+   "dblp": [
+    "394/7202"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pauline-bourigault-dblpdehxcggg",
+   "name": "Pauline Bourigault",
+   "aliases": [],
+   "dblp": [
+    "347/2666"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rainer-lienhart-dblplxrainerlienhart",
+   "name": "Rainer Lienhart",
+   "aliases": [],
+   "dblp": [
+    "l/RainerLienhart"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:raz-lapid-dblpdccxjcad",
+   "name": "Raz Lapid",
+   "aliases": [],
+   "dblp": [
+    "322/9203"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:richard-i-hartley-dblphxrihartley",
+   "name": "Richard I. Hartley",
+   "aliases": [],
+   "dblp": [
+    "h/RIHartley"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shaurjya-mandal-dblpdebxifdc",
+   "name": "Shaurjya Mandal",
+   "aliases": [],
+   "dblp": [
+    "341/8532"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:valentin-haug-dblpeafxbiib",
+   "name": "Valentin Haug",
+   "aliases": [],
+   "dblp": [
+    "405/1881"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yongjie-jessica-zhang-dblpecxefieyb",
+   "name": "Yongjie Jessica Zhang",
+   "aliases": [],
+   "dblp": [
+    "42/4584-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "safemmai2025:000",
+   "edition": 1,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Privacy Preservation Using Superimposed 3D-Models for Self-Supervised Training in Action Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:asfandyar-azhar-dblpeajxcbfd",
+     "as_printed": "Asfandyar Azhar"
+    },
+    {
+     "id": "name:nidhish-shah-dblpdjexhcac",
+     "as_printed": "Nidhish Shah"
+    },
+    {
+     "id": "name:shaurjya-mandal-dblpdebxifdc",
+     "as_printed": "Shaurjya Mandal"
+    },
+    {
+     "id": "name:yongjie-jessica-zhang-dblpecxefieyb",
+     "as_printed": "Yongjie Jessica Zhang"
+    }
+   ]
+  },
+  {
+   "id": "safemmai2025:001",
+   "edition": 1,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Pulling Back the Curtain: Unsupervised Adversarial Detection via Contrastive Auxiliary Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:eylon-mizrahi-dblpdjjxgfih",
+     "as_printed": "Eylon Mizrahi"
+    },
+    {
+     "id": "name:raz-lapid-dblpdccxjcad",
+     "as_printed": "Raz Lapid"
+    },
+    {
+     "id": "name:moshe-sipper-dblpsxmoshesipper",
+     "as_printed": "Moshe Sipper"
+    }
+   ]
+  },
+  {
+   "id": "safemmai2025:002",
+   "edition": 1,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Safety Without Semantic Disruptions: Editing-free Safe Image Generation via Context-preserving Dual Latent Reconstruction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jordan-vice-dblpcfjxjjaa",
+     "as_printed": "Jordan Vice"
+    },
+    {
+     "id": "name:naveed-akhtar-dblpbehxchef",
+     "as_printed": "Naveed Akhtar"
+    },
+    {
+     "id": "name:mubarak-shah-dblpsxmubarakshah",
+     "as_printed": "Mubarak Shah"
+    },
+    {
+     "id": "name:richard-i-hartley-dblphxrihartley",
+     "as_printed": "Richard I. Hartley"
+    },
+    {
+     "id": "name:ajmal-mian-dblpgdxiah",
+     "as_printed": "Ajmal Mian"
+    }
+   ]
+  },
+  {
+   "id": "safemmai2025:003",
+   "edition": 1,
+   "year": 2025,
+   "kind": "paper",
+   "title": "On the Importance of Conditioning for Privacy-Preserving Data Augmentation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:julian-lorenz-dblpajxcjje",
+     "as_printed": "Julian Lorenz"
+    },
+    {
+     "id": "name:katja-ludwig-dblpcgdxaibj",
+     "as_printed": "Katja Ludwig"
+    },
+    {
+     "id": "name:valentin-haug-dblpeafxbiib",
+     "as_printed": "Valentin Haug"
+    },
+    {
+     "id": "name:rainer-lienhart-dblplxrainerlienhart",
+     "as_printed": "Rainer Lienhart"
+    }
+   ]
+  },
+  {
+   "id": "safemmai2025:004",
+   "edition": 1,
+   "year": 2025,
+   "kind": "paper",
+   "title": "FrEVL: Leveraging Frozen Pretrained Embeddings for Efficient Vision-Language Understanding",
+   "session": "",
+   "people": [
+    {
+     "id": "name:emmanuelle-bourigault-dblpdafxhajj",
+     "as_printed": "Emmanuelle Bourigault"
+    },
+    {
+     "id": "name:pauline-bourigault-dblpdehxcggg",
+     "as_printed": "Pauline Bourigault"
+    }
+   ]
+  }
+ ]
+}

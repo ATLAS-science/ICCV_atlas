@@ -1,0 +1,22 @@
+# CORP 2011, held with ICCV 2011
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Efficient object detection and segmentation with a cascaded Hough Forest ISM | Konstantinos Rematas {Konstantinos Rematas Dblpdfxbahhb}; Bastian Leibe {Bastian Leibe Dblpebxbcci}
+Real-time multi-person tracking with detector assisted structure propagation | Dennis Mitzel {Dennis Mitzel Dblpdfxhchc}; Bastian Leibe {Bastian Leibe Dblpebxbcci}
+Semantic structure from motion with object and point interactions | Sid Ying-Ze Bao {Sid Ying-Ze Bao Dblphexigfc}; Mohit Bagra {Mohit Bagra Dblpahxbahic}; Silvio Savarese {Silvio Savarese Dblpfaxdfhi}
+Evaluation of stereo algorithms for 3D object recognition | Federico Tombari {Federico Tombari Dblpbgxdfdj}; Fabio Gori {Fabio Gori Dblpigxiah}
+Visual grasp affordances from appearance-based cues | Hyun Oh Song {Hyun Oh Song Dblpafxbahib}; Mario Fritz {Mario Fritz Dblpahxfhab}; Chunhui Gu {Chunhui Gu Dblpfcxhgfj}; Trevor Darrell {Trevor Darrell Dblpdxtrevordarrell}
+Robot localization using 3D-models and an off-board monocular camera | Stefan Hoermann {Stefan Hoermann Dblpiixdjjyc}; Paulo Vinicius Koerich Borges {Paulo Vinicius Koerich Borges Dblpafxedjg}
+High resolution visual terrain classification for outdoor robots | Yasir Niaz Khan {Yasir Niaz Khan Dblpgaxbahib}; Philippe Komma {Philippe Komma Dblpahxcjci}; Andreas Zell {Andreas Zell Dblpafxebjc}
+Driving me around the bend: Learning to drive from visual gist | Nicolas Pugeault {Nicolas Pugeault Dblpdfxbdei}; Richard Bowden {Richard Bowden Dblpbxrichardbowden}
+Topological localization using optical flow descriptors | Navid Nourani-Vatani {Navid Nourani-Vatani Dblpdfxjid}; Paulo Vinicius Koerich Borges {Paulo Vinicius Koerich Borges Dblpafxedjg}; Jonathan M. Roberts {Jonathan M. Roberts Dblpcbxdhhd}; Mandyam V. Srinivasan {Mandyam V. Srinivasan Dblpjjxehaj}
+Unsupervised discovery of object classes in 3D outdoor scenarios | Frank Moosmann {Frank Moosmann Dblpdgxcgfb}; Miro Sauerland {Miro Sauerland Dblpbaxbahib}
+Visual control of a multi-robot coupled system: Application to collision avoidance in human-robot interaction | Jorge Pomares {Jorge Pomares Dblpcbxebji}; Gabriel J. García {Gabriel J. García Dblpjcxcjjj}; Iván Perea {Iván Perea Dblpaexbahib}; Juan Antonio Corrales {Juan Antonio Corrales Dblpcaxbdij}; Carlos Alberto Jara {Carlos Alberto Jara Dblpiixhcab}; Fernando Torres Medina {Fernando Torres Medina Dblpcaxdjeiyb}
+Deformable part models revisited: A performance evaluation for object category pose estimation | Roberto Javier López-Sastre {Roberto Javier López-Sastre Dblpcixggjg}; Tinne Tuytelaars {Tinne Tuytelaars Dblphjxcdic}; Silvio Savarese {Silvio Savarese Dblpfaxdfhi}
+Visual estimation of pointed targets for robot guidance via fusion of face pose and hand orientation | Maria Pateraki {Maria Pateraki Dblpcaxhhdf}; Haris Baltzakis {Haris Baltzakis Dblpadxcggb}; Panos E. Trahanias {Panos E. Trahanias Dblpjexddgh}
+More accurate pinhole camera calibration with imperfect planar target | Klaus H. Strobl {Klaus H. Strobl Dblpbgxgcge}; Gerd Hirzinger {Gerd Hirzinger Dblphxgerdhirzinger}
+Detecting and tracking people using an RGB-D camera via multiple detector fusion | Wongun Choi {Wongun Choi Dblpaexigbb}; Caroline Pantofaru {Caroline Pantofaru Dblphgxgdcd}; Silvio Savarese {Silvio Savarese Dblpfaxdfhi}
+Real-time plane extraction from depth images with the Randomized Hough Transform | Daniel Dubé {Daniel Dubé Dblphaxdbie}; Andreas Zell {Andreas Zell Dblpafxebjc}
+Visual object classification by robots, using on-line, self-supervised learning | Pejman Iravani {Pejman Iravani Dblpacxbaaa}; Peter Hall {Peter Hall Dblphxpetermhall}; Daniel Beale {Daniel Beale Dblpedxbaaah}; Cyril Charron {Cyril Charron Dblpgexgdfj}; Yulia Hicks {Yulia Hicks Dblphxyuliahicks}
+A novel stereoscopic cue for figure-ground segregation of semi-transparent objects | Cody J. Phillips {Cody J. Phillips Dblpabxbahic}; Konstantinos G. Derpanis {Konstantinos G. Derpanis Dblpdjxcfd}; Kostas Daniilidis {Kostas Daniilidis Dblpdxkostasdaniilidis}

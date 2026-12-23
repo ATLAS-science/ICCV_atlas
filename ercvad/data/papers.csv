@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Boosting Instance Segmentation with Synthetic Data: A study to overcome the limits of real world data sets,Florentin Poucin; Andrea Kraus; Martin Simon,,,ercvad2021.txt
+1,2021,paper,Visual Domain Adaptation for Monocular Depth Estimation on Resource-Constrained Hardware,Julia Hornauer; Lazaros Nalpantidis; Vasileios Belagiannis,,,ercvad2021.txt
+1,2021,paper,perf4sight: A toolflow to model CNN training performance on Edge GPUs,Aditya Rajagopal; Christos-Savvas Bouganis,,,ercvad2021.txt
+1,2021,paper,ProAI: An Efficient Embedded AI Hardware for Automotive Applications - a Benchmark Study,Sven Mantowsky; Falk Heuer; Syed Saqib Bukhari; Michael Keckeisen; Georg Schneider,,,ercvad2021.txt
+1,2021,paper,About the Ambiguity of Data Augmentation for 3D Object Detection in Autonomous Driving,Matthias Reuse; Martin Simon; Bernhard Sick,,,ercvad2021.txt
+1,2021,paper,Instance Segmentation in CARLA: Methodology and Analysis for Pedestrian-oriented Synthetic Data Generation in Crowded Scenes,Maria Lyssenko; Christoph Gladisch; Christian Heinzemann; Matthias Woehrle; Rudolph Triebel,,,ercvad2021.txt
+1,2021,paper,MultiTask-CenterNet (MCN): Efficient and Diverse Multitask Learning using an Anchor Free Approach,Falk Heuer; Sven Mantowsky; Syed Saqib Bukhari; Georg Schneider,,,ercvad2021.txt
+1,2021,paper,Semantic Concept Testing in Autonomous Driving by Extraction of Object-Level Annotations from CARLA,Sujan Sai Gannamaneni; Sebastian Houben; Maram Akila,,,ercvad2021.txt
+1,2021,paper,Deployment of Deep Neural Networks for Object Detection on Edge AI Devices with Runtime Optimization,Lukas Stäcker; Juncong Fei; Philipp Heidenreich; Frank Bonarens; Jason R. Rambach; Didier Stricker; Christoph Stiller,,,ercvad2021.txt
+1,2021,paper,Description of Corner Cases in Automated Driving: Goals and Challenges,Daniel Bogdoll; Jasmin Breitenstein; Florian Heidecker; Maarten Bieshaar; Bernhard Sick; Tim Fingscheidt; J. Marius Zöllner,,,ercvad2021.txt
+1,2021,paper,MEAL: Manifold Embedding-based Active Learning,Deepthi Sreenivasaiah; Johannes S. Otterbach; Thomas Wollmann,,,ercvad2021.txt

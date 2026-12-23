@@ -1,0 +1,7 @@
+# 3DODI 2021, held with ICCV 2021
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2021_workshops/3DODI (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+FCOS3D: Fully Convolutional One-Stage Monocular 3D Object Detection | Tai Wang {Tai Wang Dblpaaxbdfh}; Xinge Zhu {Xinge Zhu Dblpcaexdaac}; Jiangmiao Pang {Jiangmiao Pang Dblpcdbxhgda}; Dahua Lin {Dahua Lin Dblpfdxgaii}
+MonoCInIS: Camera Independent Monocular 3D Object Detection using Instance Segmentation | Jonas Heylen {Jonas Heylen Dblpcbixjeje}; Mark De Wolf {Mark De Wolf Dblpdadxfaba}; Bruno Dawagne {Bruno Dawagne Dblpbfbxcbbc}; Marc Proesmans {Marc Proesmans Dblpebxdabh}; Luc Van Gool {Luc Van Gool Dblpgbxfabh}; Wim Abbeloos {Wim Abbeloos Dblpbdgxafch}; Hazem Abdelkawy {Hazem Abdelkawy Dblpcchxcffj}; Daniel Olmeda Reino {Daniel Olmeda Reino Dblpchgxgabc}
+Bridging the Reality Gap for Pose Estimation Networks using Sensor-Based Domain Randomization | Frederik Hagelskjær {Frederik Hagelskjær Dblpbjfxidfd}; Anders Glent Buch {Anders Glent Buch Dblpehxidgg}

@@ -1,0 +1,16 @@
+# 4DMOD 2011, held with ICCV 2011
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Event-driven feature analysis in a 4D spatiotemporal representation for ambient assisted living | Ahmed Nabil Belbachir {Ahmed Nabil Belbachir Dblpjfxgfhf}; Aneta Nowakowska {Aneta Nowakowska Dblpacxbahic}; Stephan Schraml {Stephan Schraml Dblpbaxhdi}; Georg Wiesmann {Georg Wiesmann Dblphcxbahib}; Robert Sablatnig {Robert Sablatnig Dblpfcxdacf}
+Joint reconstruction of 3D shape and non-rigid motion in a region-growing framework | Ye Liu {Ye Liu Dblpjgxcgbfyf}; Yan Qiu Chen {Yan Qiu Chen Dblpfdxbhfe}
+FEM models to code non-rigid EKF monocular SLAM | Antonio Agudo {Antonio Agudo Dblpbcxbahic}; Begoña Calvo {Begoña Calvo Dblpbdxbahib}; J. M. M. Montiel {J. M. M. Montiel Dblpccxfdhb}
+4D facial expression recognition | Tianhong Fang {Tianhong Fang Dblpcfxieei}; Xi Zhao {Xi Zhao Dblpjfxgdccyb}; Shishir K. Shah {Shishir K. Shah Dblpifxigbd}; Ioannis A. Kakadiaris {Ioannis A. Kakadiaris Dblpcjxbaii}
+Multiview projectors/cameras system for 3D reconstruction of dynamic scenes | Ryo Furukawa {Ryo Furukawa Dblpbcxbhidyb}; Ryusuke Sagawa {Ryusuke Sagawa Dblpffxjic}; Amaël Delaunoy {Amaël Delaunoy Dblpbjxhfee}; Hiroshi Kawasaki {Hiroshi Kawasaki Dblpiexefhf}
+3D dynamics analysis in Teichmüller space | Wei Zeng {Wei Zeng Dblpiaxbjgbyc}; Xianfeng David Gu {Xianfeng David Gu Dblpgxxianfenggu}
+3D reconstruction of bat flight kinematics from sparse multiple views | Attila Bergou {Attila Bergou Dblpifxfeii}; Sharon Swartz {Sharon Swartz Dblpejxgccb}; Kenneth Breuer {Kenneth Breuer Dblpffxidbg}; Gabriel Taubin {Gabriel Taubin Dblpabxeaai}
+The wave kernel signature: A quantum mechanical approach to shape analysis | Mathieu Aubry {Mathieu Aubry Dblpfhxbaagh}; Ulrich Schlickewei {Ulrich Schlickewei Dblpabxjjig}; Daniel Cremers {Daniel Cremers Dblpcxdanielcremers}
+Motion capture from dynamic orthographic cameras | Magnus Burenius {Magnus Burenius Dblpdexjfjg}; Josephine Sullivan {Josephine Sullivan Dblpdcxdghb}; Stefan Carlsson {Stefan Carlsson Dblpbhxhaj}
+Facial expression recognition with temporal modeling of shapes | Suyog Dutt Jain {Suyog Dutt Jain Dblpbecxcfca}; Changbo Hu {Changbo Hu Dblpfaxfgaa}; Jake K. Aggarwal {Jake K. Aggarwal Dblpaxjakekaggarwal}
+A pixel-based approach to template-based monocular 3D reconstruction of deformable surfaces | Abed Malti {Abed Malti Dblpddxidgf}; Adrien Bartoli {Adrien Bartoli Dblpfixcage}; Toby Collins {Toby Collins Dblpjgxjdjf}
+Fast volumetric visual hull computation | Oliver Grau {Oliver Grau Dblpbdxdcaf}

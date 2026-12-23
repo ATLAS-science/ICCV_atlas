@@ -1,0 +1,23 @@
+# Settings of the THEMIS atlas. It has no repository of its own: it lives in
+# the folder themis/ of the ICCV atlas, and its page is docs/themis/
+# (build: ATLAS_SUB=themis). Made by tools/import_workshops.py.
+id: themis
+short: "THEMIS"
+name: "International Workshop on Tracking Humans for the Evaluation of their Motion in Image Sequences"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ICCV_atlas
+site: https://atlas-science.github.io/ICCV_atlas/themis/
+intro: >-
+  Every circle is a person who gave a paper at THEMIS, the International Workshop on Tracking Humans for the Evaluation of their Motion in Image Sequences.
+  It is about following people in video to study how they move.
+  It was held together with ICCV, the IEEE/CVF International Conference on Computer Vision (2009), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes (sessions, session chairs, invited talks) of the workshops.
+talks_note: >-
+  Demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

@@ -1,0 +1,18 @@
+# MDALC 2019, held with ICCV 2019
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2019_workshops/ICCV2019_MDALC (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Enhancing Visual Embeddings through Weakly Supervised Captioning for Zero-Shot Learning | Matteo Bustreo {Matteo Bustreo Dblpbcaxhcdc}; Jacopo Cavazza {Jacopo Cavazza Dblpbhjxcbdj}; Vittorio Murino {Vittorio Murino Dblpgcxghja}
+ProtoGAN: Towards Few Shot Learning for Action Recognition | Sai Kumar Dwivedi {Sai Kumar Dwivedi Dblpcdjxfiha}; Vikram Gupta {Vikram Gupta Dblpgfxgcbf}; Rahul Mitra {Rahul Mitra Dblpbcgxccfj}; Shuaib Ahmed {Shuaib Ahmed Dblpbdfxaecj}; Arjun Jain {Arjun Jain Dblpeixbabc}
+Deep Metric Transfer for Label Propagation with Limited Annotated Data | Bin Liu {Bin Liu Dblpdfxidhydf}; Zhirong Wu {Zhirong Wu Dblpbehxfacf}; Han Hu {Han Hu Dblpfjxdhfeyb}; Stephen Lin {Stephen Lin Dblpffxehffyb}
+Task-Discriminative Domain Alignment for Unsupervised Domain Adaptation | Behnam Gholami {Behnam Gholami Dblpbhixifid}; Pritish Sahu {Pritish Sahu Dblpbiaxdhhh}; Minyoung Kim {Minyoung Kim Dblpdexfhddyb}; Vladimir Pavlovic {Vladimir Pavlovic Dblpjixcfag}
+Bayesian 3D ConvNets for Action Recognition from Few Examples | Martin de la Riva {Martin de la Riva Dblpcgaxdabj}; Pascal Mettes {Pascal Mettes Dblpbehxeaai}
+Input and Weight Space Smoothing for Semi-Supervised Learning | Safa Cicek {Safa Cicek Dblpccaxddfi}; Stefano Soatto {Stefano Soatto Dblpaixbcgc}
+Picking Groups Instead of Samples: A Close Look at Static Pool-Based Meta-Active Learning | Ignasi Mas {Ignasi Mas Dblpcfcxfbcf}; Ramon Morros {Ramon Morros Dblphgxjjd}; Verónica Vilaplana {Verónica Vilaplana Dblpejxddag}
+Zero-Shot Semantic Segmentation via Variational Mapping | Naoki Kato {Naoki Kato Dblpfixfih}; Toshihiko Yamasaki {Toshihiko Yamasaki Dblpibxiib}; Kiyoharu Aizawa {Kiyoharu Aizawa Dblphbxfecg}
+Retro-Actions: Learning 'Close' by Time-Reversing 'Open' Videos | Will Price {Will Price Dblpcbixfdfc}; Dima Damen {Dima Damen Dblpjfxdgbi}
+Meta Module Generation for Fast Few-Shot Incremental Learning | Shudong Xie {Shudong Xie Dblpbghxcchf}; Yiqun Li {Yiqun Li Dblpbcxcij}; Dongyun Lin {Dongyun Lin Dblpifxbadaf}; Tin Lay Nwe {Tin Lay Nwe Dblpbjxchgj}; Sheng Dong {Sheng Dong Dblpjjxhhbd}
+Adversarial Joint-Distribution Learning for Novel Class Sketch-Based Image Retrieval | Anubha Pandey {Anubha Pandey Dblpcefxjbfg}; Ashish Mishra {Ashish Mishra Dblpcdxcdjyb}; Vinay Kumar Verma {Vinay Kumar Verma Dblpbdixdbag}; Anurag Mittal {Anurag Mittal Dblpfjxggbe}
+Weakly Supervised One Shot Segmentation | Hasnain Raza {Hasnain Raza Dblpcgaxdach}; Mahdyar Ravanbakhsh {Mahdyar Ravanbakhsh Dblpbhdxfdej}; Tassilo Klein {Tassilo Klein Dblpgfxegjf}; Moin Nabi {Moin Nabi Dblpbghxahei}
+Object Grounding via Iterative Context Reasoning | Lei Chen {Lei Chen Dblpajxdgggycd}; Mengyao Zhai {Mengyao Zhai Dblpbdjxicah}; Jiawei He {Jiawei He Dblpbhcxcfgeyb}; Greg Mori {Greg Mori Dblpmxgregmori}
+Zero-Shot Hyperspectral Image Denoising With Separable Image Prior | Ryuji Imamura {Ryuji Imamura Dblpcdhxaace}; Tatsuki Itasaka {Tatsuki Itasaka Dblpceexcabf}; Masahiro Okuda {Masahiro Okuda Dblpjfxeibh}

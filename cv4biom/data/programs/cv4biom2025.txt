@@ -1,0 +1,13 @@
+# CV4BIOM 2025, held with ICCV 2025
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2025_workshops/CV4BIOM (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Demographic Differentials in Face Image Quality: Evaluation and Comparison on Real and Synthetic Data | André Dörsch {André Dörsch Dblpdahxebhh}; Johannes Merkle {Johannes Merkle Dblpfcxffja}; Benjamin Tams {Benjamin Tams Dblpecxhifa}; G. Gutierrez Alvarez {G. Gutierrez Alvarez Dblpecixiheh}; Peter Munch {Peter Munch Dblpcefxchbg}; Christoph Busch {Christoph Busch Dblpejxgchd}; Christian Rathgeb {Christian Rathgeb Dblphixdhdb}
+Intrinsically-Interpretable Siamese Networks for Identity Recognition | Marco A. Rocha {Marco A. Rocha Dblpecixihce}; Jaime S. Cardoso {Jaime S. Cardoso Dblpgfxfcdg}; Helena Montenegro {Helena Montenegro Dblpcjixagad}
+Evaluation of Human Visual Privacy Protection: A Three-Dimensional Framework and Benchmark Dataset | Sara Abdulaziz {Sara Abdulaziz Dblpebdxchgh}; Giacomo D'Amicantonio {Giacomo D'Amicantonio Dblpdfdxfjbj}; Egor Bondarev {Egor Bondarev Dblpfcxcefa}
+TAIGen: Training-Free Adversarial Image Generation via Diffusion Models | Susim Mukul Roy {Susim Mukul Roy Dblpdihxddfc}; Anubhooti Jain {Anubhooti Jain Dblpdgdxhejg}; Mayank Vatsa {Mayank Vatsa Dblpfixdcd}; Richa Singh {Richa Singh Dblphfxdfbc}
+NegFaceDiff: The Power of Negative Context in Identity-Conditioned Diffusion for Synthetic Face Generation | Eduarda Caldeira {Eduarda Caldeira Dblpdeixjdjf}; Naser Damer {Naser Damer Dblpjixbaagf}; Fadi Boutros {Fadi Boutros Dblpcdbxcfab}
+Now You See Me, Now You Don't: A Unified Framework for Expression Consistent Anonymization in Talking Head Videos | Anil Egin {Anil Egin Dblpechxacfa}; Andrea Tangherloni {Andrea Tangherloni Dblpbjaxcfdg}; Antitza Dantcheva {Antitza Dantcheva Dblpbdxcjig}
+ViT-FIQA: Assessing Face Image Quality using Vision Transformers | Andrea Atzori {Andrea Atzori Dblpcigxhjfd}; Fadi Boutros {Fadi Boutros Dblpcdbxcfab}; Naser Damer {Naser Damer Dblpjixbaagf}
+Are You in or Out (of Gallery)? Wisdom from the Same-Identity Crowd | Aman Bhatta {Aman Bhatta Dblpdccxdhdh}; Maria Dhakal {Maria Dhakal Dblpeaixadbi}; Michael C. King {Michael C. King Dblpcbexdcia}; Kevin W. Bowyer {Kevin W. Bowyer Dblpbxkevinwbowyer}
+On Adversarial Robustness of Face Presentation Attack Detection Algorithms | Akshay Agarwal {Akshay Agarwal Dblpbfcxdghcyb}; Mayank Vatsa {Mayank Vatsa Dblpfixdcd}; Richa Singh {Richa Singh Dblphfxdfbc}

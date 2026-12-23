@@ -1,0 +1,7 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,paper,High Performance Large Scale Face Recognition with Multi-cognition Softmax and Feature Retrieval,Yan Xu; Yu Cheng; Jian Zhao; Zhecan Wang; Lin Xiong; Jayashree Karlekar; Hajime Tamura; Tomoyuki Kagaya; Sugiri Pranata; Shengmei Shen; Jiashi Feng; Junliang Xing,,,msceleb2017.txt
+1,2017,paper,How to Train Triplet Networks with 100K Identities?,Chong Wang; Xipeng Lan; Xue Zhang,,,msceleb2017.txt
+1,2017,paper,Doppelganger Mining for Face Representation Learning,Evgeny Smirnov; Aleksandr Melnikov; Sergey Novoselov; Eugene Luckyanets; Galina Lavrentyeva,,,msceleb2017.txt
+1,2017,paper,Know You at One Glance: A Compact Vector Representation for Low-Shot Learning,Yu Cheng; Jian Zhao; Zhecan Wang; Yan Xu; Jayashree Karlekar; Shengmei Shen; Jiashi Feng,,,msceleb2017.txt
+1,2017,paper,Low-Shot Face Recognition with Hybrid Classifiers,Yue Wu; Hongfu Liu; Yun Fu,,,msceleb2017.txt
+1,2017,paper,Face Generation for Low-Shot Learning Using Generative Adversarial Networks,Junsuk Choe; Song Park; Kyungmin Kim; Joo-Hyun Park; Dongseob Kim; Hyunjung Shim,,,msceleb2017.txt

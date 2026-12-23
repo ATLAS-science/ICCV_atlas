@@ -1,0 +1,10 @@
+# HACI 2013, held with ICCV 2013
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2013_workshops/ICCV2013_W18 (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Iterative Action and Pose Recognition Using Global-and-Pose Features and Action-Specific Models | Norimichi Ukita {Norimichi Ukita Dblpegxfiib}
+A Multi-scale Approach to Gesture Detection and Recognition | Natalia Neverova {Natalia Neverova Dblpbbjxbejf}; Christian Wolf {Christian Wolf Dblpdixcgagyb}; Giulio Paci {Giulio Paci Dblpifxibff}; Giacomo Sommavilla {Giacomo Sommavilla Dblpjfxbaejf}; Graham W. Taylor {Graham W. Taylor Dblpbhxbgdd}; Florian Nebout {Florian Nebout Dblpbfhxidjc}
+Context-Sensitive Conditional Ordinal Random Fields for Facial Action Intensity Estimation | Ognjen Rudovic {Ognjen Rudovic Dblpfdxcb}; Vladimir Pavlovic {Vladimir Pavlovic Dblpjixcfag}; Maja Pantic {Maja Pantic Dblppxmajapantic}
+Temporal Poselets for Collective Activity Detection and Recognition | Moin Nabi {Moin Nabi Dblpbghxahei}; Alessio Del Bue {Alessio Del Bue Dblphdxgbbh}; Vittorio Murino {Vittorio Murino Dblpgcxghja}
+Spatio-temporal Human-Object Interactions for Action Recognition in Videos | Victor Escorcia {Victor Escorcia Dblpbgjxeifa}; Juan Carlos Niebles {Juan Carlos Niebles Dblpcgxgeh}
+Less Is More: Video Trimming for Action Recognition | Borislav Antic {Borislav Antic Dblpidxbafj}; Timo Milbich {Timo Milbich Dblpbcaxagcf}; Björn Ommer {Björn Ommer Dblpbbxeaji}

@@ -1,0 +1,47 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:albert-jeroen-de-groof-dblpebixiega, dblp: "418/8460"}
+  - {id: name:baptiste-abeloos-dblpcejxgdjf, dblp: "249/6395"}
+  - {id: name:byungho-oh-dblpbjcxedbg, dblp: "192/4316"}
+  - {id: name:carolus-h-j-kusters-dblpddaxffbg, dblp: "330/5516"}
+  - {id: name:chengliang-dai-dblpbhbxiaad, dblp: "171/8003"}
+  - {id: name:ethan-dack-dblpdfgxdfdb, dblp: "356/3531"}
+  - {id: name:filiz-bunyak-dblpagxdbhc, dblp: "06/3172"}
+  - {id: name:floor-slooter-dblpebixhghg, dblp: "418/7676"}
+  - {id: name:fons-van-der-sommen-dblpbdcxccaj, dblp: "132/2209"}
+  - {id: name:giuseppe-genito-dblpebhxgbga, dblp: "417/6160"}
+  - {id: name:haiko-middeljans-dblpebixhecc, dblp: "418/7422"}
+  - {id: name:hongyang-he-dblpadxiafg, dblp: "03/8056"}
+  - {id: name:jacques-j-bergman-dblpcaixghhf, dblp: "208/6775"}
+  - {id: name:jinah-park-dblpjhxgecf, dblp: "97/6425"}
+  - {id: name:kannappan-palaniappan-dblpcbxhaa, dblp: "21/700"}
+  - {id: name:lucia-cascone-dblpcgexacbh, dblp: "264/0217"}
+  - {id: name:luigi-di-biasi-dblpbhixjedf, dblp: "178/9435"}
+  - {id: name:martijn-r-jong-dblpddaxffcb, dblp: "330/5521"}
+  - {id: name:md-abrar-jahin-dblpcjhxfach, dblp: "297/5027"}
+  - {id: name:md-jakir-hossen-dblpdbgxgeae, dblp: "316/6404"}
+  - {id: name:michele-nappi-dblpdfxciii, dblp: "35/2888"}
+  - {id: name:minasadat-attari-dblpdhaxdgbi, dblp: "370/3618"}
+  - {id: name:muhammad-firoz-mridha-dblpcafxjedh, dblp: "205/9437"}
+  - {id: name:nafiz-fahad-dblpdiaxaajc, dblp: "380/0092"}
+  - {id: name:peter-h-n-de-with-dblpwxpeterhndewith, dblp: "w/PeterHNdeWith"}
+  - {id: name:raffael-schon-dblpecixiigd, dblp: "428/8863"}
+  - {id: name:rixta-a-h-van-eijck-van-heslinga-dblpdihxjehc, dblp: "387/9472"}
+  - {id: name:sejung-yang-dblphdxdfe, dblp: "73/354"}
+  - {id: name:stephane-herbin-dblpejxceh, dblp: "49/247"}
+  - {id: name:suhyun-ahn-dblpdidxibad, dblp: "383/8103"}
+  - {id: name:taufikur-rahman-fuad-dblpebaxebif, dblp: "410/4185"}
+  - {id: name:tim-j-m-jaspers-dblpdgaxaiia, dblp: "360/0880"}
+  - {id: name:wonjung-park-dblpdgaxghci, dblp: "360/6728"}
+  - {id: name:yundi-hong-dblpecixighg, dblp: "428/8676"}
+  - {id: name:yusung-chu-dblpecixigjj, dblp: "428/8699"}

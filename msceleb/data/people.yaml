@@ -1,0 +1,41 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:aleksandr-melnikov-dblpbghxahfe, dblp: "167/0754"}
+  - {id: name:chong-wang-dblphcxbdde, dblp: "72/1334"}
+  - {id: name:dongseob-kim-dblpcbdxeaaf, dblp: "213/4005"}
+  - {id: name:eugene-luckyanets-dblpbghxajjd, dblp: "167/0993"}
+  - {id: name:evgeny-smirnov-dblpcbdxeaca, dblp: "213/4020"}
+  - {id: name:galina-lavrentyeva-dblpbggxbfhh, dblp: "166/1577"}
+  - {id: name:hajime-tamura-dblpejxbaaai, dblp: "49/10008"}
+  - {id: name:hongfu-liu-dblpdcxjahfyb, dblp: "32/9075-1"}
+  - {id: name:hyunjung-shim-dblphcxegca, dblp: "72/4620"}
+  - {id: name:jayashree-karlekar-dblpcdxfbhg, dblp: "23/5176"}
+  - {id: name:jian-zhao-dblphaxcjdcyg, dblp: "70/2932-6"}
+  - {id: name:jiashi-feng-dblpfgxichi, dblp: "56/8278"}
+  - {id: name:joo-hyun-park-dblpiixdicj, dblp: "88/3829"}
+  - {id: name:junliang-xing-dblpedxhgfj, dblp: "43/7659"}
+  - {id: name:junsuk-choe-dblpbgjxhgic, dblp: "169/7682"}
+  - {id: name:kyungmin-kim-dblphcxegde, dblp: "72/4634"}
+  - {id: name:lin-xiong-dblpdaxdii, dblp: "30/388"}
+  - {id: name:sergey-novoselov-dblpbeixjhgb, dblp: "148/9761"}
+  - {id: name:shengmei-shen-dblpbiixbbeb, dblp: "188/1141"}
+  - {id: name:song-park-dblpfjxbegc, dblp: "59/1462"}
+  - {id: name:sugiri-pranata-dblpcaxdii, dblp: "20/388"}
+  - {id: name:tomoyuki-kagaya-dblpcbdxeajg, dblp: "213/4096"}
+  - {id: name:xipeng-lan-dblpcagxggfb, dblp: "206/6651"}
+  - {id: name:xue-zhang-dblpcjxcdgc, dblp: "29/2362"}
+  - {id: name:yan-xu-dblpadxehacyj, dblp: "03/4702-9"}
+  - {id: name:yu-cheng-dblpjgxdagayj, dblp: "96/3060-9"}
+  - {id: name:yue-wu-dblpebxfjhjyi, dblp: "41/5979-8"}
+  - {id: name:yun-fu-dblpaaxfibfyb, dblp: "00/5815-1"}
+  - {id: name:zhecan-wang-dblpbghxecfb, dblp: "167/4251"}

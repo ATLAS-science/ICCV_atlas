@@ -1,0 +1,869 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "rw3d",
+  "short": "3DRW",
+  "name": "Workshop on 3D Reconstruction in the Wild",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ICCV_atlas",
+  "site": "https://atlas-science.github.io/ICCV_atlas/rw3d/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2019,
+   "dates": "October 27 - November 2, 2019",
+   "place": "Seoul, South Korea",
+   "web": "https://openaccess.thecvf.com/ICCV2019_workshops/ICCV2019_3DRW",
+   "programme": true,
+   "host": "iccv"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:enric-meinhardt-llopis-dblpaexdedf",
+   "name": "Enric Meinhardt-Llopis",
+   "aliases": [],
+   "dblp": [
+    "04/3435"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:abbhinav-venkat-dblpccgxehha",
+   "name": "Abbhinav Venkat",
+   "aliases": [],
+   "dblp": [
+    "226/4770"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:adrian-hilton-dblpgdxde",
+   "name": "Adrian Hilton",
+   "aliases": [],
+   "dblp": [
+    "63/34"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:akin-caliskan-dblpbijxdjbg",
+   "name": "Akin Caliskan",
+   "aliases": [],
+   "dblp": [
+    "189/3916"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:armin-mustafa-dblpedxbabgj",
+   "name": "Armin Mustafa",
+   "aliases": [],
+   "dblp": [
+    "43/10169"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:avinash-sharma-dblpaixeibbyb",
+   "name": "Avinash Sharma",
+   "aliases": [],
+   "dblp": [
+    "08/4811-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:barry-lennox-dblphbxccf",
+   "name": "Barry Lennox",
+   "aliases": [],
+   "dblp": [
+    "71/225"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:carlo-de-franchis-dblpbfdxigji",
+   "name": "Carlo de Franchis",
+   "aliases": [],
+   "dblp": [
+    "153/8698"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chaitanya-patel-dblpcehxfggh",
+   "name": "Chaitanya Patel",
+   "aliases": [],
+   "dblp": [
+    "247/5667"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christian-heipke-dblpahxbbfj",
+   "name": "Christian Heipke",
+   "aliases": [],
+   "dblp": [
+    "07/1159"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chuhang-zou-dblpbdixbjch",
+   "name": "Chuhang Zou",
+   "aliases": [],
+   "dblp": [
+    "138/1927"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-a-forsyth-dblpfxdavidaforsyth",
+   "name": "David A. Forsyth",
+   "aliases": [],
+   "dblp": [
+    "f/DavidAForsyth"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:denys-rozumnyi-dblpbjaxhdeg",
+   "name": "Denys Rozumnyi",
+   "aliases": [],
+   "dblp": [
+    "190/7346"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:diego-thomas-dblpiexjeeh",
+   "name": "Diego Thomas",
+   "aliases": [],
+   "dblp": [
+    "84/9447"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:evren-imre-dblpeaxbg",
+   "name": "Evren Imre",
+   "aliases": [],
+   "dblp": [
+    "40/16"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gabriele-facciolo-dblpbcxhcch",
+   "name": "Gabriele Facciolo",
+   "aliases": [],
+   "dblp": [
+    "12/7227"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hayato-onizuka-dblpcfcxhffi",
+   "name": "Hayato Onizuka",
+   "aliases": [],
+   "dblp": [
+    "252/7558"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hichem-abdellali-dblpcdexecge",
+   "name": "Hichem Abdellali",
+   "aliases": [],
+   "dblp": [
+    "234/4264"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hideaki-uchiyama-dblpbexbcbc",
+   "name": "Hideaki Uchiyama",
+   "aliases": [],
+   "dblp": [
+    "14/1212"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ian-cherabier-dblpbjcxaaab",
+   "name": "Ian Cherabier",
+   "aliases": [],
+   "dblp": [
+    "192/0001"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jin-sun-dblpjdxbfcaybb",
+   "name": "Jin Sun",
+   "aliases": [],
+   "dblp": [
+    "93/1520-11"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kai-zhang-dblpffxjfhyef",
+   "name": "Kai Zhang",
+   "aliases": [],
+   "dblp": [
+    "55/957-45"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kristina-prokopetc-dblpbgexahac",
+   "name": "Kristina Prokopetc",
+   "aliases": [],
+   "dblp": [
+    "164/0702"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lin-li-dblphdxccfc",
+   "name": "Lin Li",
+   "aliases": [],
+   "dblp": [
+    "73/2252"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marc-pollefeys-dblppxmarcpollefeys",
+   "name": "Marc Pollefeys",
+   "aliases": [],
+   "dblp": [
+    "p/MarcPollefeys"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marie-d-autume-dblpcbhxccfd",
+   "name": "Marie d'Autume",
+   "aliases": [],
+   "dblp": [
+    "217/2253"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-r-oswald-dblpdhxhchc",
+   "name": "Martin R. Oswald",
+   "aliases": [],
+   "dblp": [
+    "37/7272"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:max-mehltretter-dblpbggxfhhh",
+   "name": "Max Mehltretter",
+   "aliases": [],
+   "dblp": [
+    "166/5777"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-ramamonjisoa-dblpcebxgjfi",
+   "name": "Michaël Ramamonjisoa",
+   "aliases": [],
+   "dblp": [
+    "241/6958"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mihai-bujanca-dblpcegxhjhg",
+   "name": "Mihai Bujanca",
+   "aliases": [],
+   "dblp": [
+    "246/7976"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mikel-lujan-dblpdcxdbac",
+   "name": "Mikel Luján",
+   "aliases": [],
+   "dblp": [
+    "32/3102"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nick-barnes-dblpebxcjae",
+   "name": "Nick Barnes",
+   "aliases": [],
+   "dblp": [
+    "41/2904"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:noah-snavely-dblpddxegdg",
+   "name": "Noah Snavely",
+   "aliases": [],
+   "dblp": [
+    "33/4636"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rin-ichiro-taniguchi-dblpbexbdad",
+   "name": "Rin-Ichiro Taniguchi",
+   "aliases": [],
+   "dblp": [
+    "14/1303"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:robert-frohlich-dblpbfhxacjg",
+   "name": "Robert Frohlich",
+   "aliases": [],
+   "dblp": [
+    "157/0296"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:roger-mari-dblpcgaxcibg",
+   "name": "Roger Marí",
+   "aliases": [],
+   "dblp": [
+    "260/2816"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:romain-dupont-dblpifxfbfj",
+   "name": "Romain Dupont",
+   "aliases": [],
+   "dblp": [
+    "85/5159"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:salman-h-khan-dblpdcxbbfdfyb",
+   "name": "Salman H. Khan",
+   "aliases": [],
+   "dblp": [
+    "32/11535-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:takeshi-masuda-dblpjgxcbbdyb",
+   "name": "Takeshi Masuda",
+   "aliases": [],
+   "dblp": [
+    "96/2113-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:theerasit-issaranon-dblpbjcxbfaa",
+   "name": "Theerasit Issaranon",
+   "aliases": [],
+   "dblp": [
+    "192/1500"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vincent-lepetit-dblpiaxfffg",
+   "name": "Vincent Lepetit",
+   "aliases": [],
+   "dblp": [
+    "80/5556"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yudhik-agrawal-dblpcehxfjfi",
+   "name": "Yudhik Agrawal",
+   "aliases": [],
+   "dblp": [
+    "247/5958"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zoltan-kato-dblpkxzkato",
+   "name": "Zoltan Kato",
+   "aliases": [],
+   "dblp": [
+    "k/ZKato"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "rw3d2019:000",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Towards Dense 3D Reconstruction for Mixed Reality in Healthcare: Classical Multi-View Stereo vs Deep Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kristina-prokopetc-dblpbgexahac",
+     "as_printed": "Kristina Prokopetc"
+    },
+    {
+     "id": "name:romain-dupont-dblpifxfbfj",
+     "as_printed": "Romain Dupont"
+    }
+   ]
+  },
+  {
+   "id": "rw3d2019:001",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "CNN-Based Cost Volume Analysis as Confidence Measure for Dense Matching",
+   "session": "",
+   "people": [
+    {
+     "id": "name:max-mehltretter-dblpbggxfhhh",
+     "as_printed": "Max Mehltretter"
+    },
+    {
+     "id": "name:christian-heipke-dblpahxbbfj",
+     "as_printed": "Christian Heipke"
+    }
+   ]
+  },
+  {
+   "id": "rw3d2019:002",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Silhouette-Assisted 3D Object Instance Reconstruction from a Cluttered Scene",
+   "session": "",
+   "people": [
+    {
+     "id": "name:lin-li-dblphdxccfc",
+     "as_printed": "Lin Li"
+    },
+    {
+     "id": "name:salman-h-khan-dblpdcxbbfdfyb",
+     "as_printed": "Salman H. Khan"
+    },
+    {
+     "id": "name:nick-barnes-dblpebxcjae",
+     "as_printed": "Nick Barnes"
+    }
+   ]
+  },
+  {
+   "id": "rw3d2019:003",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Learned Semantic Multi-Sensor Depth Map Fusion",
+   "session": "",
+   "people": [
+    {
+     "id": "name:denys-rozumnyi-dblpbjaxhdeg",
+     "as_printed": "Denys Rozumnyi"
+    },
+    {
+     "id": "name:ian-cherabier-dblpbjcxaaab",
+     "as_printed": "Ian Cherabier"
+    },
+    {
+     "id": "name:marc-pollefeys-dblppxmarcpollefeys",
+     "as_printed": "Marc Pollefeys"
+    },
+    {
+     "id": "name:martin-r-oswald-dblpdhxhchc",
+     "as_printed": "Martin R. Oswald"
+    }
+   ]
+  },
+  {
+   "id": "rw3d2019:004",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Landmark-Guided Deformation Transfer of Template Facial Expressions for Automatic Generation of Avatar Blendshapes",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hayato-onizuka-dblpcfcxhffi",
+     "as_printed": "Hayato Onizuka"
+    },
+    {
+     "id": "name:diego-thomas-dblpiexjeeh",
+     "as_printed": "Diego Thomas"
+    },
+    {
+     "id": "name:hideaki-uchiyama-dblpbexbcbc",
+     "as_printed": "Hideaki Uchiyama"
+    },
+    {
+     "id": "name:rin-ichiro-taniguchi-dblpbexbdad",
+     "as_printed": "Rin-Ichiro Taniguchi"
+    }
+   ]
+  },
+  {
+   "id": "rw3d2019:005",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "SharpNet: Fast and Accurate Recovery of Occluding Contours in Monocular Depth Estimation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:michael-ramamonjisoa-dblpcebxgjfi",
+     "as_printed": "Michaël Ramamonjisoa"
+    },
+    {
+     "id": "name:vincent-lepetit-dblpiaxfffg",
+     "as_printed": "Vincent Lepetit"
+    }
+   ]
+  },
+  {
+   "id": "rw3d2019:006",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "A Direct Least-Squares Solution to Multi-View Absolute and Relative Pose from 2D-3D Perspective Line Pairs",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hichem-abdellali-dblpcdexecge",
+     "as_printed": "Hichem Abdellali"
+    },
+    {
+     "id": "name:robert-frohlich-dblpbfhxacjg",
+     "as_printed": "Robert Frohlich"
+    },
+    {
+     "id": "name:zoltan-kato-dblpkxzkato",
+     "as_printed": "Zoltan Kato"
+    }
+   ]
+  },
+  {
+   "id": "rw3d2019:007",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Counterfactual Depth from a Single RGB Image",
+   "session": "",
+   "people": [
+    {
+     "id": "name:theerasit-issaranon-dblpbjcxbfaa",
+     "as_printed": "Theerasit Issaranon"
+    },
+    {
+     "id": "name:chuhang-zou-dblpbdixbjch",
+     "as_printed": "Chuhang Zou"
+    },
+    {
+     "id": "name:david-a-forsyth-dblpfxdavidaforsyth",
+     "as_printed": "David A. Forsyth"
+    }
+   ]
+  },
+  {
+   "id": "rw3d2019:008",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Leveraging Vision Reconstruction Pipelines for Satellite Imagery",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kai-zhang-dblpffxjfhyef",
+     "as_printed": "Kai Zhang"
+    },
+    {
+     "id": "name:noah-snavely-dblpddxegdg",
+     "as_printed": "Noah Snavely"
+    },
+    {
+     "id": "name:jin-sun-dblpjdxbfcaybb",
+     "as_printed": "Jin Sun"
+    }
+   ]
+  },
+  {
+   "id": "rw3d2019:009",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "3D Shape Reconstruction of Plant Roots in a Cylindrical Tank From Multiview Images",
+   "session": "",
+   "people": [
+    {
+     "id": "name:takeshi-masuda-dblpjgxcbbdyb",
+     "as_printed": "Takeshi Masuda"
+    }
+   ]
+  },
+  {
+   "id": "rw3d2019:010",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Learning Dense Wide Baseline Stereo Matching for People",
+   "session": "",
+   "people": [
+    {
+     "id": "name:akin-caliskan-dblpbijxdjbg",
+     "as_printed": "Akin Caliskan"
+    },
+    {
+     "id": "name:armin-mustafa-dblpedxbabgj",
+     "as_printed": "Armin Mustafa"
+    },
+    {
+     "id": "name:evren-imre-dblpeaxbg",
+     "as_printed": "Evren Imre"
+    },
+    {
+     "id": "name:adrian-hilton-dblpgdxde",
+     "as_printed": "Adrian Hilton"
+    }
+   ]
+  },
+  {
+   "id": "rw3d2019:011",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "FullFusion: A Framework for Semantic Reconstruction of Dynamic Scenes",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mihai-bujanca-dblpcegxhjhg",
+     "as_printed": "Mihai Bujanca"
+    },
+    {
+     "id": "name:mikel-lujan-dblpdcxdbac",
+     "as_printed": "Mikel Luján"
+    },
+    {
+     "id": "name:barry-lennox-dblphbxccf",
+     "as_printed": "Barry Lennox"
+    }
+   ]
+  },
+  {
+   "id": "rw3d2019:012",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "HumanMeshNet: Polygonal Mesh Recovery of Humans",
+   "session": "",
+   "people": [
+    {
+     "id": "name:abbhinav-venkat-dblpccgxehha",
+     "as_printed": "Abbhinav Venkat"
+    },
+    {
+     "id": "name:chaitanya-patel-dblpcehxfggh",
+     "as_printed": "Chaitanya Patel"
+    },
+    {
+     "id": "name:yudhik-agrawal-dblpcehxfjfi",
+     "as_printed": "Yudhik Agrawal"
+    },
+    {
+     "id": "name:avinash-sharma-dblpaixeibbyb",
+     "as_printed": "Avinash Sharma"
+    }
+   ]
+  },
+  {
+   "id": "rw3d2019:013",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "To Bundle Adjust or Not: A Comparison of Relative Geolocation Correction Strategies for Satellite Multi-View Stereo",
+   "session": "",
+   "people": [
+    {
+     "id": "name:roger-mari-dblpcgaxcibg",
+     "as_printed": "Roger Marí"
+    },
+    {
+     "id": "name:carlo-de-franchis-dblpbfdxigji",
+     "as_printed": "Carlo de Franchis"
+    },
+    {
+     "id": "name:enric-meinhardt-llopis-dblpaexdedf",
+     "as_printed": "Enric Meinhardt-Llopis"
+    },
+    {
+     "id": "name:gabriele-facciolo-dblpbcxhcch",
+     "as_printed": "Gabriele Facciolo"
+    }
+   ]
+  },
+  {
+   "id": "rw3d2019:014",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "3D Texturing From Multi-Date Satellite Images",
+   "session": "",
+   "people": [
+    {
+     "id": "name:enric-meinhardt-llopis-dblpaexdedf",
+     "as_printed": "Enric Meinhardt-Llopis"
+    },
+    {
+     "id": "name:marie-d-autume-dblpcbhxccfd",
+     "as_printed": "Marie d'Autume"
+    }
+   ]
+  }
+ ]
+}

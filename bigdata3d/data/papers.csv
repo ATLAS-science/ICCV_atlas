@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,track,programme
+1,2013,paper,A Novel Local Surface Description for Automatic 3D Object Recognition in Low Resolution Cluttered Scenes,Syed Afaq Ali Shah; Mohammed Bennamoun; Farid Boussaïd; Amar A. El-Sallam,,,bigdata3d2013.txt
+1,2013,paper,A Scalable Collaborative Online System for City Reconstruction,Ole Untzelmann; Torsten Sattler; Sven Middelberg; Leif Kobbelt,,,bigdata3d2013.txt
+1,2013,paper,Fury of the Swarm: Efficient and Very Accurate Triangulation for Multi-view Scene Reconstruction,Shawn Recker; Mauricio Hess-Flores; Kenneth I. Joy,,,bigdata3d2013.txt
+1,2013,paper,Sparse Approximations of 3D Mesh Geometry Using Frames as Overcomplete Dictionaries,Maja Krivokuca; Waleed H. Abdulla; Burkhard C. Wünsche,,,bigdata3d2013.txt
+1,2013,paper,Targetless Calibration of a Lidar - Perspective Camera Pair,Levente Tamas; Zoltan Kato,,,bigdata3d2013.txt
+1,2013,paper,Optimal Reduction of Large Image Databases for Location Recognition,Michal Havlena; Wilfried Hartmann; Konrad Schindler,,,bigdata3d2013.txt
+1,2013,paper,Three Dimensional Motion Trail Model for Gesture Recognition,Bin Liang; Lihong Zheng,,,bigdata3d2013.txt
+1,2013,paper,3D Surface Extraction Using Incremental Tetrahedra Carving,Takayuki Sugiura; Akihiko Torii; Masatoshi Okutomi,,,bigdata3d2013.txt
+1,2013,paper,Fast and Accurate Large-Scale Stereo Reconstruction Using Variational Methods,Georg Kuschk; Daniel Cremers,,,bigdata3d2013.txt
+1,2013,paper,Kinect Shadow Detection and Classification,Teng Deng; Hui Li; Jianfei Cai; Tat-Jen Cham; Henry Fuchs,,,bigdata3d2013.txt
+1,2013,paper,Semantic Parsing of Street Scene Images Using 3D LiDAR Point Cloud,Pouria Babahajiani; Lixin Fan; Moncef Gabbouj,,,bigdata3d2013.txt
+1,2013,paper,Memory Efficient 3D Integral Volumes,Martin Urschler; Alexander Bornik; Michael Donoser,,,bigdata3d2013.txt

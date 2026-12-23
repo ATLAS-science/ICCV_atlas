@@ -1,0 +1,11 @@
+# DeepMTL 2021, held with ICCV 2021
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2021_workshops/DeepMTL (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Concurrent Discrimination and Alignment for Self-Supervised Feature Learning | Anjan Dutta {Anjan Dutta Dblpjbxichiyb}; Massimiliano Mancini {Massimiliano Mancini Dblpbjcxcafi}; Zeynep Akata {Zeynep Akata Dblpbbhxeidi}
+Multi-Modal RGB-D Scene Recognition Across Domains | Andrea Ferreri {Andrea Ferreri Dblpcijxbhja}; Silvia Bucci {Silvia Bucci Dblpccexacjh}; Tatiana Tommasi {Tatiana Tommasi Dblpbaxbcgg}
+In Defense of the Learning Without Forgetting for Task Incremental Learning | Guy Oren {Guy Oren Dblpcjixbhgc}; Lior Wolf {Lior Wolf Dblpidxebad}
+MILA: Multi-Task Learning from Videos via Efficient Inter-Frame Attention | Donghyun Kim {Donghyun Kim Dblpddxghejyg}; Tian Lan {Tian Lan Dblpdbxid}; Chuhang Zou {Chuhang Zou Dblpbdixbjch}; Ning Xu {Ning Xu Dblpaexfifg}; Bryan A. Plummer {Bryan A. Plummer Dblpbgdxcdda}; Stan Sclaroff {Stan Sclaroff Dblpsxstansclaroff}; Jayan Eledath {Jayan Eledath Dblpihxgdge}; Gérard G. Medioni {Gérard G. Medioni Dblpacxdabg}
+ConvNets vs. Transformers: Whose Visual Representations are More Transferable? | Hong-Yu Zhou {Hong-Yu Zhou Dblphgxhicf}; Chixiang Lu {Chixiang Lu Dblpcijxabhh}; Sibei Yang {Sibei Yang Dblpcbfxeiif}; Yizhou Yu {Yizhou Yu Dblpjaxgijg}
+UniNet: A Unified Scene Understanding Network and Exploring Multi-Task Relationships through the Lens of Adversarial Attacks | NareshKumar Gurulingan {NareshKumar Gurulingan Dblpcjjxbjfi}; Elahe Arani {Elahe Arani Dblpcfaxjahf}; Bahram Zonooz {Bahram Zonooz Dblpcfaxjfhd}
+Audio-Visual Transformer Based Crowd Counting | Usman Sajid {Usman Sajid Dblpcdexbhce}; Xiangyu Chen {Xiangyu Chen Dblpiexhfedyi}; Hasan Sajid {Hasan Sajid Dblpbfexdgjj}; Taejoon Kim {Taejoon Kim Dblpccxdeidyb}; Guanghui Wang {Guanghui Wang Dblpeexcdcdyb}

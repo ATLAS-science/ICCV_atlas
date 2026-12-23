@@ -1,0 +1,5 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,SketchyDepth: from Scene Sketches to RGB-D Images,Gianluca Berardi; Samuele Salti; Luigi Di Stefano,,,she2021.txt
+1,2021,paper,Scene Designer: a Unified Model for Scene Search and Synthesis from Sketch,Leo Sampaio Ferraz Ribeiro; Tu Bui; John P. Collomosse; Moacir Ponti,,,she2021.txt
+1,2021,paper,Supporting Reference Imagery for Digital Drawing,Josh Holinaty; Alec Jacobson; Fanny Chevalier,,,she2021.txt
+1,2021,paper,SketchBird: Learning to Generate Bird Sketches from Text,Shaozu Yuan; Aijun Dai; Zhiling Yan; Zehua Guo; Ruixue Liu; Meng Chen,,,she2021.txt

@@ -1,0 +1,12 @@
+# CHI 2017, held with ICCV 2017
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2017_workshops/ICCV2017_W37 (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Learning to Identify While Failing to Discriminate | Jure Sokolic {Jure Sokolic Dblpbghxeajc}; Miguel R. D. Rodrigues {Miguel R. D. Rodrigues Dblpcbxghgd}; Qiang Qiu {Qiang Qiu Dblpjhxdgayb}; Guillermo Sapiro {Guillermo Sapiro Dblpicxfbhf}
+The Do's and Don'ts for CNN-Based Face Verification | Ankan Bansal {Ankan Bansal Dblpbggxbfjf}; Carlos Domingo Castillo {Carlos Domingo Castillo Dblpcxcarlosdcastillo}; Rajeev Ranjan {Rajeev Ranjan Dblpihxgidayd}; Rama Chellappa {Rama Chellappa Dblpcxramachellappa}
+UHDB31: A Dataset for Better Understanding Face Recognition Across Pose and Illumination Variation | Ha A. Le {Ha A. Le Dblpcagxgfhh}; Ioannis A. Kakadiaris {Ioannis A. Kakadiaris Dblpcjxbaii}
+Intelligent Synthesis Driven Model Calibration: Framework and Face Recognition Application | Qiang Qiu {Qiang Qiu Dblpjhxdgayb}; Jordan Hashemi {Jordan Hashemi Dblpbcaxhdae}; Guillermo Sapiro {Guillermo Sapiro Dblpicxfbhf}
+From Groups to Co-Traveler Sets: Pair Matching Based Person Re-identification Framework | Min Cao {Min Cao Dblpjcxfdedyf}; Chen Chen {Chen Chen Dblpgfxeecdydg}; Xiyuan Hu {Xiyuan Hu Dblpidxhgbe}; Silong Peng {Silong Peng Dblpaexhhg}
+View-Invariant Gait Representation Using Joint Bayesian Regularized Non-negative Matrix Factorization | Maryam Babaee {Maryam Babaee Dblpbhdxahjd}; Gerhard Rigoll {Gerhard Rigoll Dblphixcidf}
+Person Re-identification by Deep Learning Multi-scale Representations | Yanbei Chen {Yanbei Chen Dblpcbdxeaei}; Xiatian Zhu {Xiatian Zhu Dblpbcixhjdf}; Shaogang Gong {Shaogang Gong Dblpbhxedij}
+Unified Framework for Automated Person Re-identification and Camera Network Topology Inference in Camera Networks | Yeong-Jun Cho {Yeong-Jun Cho Dblpcdbxfgij}; Jae-Han Park {Jae-Han Park Dblpdcxcfjg}; Su-A. Kim {Su-A. Kim Dblpcahxhgbi}; Kyuewang Lee {Kyuewang Lee Dblpbijxfhga}; Kuk-Jin Yoon {Kuk-Jin Yoon Dblpecxfghh}

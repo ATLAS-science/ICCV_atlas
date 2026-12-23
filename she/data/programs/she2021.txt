@@ -1,0 +1,8 @@
+# SHE 2021, held with ICCV 2021
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2021_workshops/SHE (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+SketchyDepth: from Scene Sketches to RGB-D Images | Gianluca Berardi {Gianluca Berardi Dblpdahxiigc}; Samuele Salti {Samuele Salti Dblpdbxejf}; Luigi Di Stefano {Luigi Di Stefano Dblpaaxcacj}
+Scene Designer: a Unified Model for Scene Search and Synthesis from Sketch | Leo Sampaio Ferraz Ribeiro {Leo Sampaio Ferraz Ribeiro Dblpcbgxfdcb}; Tu Bui {Tu Bui Dblpbhcxjgci}; John P. Collomosse {John P. Collomosse Dblphcxefae}; Moacir Ponti {Moacir Ponti Dblpgjxfidg}
+Supporting Reference Imagery for Digital Drawing | Josh Holinaty {Josh Holinaty Dblpdahxjbgb}; Alec Jacobson {Alec Jacobson Dblpddxigji}; Fanny Chevalier {Fanny Chevalier Dblpgaxfiie}
+SketchBird: Learning to Generate Bird Sketches from Text | Shaozu Yuan {Shaozu Yuan Dblpcfexbjae}; Aijun Dai {Aijun Dai Dblpdahxifdd}; Zhiling Yan {Zhiling Yan Dblpdahxijig}; Zehua Guo {Zehua Guo Dblpdahxjchc}; Ruixue Liu {Ruixue Liu Dblpbfhxijfb}; Meng Chen {Meng Chen Dblpcfxgihyg}

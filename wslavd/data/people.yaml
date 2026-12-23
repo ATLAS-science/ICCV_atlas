@@ -1,0 +1,39 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alexander-ladikos-dblpgfxfjjh, dblp: "65/5997"}
+  - {id: name:carolina-galleguillos-dblpbcxbbfh, dblp: "12/1157"}
+  - {id: name:cyril-charron-dblpgexgdfj, dblp: "64/6359"}
+  - {id: name:david-g-lowe-dblpeexiec, dblp: "44/842"}
+  - {id: name:katsufumi-inoue-dblpbhaxhdei, dblp: "170/7348"}
+  - {id: name:kazuto-noguchi-dblpbbxggdf, dblp: "11/6635"}
+  - {id: name:kiichi-urahama-dblpdgxcfj, dblp: "36/259"}
+  - {id: name:koichi-kise-dblpkxkoichikise, dblp: "k/KoichiKise"}
+  - {id: name:mario-e-munich-dblpcjxdcij, dblp: "29/3289"}
+  - {id: name:masakazu-iwamura-dblpbhxdchc, dblp: "17/3272"}
+  - {id: name:mohamed-aly-dblpebxdihbyb, dblp: "41/3871-1"}
+  - {id: name:nanning-zheng-dblpahxcfgyb, dblp: "07/256-1"}
+  - {id: name:nassir-navab-dblpnxnassirnavab, dblp: "n/NassirNavab"}
+  - {id: name:noritaka-himei-dblpcdgxaggj, dblp: "236/0669"}
+  - {id: name:panu-turcot-dblpcdgxagjh, dblp: "236/0697"}
+  - {id: name:peter-faymonville-dblpafxheef, dblp: "05/7445"}
+  - {id: name:peter-hall-dblphxpetermhall, dblp: "h/PeterMHall"}
+  - {id: name:peter-welinder-dblphgxibah, dblp: "76/8107"}
+  - {id: name:pietro-perona-dblppxpietroperona, dblp: "p/PietroPerona"}
+  - {id: name:serge-j-belongie-dblpbxsjbelongie, dblp: "b/SJBelongie"}
+  - {id: name:slobodan-ilic-dblphgxca, dblp: "76/20"}
+  - {id: name:toshikazu-wada-dblpaaxehib, dblp: "00/4781"}
+  - {id: name:weiwei-du-dblpiaxeeca, dblp: "80/4420"}
+  - {id: name:yang-wu-dblpfgxbeciyb, dblp: "56/1428-1"}
+  - {id: name:yuanliu-liu-dblpcgxbagda, dblp: "26/10630"}
+  - {id: name:yulia-hicks-dblphxyuliahicks, dblp: "h/YuliaHicks"}
+  - {id: name:zejian-yuan-dblpcgxeff, dblp: "26/455"}

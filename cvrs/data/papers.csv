@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2011,paper,Robust outliers detection in image point matching,Simon Beckouche; Sébastien Leprince; Neus Sabater; François Ayoub,,,cvrs2011.txt
+1,2011,paper,"Multi-view manhole detection, recognition, and 3D localisation",Radu Timofte; Luc Van Gool,,,cvrs2011.txt
+1,2011,paper,A hierarchical conditional random field model for labeling and classifying images of man-made scenes,Michael Ying Yang; Wolfgang Förstner,,,cvrs2011.txt
+1,2011,paper,Graph matching in 3D space for structural seismic damage assessment,Markus Gerke; Norman Kerle,,,cvrs2011.txt
+1,2011,paper,3D roof details by 3D aerial vision,Philipp Meixner; Franz Leberl; Mathieu Brédif,,,cvrs2011.txt
+1,2011,paper,Computer vision for the remote sensing of atmospheric visibility,Raouf Babari; Nicolas Hautière; Eric Dumont; Jean-Pierre Papelard; Nicolas Paparoditis,,,cvrs2011.txt
+1,2011,paper,Text detection and recognition in urban scenes,Rodrigo Minetto; Nicolas Thome; Matthieu Cord; Jorge Stolfi; Frédéric Precioso; Jonathan Guyomard; Neucimar J. Leite,,,cvrs2011.txt
+1,2011,paper,Classification of multitemporal remote sensing data of different resolution using Conditional Random Fields,Thorsten Hoberg; Franz Rottensteiner; Christian Heipke,,,cvrs2011.txt
+1,2011,paper,Incremental import vector machines for large area land cover classification,Ribana Roscher; Björn Waske; Wolfgang Förstner,,,cvrs2011.txt
+1,2011,paper,Monitoring changes of 3D building elements from unordered photo collections,Mani Golparvar Fard; Feniosky Peña-Mora; Silvio Savarese,,,cvrs2011.txt
+1,2011,paper,Classification and reconstruction of surfaces from point clouds of man-made objects,Falko Schindler; Wolfgang Förstner; Jan-Michael Frahm,,,cvrs2011.txt

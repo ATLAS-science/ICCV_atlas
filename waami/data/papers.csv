@@ -1,0 +1,9 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Robust Multi-Object Tracking Using Re-Identification Features and Graph Convolutional Networks,Christian Lusardi; Abu Md Niamul Taufique; Andreas E. Savakis,,,waami2021.txt
+1,2021,paper,Appearance and Motion Based Persistent Multiple Object Tracking in Wide Area Motion Imagery,Lars Sommer; Wolfgang Krüger; Michael Teutsch,,,waami2021.txt
+1,2021,paper,Simulated Photorealistic Deep Learning Framework and Workflows to Accelerate Computer Vision and Unmanned Aerial Vehicle Research,Brendan Alvey; Derek T. Anderson; Andrew R. Buck; Matthew Deardorff; Grant J. Scott; James M. Keller,,,waami2021.txt
+1,2021,paper,JanusNet: Detection of Moving Objects from UAV Platforms,Yuxiang Zhao; Khurram Shafique; Zeeshan Rasheed; Maoxu Li,,,waami2021.txt
+1,2021,paper,An Algorithmic Approach to Quantifying GPS Trajectory Error,Matthew Plaudis; Muhammad Azam; Derek Jacoby; Marc-Antoine Drouin; Yvonne Coady,,,waami2021.txt
+1,2021,paper,Point Cloud Object Segmentation Using Multi Elevation-Layer 2D Bounding-Boxes,Tristan Brodeur; Hadi Aliakbarpour; Steve Suddarth,,,waami2021.txt
+1,2021,paper,Learning-Based Shadow Detection in Aerial Imagery Using Automatic Training Supervision from 3D Point Clouds,Deniz Kavzak Ufuktepe; Jaired Collins; Ekincan Ufuktepe; Joshua Fraser; Timothy Krock; Kannappan Palaniappan,,,waami2021.txt
+1,2021,paper,Aerial Cross-platform Path Planning Dataset,Md. Shahid; Sumohana S. Channappayya,,,waami2021.txt

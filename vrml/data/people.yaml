@@ -1,0 +1,35 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:andrew-y-ng-dblpnxandrewyng, dblp: "n/AndrewYNg"}
+  - {id: name:arnold-irschara-dblpjgxfbbd, dblp: "96/5113"}
+  - {id: name:ashutosh-saxena-dblpicxgbij, dblp: "82/6189"}
+  - {id: name:christopher-zach-dblpjdxeice, dblp: "93/4824"}
+  - {id: name:daniel-g-aliaga-dblpaxdanielgaliaga, dblp: "a/DanielGAliaga"}
+  - {id: name:horst-bischof-dblpgjxdhjd, dblp: "69/3793"}
+  - {id: name:ioannis-stamos-dblpedxbjaf, dblp: "43/1905"}
+  - {id: name:jan-michael-frahm-dblpbjxgabb, dblp: "19/6011"}
+  - {id: name:ji-zhang-dblpigxbjfd, dblp: "86/1953"}
+  - {id: name:lingyun-liu-dblphgxdhcg, dblp: "76/3726"}
+  - {id: name:lu-wang-dblpejxdiaaybd, dblp: "49/3800-13"}
+  - {id: name:marc-pollefeys-dblppxmarcpollefeys, dblp: "p/MarcPollefeys"}
+  - {id: name:marci-meingast-dblpdexb, dblp: "34/1"}
+  - {id: name:min-sun-dblpgcxchfa, dblp: "62/2750"}
+  - {id: name:mireille-boutin-dblpdcxggfc, dblp: "32/6652"}
+  - {id: name:paul-merrell-dblpbdxbgef, dblp: "13/1645"}
+  - {id: name:philippos-mordohai-dblpbaxgbi, dblp: "10/618"}
+  - {id: name:shankar-sastry-dblpsxshankarsastry, dblp: "s/ShankarSastry"}
+  - {id: name:songhwai-oh-dblpbhxdbhd, dblp: "17/3173"}
+  - {id: name:stefan-k-gehrig-dblpbhxgjaa, dblp: "17/6900"}
+  - {id: name:suya-you-dblpjixdefb, dblp: "98/3451"}
+  - {id: name:ulrich-neumann-dblpfcxeijh, dblp: "52/4897"}
+  - {id: name:uwe-franke-dblpfgxcaif, dblp: "56/2085"}

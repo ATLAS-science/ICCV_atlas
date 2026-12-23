@@ -1,0 +1,32 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Removing Imaging Artifacts in Electron Microscopy using an Asymmetrically Cyclic Adversarial Network without Paired Training Data,Tran Minh Quan; David Grant Colburn Hildebrand; Kanggeun Lee; Logan A. Thomas; Aaron T. Kuan; Wei-Chung Allen Lee; Won-Ki Jeong,,,lci2019.txt
+1,2019,paper,Lightweight and Accurate Recursive Fractal Network for Image Super-Resolution,Juncheng Li; Yiting Yuan; Kangfu Mei; Faming Fang,,,lci2019.txt
+1,2019,paper,Deep Video Deblurring: The Devil is in the Details,Jochen Gast; Stefan Roth,,,lci2019.txt
+1,2019,paper,Adaptive Ptych: Leveraging Image Adaptive Generative Priors for Subsampled Fourier Ptychography,Fahad Shamshad; Asif Hanif; Farwa Abbas; Muhammad Awais; Ali Ahmed,,,lci2019.txt
+1,2019,paper,"Deep Hyperspectral Prior: Single-Image Denoising, Inpainting, Super-Resolution",Oleksii Sidorov; Jon Yngve Hardeberg,,,lci2019.txt
+1,2019,paper,Flickr1024: A Large-Scale Dataset for Stereo Image Super-Resolution,Yingqian Wang; Longguang Wang; Jun-Gang Yang; Wei An; Yulan Guo,,,lci2019.txt
+1,2019,paper,Semi-Supervised Eye Makeup Transfer by Swapping Learned Representation,Feida Zhu; Hongji Cao; Zunlei Feng; Yongqiang Zhang; Wenbin Luo; Hucheng Zhou; Mingli Song; Kai-Kuang Ma,,,lci2019.txt
+1,2019,paper,Deep Camera: A Fully Convolutional Neural Network for Image Signal Processing,Sivalogeswaran Ratnasingam,,,lci2019.txt
+1,2019,paper,Image Super-Resolution via Residual Block Attention Networks,Tao Dai; Hua Zha; Yong Jiang; Shu-Tao Xia,,,lci2019.txt
+1,2019,paper,Online Regularization by Denoising with Applications to Phase Retrieval,Zihui Wu; Yu Sun; Jiaming Liu; Ulugbek S. Kamilov,,,lci2019.txt
+1,2019,paper,RIDNet: Recursive Information Distillation Network for Color Image Denoising,Shengkai Zhuo; Zhi Jin; Wenbin Zou; Xia Li,,,lci2019.txt
+1,2019,paper,A HVS-Inspired Attention to Improve Loss Metrics for CNN-Based Perception-Oriented Super-Resolution,Taimoor Tariq; Juan Luis Gonzalez Bello; Munchurl Kim,,,lci2019.txt
+1,2019,paper,CNN-Based Cross-Dataset No-Reference Image Quality Assessment,Dan Yang; Veli-Tapani Peltoketo; Joni-Kristian Kämäräinen,,,lci2019.txt
+1,2019,paper,Integrating Data and Image Domain Deep Learning for Limited Angle Tomography using Consensus Equilibrium,Muhammad Usman Ghani; W. Clem Karl,,,lci2019.txt
+1,2019,paper,Blind Unitary Transform Learning for Inverse Problems in Light-Field Imaging,Cameron J. Blocker; Jeffrey A. Fessler,,,lci2019.txt
+1,2019,paper,A Simple and Robust Deep Convolutional Approach to Blind Image Denoising,Hengyuan Zhao; Wenze Shao; Bingkun Bao; Haibo Li,,,lci2019.txt
+1,2019,paper,Deep Plug-and-Play Prior for Parallel MRI Reconstruction,Ali Pour Yazdanpanah; Onur Afacan; Simon K. Warfield,,,lci2019.txt
+1,2019,paper,SUPER Learning: A Supervised-Unsupervised Framework for Low-Dose CT Image Reconstruction,Zhipeng Li; Siqi Ye; Yong Long; Saiprasad Ravishankar,,,lci2019.txt
+1,2019,paper,Deep Learning-Based Imaging using Single-Lens and Multi-Aperture Diffractive Optical Systems,Artem V. Nikonorov; Viktoria Evdokimova; Maksim V. Petrov; Pavel Y. Yakimov; Sergey A. Bibikov; Yuriy V. Yuzifovich; Roman V. Skidanov; Nikolay Lvovich Kazanskiy,,,lci2019.txt
+1,2019,paper,Deep Compressive Sensing for Visual Privacy Protection in FlatCam Imaging,Thuong Nguyen Canh; Hajime Nagahara,,,lci2019.txt
+1,2019,paper,DeepRED: Deep Image Prior Powered by RED,Gary Mataev; Peyman Milanfar; Michael Elad,,,lci2019.txt
+2,2021,paper,Photon-Limited Object Detection using Non-local Feature Matching and Knowledge Distillation,Chengxi Li; Xiangyu Qu; Abhiram Gnanasambandam; Omar A. Elgendy; Jiaju Ma; Stanley H. Chan,,,lci2021.txt
+2,2021,paper,Fast Unsupervised MRI Reconstruction Without Fully-Sampled Ground Truth Data Using Generative Adversarial Networks,Elizabeth K. Cole; Frank Ong; Shreyas S. Vasanawala; John M. Pauly,,,lci2021.txt
+2,2021,paper,How to cheat with metrics in single-image HDR reconstruction,Gabriel Eilertsen; Saghi Hajisharif; Param Hanji; Apostolia Tsirikoglou; Rafal K. Mantiuk; Jonas Unger,,,lci2021.txt
+2,2021,paper,K-space refinement in deep learning MR reconstruction via regularizing scan specific SPIRiT-based self consistency,Kanghyun Ryu; Cagan Alkan; Chanyeol Choi; Ikbeom Jang; Shreyas S. Vasanawala,,,lci2021.txt
+2,2021,paper,What Does Your Computational Imaging Algorithm Not Know?: A Plug-and-Play Model Quantifying Model Uncertainty,Canberk Ekmekci; Müjdat Çetin,,,lci2021.txt
+2,2021,paper,Joint Reconstruction and Calibration Using Regularization by Denoising with Application to Computed Tomography,Mingyang Xie; Jiaming Liu; Yu Sun; Weijie Gan; Brendt Wohlberg; Ulugbek S. Kamilov,,,lci2021.txt
+2,2021,paper,Compressed Classification from Learned Measurements,Robiulhossain Mdrafi; Ali Cafer Gürbüz,,,lci2021.txt
+2,2021,paper,SS-JIRCS: Self-Supervised Joint Image Reconstruction and Coil Sensitivity Calibration in Parallel MRI without Ground Truth,Weijie Gan; Yuyang Hu; Cihat Eldeniz; Jiaming Liu; Yasheng Chen; Hongyu An; Ulugbek S. Kamilov,,,lci2021.txt
+2,2021,paper,Thermal Image Processing via Physics-Inspired Deep Networks,Vishwanath Saragadam; Akshat Dave; Ashok Veeraraghavan; Richard G. Baraniuk,,,lci2021.txt
+2,2021,paper,CryoPoseNet: End-to-End Simultaneous Learning of Single-particle Orientation and 3D Map Reconstruction from Cryo-electron Microscopy Data,Youssef S. G. Nashed; Frédéric Poitevin; Harshit Gupta; Geoffrey Woollard; Michael Kagan; Chun Hong Yoon; Daniel Ratner,,,lci2021.txt

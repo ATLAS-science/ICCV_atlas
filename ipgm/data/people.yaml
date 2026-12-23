@@ -1,0 +1,31 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:adrian-ion-dblpdixdjch, dblp: "38/3927"}
+  - {id: name:alexandru-agape-dblpcdfxdfgf, dblp: "235/3565"}
+  - {id: name:ashutosh-saxena-dblpicxgbij, dblp: "82/6189"}
+  - {id: name:bogdan-savchynskyy-dblpdcxbeba, dblp: "32/1410"}
+  - {id: name:carl-henrik-ek-dblphjxgchd, dblp: "79/6273"}
+  - {id: name:cheng-zhang-dblpicxgdieyf, dblp: "82/6384-5"}
+  - {id: name:cristian-sminchisescu-dblpjgxdicg, dblp: "96/3826"}
+  - {id: name:dan-banica-dblpajxiehj, dblp: "09/8479"}
+  - {id: name:florian-t-pokorny-dblpbcgxbhhh, dblp: "126/1777"}
+  - {id: name:hantak-kwak-dblpbexcjic, dblp: "14/2982"}
+  - {id: name:hedvig-kjellstrom-dblpkxhedvigkjellstrom, dblp: "k/HedvigKjellstrom"}
+  - {id: name:seungryul-baek-dblpbiixgcaf, dblp: "188/6205"}
+  - {id: name:stefan-schmidt-dblpbdxgihfyb, dblp: "13/6875-1"}
+  - {id: name:sungbum-park-dblpefxjbef, dblp: "45/9145"}
+  - {id: name:taegyu-lim-dblpejxbahdb, dblp: "49/10731"}
+  - {id: name:woosung-shim-dblpcbjxeghd, dblp: "219/4673"}
+  - {id: name:xavi-gratal-dblpiexjjgh, dblp: "84/9967"}
+  - {id: name:yong-seok-heo-dblpbixdf, dblp: "18/35"}
+  - {id: name:yun-jiang-dblpcbxejdg, dblp: "21/4936"}

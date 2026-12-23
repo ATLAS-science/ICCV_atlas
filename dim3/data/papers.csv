@@ -1,0 +1,59 @@
+edition,year,kind,title,people,session,track,programme
+1,2009,paper,Learning shape priors for single view reconstruction,Yu Chen; Roberto Cipolla,,,dim32009.txt
+1,2009,paper,Training many-parameter shape-from-shading models using a surface database,Nazar Khan; Lam Tran; Marshall F. Tappen,,,dim32009.txt
+1,2009,paper,LiDAR inpainting from a single image,Jacob Becker; Charles V. Stewart; Richard J. Radke,,,dim32009.txt
+1,2009,paper,A high speed iterative closest point tracker on an FPGA platform,Michael Belshaw; Michael A. Greenspan,,,dim32009.txt
+1,2009,paper,Fully automatic calibration of LIDAR and video streams from a vehicle,Stanley M. Bileschi,,,dim32009.txt
+1,2009,paper,Iterative mesh deformation for dense surface tracking,Cedric Cagniart; Edmond Boyer; Slobodan Ilic,,,dim32009.txt
+1,2009,paper,Measuring 3D shape similarity by matching the medial scaffolds,Ming-Ching Chang; Benjamin B. Kimia,,,dim32009.txt
+1,2009,paper,Consistency and confidence: A dual metric for verifying 3D object detections in multiple LiDAR scans,David Doria; Richard J. Radke,,,dim32009.txt
+1,2009,paper,Structure-and-motion pipeline on a hierarchical cluster tree,Michela Farenzena; Andrea Fusiello; Riccardo Gherardi,,,dim32009.txt
+1,2009,paper,Automatic bootstrapping of a morphable face model using multiple components,Frank Bart ter Haar; Remco C. Veltkamp,,,dim32009.txt
+1,2009,paper,3D-color video camera,O. Rubinstein; Yaron Honen; Alexander M. Bronstein; Michael M. Bronstein; Ron Kimmel,,,dim32009.txt
+1,2009,paper,Shape-Colour Histograms for matching 3D video sequences,Peng Huang; Adrian Hilton,,,dim32009.txt
+1,2009,paper,Real-time photo-realistic visualization of 3D environments for enhanced tele-operation of vehicles,Daniel Huber; Herman Herman; Alonzo Kelly; Peter Rander; Jason Ziglar,,,dim32009.txt
+1,2009,paper,Scalable multi-view stereo,Michal Jancosek; Alexander Shekhovtsov; Tomás Pajdla,,,dim32009.txt
+1,2009,paper,Environment modelling using spherical stereo imaging,Hansung Kim; Adrian Hilton,,,dim32009.txt
+1,2009,paper,Multi-view image and ToF sensor fusion for dense 3D reconstruction,Young Min Kim; Christian Theobalt; James Diebel; Jana Kosecka; Branislav Micusík; Sebastian Thrun,,,dim32009.txt
+1,2009,paper,Shape from depth discontinuities under orthographic projection,Douglas Lanman; Daniel Cabrini Hauagge; Gabriel Taubin,,,dim32009.txt
+1,2009,paper,Elastic convolved ICP for the registration of deformable objects,Ryusuke Sagawa; Kiyotaka Akasaka; Yasushi Yagi; Henning Hamer; Luc Van Gool,,,dim32009.txt
+1,2009,paper,Color matching and illumination estimation for urban scenes,Mingxuan Sun; Grant Schindler; Greg Turk; Frank Dellaert,,,dim32009.txt
+1,2009,paper,Posture invariant correspondence of triangular meshes in shape space,Stefanie Wuhrer; Chang Shu; Prosenjit Bose,,,dim32009.txt
+1,2009,paper,A minimum cover approach for extracting the road network from airborne LIDAR data,Qihui Zhu; Philippos Mordohai,,,dim32009.txt
+1,2009,paper,Freeform shape clustering for customized design automation,Alexander Zouhar; Sajjad Baloch; Sergei Azernikov; Claus Bahlmann; Gözde B. Ünal; Tong Fang; Siegfried Fuchs,,,dim32009.txt
+1,2009,paper,Hierarchical shape-based surface reconstruction for dense multi-view stereo,Patrick Labatut; Jean-Philippe Pons; Renaud Keriven,,,dim32009.txt
+1,2009,paper,Self-correction of 3D reconstruction from multi-view stereo images,Xiangyang Ju; J. Paul Siebert; Balvinder Khambay; Ashraf F. Ayoub,,,dim32009.txt
+1,2009,paper,Robust multi-view stereo without matching,Philippe Lambert; Patrick Hébert,,,dim32009.txt
+1,2009,paper,Plenoptic depth estimation from multiple aliased views,Tom E. Bishop; Paolo Favaro,,,dim32009.txt
+1,2009,paper,In-hand scanning with online loop closure,Thibaut Weise; Thomas Wismer; Bastian Leibe; Luc Van Gool,,,dim32009.txt
+1,2009,paper,Online segmentation of free-viewpoint video,Masato Ishii; Keita Takahashi; Takeshi Naemura,,,dim32009.txt
+1,2009,paper,Spatio-temporal image-based texture atlases for dynamic 3-D models,Zsolt Jankó; Jean-Philippe Pons,,,dim32009.txt
+1,2009,paper,Robust range image registration using local distribution of albedo,Diego Thomas; Akihiro Sugimoto,,,dim32009.txt
+1,2009,paper,Complex 3D shape recovery using hybrid geometric shape features in a hierarchical shape segmentation approach,Hongwei Zheng; Dietmar Saupe,,,dim32009.txt
+1,2009,paper,Fast 3D surface reconstruction by unambiguous compound phase coding,Andrea Albarelli; Emanuele Rodolà; Samuel Rota Bulò; Andrea Torsello,,,dim32009.txt
+1,2009,paper,A probabilistic approach to camera pose and calibration from a small set of point and line correspondences,Thomas Chaperon; Jacques Droulez; Guillaume Thibault,,,dim32009.txt
+1,2009,paper,Tackling the coplanarity problem in 3D camera calibration by means of fuzzy landmarks: a performance study in forensic craniofacial superimposition,José Santamaría; Oscar Cordón; Sergio Damas; Óscar Ibáñez,,,dim32009.txt
+1,2009,paper,Context-Consistent stereo matching,Shufei Fan; Frank P. Ferrie,,,dim32009.txt
+1,2009,paper,Monocular structure from motion for near to long ranges,John Fields; Garbis Salgian; Supun Samarasekera; Rakesh Kumar,,,dim32009.txt
+1,2009,paper,Automation of 3D view acquisition for geometric tolerances verification,Michele Germani; Maura Mengoni; Roberto Raffaeli,,,dim32009.txt
+1,2009,paper,Creating compact architectural models by geo-registering image collections,Radek Grzeszczuk; Jana Kosecka; Ramakrishna Vedantham; Harlan Hile,,,dim32009.txt
+1,2009,paper,Local PotentialWell Space Embedding,Yani Ioannou; Limin Shang; Robin Harrap; Michael A. Greenspan,,,dim32009.txt
+1,2009,paper,On-line 3-D inspection of deformable parts using FEM trained radial basis functions,Andrés E. Jaramillo; Pierre Boulanger; Flavio Prieto,,,dim32009.txt
+1,2009,paper,Real-time free viewpoint video from uncalibrated cameras using plane-sweep algorithm,Songkran Jarusirisawad; Hideo Saito; Vincent Nozick,,,dim32009.txt
+1,2009,paper,Improving photometric stereo with laser sectioning,Junyu Dong; Gerald McGunnigle; Liyuan Su; Yanxia Fang; Yuliang Wang,,,dim32009.txt
+1,2009,paper,Mobile phone-based 3D modeling framework for instant interaction,Wonwoo Lee; Kiyoung Kim; Woontack Woo,,,dim32009.txt
+1,2009,paper,A locally global approach to stereo correspondence,Stefano Mattoccia,,,dim32009.txt
+1,2009,paper,An efficient data-driven tissue deformation model,Thomas Hammershaimb Mosbech; Bjarne Kjær Ersbøll; Lars Bager Christensen,,,dim32009.txt
+1,2009,paper,Markerless reconstruction of dynamic facial expressions,Dominik Sibbing; Martin Habbecke; Leif Kobbelt,,,dim32009.txt
+1,2009,paper,One-shot scanning using De Bruijn spaced grids,Ali Osman Ulusoy; Fatih Calakli; Gabriel Taubin,,,dim32009.txt
+1,2009,paper,A compact representation for scanned 3D objects,Bing Wang; Holly E. Rushmeier,,,dim32009.txt
+1,2009,paper,Region extraction in large-scale urban LIDAR data,Alexandri Zavodny; Patrick J. Flynn; Xin Chen,,,dim32009.txt
+1,2009,paper,Virtual 3D bone fracture reconstruction via inter-fragmentary surface alignment,Beibei Zhou; Andrew R. Willis; Yunfeng Sui; Donald D. Anderson; Thomas D. Brown; Thaddeus P. Thomas,,,dim32009.txt
+1,2009,paper,Optimal consensus set for digital plane fitting,Rita Zrour; Yukiko Kenmochi; Hugues Talbot; Lilian Buzer; Yskandar Hamam; Ikuko Shimizu; Akihiro Sugimoto,,,dim32009.txt
+1,2009,paper,Tracking human joint motion for turntable-based static model reconstruction,Neil Birkbeck; Dana Cobzas; Martin Jägersand,,,dim32009.txt
+1,2009,paper,Shade Face: Multiple image-based 3D face recognition,Ajmal S. Mian,,,dim32009.txt
+1,2009,paper,Robust 3D street-view reconstruction using sky motion estimation,Taehee Lee,,,dim32009.txt
+1,2009,paper,Large-scale urban environment modeling from videos using image content segmentation and alignment,Xiang Zhang; Jonathan T. Blocksom; Dale D. Miller,,,dim32009.txt
+1,2009,paper,Sampled medial loci and boundary differential geometry,Svetlana Stolpner; Sue Whitesides; Kaleem Siddiqi,,,dim32009.txt
+1,2009,paper,Fast computation of 3D spherical Fourier harmonic descriptors - a complete orthonormal basis for a rotational invariant representation of three-dimensional objects,Henrik Skibbe; Qing Wang; Olaf Ronneberger; Hans Burkhardt; Marco Reisert,,,dim32009.txt
+1,2009,paper,Disparity map refinement and 3D surface smoothing via Directed Anisotropic Diffusion,Atsuhiko Banno; Katsushi Ikeuchi,,,dim32009.txt

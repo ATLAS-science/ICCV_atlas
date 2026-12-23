@@ -1,0 +1,13 @@
+# AI3DCC 2023, held with ICCV 2023
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2023_workshops/AI3DCC (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Looking at words and points with attention: a benchmark for text-to-shape coherence | Andrea Amaduzzi {Andrea Amaduzzi Dblpdfhxadbg}; Giuseppe Lisanti {Giuseppe Lisanti Dblpbexigbi}; Samuele Salti {Samuele Salti Dblpdbxejf}; Luigi Di Stefano {Luigi Di Stefano Dblpaaxcacj}
+BluNF: Blueprint Neural Field | Robin Courant {Robin Courant Dblpddjxcgce}; Xi Wang {Xi Wang Dblpaixfhgayce}; Marc Christie {Marc Christie Dblpgdxfiaa}; Vicky Kalogeiton {Vicky Kalogeiton Dblpbfhxiddi}
+NeRF-GAN Distillation for Efficient 3D-Aware Generation with Convolutions | Mohamad Shahbazi {Mohamad Shahbazi Dblpcdgxggeh}; Evangelos Ntavelis {Evangelos Ntavelis Dblpcgcxgdbb}; Alessio Tonioni {Alessio Tonioni Dblpcadxiidb}; Edo Collins {Edo Collins Dblpbhgxchje}; Danda Pani Paudel {Danda Pani Paudel Dblpbfbxiidg}; Martin Danelljan {Martin Danelljan Dblpbfbxiiei}; Luc Van Gool {Luc Van Gool Dblpgbxfabh}
+LatentSwap3D: Semantic Edits on 3D Image GANs | Enis Simsar {Enis Simsar Dblpcehxihea}; Alessio Tonioni {Alessio Tonioni Dblpcadxiidb}; Evin Pinar Örnek {Evin Pinar Örnek Dblpcbhxbhfi}; Federico Tombari {Federico Tombari Dblpbgxdfdj}
+BuilDiff: 3D Building Shape Generation using Single-Image Conditional Point Cloud Diffusion Models | Yao Wei {Yao Wei Dblpehxgahdyf}; George Vosselman {George Vosselman Dblpjbxeghe}; Michael Ying Yang {Michael Ying Yang Dblpcexhghb}
+Set-the-Scene: Global-Local Training for Generating Controllable NeRF Scenes | Dana Cohen-Bar {Dana Cohen-Bar Dblpdeexajaj}; Elad Richardson {Elad Richardson Dblpbigxhica}; Gal Metzer {Gal Metzer Dblpcggxbfee}; Raja Giryes {Raja Giryes Dblpfaxhjji}; Daniel Cohen-Or {Daniel Cohen-Or Dblpcxdcohenor}
+SPARF: Large-Scale Learning of 3D Sparse Radiance Fields from Few Input Images | Abdullah Hamdi {Abdullah Hamdi Dblpcafxcgcf}; Bernard Ghanem {Bernard Ghanem Dblpdhxcfbg}; Matthias Nießner {Matthias Nießner Dblpiexiccb}
+Blended-NeRF: Zero-Shot Object Generation and Blending in Existing Neural Radiance Fields | Ori Gordon {Ori Gordon Dblpdfaxahec}; Omri Avrahami {Omri Avrahami Dblpcjexfdgg}; Dani Lischinski {Dani Lischinski Dblpcjxbj}
+S2RF: Semantically Stylized Radiance Fields | Moneish Kumar {Moneish Kumar Dblpcabxeffb}; Neeraj Panse {Neeraj Panse Dblpdaixiieg}; Dishani Lahiri {Dishani Lahiri Dblpdfgxdajb}

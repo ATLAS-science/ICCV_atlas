@@ -1,0 +1,13 @@
+# OceanVision 2021, held with ICCV 2021
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2021_workshops/OceanVision (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Anomaly Detection for In situ Marine Plankton Images | Yuchun Pu {Yuchun Pu Dblpdahxigbc}; Zhenghui Feng {Zhenghui Feng Dblpadxbbadh}; Zhonglei Wang {Zhonglei Wang Dblphexbged}; Zhenyu Yang {Zhenyu Yang Dblpbdxfjgj}; Jianping Li {Jianping Li Dblpbaxbhai}
+Improving Rare-Class Recognition of Marine Plankton with Hard Negative Mining | Joseph L. Walker {Joseph L. Walker Dblpdahxjdbd}; Eric C. Orenstein {Eric C. Orenstein Dblpbgjxjiib}
+Super-resolution for in situ Plankton Images | Wenqi Ma {Wenqi Ma Dblpbdbxidhf}; Tao Chen {Tao Chen Dblpgjxfba}; Zhengwen Zhang {Zhengwen Zhang Dblpbcgxggfg}; Zhenyu Yang {Zhenyu Yang Dblpbdxfjgj}; Chao Dong {Chao Dong Dblpbgxbchiyf}; Jianping Qiao {Jianping Qiao Dblpcixgjec}; Jianping Li {Jianping Li Dblpbaxbhai}
+A New Deep Learning Engine for CoralNet | Qimin Chen {Qimin Chen Dblpchbxhfgg}; Oscar Beijbom {Oscar Beijbom Dblpbbhxeiac}; Stephen Chan {Stephen Chan Dblpbaxdbgh}; Jessica Bouwmeester {Jessica Bouwmeester Dblpdahxijdj}; David J. Kriegman {David J. Kriegman Dblpkxdavidjkriegman}
+Hyperspectral 3D Mapping of Underwater Environments | Maxime Ferrera {Maxime Ferrera Dblpcccxcihg}; Aurélien Arnaubec {Aurélien Arnaubec Dblpdbjxggja}; Klemen Istenic {Klemen Istenic Dblpbhixbgei}; Nuno Gracias {Nuno Gracias Dblphjxgef}; Touria Bajjouk {Touria Bajjouk Dblpcffxchbc}
+Underwater marker-based pose-estimation with associated uncertainty | Petter Risholm {Petter Risholm Dblpacxhece}; Peter Ørnulf Ivarsen {Peter Ørnulf Ivarsen Dblpdahxifjb}; Karl-Henrik Haugholt {Karl-Henrik Haugholt Dblpbicxaicj}; Ahmed Mohammed {Ahmed Mohammed Dblpbchxbjjj}
+The VAROS Synthetic Underwater Data Set: Towards realistic multi-sensor underwater data with ground truth | Peder Georg Olofsson Zwilgmeyer {Peder Georg Olofsson Zwilgmeyer Dblpdahxidbf}; Mauhing Yip {Mauhing Yip Dblpdahxjdcb}; Andreas Langeland Teigen {Andreas Langeland Teigen Dblpdahxifci}; Rudolf Mester {Rudolf Mester Dblpaexchch}; Annette Stahl {Annette Stahl Dblpcixffhi}
+In-Situ Joint Light and Medium Estimation for Underwater Color Restoration | David Nakath {David Nakath Dblpbcixachd}; Mengkun She {Mengkun She Dblpcfbxgaaa}; Yifan Song {Yifan Song Dblpggxhjcjye}; Kevin Köser {Kevin Köser Dblpggxgfdi}
+The Marine Debris Dataset for Forward-Looking Sonar Semantic Segmentation | Deepak Singh {Deepak Singh Dblpghxead}; Matias Valdenegro-Toro {Matias Valdenegro-Toro Dblpbifxeahc}

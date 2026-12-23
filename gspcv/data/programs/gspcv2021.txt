@@ -1,0 +1,10 @@
+# GSP-CV 2021, held with ICCV 2021
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2021_workshops/GSP-CV (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Skeleton Graph Scattering Networks for 3D Skeleton-based Human Motion Prediction | Maosen Li {Maosen Li Dblpcchxhcdi}; Siheng Chen {Siheng Chen Dblpbdgxejef}; Zihui Liu {Zihui Liu Dblpjcxecff}; Zijing Zhang {Zijing Zhang Dblpbeexaehi}; Lingxi Xie {Lingxi Xie Dblpbcdxcigj}; Qi Tian {Qi Tian Dblphixbeghyb}; Ya Zhang {Ya Zhang Dblpifxdhbeyc}
+Border-SegGCN: Improving Semantic Segmentation by Refining the Border Outline using Graph Convolutional Network | Naina Dhingra {Naina Dhingra Dblpcebxeiid}; George Chogovadze {George Chogovadze Dblpdabxjajd}; Andreas M. Kunz {Andreas M. Kunz Dblpjixbede}
+Moving Object Detection for Event-based Vision using Graph Spectral Clustering | Anindya Mondal {Anindya Mondal Dblpdabxhiih}; Shashant R {Shashant R Dblpdadxahfc}; Jhony H. Giraldo {Jhony H. Giraldo Dblpbhaxaaie}; Thierry Bouwmans {Thierry Bouwmans Dblpeixfdgh}; Ananda S. Chowdhury {Ananda S. Chowdhury Dblpcxanandaschowdhury}
+Zero-Shot Learning via Contrastive Learning on Dual Knowledge Graphs | Jin Wang {Jin Wang Dblpjcxbdhf}; Bo Jiang {Bo Jiang Dblpdexcaafyc}
+Unsupervised Learning of Geometric Sampling Invariant Representations for 3D Point Clouds | Haolan Chen {Haolan Chen Dblpbfaxafge}; Shitong Luo {Shitong Luo Dblpchbxaddj}; Xiang Gao {Xiang Gao Dblpbexdiibybe}; Wei Hu {Wei Hu Dblpfcxbhdyd}
+Parameterized Pseudo-Differential Operators for Graph Convolutional Neural Networks | Kevin Potter {Kevin Potter Dblpbiixihia}; Steven Sleder {Steven Sleder Dblpcjaxgacf}; Matthew Smith {Matthew Smith Dblpiixfiai}; Shehan Perera {Shehan Perera Dblpfexdech}; Alper Yilmaz {Alper Yilmaz Dblpbbxbdbfyb}; John Tencer {John Tencer Dblpcghxbeah}

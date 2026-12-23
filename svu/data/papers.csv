@@ -1,0 +1,5 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,"Watch, Listen, Understand, Mislead: Tri-Modal Adversarial Attacks on Short Videos for Content Appropriateness Evaluation",Sahid Hossain Mustakim; S. M. Jishanul Islam; Ummay Maria Muna; Montasir Chowdhury; Mohammed Jawwadul Islam; Sadia Ahmmed; Tashfia Sikder; Syed Tasdid Azam Dhrubo; Swakkhar Shatabda,,,svu2025.txt
+1,2025,paper,Hashtag2Action: Data Engineering and Self-Supervised Pre-Training for Action Recognition in Short-Form Videos,Yang Qian; Ali Kargarandehkordi; Yinan Sun; Parnian Azizian; Onur Cezmi Mutlu; Saimourya Surabhi; Zain Jabbar; Dennis Paul Wall; Peter Washington; Huaijin Chen,,,svu2025.txt
+1,2025,paper,End-to-End Action Segmentation Transformer,Tieqiao Wang; Sinisa Todorovic,,,svu2025.txt
+1,2025,paper,Difformer for Action Segmentation,Nicolas Aziere; Tieqiao Wang; Sinisa Todorovic,,,svu2025.txt

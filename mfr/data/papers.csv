@@ -1,0 +1,15 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Masked Face Recognition Challenge: The InsightFace Track Report,Jiankang Deng; Jia Guo; Xiang An; Zheng Zhu; Stefanos Zafeiriou,,,mfr2021.txt
+1,2021,paper,Partial FC: Training 10 Million Identities on a Single Machine,Xiang An; Xuhan Zhu; Yuan Gao; Yang Xiao; Yongle Zhao; Ziyong Feng; Lan Wu; Bin Qin; Ming Zhang; Debing Zhang; Ying Fu,,,mfr2021.txt
+1,2021,paper,MaskOut: A Data Augmentation Method for Masked Face Recognition,Weiqiu Wang; Zhicheng Zhao; Hongyuan Zhang; Zhaohui Wang; Fei Su,,,mfr2021.txt
+1,2021,paper,Mask Aware Network for Masked Face Recognition in the Wild,Kai Wang; Shuo Wang; Jianfei Yang; Xiaobo Wang; Baigui Sun; Hao Li; Yang You,,,mfr2021.txt
+1,2021,paper,Improving Representation Consistency with Pairwise Loss for Masked Face Recognition,Hanjie Qian; Panpan Zhang; Sijie Ji; Shuxin Cao; Yuecong Xu,,,mfr2021.txt
+1,2021,paper,ResSaNet: A Hybrid Backbone of Residual Block and Self-Attention Module for Masked Face Recognition,Wei-Yi Chang; Ming-Ying Tsai; Shih-Chieh Lo,,,mfr2021.txt
+1,2021,paper,Rectifying the Data Bias in Knowledge Distillation,Boxiao Liu; Shenghan Zhang; Guanglu Song; Haihang You; Yu Liu,,,mfr2021.txt
+1,2021,paper,Masked Face Recognition Datasets and Validation,Baojin Huang; Zhongyuan Wang; Guangcheng Wang; Kui Jiang; Zheng He; Hua Zou; Qin Zou,,,mfr2021.txt
+1,2021,paper,Towards Mask-robust Face Recognition,Tao Feng; Liangpeng Xu; Hangjie Yuan; Yongfei Zhao; Mingqian Tang; Mang Wang,,,mfr2021.txt
+1,2021,paper,Balanced Masked and Standard Face Recognition,Delong Qi; Kangli Hu; Weijun Tan; Qi Yao; Jingfeng Liu,,,mfr2021.txt
+1,2021,paper,Explainable Face Recognition based on Accurate Facial Compositions,Haoran Jiang; Dan Zeng,,,mfr2021.txt
+1,2021,paper,An Efficient Network Design for Face Video Super-resolution,Feng Yu; He Li; Sige Bian; Yongming Tang,,,mfr2021.txt
+1,2021,paper,Revisting Quantization Error in Face Alignment,Xing Lan; Qinghao Hu; Jian Cheng,,,mfr2021.txt
+1,2021,paper,Boosting Fairness for Masked Face Recognition,Jun Yu; Xinlong Hao; Zeyu Cui; Peng He; Tongliang Liu,,,mfr2021.txt

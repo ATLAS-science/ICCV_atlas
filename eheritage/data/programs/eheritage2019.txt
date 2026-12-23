@@ -1,0 +1,8 @@
+# e-Heritage 2019, held with ICCV 2019
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2019_workshops/ICCV2019_EH (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+PotSAC: A Robust Axis Estimator for Axially Symmetric Pot Fragments | Je Hyeong Hong {Je Hyeong Hong Dblpbhgxbebb}; Young Min Kim {Young Min Kim Dblpgbxjgafyb}; Koang-Chul Wi {Koang-Chul Wi Dblpcgaxcjaf}; Jinwook Kim {Jinwook Kim Dblpbjxgbf}
+Craquelure as a Graph: Application of Image Processing and Graph Neural Networks to the Description of Fracture Patterns | Oleksii Sidorov {Oleksii Sidorov Dblpccixeiad}; Jon Yngve Hardeberg {Jon Yngve Hardeberg Dblpjcxfheb}
+Attention-Aware Age-Agnostic Visual Place Recognition | Ziqi Wang {Ziqi Wang Dblpdixiajhye}; Jiahui Li {Jiahui Li Dblpbfdxcjfc}; Seyran Khademi {Seyran Khademi Dblpejxbbagh}; Jan van Gemert {Jan van Gemert Dblpcfxdbfd}
+End-to-End Partial Convolutions Neural Networks for Dunhuang Grottoes Wall-Painting Restoration | Tianxiu Yu {Tianxiu Yu Dblpceexjjjh}; Cong Lin {Cong Lin Dblpiaxfjfa}; Shijie Zhang {Shijie Zhang Dblpchxeaha}; Shaodi You {Shaodi You Dblphcxhjfa}; Xiaohong Ding {Xiaohong Ding Dblpbegxhebj}; Jian Wu {Jian Wu Dblpjgxchee}; Jiawan Zhang {Jiawan Zhang Dblpjhxbhbb}

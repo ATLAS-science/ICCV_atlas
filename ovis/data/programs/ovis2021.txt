@@ -1,0 +1,10 @@
+# OVIS 2021, held with ICCV 2021
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2021_workshops/OVIS (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Pedestrian Occlusion Level Classification using Keypoint Detection and 2D Body Surface Area Estimation | Shane Gilroy {Shane Gilroy Dblpchjxghij}; Martin Glavin {Martin Glavin Dblpbgxfhhf}; Edward Jones {Edward Jones Dblpefxbgfa}; Darragh Mullins {Darragh Mullins Dblpdahxjcbj}
+Characterizing Scattered Occlusions for Effective Dense-Mode Crowd Counting | Khalid J. Almalki {Khalid J. Almalki Dblpcdhxacfb}; Baek-Young Choi {Baek-Young Choi Dblpagxejeb}; Yu Chen {Yu Chen Dblpihxbcfeyc}; Sejun Song {Sejun Song Dblpebxfefd}
+Occluded Video Instance Segmentation with Set Prediction Approach | Heechul Bae {Heechul Bae Dblpcbixdfij}; Soonyong Song {Soonyong Song Dblpbjxbaijc}; Junhee Park {Junhee Park Dblpfaxhfja}
+Limited Sampling Reference Frame for MaskTrack R-CNN | Zhuang Li {Zhuang Li Dblpiixhiha}; Leilei Cao {Leilei Cao Dblpbidxjiag}; Hongbin Wang {Hongbin Wang Dblpjixdeghyg}
+A Single-Stage, Bottom-up Approach for Occluded VIS using Spatio-temporal Embeddings | Ali Athar {Ali Athar Dblpbihxfgfa}; Sabarinath Mahadevan {Sabarinath Mahadevan Dblpccaxdcei}; Aljosa Osep {Aljosa Osep Dblpbcixhigj}; Laura Leal-Taixé {Laura Leal-Taixé Dblpehxieid}; Bastian Leibe {Bastian Leibe Dblpebxbcci}
+From VIS To OVIS: A Technical Report To Promote The Development Of The Field | Wenbo Li {Wenbo Li Dblpfbxdbif}; Xuesheng Li {Xuesheng Li Dblpjcxbbbif}; Qiwei Xu {Qiwei Xu Dblpcagxajac}; Chen Li {Chen Li Dblpbgexdcje}

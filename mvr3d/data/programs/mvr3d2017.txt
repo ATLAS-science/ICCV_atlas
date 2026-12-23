@@ -1,0 +1,15 @@
+# MVR3D 2017, held with ICCV 2017
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2017_workshops/ICCV2017_W35 (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Edge SLAM: Edge Points Based Monocular Visual SLAM | Soumyadip Maity {Soumyadip Maity Dblpcbdxeaee}; Arindam Saha {Arindam Saha Dblpfaxdcgf}; Brojeshwar Bhowmick {Brojeshwar Bhowmick Dblpiixhfcj}
+Probabilistic Surfel Fusion for Dense LiDAR Mapping | Chanoh Park {Chanoh Park Dblpcagxgfed}; Soohwan Kim {Soohwan Kim Dblpchxhfgj}; Peyman Moghadam {Peyman Moghadam Dblpagxcgaf}; Clinton Fookes {Clinton Fookes Dblpadxffcj}; Sridha Sridharan {Sridha Sridharan Dblpiaxbgg}
+Computer Vision Meets Geometric Modeling: Multi-view Reconstruction of Surface Points and Normals Using Affine Correspondences | Levente Hajder {Levente Hajder Dblpjexejij}; Ivan Eichhardt {Ivan Eichhardt Dblpbidxdgcb}
+Camera Pose Filtering with Local Regression Geodesics on the Riemannian Manifold of Dual Quaternions | Benjamin Busam {Benjamin Busam Dblpbgixfeeg}; Tolga Birdal {Tolga Birdal Dblpbedxhafg}; Nassir Navab {Nassir Navab Dblpnxnassirnavab}
+A Use-Case Study on Multi-view Hypothesis Fusion for 3D Object Classification | Panagiotis Papadakis {Panagiotis Papadakis Dblpjcxgbdg}
+Accurate Depth Map Estimation from Small Motions | Peter Corcoran {Peter Corcoran Dblpbcaxjbec}; Hossein Javidnia {Hossein Javidnia Dblpbfjxicig}
+On Tablet 3D Structured Light Reconstruction and Registration | Matea Donlic {Matea Donlic Dblpbhgxbeea}; Tomislav Petkovic {Tomislav Petkovic Dblpejxjccb}; Tomislav Pribanic {Tomislav Pribanic Dblphaxccie}
+Multiview Absolute Pose Using 3D - 2D Perspective Line Correspondences and Vertical Direction | Nora Horanyi {Nora Horanyi Dblpcbdxebej}; Zoltan Kato {Zoltan Kato Dblpkxzkato}
+Combining Exemplar-Based Approach and learning-Based Approach for Light Field Super-Resolution Using a Hybrid Imaging System | Haitian Zheng {Haitian Zheng Dblpbhbxajbj}; Minghao Guo {Minghao Guo Dblpbefxaaai}; Haoqian Wang {Haoqian Wang Dblpfhxhaea}; Yebin Liu {Yebin Liu Dblpiexbebb}; Lu Fang {Lu Fang Dblpddxibbgyb}
+A Content-Aware Metric for Stitched Panoramic Image Quality Assessment | Gene Cheung {Gene Cheung Dblpbhxgdbf}; Luyu Yang {Luyu Yang Dblpbchxcjfj}; Zhigang Tan {Zhigang Tan Dblpddxiai}; Zhe Huang {Zhe Huang Dblpdaxiahdybd}
+KPPF: Keypoint-Based Point-Pair-Feature for Scalable Automatic Global Registration of Large RGB-D Scans | Lucas Malleus {Lucas Malleus Dblpcbdxebbj}; Thomas Fisichella {Thomas Fisichella Dblpcbdxeadj}; Diane Lingrand {Diane Lingrand Dblpcbxhada}; Frédéric Precioso {Frédéric Precioso Dblpidxbeah}; N. Gros {N. Gros Dblpcbdxdjjh}; Y. Noutary {Y. Noutary Dblpcbdxebfa}; L. Robert {L. Robert Dblpgcxcadi}; Lirone Samoun {Lirone Samoun Dblpcbdxebij}

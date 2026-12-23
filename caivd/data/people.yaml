@@ -1,0 +1,35 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alberto-del-bimbo-dblpbxalbertodelbimbo, dblp: "b/AlbertoDelBimbo"}
+  - {id: name:alex-pentland-dblppxalexpentland, dblp: "p/AlexPentland"}
+  - {id: name:andrew-berman-dblpfgxeee, dblp: "56/444"}
+  - {id: name:anil-k-jain-dblpjxanilkjain, dblp: "j/AnilKJain"}
+  - {id: name:carlo-colombo-dblpjbxhge, dblp: "91/764"}
+  - {id: name:ellen-k-hughes-dblphjxbidf, dblp: "79/1835"}
+  - {id: name:g-sudhir-dblpaaxddfh, dblp: "00/3357"}
+  - {id: name:jacopo-m-corridoni-dblpcjxbhdi, dblp: "29/1738"}
+  - {id: name:john-chung-mong-lee-dblpjdxehgg, dblp: "93/4766"}
+  - {id: name:linda-g-shapiro-dblpsxlindagshapiro, dblp: "s/LindaGShapiro"}
+  - {id: name:m-caliani-dblpbcxgjh, dblp: "12/697"}
+  - {id: name:martin-szummer-dblpsxmartinszummer, dblp: "s/MartinSzummer"}
+  - {id: name:michael-a-smith-dblpcgxdfdgyc, dblp: "26/3536-2"}
+  - {id: name:pietro-pala-dblpfjxccaj, dblp: "59/2209"}
+  - {id: name:rosalind-w-picard-dblppxrwpicard, dblp: "p/RWPicard"}
+  - {id: name:suzanne-stevenson-dblpjjxeaab, dblp: "99/4001"}
+  - {id: name:sven-j-dickinson-dblpdxsvenjdickinson, dblp: "d/SvenJDickinson"}
+  - {id: name:takeo-kanade-dblpkxtakeokanade, dblp: "k/TakeoKanade"}
+  - {id: name:tanveer-fathima-syeda-mahmood-dblpbbxfdig, dblp: "11/5386"}
+  - {id: name:toshio-sato-dblpgaxfdj, dblp: "60/539"}
+  - {id: name:wei-zhu-dblpidxeiaf, dblp: "83/4805"}
+  - {id: name:william-e-rothfus-dblpdfxejfi, dblp: "35/4958"}
+  - {id: name:yanxi-liu-dblpdgjxfbieyb, dblp: "369/5184-1"}

@@ -1,0 +1,45 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:abdelrahman-mohamed-dblpcixihfj, dblp: "28/8759"}
+  - {id: name:alejandro-fontan-dblpchcxagci, dblp: "272/0628"}
+  - {id: name:amit-more-dblpbjcxcegg, dblp: "192/2466"}
+  - {id: name:bhuvan-aggarwal-dblpeacxhehd, dblp: "402/7473"}
+  - {id: name:daniel-barath-dblpbggxehij, dblp: "166/4789"}
+  - {id: name:dario-tenore-dblpdjaxgbhi, dblp: "390/6178"}
+  - {id: name:dror-moran-dblpciaxbdai, dblp: "280/1308"}
+  - {id: name:fadi-khatib-dblpddexdiih, dblp: "334/3887"}
+  - {id: name:fumihiko-sakaue-dblpjaxdeee, dblp: "90/3444"}
+  - {id: name:gaku-nakano-dblpfaxhbbe, dblp: "50/7114"}
+  - {id: name:guy-trostianetsky-dblpdibxadjg, dblp: "381/0396"}
+  - {id: name:javier-civera-dblpfdxicg, dblp: "53/826"}
+  - {id: name:jiaqi-yang-dblpbdbxhcde, dblp: "131/7234"}
+  - {id: name:jun-sato-dblpidxcece, dblp: "83/2424"}
+  - {id: name:laurent-kneip-dblpcexhhde, dblp: "24/7734"}
+  - {id: name:marc-pollefeys-dblppxmarcpollefeys, dblp: "p/MarcPollefeys"}
+  - {id: name:meirav-galun-dblpjcxdfcb, dblp: "92/3521"}
+  - {id: name:michael-milford-dblpabxeach, dblp: "01/4027"}
+  - {id: name:mudit-soni-dblpdjfxehjg, dblp: "395/4796"}
+  - {id: name:naoki-kawasaki-dblpbggxehib, dblp: "166/4781"}
+  - {id: name:norio-kosaka-dblpcgaxaade, dblp: "260/0034"}
+  - {id: name:qunjie-zhou-dblpcbjxjhgb, dblp: "219/9761"}
+  - {id: name:ronen-basri-dblpbxronenbasri, dblp: "b/RonenBasri"}
+  - {id: name:s-divakar-bhat-dblpchgxgjga, dblp: "276/6960"}
+  - {id: name:seong-hun-lee-dblpcbfxgcbb, dblp: "215/6211"}
+  - {id: name:shunya-kumano-dblpdcfxabbg, dblp: "325/0116"}
+  - {id: name:son-tung-nguyen-dblpbcexeacc, dblp: "124/4022"}
+  - {id: name:takenobu-kiyama-dblpdahxhhhe, dblp: "307/7774"}
+  - {id: name:tobias-fischer-dblpbibxdijh, dblp: "181/3897"}
+  - {id: name:xiangting-meng-dblpdffxabci, dblp: "355/0128"}
+  - {id: name:xinyue-zhang-dblpbecxdgfb, dblp: "142/3651"}
+  - {id: name:yoni-kasten-dblpbidxgfch, dblp: "183/6527"}
+  - {id: name:yusuke-ueda-dblpbcexgigc, dblp: "124/6862"}

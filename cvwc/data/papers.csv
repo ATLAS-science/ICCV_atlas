@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,"Count, Crop and Recognise: Fine-Grained Recognition in the Wild",Max Bain; Arsha Nagrani; Daniel Schofield; Andrew Zisserman,,,cvwc2019.txt
+1,2019,paper,Geo-Aware Networks for Fine-Grained Recognition,Grace Chu; Brian Potetz; Weijun Wang; Andrew Howard; Yang Song; Fernando Brucher; Thomas Leung; Hartwig Adam,,,cvwc2019.txt
+1,2019,paper,Great Ape Detection in Challenging Jungle Camera Trap Footage via Attention-Based Spatial and Temporal Feature Blending,Xinyu Yang; Majid Mirmehdi; Tilo Burghardt,,,cvwc2019.txt
+1,2019,paper,ELPephants: A Fine-Grained Dataset for Elephant Re-Identification,Matthias Körschens; Joachim Denzler,,,cvwc2019.txt
+1,2019,paper,DeepBees - Building and Scaling Convolutional Neuronal Nets For Fast and Large-Scale Visual Monitoring of Bee Hives,Julian Marstaller; Frederic Tausch; Simon Stock,,,cvwc2019.txt
+1,2019,paper,Learning Deep Features for Giant Panda Gender Classification using Face Images,Hongnian Wang; Han Su; Peng Chen; Rong Hou; Zhihe Zhang; Weiyi Xie,,,cvwc2019.txt
+1,2019,paper,Pose-Guided Complementary Features Learning for Amur Tiger Re-Identification,Ning Liu; Qijun Zhao; Nan Zhang; Xinhua Cheng; Jianing Zhu,,,cvwc2019.txt
+1,2019,paper,A Hybrid Approach to Tiger Re-Identification,Ankita Shukla; Connor Anderson; Gullal Singh Cheema; Pei Guo; Suguru Onda; Divyam Anshumaan; Saket Anand; Ryan Farrell,,,cvwc2019.txt
+1,2019,paper,A Strong Baseline for Tiger Re-ID and its Bag of Tricks,Jiwen Yu; Haibo Su; Junnan Liu; Zhizheng Yang; Zhouyangzi Zhang; Yixin Zhu; Lu Yang; Bingliang Jiao,,,cvwc2019.txt
+1,2019,paper,Fast and Efficient Model for Real-Time Tiger Detection In The Wild,Orest Kupyn; Dmitry Pranchuk,,,cvwc2019.txt
+1,2019,paper,Part-Pose Guided Amur Tiger Re-Identification,Cen Liu; Rong Zhang; Lijun Guo,,,cvwc2019.txt

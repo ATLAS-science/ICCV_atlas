@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,paper,Edge SLAM: Edge Points Based Monocular Visual SLAM,Soumyadip Maity; Arindam Saha; Brojeshwar Bhowmick,,,mvr3d2017.txt
+1,2017,paper,Probabilistic Surfel Fusion for Dense LiDAR Mapping,Chanoh Park; Soohwan Kim; Peyman Moghadam; Clinton Fookes; Sridha Sridharan,,,mvr3d2017.txt
+1,2017,paper,Computer Vision Meets Geometric Modeling: Multi-view Reconstruction of Surface Points and Normals Using Affine Correspondences,Levente Hajder; Ivan Eichhardt,,,mvr3d2017.txt
+1,2017,paper,Camera Pose Filtering with Local Regression Geodesics on the Riemannian Manifold of Dual Quaternions,Benjamin Busam; Tolga Birdal; Nassir Navab,,,mvr3d2017.txt
+1,2017,paper,A Use-Case Study on Multi-view Hypothesis Fusion for 3D Object Classification,Panagiotis Papadakis,,,mvr3d2017.txt
+1,2017,paper,Accurate Depth Map Estimation from Small Motions,Peter Corcoran; Hossein Javidnia,,,mvr3d2017.txt
+1,2017,paper,On Tablet 3D Structured Light Reconstruction and Registration,Matea Donlic; Tomislav Petkovic; Tomislav Pribanic,,,mvr3d2017.txt
+1,2017,paper,Multiview Absolute Pose Using 3D - 2D Perspective Line Correspondences and Vertical Direction,Nora Horanyi; Zoltan Kato,,,mvr3d2017.txt
+1,2017,paper,Combining Exemplar-Based Approach and learning-Based Approach for Light Field Super-Resolution Using a Hybrid Imaging System,Haitian Zheng; Minghao Guo; Haoqian Wang; Yebin Liu; Lu Fang,,,mvr3d2017.txt
+1,2017,paper,A Content-Aware Metric for Stitched Panoramic Image Quality Assessment,Gene Cheung; Luyu Yang; Zhigang Tan; Zhe Huang,,,mvr3d2017.txt
+1,2017,paper,KPPF: Keypoint-Based Point-Pair-Feature for Scalable Automatic Global Registration of Large RGB-D Scans,Lucas Malleus; Thomas Fisichella; Diane Lingrand; Frédéric Precioso; N. Gros; Y. Noutary; L. Robert; Lirone Samoun,,,mvr3d2017.txt

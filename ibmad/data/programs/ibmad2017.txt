@@ -1,0 +1,8 @@
+# Articulated Objects 2017, held with ICCV 2017
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2017_workshops/ICCV2017_W19 (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+# front matter or no authors, left out: MoFA: Model-Based Deep Convolutional Face Autoencoder for Unsupervised Monocular Reconstruction
+Local Geometry Inclusive Global Shape Representation | Somenath Das {Somenath Das Dblpeexffhe}; Suchendra M. Bhandarkar {Suchendra M. Bhandarkar Dblpbxsuchendrambhandarkar}
+Reliable Isometric Point Correspondence from Depth | Emel Küpçü {Emel Küpçü Dblpcbdxeagd}; Yucel Yemez {Yucel Yemez Dblpyxyucelyemez}
+Real-Time Hand Tracking Under Occlusion from an Egocentric RGB-D Sensor | Franziska Mueller {Franziska Mueller Dblpbgjxehgjyb}; Dushyant Mehta {Dushyant Mehta Dblpbhhxihjb}; Oleksandr Sotnychenko {Oleksandr Sotnychenko Dblpbjaxheje}; Srinath Sridhar {Srinath Sridhar Dblphixbegdyc}; Dan Casas {Dan Casas Dblpaaxbadjg}; Christian Theobalt {Christian Theobalt Dblpffxddeg}

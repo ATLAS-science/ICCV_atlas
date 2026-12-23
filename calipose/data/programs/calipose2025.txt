@@ -1,0 +1,13 @@
+# CALIPOSE 2025, held with ICCV 2025
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2025_workshops/CALIPOSE (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Rotation Estimation of Multiple In-Vehicle Cameras from Dual FoV | Jun Sato {Jun Sato Dblpidxcece}; Fumihiko Sakaue {Fumihiko Sakaue Dblpjaxdeee}; Shunya Kumano {Shunya Kumano Dblpdcfxabbg}; Yusuke Ueda {Yusuke Ueda Dblpbcexgigc}; Naoki Kawasaki {Naoki Kawasaki Dblpbggxehib}
+Sem-MASt3R: Semantically Guided Feature Matching with MASt3R | Dario Tenore {Dario Tenore Dblpdjaxgbhi}; Daniel Barath {Daniel Barath Dblpbggxehij}; Marc Pollefeys {Marc Pollefeys Dblppxmarcpollefeys}; Qunjie Zhou {Qunjie Zhou Dblpcbjxjhgb}
+$f$ COP: Monocular Focal Length Estimation from Category-Level Object Priors | Xinyue Zhang {Xinyue Zhang Dblpbecxdgfb}; Jiaqi Yang {Jiaqi Yang Dblpbdbxhcde}; Xiangting Meng {Xiangting Meng Dblpdffxabci}; Abdelrahman Mohamed {Abdelrahman Mohamed Dblpcixihfj}; Laurent Kneip {Laurent Kneip Dblpcexhhde}
+Optic Illusion Patterns for Accurate Camera Calibration | Gaku Nakano {Gaku Nakano Dblpfaxhbbe}; Takenobu Kiyama {Takenobu Kiyama Dblpdahxhhhe}
+Model Ensemble to Fuse Geometric and Learning Solutions for Camera Rotation Estimation | Bhuvan Aggarwal {Bhuvan Aggarwal Dblpeacxhehd}; Amit More {Amit More Dblpbjcxcegg}; Mudit Soni {Mudit Soni Dblpdjfxehjg}; S. Divakar Bhat {S. Divakar Bhat Dblpchgxgjga}
+Direct Camera Calibration from Vanishing Points via Polynomial Solvers | Norio Kosaka {Norio Kosaka Dblpcgaxaade}
+Generalizable Visual Localization for Gaussian Splatting Scene Representations | Fadi Khatib {Fadi Khatib Dblpddexdiih}; Dror Moran {Dror Moran Dblpciaxbdai}; Guy Trostianetsky {Guy Trostianetsky Dblpdibxadjg}; Yoni Kasten {Yoni Kasten Dblpbidxgfch}; Meirav Galun {Meirav Galun Dblpjcxdfcb}; Ronen Basri {Ronen Basri Dblpbxronenbasri}
+FUSELOC: Fusing Global and Local Descriptors for Fast and Robust 2D-3D Matching in Visual Localization | Son Tung Nguyen {Son Tung Nguyen Dblpbcexeacc}; Alejandro Fontán {Alejandro Fontán Dblpchcxagci}; Michael Milford {Michael Milford Dblpabxeach}; Tobias Fischer {Tobias Fischer Dblpbibxdijh}
+Alignment Scores: Robust Metrics for Multiview Pose Accuracy Evaluation | Seong Hun Lee {Seong Hun Lee Dblpcbfxgcbb}; Javier Civera {Javier Civera Dblpfdxicg}

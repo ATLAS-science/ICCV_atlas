@@ -1,0 +1,6 @@
+# XS-Anim 2021, held with ICCV 2021
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2021_workshops/XSAnim (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Localize, Group, and Select: Boosting Text-VQA by Scene Text Modeling | Xiaopeng Lu {Xiaopeng Lu Dblpchfxddjg}; Zhen Fan {Zhen Fan Dblpihxjfjyd}; Yansen Wang {Yansen Wang Dblpbdexhibh}; Jean Oh {Jean Oh Dblpgcxeiga}; Carolyn P. Rosé {Carolyn P. Rosé Dblprxcarolynpensteinrose}
+SignPose: Sign Language Animation Through 3D Pose Lifting | Shyam Krishna {Shyam Krishna Dblpcjaxaaha}; Vijay Vignesh P {Vijay Vignesh P Dblpdahxjceh}; Dinesh Babu J. {Dinesh Babu J. Dblpdjxbffc}

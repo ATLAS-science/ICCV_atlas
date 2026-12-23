@@ -1,0 +1,16 @@
+# e-Heritage 2009, held with ICCV 2009
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+3D line drawing for archaeological illustration | Tao Luo {Tao Luo Dblpedxehcayd}; Renju Li {Renju Li Dblpjjxigbe}; Hongbin Zha {Hongbin Zha Dblpcaxfaca}
+Prominent field for shape processing of archaeological artifacts | Michael Kolomenkin {Michael Kolomenkin Dblpjaxgjbb}; Ilan Shimshoni {Ilan Shimshoni Dblpbcxfcae}; Ayellet Tal {Ayellet Tal Dblpfexdejb}
+Method of 3D reconstruction using graph cuts, and its application to preserving intangible cultural heritage | Kensuke Hisatomi {Kensuke Hisatomi Dblpeixdbed}; Kimihiro Tomiyama {Kimihiro Tomiyama Dblpcfxjfja}; Miwa Katayama {Miwa Katayama Dblpcbxjfja}; Yuichi Iwadate {Yuichi Iwadate Dblpcgxdheb}
+Image-based network rendering system for large sized meshes | Yasuhide Okamoto {Yasuhide Okamoto Dblpjgxfbge}; Takeshi Oishi {Takeshi Oishi Dblpghxcde}; Katsushi Ikeuchi {Katsushi Ikeuchi Dblpeexehhb}
+Image guided reconstruction of un-sampled data: a coherent filling for uncomplete Cultural Heritage models | Matteo Dellepiane {Matteo Dellepiane Dblpjcxcaif}; Andrea Venturi {Andrea Venturi Dblpiaxjfij}; Roberto Scopigno {Roberto Scopigno Dblpgexeehb}
+Capturing village-level heritages with a hand-held camera-laser fusion sensor | Yunsu Bok {Yunsu Bok Dblpdhxffgc}; Dong-Geol Choi {Dong-Geol Choi Dblpgcxgbff}; Yekeun Jeong {Yekeun Jeong Dblpfdxegga}; In So Kweon {In So Kweon Dblphexejbh}
+Unsupervised ink type recognition in ancient manuscripts | Aaron Licata {Aaron Licata Dblpiixheec}; Alexandra Psarrou {Alexandra Psarrou Dblpcfxbhdf}; Vassiliki Kokla {Vassiliki Kokla Dblpfhxgcgd}
+Weave pattern modeling of silk-like fabrics from multi-illuminated HDR image analysis | Ryo Ozaki {Ryo Ozaki Dblpbggxiijb}; Yasuhiro Nishiwaki {Yasuhiro Nishiwaki Dblpcdgxaecj}; Yuki Yakeda {Yuki Yakeda Dblpcdgxajej}; Takahiro Yuhara {Takahiro Yuhara Dblpcdgxaeeb}; Hiromi T. Tanaka {Hiromi T. Tanaka Dblpidxcaai}
+A lightness recovery algorithm for the multispectral acquisition of frescoed environments | Anna Paviotti {Anna Paviotti Dblpifxdcgc}; David A. Forsyth {David A. Forsyth Dblpfxdavidaforsyth}
+Automatically identifying join candidates in the Cairo Genizah | Lior Wolf {Lior Wolf Dblpidxebad}; Rotem Littman {Rotem Littman Dblpaixjfja}; Naama Mayer {Naama Mayer Dblpjaxiebe}; Nachum Dershowitz {Nachum Dershowitz Dblpdxnachumdershowitz}; Roni Shweka {Roni Shweka Dblpbdxjfja}; Yaacov Choueka {Yaacov Choueka Dblpgexbgje}
+Enhancing color texture quality of 3D models for digital preservation of indigenous ceramic artworks | Beatriz Trinchão Andrade {Beatriz Trinchão Andrade Dblpbjdxfdjc}; Olga R. P. Bellon {Olga R. P. Bellon Dblpcgxdijc}; Luciano Silva {Luciano Silva Dblpgjxcdab}; Alexandre Vrubel {Alexandre Vrubel Dblpjexhgfi}
+Retrieving ancient Maya glyphs with Shape Context | Edgar Roman-Rangel {Edgar Roman-Rangel Dblpbfxjfja}; Carlos Pallan {Carlos Pallan Dblpiexjfij}; Jean-Marc Odobez {Jean-Marc Odobez Dblpjixbcai}; Daniel Gatica-Perez {Daniel Gatica-Perez Dblpffxbdci}

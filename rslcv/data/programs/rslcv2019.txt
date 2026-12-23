@@ -1,0 +1,18 @@
+# RSL-CV 2019, held with ICCV 2019
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2019_workshops/ICCV2019_RSL-CV (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Learning Disentangled Representations via Independent Subspaces | Maren Awiszus {Maren Awiszus Dblpccaxchgc}; Hanno Ackermann {Hanno Ackermann Dblpbaxbdcc}; Bodo Rosenhahn {Bodo Rosenhahn Dblpajxcjhd}
+Uncalibrated Non-Rigid Factorisation by Independent Subspace Analysis | Sami Sebastian Brandt {Sami Sebastian Brandt Dblpbxsamisbrandt}; Hanno Ackermann {Hanno Ackermann Dblpbaxbdcc}; Stella Grasshof {Stella Grasshof Dblpbeaxbhif}
+Robust Discrimination and Generation of Faces using Compact, Disentangled Embeddings | Björn Browatzki {Björn Browatzki Dblpjixbaaeb}; Christian Wallraven {Christian Wallraven Dblpjgxfej}
+Tensor Subspace Learning and Classification: Tensor Local Discriminant Embedding for Hyperspectral Image | Lei He {Lei He Dblphfxfghd}; Hongwei Yang {Hongwei Yang Dblpbgxchii}; Lina Zhao {Lina Zhao Dblpgdxfiheyc}
+Tensor Train Decomposition for Efficient Memory Saving in Perceptual Feature-Maps | Taehyeon Kim {Taehyeon Kim Dblpcdhxaacayd}; Jieun Lee {Jieun Lee Dblpgexeigjye}; Yoonsik Choe {Yoonsik Choe Dblpcdxggfe}
+Low-Rank Tensor Tracking | Sajid Javed {Sajid Javed Dblpbedxcjgb}; Jorge Dias {Jorge Dias Dblpbfjxibaf}; Naoufel Werghi {Naoufel Werghi Dblpdgxfbbf}
+Structuring Autoencoders | Marco Rudolph {Marco Rudolph Dblpcegxejjj}; Bastian Wandt {Bastian Wandt Dblpbgjxjbdf}; Bodo Rosenhahn {Bodo Rosenhahn Dblpajxcjhd}
+Structure-Constrained Feature Extraction by Autoencoders for Subspace Clustering | Kewei Tang {Kewei Tang Dblpbbxiegc}; Kaiqiang Xu {Kaiqiang Xu Dblpfexccad}; Zhixun Su {Zhixun Su Dblpjgxeecb}; Wei Jiang {Wei Jiang Dblpcbxdidjyh}; Xiaonan Luo {Xiaonan Luo Dblpcexhadc}; Xiyan Sun {Xiyan Sun Dblpbegxiebe}
+Deep Closed-Form Subspace Clustering | Junghoon Seo {Junghoon Seo Dblpcbbxhgff}; Jamyoung Koo {Jamyoung Koo Dblpcccxbjbj}; Taegyun Jeon {Taegyun Jeon Dblpcbbxiacj}
+Panoramic Video Separation with Online Grassmannian Robust Subspace Estimation | Kyle Gilman {Kyle Gilman Dblpcfhxfaab}; Laura Balzano {Laura Balzano Dblpcfxggcf}
+Topological Labelling of Scene using Background/Foreground Separation and Epipolar Geometry | Hiroki Hiraoka {Hiroki Hiraoka Dblpcdexbhch}; Atsushi Imiya {Atsushi Imiya Dblpfdxbabb}
+Complete Moving Object Detection in the Context of Robust Subspace Learning | Maryam Sultana {Maryam Sultana Dblpcbaxbggb}; Arif Mahmood {Arif Mahmood Dblpbixebdi}; Thierry Bouwmans {Thierry Bouwmans Dblpeixfdgh}; Soon Ki Jung {Soon Ki Jung Dblpigxeggi}
+Classifying and Comparing Approaches to Subspace Clustering with Missing Data | Connor Lane {Connor Lane Dblpbjbxbbif}; Ron Boger {Ron Boger Dblpcgaxdbfc}; Chong You {Chong You Dblpbgexhdbb}; Manolis C. Tsakiris {Manolis C. Tsakiris Dblpeixjiaa}; Benjamin D. Haeffele {Benjamin D. Haeffele Dblpbfdxfegh}; René Vidal {René Vidal Dblpvxrenevidal}
+Adaptive Online k-Subspaces with Cooperative Re-Initialization | Connor Lane {Connor Lane Dblpbjbxbbif}; Benjamin D. Haeffele {Benjamin D. Haeffele Dblpbfdxfegh}; René Vidal {René Vidal Dblpvxrenevidal}

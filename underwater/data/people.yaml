@@ -1,0 +1,30 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:anastasia-miliou-dblpcdfxdfif, dblp: "235/3585"}
+  - {id: name:bertrand-douillard-dblpdfxcicb, dblp: "35/2821"}
+  - {id: name:erickson-rangel-do-nascimento-dblpjcxhhif, dblp: "92/7785"}
+  - {id: name:f-moraes-dblpcdfxdfje, dblp: "235/3594"}
+  - {id: name:han-zhang-dblpcgxebijyba, dblp: "26/4189-10"}
+  - {id: name:hazel-thornton-dblpcdfxdfeg, dblp: "235/3546"}
+  - {id: name:jun-hu-dblpcixeeb, dblp: "28/441"}
+  - {id: name:mario-f-m-campos-dblphaxecch, dblp: "70/4227"}
+  - {id: name:mark-de-deuge-dblpbbhxcaea, dblp: "117/2040"}
+  - {id: name:navid-nourani-vatani-dblpdfxjid, dblp: "35/983"}
+  - {id: name:paulo-drews-jr-dblphgxhheh, dblp: "76/7747"}
+  - {id: name:ryo-kawahara-dblpgaxibhb, dblp: "60/8171"}
+  - {id: name:shohei-nobuhara-dblpccxeage, dblp: "22/4064"}
+  - {id: name:silvia-s-c-botelho-dblpedxebhb, dblp: "43/4171"}
+  - {id: name:stefan-b-williams-dblpdixbfje, dblp: "38/1594"}
+  - {id: name:takashi-matsuyama-dblphaxddaj, dblp: "70/3309"}
+  - {id: name:thodoris-tsimpidis-dblpcdfxdfff, dblp: "235/3555"}
+  - {id: name:vladimir-pavlovic-dblpjixcfag, dblp: "98/2506"}

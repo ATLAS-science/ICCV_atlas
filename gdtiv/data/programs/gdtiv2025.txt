@@ -1,0 +1,7 @@
+# gDT-IV 2025, held with ICCV 2025
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2025_workshops/gDT-IV (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+3D Gaussian Representations with Motion Trajectory Field for Monocular Dynamic Scene Reconstruction | Xuesong Li {Xuesong Li Dblphgxfifiyb}; Lars Petersson {Lars Petersson Dblpbixfeif}; Vivien Rolland {Vivien Rolland Dblpdbdxijcf}
+Improving Viewpoint Consistency in 3D Generation via Structure Feature and CLIP Guidance | Qing Zhang {Qing Zhang Dblpgixbecj}; Jinguang Tong {Jinguang Tong Dblpdaixfifi}; Jing Zhang {Jing Zhang Dblpafxdejjyfc}; Jie Hong {Jie Hong Dblpidxddhh}; Xuesong Li {Xuesong Li Dblphgxfifiyb}
+Articulated Object Understanding from a Single Video Sequence | Arslan Artykov {Arslan Artykov Dblpebbxbfgb}; Clémentin Boittiaux {Clémentin Boittiaux Dblpciaxedjb}; Vincent Lepetit {Vincent Lepetit Dblpiaxfffg}

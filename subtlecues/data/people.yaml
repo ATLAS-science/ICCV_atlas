@@ -1,0 +1,42 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:abhinav-dhall-dblpafxhfjb, dblp: "05/7591"}
+  - {id: name:agata-rozga-dblpifxjicb, dblp: "85/9821"}
+  - {id: name:atsushi-nakazawa-dblpacxcbfb, dblp: "02/2151"}
+  - {id: name:deborah-forster-dblpbcexacfh, dblp: "124/0257"}
+  - {id: name:dingrui-duan-dblpbeexbdgh, dblp: "144/1367"}
+  - {id: name:georgia-sandbach-dblpafxjgag, dblp: "05/9606"}
+  - {id: name:giorgio-roffo-dblpbcdxcjcf, dblp: "123/2925"}
+  - {id: name:gwen-littlewort-dblpabxgjaj, dblp: "01/6909"}
+  - {id: name:ha-quang-minh-dblpihxcajd, dblp: "87/2093"}
+  - {id: name:hamid-aghajan-dblpcdxbdaf, dblp: "23/1305"}
+  - {id: name:hongbin-zha-dblpcaxfaca, dblp: "20/5020"}
+  - {id: name:javier-r-movellan-dblpebxeefi, dblp: "41/4458"}
+  - {id: name:jinshi-cui-dblpcbxcfgf, dblp: "21/2565"}
+  - {id: name:kendall-youngstrom-dblpbhgxbhjb, dblp: "176/1791"}
+  - {id: name:li-wang-dblpfixgiba, dblp: "58/6810"}
+  - {id: name:liliana-lo-presti-dblpbcxcgff, dblp: "12/2655"}
+  - {id: name:loris-bazzani-dblphgxheae, dblp: "76/7404"}
+  - {id: name:lu-tian-dblpeixjbd, dblp: "48/913"}
+  - {id: name:lydia-morrison-dblpcdfxdfjc, dblp: "235/3592"}
+  - {id: name:maja-pantic-dblppxmajapantic, dblp: "p/MajaPantic"}
+  - {id: name:marco-cristani-dblpfixcibb, dblp: "58/2811"}
+  - {id: name:marian-stewart-bartlett-dblpfexecie, dblp: "54/4284"}
+  - {id: name:mohsen-malmir-dblpbgxhjbi, dblp: "16/7918"}
+  - {id: name:norimichi-ukita-dblpegxfiib, dblp: "46/5881"}
+  - {id: name:roland-goecke-dblpgxrolandgocke, dblp: "g/RolandGocke"}
+  - {id: name:shyam-sundar-rajagopalan-dblpbdhxiaha, dblp: "137/8070"}
+  - {id: name:stan-sclaroff-dblpsxstansclaroff, dblp: "s/StanSclaroff"}
+  - {id: name:stefanos-zafeiriou-dblpcfxbiif, dblp: "25/1885"}
+  - {id: name:suchitra-sathyanarayana-dblpfhxdff, dblp: "57/355"}
+  - {id: name:vittorio-murino-dblpgcxghja, dblp: "62/6790"}

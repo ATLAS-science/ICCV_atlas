@@ -1,0 +1,12 @@
+# Subtle Cues 2013, held with ICCV 2013
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2013_workshops/ICCV2013_W22 (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Joint Alignment and Modeling of Correlated Behavior Streams | Liliana Lo Presti {Liliana Lo Presti Dblpbcxcgff}; Stan Sclaroff {Stan Sclaroff Dblpsxstansclaroff}; Agata Rozga {Agata Rozga Dblpifxjicb}
+Markov Random Field Structures for Facial Action Unit Intensity Estimation | Georgia Sandbach {Georgia Sandbach Dblpafxjgag}; Stefanos Zafeiriou {Stefanos Zafeiriou Dblpcfxbiif}; Maja Pantic {Maja Pantic Dblppxmajapantic}
+Video Based Children's Social Behavior Classification in Peer-Play Scenarios | Lu Tian {Lu Tian Dblpeixjbd}; Dingrui Duan {Dingrui Duan Dblpbeexbdgh}; Jinshi Cui {Jinshi Cui Dblpcbxcfgf}; Li Wang {Li Wang Dblpfixgiba}; Hongbin Zha {Hongbin Zha Dblpcaxfaca}; Hamid Aghajan {Hamid Aghajan Dblpcdxbdaf}
+Trusting Skype: Learning the Way People Chat for Fast User Recognition and Verification | Giorgio Roffo {Giorgio Roffo Dblpbcdxcjcf}; Marco Cristani {Marco Cristani Dblpfixcibb}; Loris Bazzani {Loris Bazzani Dblphgxheae}; Ha Quang Minh {Ha Quang Minh Dblpihxcajd}; Vittorio Murino {Vittorio Murino Dblpgcxghja}
+Self-Stimulatory Behaviours in the Wild for Autism Diagnosis | Shyam Sundar Rajagopalan {Shyam Sundar Rajagopalan Dblpbdhxiaha}; Abhinav Dhall {Abhinav Dhall Dblpafxhfjb}; Roland Goecke {Roland Goecke Dblpgxrolandgocke}
+Home Alone: Social Robots for Digital Ethnography of Toddler Behavior | Mohsen Malmir {Mohsen Malmir Dblpbgxhjbi}; Deborah Forster {Deborah Forster Dblpbcexacfh}; Kendall Youngstrom {Kendall Youngstrom Dblpbhgxbhjb}; Lydia Morrison {Lydia Morrison Dblpcdfxdfjc}; Javier R. Movellan {Javier R. Movellan Dblpebxeefi}
+Hand Gestures for Intelligent Tutoring Systems: Dataset, Techniques & Evaluation | Suchitra Sathyanarayana {Suchitra Sathyanarayana Dblpfhxdff}; Gwen Littlewort {Gwen Littlewort Dblpabxgjaj}; Marian Stewart Bartlett {Marian Stewart Bartlett Dblpfexecie}
+Human Body-Parts Tracking for Fine-Grained Behavior Classification | Norimichi Ukita {Norimichi Ukita Dblpegxfiib}; Atsushi Nakazawa {Atsushi Nakazawa Dblpacxcbfb}

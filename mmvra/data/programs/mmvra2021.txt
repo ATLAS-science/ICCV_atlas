@@ -1,0 +1,5 @@
+# MMVRA 2021, held with ICCV 2021
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2021_workshops/MMVRA (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+The Multi-Modal Video Reasoning and Analyzing Competition | Haoran Peng {Haoran Peng Dblpcejxfgij}; He Huang {He Huang Dblphfxejeh}; Li Xu {Li Xu Dblpifxcbgi}; Tianjiao Li {Tianjiao Li Dblpbdgxagfe}; Jun Liu {Jun Liu Dblpjfxdhdgydg}; Hossein Rahmani {Hossein Rahmani Dblpeaxhehf}; Qiuhong Ke {Qiuhong Ke Dblpbfbxdfhe}; Zhicheng Guo {Zhicheng Guo Dblpcddxhjce}; Cong Wu {Cong Wu Dblpdaxbahgiyg}; Rongchang Li {Rongchang Li Dblpccdxhjeeyb}; Mang Ye {Mang Ye Dblpbfgxagba}; Jiahao Wang {Jiahao Wang Dblpdexfdfe}; Jiaxu Zhang {Jiaxu Zhang Dblpceexijig}; Yuanzhong Liu {Yuanzhong Liu Dblpcifxhehf}; Tao He {Tao He Dblpjexfadf}; Fuwei Zhang {Fuwei Zhang Dblpcjjxjdfb}; Xianbin Liu {Xianbin Liu Dblphaxdabf}; Tao Lin {Tao Lin Dblpgexeejc}

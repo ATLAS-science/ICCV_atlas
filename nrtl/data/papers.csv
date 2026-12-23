@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,track,programme
+1,2007,paper,Object Matching in the Presence of Non-Rigid Deformations Close to Similarities,Evguenia Balmachnova; Bram Platel; Luc Florack; Bart M. ter Haar Romeny,,,nrtl2007.txt
+1,2007,paper,Multi-Object Tracking Through Clutter Using Graph Cuts,James G. Malcolm; Yogesh Rathi; Allen R. Tannenbaum,,,nrtl2007.txt
+1,2007,paper,Robust Modelling and Tracking of NonRigid Objects Using Active-GNG,Anastassia Angelopoulou; Alexandra Psarrou; Gaurav Gupta; José García Rodríguez,,,nrtl2007.txt
+1,2007,paper,Articulated Shape Matching Using Locally Linear Embedding and Orthogonal Alignment,Diana Mateus; Fabio Cuzzolin; Radu Horaud; Edmond Boyer,,,nrtl2007.txt
+1,2007,paper,Symmetries of non-rigid shapes,Dan Raviv; Alexander M. Bronstein; Michael M. Bronstein; Ron Kimmel,,,nrtl2007.txt
+1,2007,paper,Diffeomorphic Statistical Deformation Models,Michael Sass Hansen; Mads Fogtmann Hansen; Rasmus Larsen,,,nrtl2007.txt
+1,2007,paper,Adaptive Parameter Optimization for Real-time Tracking,Karel Zimmermann; Tomás Svoboda; Jiri Matas,,,nrtl2007.txt
+1,2007,paper,Finite-Element Level-Set Curve Particles,Tingting Jiang; Carlo Tomasi,,,nrtl2007.txt
+1,2007,paper,Bilinear Active Appearance Models,Jose Gonzalez-Mora; Fernando De la Torre; Rajesh Murthi; Nicolás Guil; Emilio L. Zapata,,,nrtl2007.txt
+1,2007,paper,Object Localisation Using Generative Probability Model for Spatial Constellation and Local Image Features,Joni-Kristian Kamarainen; Miroslav Hamouz; Josef Kittler; Pekka Paalanen; Jarmo Ilonen; Alexander Drobchenko,,,nrtl2007.txt
+1,2007,paper,Linear Predictors for Fast Simultaneous Modeling and Tracking,Liam F. Ellis; Nicholas D. H. Dowson; Jiri Matas; Richard Bowden,,,nrtl2007.txt
+1,2007,paper,Non-Rigid Object Alignment with a Mismatch Template Based on Exhaustive Local Search,Yang Wang; Simon Lucey; Jeffrey F. Cohn,,,nrtl2007.txt

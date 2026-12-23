@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Harvesting Information from Captions for Weakly Supervised Semantic Segmentation,Johann Sawatzky; Debayan Banerjee; Juergen Gall,,,cromol2019.txt
+1,2019,paper,"Smile, Be Happy : ) Emoji Embedding for Visual Sentiment Analysis",Ziad Al-Halah; Andrew P. Aitken; Wenzhe Shi; Jose Caballero,,,cromol2019.txt
+1,2019,paper,Do Cross Modal Systems Leverage Semantic Relationships?,Shah Nawaz; Muhammad Kamran Janjua; Ignazio Gallo; Arif Mahmood; Alessandro Calefati; Faisal Shafait,,,cromol2019.txt
+1,2019,paper,Two-Stream Video Classification with Cross-Modality Attention,Lu Chi; Guiyu Tian; Yadong Mu; Qi Tian,,,cromol2019.txt
+1,2019,paper,DECCNet: Depth Enhanced Crowd Counting,Shuo-Diao Yang; Hung-Ting Su; Winston H. Hsu; Wen-Chin Chen,,,cromol2019.txt
+1,2019,paper,Sequential Learning for Cross-Modal Retrieval,Ge Song; Xiaoyang Tan,,,cromol2019.txt
+1,2019,paper,Distance Based Training for Cross-Modality Person Re-Identification,Nihat Tekeli; Ahmet Burak Can,,,cromol2019.txt
+1,2019,paper,Aesthetic Image Captioning From Weakly-Labelled Photographs,Koustav Ghosal; Aakanksha Rana; Aljosa Smolic,,,cromol2019.txt
+1,2019,paper,Joint Wasserstein Autoencoders for Aligning Multimodal Embeddings,Shweta Mahajan; Teresa Botschen; Iryna Gurevych; Stefan Roth,,,cromol2019.txt
+1,2019,paper,An Adversarial Approach to Discriminative Modality Distillation for Remote Sensing Image Classification,Shivam Pande; Avinandan Banerjee; Saurabh Kumar; Biplab Banerjee; Subhasis Chaudhuri,,,cromol2019.txt

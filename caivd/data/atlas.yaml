@@ -1,0 +1,23 @@
+# Settings of the CAIVD atlas. It has no repository of its own: it lives in
+# the folder caivd/ of the ICCV atlas, and its page is docs/caivd/
+# (build: ATLAS_SUB=caivd). Made by tools/import_workshops.py.
+id: caivd
+short: "CAIVD"
+name: "IEEE International Workshop on Content-Based Access of Image and Video Databases"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ICCV_atlas
+site: https://atlas-science.github.io/ICCV_atlas/caivd/
+intro: >-
+  Every circle is a person who gave a paper at CAIVD, the IEEE International Workshop on Content-Based Access of Image and Video Databases.
+  It is about finding pictures and video by what they show.
+  It was held together with ICCV, the IEEE/CVF International Conference on Computer Vision (1998), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes (sessions, session chairs, invited talks) of the workshops.
+talks_note: >-
+  Demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

@@ -1,0 +1,30 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:ambareesh-revanur-dblpcgcxgdda, dblp: "262/6330"}
+  - {id: name:anna-hilsmann-dblpfhxbbhe, dblp: "57/1174"}
+  - {id: name:benjamin-kossack-dblpcdjxbhjf, dblp: "239/1795"}
+  - {id: name:brian-l-hill-dblpchixdhga, dblp: "278/3760"}
+  - {id: name:choubeila-maaoui-dblpcbxcgjg, dblp: "21/2696"}
+  - {id: name:daniel-mcduff-dblpgdxjgag, dblp: "63/9606"}
+  - {id: name:djamaleddine-djeldjli-dblpcffxjiii, dblp: "255/9888"}
+  - {id: name:eric-l-wisotzky-dblpcdjxbggg, dblp: "239/1666"}
+  - {id: name:frederic-bousefsaf-dblpbddxgfhd, dblp: "133/6573"}
+  - {id: name:john-gideon-dblpbiaxciai, dblp: "180/2808"}
+  - {id: name:laszlo-a-jeni-dblpdfxhfeh, dblp: "35/7547"}
+  - {id: name:lijun-yin-dblpyxlijunyin, dblp: "y/LijunYin"}
+  - {id: name:peter-eisert-dblpchxbacj, dblp: "27/1029"}
+  - {id: name:simon-stent-dblpbegxcegb, dblp: "146/2461"}
+  - {id: name:umur-a-ciftci-dblpbgfxjhig, dblp: "165/9786"}
+  - {id: name:xin-liu-dblphgxbicayde, dblp: "76/1820-34"}
+  - {id: name:yassine-ouzar-dblpdahxijhc, dblp: "307/8972"}
+  - {id: name:zhihua-li-dblpacxbffg, dblp: "02/1556"}

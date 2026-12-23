@@ -1,0 +1,13 @@
+# ICV 2007, held with ICCV 2007
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Random Walk and Front Propagation on Watershed Adjacency Graphs for Multilabel Image Segmentation | Christophe Chefd'Hotel {Christophe Chefd'Hotel Dblpbhxdih}; Alexis Sebbane {Alexis Sebbane Dblpjgxcajj}
+Interactive Left Ventricular Segmentation in Cardiac Images | Wendeson da Silva Oliveira {Wendeson da Silva Oliveira Dblpiexfac}; Ângela Vilhena Dias {Ângela Vilhena Dias Dblpahxddgh}
+Quadratic Markovian Probability Fields for Image Binary Segmentation | Mariano Rivera {Mariano Rivera Dblphcxfab}; Pedro Pablo Mayorga {Pedro Pablo Mayorga Dblpgexfafg}
+Computing the Alpha-Channel with Probabilistic Segmentation for Image Colorization | Oscar Dalmau Cedeño {Oscar Dalmau Cedeño Dblpbaxcaai}; Mariano Rivera {Mariano Rivera Dblphcxfab}; Pedro Pablo Mayorga {Pedro Pablo Mayorga Dblpgexfafg}
+Enabling Users to Guide the Design of Robust Model Fitting Algorithms | Matthias Wimmer {Matthias Wimmer Dblpwxmatthiaswimmer}; Freek Stulp {Freek Stulp Dblphdxehi}; Bernd Radig {Bernd Radig Dblprxberndradig}
+Soylent Grid: it's Made of People | Stephan Steinbach {Stephan Steinbach Dblpbjxdheg}; Vincent C. Rabaud {Vincent C. Rabaud Dblpbjixcceg}; Serge J. Belongie {Serge J. Belongie Dblpbxsjbelongie}
+An Interactive Approach to Pose-Assisted and Appearance-based Segmentation of Humans | Zhe Lin {Zhe Lin Dblpecxbgiayb}; Larry S. Davis {Larry S. Davis Dblpdxlarrysdavis}; David S. Doermann {David S. Doermann Dblpiixgjcb}; Daniel DeMenthon {Daniel DeMenthon Dblpfdxcjaj}
+Assisted Video Object Labeling By Joint Tracking of Regions and Keypoints | Julien Fauqueur {Julien Fauqueur Dblpbixcaed}; Gabriel J. Brostow {Gabriel J. Brostow Dblpebxcib}; Roberto Cipolla {Roberto Cipolla Dblpcxrobertocipolla}
+Interacting with Projected Media on Deformable Surfaces | Siska Fitriani {Siska Fitriani Dblpbaxed}; Wooi-Boon Goh {Wooi-Boon Goh Dblpjhxgjcc}

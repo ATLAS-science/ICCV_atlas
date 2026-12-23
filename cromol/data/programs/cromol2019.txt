@@ -1,0 +1,14 @@
+# CroMoL 2019, held with ICCV 2019
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2019_workshops/ICCV2019_CROMOL (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Harvesting Information from Captions for Weakly Supervised Semantic Segmentation | Johann Sawatzky {Johann Sawatzky Dblpcadxigdc}; Debayan Banerjee {Debayan Banerjee Dblpcbdxhehf}; Juergen Gall {Juergen Gall Dblpbdxgjca}
+Smile, Be Happy : ) Emoji Embedding for Visual Sentiment Analysis | Ziad Al-Halah {Ziad Al-Halah Dblpbehxcgji}; Andrew P. Aitken {Andrew P. Aitken Dblpbigxibje}; Wenzhe Shi {Wenzhe Shi Dblpegxieih}; Jose Caballero {Jose Caballero Dblpbbixjici}
+Do Cross Modal Systems Leverage Semantic Relationships? | Shah Nawaz {Shah Nawaz Dblpbfixcdcb}; Muhammad Kamran Janjua {Muhammad Kamran Janjua Dblpccdxficj}; Ignazio Gallo {Ignazio Gallo Dblpjbxfgai}; Arif Mahmood {Arif Mahmood Dblpbixebdi}; Alessandro Calefati {Alessandro Calefati Dblpbifxgcfc}; Faisal Shafait {Faisal Shafait Dblpigxdhi}
+Two-Stream Video Classification with Cross-Modality Attention | Lu Chi {Lu Chi Dblpcafxdabc}; Guiyu Tian {Guiyu Tian Dblpcdbxigdb}; Yadong Mu {Yadong Mu Dblpffxbibh}; Qi Tian {Qi Tian Dblphixbeghyb}
+DECCNet: Depth Enhanced Crowd Counting | Shuo-Diao Yang {Shuo-Diao Yang Dblpcgaxcgfi}; Hung-Ting Su {Hung-Ting Su Dblpcdaxcbed}; Winston H. Hsu {Winston H. Hsu Dblpbgxfggi}; Wen-Chin Chen {Wen-Chin Chen Dblpjdxbadh}
+Sequential Learning for Cross-Modal Retrieval | Ge Song {Ge Song Dblpigxcbih}; Xiaoyang Tan {Xiaoyang Tan Dblphjxhgi}
+Distance Based Training for Cross-Modality Person Re-Identification | Nihat Tekeli {Nihat Tekeli Dblpbfixbheh}; Ahmet Burak Can {Ahmet Burak Can Dblpffxigbf}
+Aesthetic Image Captioning From Weakly-Labelled Photographs | Koustav Ghosal {Koustav Ghosal Dblpbgcxgbhc}; Aakanksha Rana {Aakanksha Rana Dblpbfdxjafh}; Aljosa Smolic {Aljosa Smolic Dblpsxaljoschasmolic}
+Joint Wasserstein Autoencoders for Aligning Multimodal Embeddings | Shweta Mahajan {Shweta Mahajan Dblpcejxcdfd}; Teresa Botschen {Teresa Botschen Dblpcafxjcfj}; Iryna Gurevych {Iryna Gurevych Dblpifxgcab}; Stefan Roth {Stefan Roth Dblpcexdefc}
+An Adversarial Approach to Discriminative Modality Distillation for Remote Sensing Image Classification | Shivam Pande {Shivam Pande Dblpcejxbjca}; Avinandan Banerjee {Avinandan Banerjee Dblpcgaxdche}; Saurabh Kumar {Saurabh Kumar Dblpijxbbcjeyf}; Biplab Banerjee {Biplab Banerjee Dblpihxjfhb}; Subhasis Chaudhuri {Subhasis Chaudhuri Dblpcxsubhasischaudhuri}

@@ -1,0 +1,13 @@
+# All VXAI workshops known here, each held together with a conference, at the same place.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the conference it was held with
+# place    the place of that conference
+# web      the page of the workshop in the open archive (or the dblp page of the conference)
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2019, dates: "October 27 - November 2, 2019", place: "Seoul, South Korea", web: "https://dblp.org/db/conf/iccv/", program: "vxai2019.txt", checked: true, host: iccv}

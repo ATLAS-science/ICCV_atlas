@@ -1,0 +1,24 @@
+# Settings of the Inverse Rendering atlas. It has no repository of its own: it lives in
+# the folder invrender/ of the ICCV atlas, and its page is docs/invrender/
+# (build: ATLAS_SUB=invrender). Made by tools/import_workshops.py.
+id: invrender
+short: "Inverse Rendering"
+name: "Workshop on Inverse Rendering"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ICCV_atlas
+site: https://atlas-science.github.io/ICCV_atlas/invrender/
+intro: >-
+  Every circle is a person who gave a paper at Inverse Rendering, the Workshop on Inverse Rendering.
+  It is about finding shape, light and material from an image.
+  It was held together with ICCV, the IEEE/CVF International Conference on Computer Vision (2015), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own, and from the open archive of the
+  Computer Vision Foundation.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes (sessions, session chairs, invited talks) of the workshops.
+talks_note: >-
+  Demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

@@ -1,0 +1,15 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,AI vs. Human Moderators: A Comparative Evaluation of Multimodal LLMs in Content Moderation for Brand Safety,Adi Levi; Or Levi; Sardhendu Mishra; Jonathan Morra,,,cvam2025.txt
+1,2025,paper,A Survey of Human Synergy in Influencer Marketing Through Authenticity-Preserving Content Generation Approaches,Nafi Diallo; Pegah Ojaghi,,,cvam2025.txt
+1,2025,paper,CLASP: Adaptive Spectral Clustering for Unsupervised Per-Image Segmentation,Max Curie; Paulo da Costa,,,cvam2025.txt
+1,2025,paper,Seeing the Signs: A Survey of Edge-Deployable OCR Models for Billboard Visibility Analysis,Maciej Szankin; Vidhyananth Venkatasamy; Lihang Ying,,,cvam2025.txt
+1,2025,paper,Privacy-Preserving Audience Analytics: Lightweight Thermal Face Recognition for Real-Time Marketing Intelligence at the Edge,Maciej Szankin; Jacek Ruminski,,,cvam2025.txt
+1,2025,paper,Align Before You Recommend: Parameter Efficient Personalization via Cross-Attentive Fusion of Hierarchical Language Models,Alicja Kwasniewska; Marcin Bednarz; Chad Neal,,,cvam2025.txt
+1,2025,paper,Training-Free Diffusion Framework for Stylized Image Generation with Identity Preservation,Mohammad Ali Rezaei; Helia Hajikazem; Saeed Khanehgir; Mahdi Javanmardi,,,cvam2025.txt
+1,2025,paper,A Multi-Stage Pipeline for Accurate Handwritten Information Extraction from Financial Forms,Guanghui Wang; Jinze Yu; Xing Zhang; Tomal Deb; Xuefeng Liu; Peiyang He,,,cvam2025.txt
+1,2025,paper,MGT: Extending Virtual Try-Off to Multi-Garment Scenarios,Riza Velioglu; Petra Bevandic; Robin Chan; Barbara Hammer,,,cvam2025.txt
+1,2025,paper,Cross-Lingual Visual Text Stylization and Synthesis Incorporating Text Rendering and Diffusion Model,Minmin Shen; Caren Chen,,,cvam2025.txt
+1,2025,paper,ByDeWay: Boost Your Multimodal LLM with DEpth Prompting in a Training-Free Way,Rajarshi Roy; Devleena Das; Ankesh Banerjee; Arjya Bhattacharjee; Kousik Dasgupta; Subarna Tripathi,,,cvam2025.txt
+1,2025,paper,Reasoning-Enhanced Prompt Strategies for Multi-Label Classification,Jinze Yu,,,cvam2025.txt
+1,2025,paper,From Pixels to Context: Adapting Generative Models for Advertising at Scale,Hyunhee Chung; Taeyoung Na,,,cvam2025.txt
+1,2025,paper,Toward Scalable Video Narration: A Training-Free Approach Using Multimodal Large Language Models,Tz-Ying Wu; Tahani Trigui; Sharath Nittur Sridhar; Anand V. Bodas; Subarna Tripathi,,,cvam2025.txt

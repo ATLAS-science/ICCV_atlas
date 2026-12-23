@@ -1,0 +1,46 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:ajinkya-hase-dblpecixihdj, dblp: "428/8739"}
+  - {id: name:akshay-dudhane-dblpcbdxhjhj, dblp: "213/7979"}
+  - {id: name:aleksei-grishin-dblpebdxggge, dblp: "413/6664"}
+  - {id: name:alexey-tochin-dblpecixihei, dblp: "428/8748"}
+  - {id: name:amir-mohammadi-dblpadxehic, dblp: "03/4782"}
+  - {id: name:amit-shukla-dblpsxamitshuklac, dblp: "s/AmitShukla2"}
+  - {id: name:anastasiia-evteeva-dblpecixihjh, dblp: "428/8797"}
+  - {id: name:anjith-george-dblpbcixdbge, dblp: "128/3164"}
+  - {id: name:aythami-morales-dblpjbxhecb, dblp: "91/7421"}
+  - {id: name:christophe-ecabert-dblpcdbxcgcf, dblp: "231/2625"}
+  - {id: name:daniel-dealcala-dblpdajxgbib, dblp: "309/6181"}
+  - {id: name:gyorgy-cserey-dblpjbxfiif, dblp: "91/5885"}
+  - {id: name:hardik-sharma-dblpbhdxjibe, dblp: "173/9814"}
+  - {id: name:javier-munoz-haro-dblpeafxdiah, dblp: "405/3807"}
+  - {id: name:jayant-kumar-dblpbexdbce, dblp: "14/3124"}
+  - {id: name:jiangqun-ni-dblpbdxffch, dblp: "13/5527"}
+  - {id: name:julian-fierrez-dblpjhxedda, dblp: "97/4330"}
+  - {id: name:lazar-lazarevic-dblpecixihjc, dblp: "428/8792"}
+  - {id: name:mridul-sharma-dblpcedxhabh, dblp: "243/7017"}
+  - {id: name:nevena-shamoska-dblpecixihhc, dblp: "428/8772"}
+  - {id: name:pallav-dwivedi-dblpeagxeagb, dblp: "406/4061"}
+  - {id: name:pavel-korshunov-dblpiexfd, dblp: "84/53"}
+  - {id: name:praful-hambarde-dblpceaxdaif, dblp: "240/3085"}
+  - {id: name:prateek-shaily-dblpecixigdg, dblp: "428/8636"}
+  - {id: name:renat-khizbullin-dblpebdxgiaa, dblp: "413/6800"}
+  - {id: name:ruben-tolosana-dblpbgexjbbb, dblp: "164/9111"}
+  - {id: name:ruben-vera-rodriguez-dblpgcxfcaj, dblp: "62/5209"}
+  - {id: name:sachin-chaudhary-dblpbicxceje, dblp: "182/2494"}
+  - {id: name:satish-maurya-dblpecixiija, dblp: "428/8890"}
+  - {id: name:sebastien-marcel-dblpdbxfaeg, dblp: "31/5046"}
+  - {id: name:tamas-endrei-dblpebaxgbij, dblp: "410/6189"}
+  - {id: name:vidit-vidit-dblpdchxhdbb, dblp: "327/7311"}
+  - {id: name:ye-tian-dblpdcxfejf, dblp: "32/5495"}
+  - {id: name:zeqin-yu-dblpdfjxhhhe, dblp: "359/7774"}

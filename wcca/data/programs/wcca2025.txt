@@ -1,0 +1,14 @@
+# WCCA 2025, held with ICCV 2025
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2025_workshops/WCCA (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Preservation vs. Fabrication: An Ethical Framework of Consent, Transparency, and Integrity for Posthumous AI Art | Xiantao Zhang {Xiantao Zhang Dblpfgxbbdg}
+Visual Design from Cultural Heritage through Inpainting-Based Restoration | Jungmin Lee {Jungmin Lee Dblpdaxbjfiyb}; Guillaume Mougeot {Guillaume Mougeot Dblpcehxgfcb}
+Style Composition Within Distinct LoRA Modules for Traditional Art | Jaehyun Lee {Jaehyun Lee Dblpbjdxicgg}; Wonhark Park {Wonhark Park Dblpdfgxcgje}; Wonsik Shin {Wonsik Shin Dblpdajxbgda}; Hyunho Lee {Hyunho Lee Dblpjbxcbba}; Hyoung Min Na {Hyoung Min Na Dblpebdxcefg}; Nojun Kwak {Nojun Kwak Dblpejxciag}
+HaSPeR: An Image Repository for Hand Shadow Puppet Recognition | Syed Rifat Raiyan {Syed Rifat Raiyan Dblpdehxcjcb}; Zibran Zarif Amio {Zibran Zarif Amio Dblpdifxiegg}; Sabbir Ahmed {Sabbir Ahmed Dblpdjxfajg}
+A Proposed XR-based Digital Framework for Nakhwa-nori: Preserving Regional Traditional Festivals and Addressing Safety and Environmental Barrier | Hatnim Kim {Hatnim Kim Dblpecixihih}; Geonwoo Song {Geonwoo Song Dblpecixighj}; Seungryeol Eom {Seungryeol Eom Dblpecixihib}; Seungkwan Choi {Seungkwan Choi Dblpecixihfb}
+K-StyleLoRA: Information-Guided Image Generation via Selective Feature Learning | Soyoung Lee {Soyoung Lee Dblpihxedbc}; Hyoungseo Cho {Hyoungseo Cho Dblpdgixgghb}; Myungjoo Kang {Myungjoo Kang Dblpgexfgfh}; YoungJoon Yoo {YoungJoon Yoo Dblpecexffhg}
+FashionRNA: Interactive Reimagination of Fashion Heritage | Haneol Kim {Haneol Kim Dblpddfxibaf}; Jonghwan Bae {Jonghwan Bae Dblpecixihge}; Seonwoo Shin {Seonwoo Shin Dblpecixiiej}; Sanghun Park {Sanghun Park Dblpegxdaha}
+Lost in Translation: A Position Paper on Probing Cultural Bias in Vision-Language Models via Hanbok VQA | HyeokJun Lee {HyeokJun Lee Dblpecexfgbd}; Jeonghyo Song {Jeonghyo Song Dblpeajxhjcb}; Geonhui Jang {Geonhui Jang Dblpdgjxaiie}; Young Joon Yoo {Young Joon Yoo Dblpbegxeadb}
+Towards a New Copyright Paradigm for Generative AI: Bridging Human-Machine Creativity Through Legal and Policy Reform | Daiwon Hyun {Daiwon Hyun Dblpecixihha}; Sunho Park {Sunho Park Dblphexgicf}; Eutteum Kim {Eutteum Kim Dblpecixihje}
+WCCA-AK: A Multimodal Dataset of André Kim's Fashion Legacy for AI-Driven Cultural Heritage Research | SeongYeon Oh {SeongYeon Oh Dblpecixiidd}; Soyoung Lee {Soyoung Lee Dblpihxedbc}; Hyeon Seong Jeong {Hyeon Seong Jeong Dblpebdxggad}; Sangwoo Jo {Sangwoo Jo Dblpeixdagj}; JinYoung Kim {JinYoung Kim Dblpijxdfaa}; Yeonseo Choi {Yeonseo Choi Dblpecixigfb}; Young Joon Yoo {Young Joon Yoo Dblpbegxeadb}; Taehoon Kim {Taehoon Kim Dblpbhxedag}

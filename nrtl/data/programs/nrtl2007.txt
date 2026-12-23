@@ -1,0 +1,16 @@
+# NRTL 2007, held with ICCV 2007
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Object Matching in the Presence of Non-Rigid Deformations Close to Similarities | Evguenia Balmachnova {Evguenia Balmachnova Dblpfgxciea}; Bram Platel {Bram Platel Dblphcxebjg}; Luc Florack {Luc Florack Dblpeixbdah}; Bart M. ter Haar Romeny {Bart M. ter Haar Romeny Dblpfaxcjcc}
+Multi-Object Tracking Through Clutter Using Graph Cuts | James G. Malcolm {James G. Malcolm Dblpdexhecc}; Yogesh Rathi {Yogesh Rathi Dblpdhxdeie}; Allen R. Tannenbaum {Allen R. Tannenbaum Dblptxallentannenbaum}
+Robust Modelling and Tracking of NonRigid Objects Using Active-GNG | Anastassia Angelopoulou {Anastassia Angelopoulou Dblphjxgjii}; Alexandra Psarrou {Alexandra Psarrou Dblpcfxbhdf}; Gaurav Gupta {Gaurav Gupta Dblpbcxddcayb}; José García Rodríguez {José García Rodríguez Dblpeexdfah}
+Articulated Shape Matching Using Locally Linear Embedding and Orthogonal Alignment | Diana Mateus {Diana Mateus Dblpffxghfe}; Fabio Cuzzolin {Fabio Cuzzolin Dblpgaxcjbj}; Radu Horaud {Radu Horaud Dblpfjxcajh}; Edmond Boyer {Edmond Boyer Dblpbxedmondboyer}
+Symmetries of non-rigid shapes | Dan Raviv {Dan Raviv Dblpeixjiih}; Alexander M. Bronstein {Alexander M. Bronstein Dblphhxdbji}; Michael M. Bronstein {Michael M. Bronstein Dblpahxcggi}; Ron Kimmel {Ron Kimmel Dblpkxronkimmel}
+Diffeomorphic Statistical Deformation Models | Michael Sass Hansen {Michael Sass Hansen Dblpebxdhje}; Mads Fogtmann Hansen {Mads Fogtmann Hansen Dblpjcxec}; Rasmus Larsen {Rasmus Larsen Dblpbaxbbicyb}
+Adaptive Parameter Optimization for Real-time Tracking | Karel Zimmermann {Karel Zimmermann Dblpagxbbg}; Tomás Svoboda {Tomás Svoboda Dblpcdxfcij}; Jiri Matas {Jiri Matas Dblpmxjirimatas}
+Finite-Element Level-Set Curve Particles | Tingting Jiang {Tingting Jiang Dblphcxciddyb}; Carlo Tomasi {Carlo Tomasi Dblpcexcbgc}
+Bilinear Active Appearance Models | Jose Gonzalez-Mora {Jose Gonzalez-Mora Dblpibxfeee}; Fernando De la Torre {Fernando De la Torre Dblpdxfernandodelatorre}; Rajesh Murthi {Rajesh Murthi Dblpaexfge}; Nicolás Guil {Nicolás Guil Dblpgxnicolasguilmata}; Emilio L. Zapata {Emilio L. Zapata Dblpzxemiliolzapata}
+Object Localisation Using Generative Probability Model for Spatial Constellation and Local Image Features | Joni-Kristian Kamarainen {Joni-Kristian Kamarainen Dblpkxjonikristiankamarainen}; Miroslav Hamouz {Miroslav Hamouz Dblpfbxdajc}; Josef Kittler {Josef Kittler Dblpkxjosefkittler}; Pekka Paalanen {Pekka Paalanen Dblpbexgebg}; Jarmo Ilonen {Jarmo Ilonen Dblpcdxdae}; Alexander Drobchenko {Alexander Drobchenko Dblpcaxcga}
+Linear Predictors for Fast Simultaneous Modeling and Tracking | Liam F. Ellis {Liam F. Ellis Dblpgixbhih}; Nicholas D. H. Dowson {Nicholas D. H. Dowson Dblpijxgej}; Jiri Matas {Jiri Matas Dblpmxjirimatas}; Richard Bowden {Richard Bowden Dblpbxrichardbowden}
+Non-Rigid Object Alignment with a Mismatch Template Based on Exhaustive Local Search | Yang Wang {Yang Wang Dblpwxyangwangb}; Simon Lucey {Simon Lucey Dblpabxdfec}; Jeffrey F. Cohn {Jeffrey F. Cohn Dblpfexbbhb}

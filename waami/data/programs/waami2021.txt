@@ -1,0 +1,12 @@
+# WAAMI 2021, held with ICCV 2021
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2021_workshops/WAAMI (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Robust Multi-Object Tracking Using Re-Identification Features and Graph Convolutional Networks | Christian Lusardi {Christian Lusardi Dblpdahxjahd}; Abu Md Niamul Taufique {Abu Md Niamul Taufique Dblpcfhxjghc}; Andreas E. Savakis {Andreas E. Savakis Dblpgexebgj}
+Appearance and Motion Based Persistent Multiple Object Tracking in Wide Area Motion Imagery | Lars Sommer {Lars Sommer Dblpbiaxdgfj}; Wolfgang Krüger {Wolfgang Krüger Dblpjexifd}; Michael Teutsch {Michael Teutsch Dblpijxbaddh}
+Simulated Photorealistic Deep Learning Framework and Workflows to Accelerate Computer Vision and Unmanned Aerial Vehicle Research | Brendan Alvey {Brendan Alvey Dblpbhhxiihj}; Derek T. Anderson {Derek T. Anderson Dblpgexedjb}; Andrew R. Buck {Andrew R. Buck Dblpggxifgj}; Matthew Deardorff {Matthew Deardorff Dblpcgjxjjje}; Grant J. Scott {Grant J. Scott Dblpgjxfhb}; James M. Keller {James M. Keller Dblpbjxgbgc}
+JanusNet: Detection of Moving Objects from UAV Platforms | Yuxiang Zhao {Yuxiang Zhao Dblpbibxcegh}; Khurram Shafique {Khurram Shafique Dblpffxeaa}; Zeeshan Rasheed {Zeeshan Rasheed Dblpfaxgfibyc}; Maoxu Li {Maoxu Li Dblpdahxjajd}
+An Algorithmic Approach to Quantifying GPS Trajectory Error | Matthew Plaudis {Matthew Plaudis Dblpchhxcida}; Muhammad Azam {Muhammad Azam Dblpebxecab}; Derek Jacoby {Derek Jacoby Dblphdxhbgb}; Marc-Antoine Drouin {Marc-Antoine Drouin Dblpcixbdfj}; Yvonne Coady {Yvonne Coady Dblpcxyvonnecoady}
+Point Cloud Object Segmentation Using Multi Elevation-Layer 2D Bounding-Boxes | Tristan Brodeur {Tristan Brodeur Dblpcehxgeed}; Hadi Aliakbarpour {Hadi Aliakbarpour Dblpcjxibce}; Steve Suddarth {Steve Suddarth Dblpbjixjecf}
+Learning-Based Shadow Detection in Aerial Imagery Using Automatic Training Supervision from 3D Point Clouds | Deniz Kavzak Ufuktepe {Deniz Kavzak Ufuktepe Dblpchhxggaf}; Jaired Collins {Jaired Collins Dblpcbbxecec}; Ekincan Ufuktepe {Ekincan Ufuktepe Dblpbhexifef}; Joshua Fraser {Joshua Fraser Dblpeaxbbcbh}; Timothy Krock {Timothy Krock Dblpdahxifbj}; Kannappan Palaniappan {Kannappan Palaniappan Dblpcbxhaa}
+Aerial Cross-platform Path Planning Dataset | Md. Shahid {Md. Shahid Dblpdahxigcj}; Sumohana S. Channappayya {Sumohana S. Channappayya Dblpejxjae}

@@ -1,0 +1,16 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Squeezed Bilinear Pooling for Fine-Grained Visual Categorization,Qiyu Liao; Dadong Wang; Hamish Holewa; Min Xu,,,sdlcv2019.txt
+1,2019,paper,Learning to Find Correlated Features by Maximizing Information Flow in Convolutional Neural Networks,Wei Shen; Fei Li; Rujie Liu,,,sdlcv2019.txt
+1,2019,paper,Exploring Dynamic Routing As A Pooling Layer,Lei Zhao; Lei Huang,,,sdlcv2019.txt
+1,2019,paper,Interpreting Intentionally Flawed Models with Linear Probes,Mara Graziani; Henning Müller; Vincent Andrearczyk,,,sdlcv2019.txt
+1,2019,paper,Function Norms for Neural Networks,Amal Rannen-Triki; Maxim Berman; Vladimir Kolmogorov; Matthew B. Blaschko,,,sdlcv2019.txt
+1,2019,paper,Open Set Recognition Through Deep Neural Network Uncertainty: Does Out-of-Distribution Detection Require Generative Classifiers?,Martin Mundt; Iuliia Pliushch; Sagnik Majumder; Visvanathan Ramesh,,,sdlcv2019.txt
+1,2019,paper,Direct Validation of the Information Bottleneck Principle for Deep Nets,Adar Elad; Doron Haviv; Yochai Blau; Tomer Michaeli,,,sdlcv2019.txt
+1,2019,paper,Lautum Regularization for Semi-Supervised Transfer Learning,Daniel Jakubovitz; Miguel R. D. Rodrigues; Raja Giryes,,,sdlcv2019.txt
+1,2019,paper,A Novel Adversarial Inference Framework for Video Prediction with Action Control,Zhihang Hu; Jason Tsong-Li Wang,,,sdlcv2019.txt
+1,2019,paper,Efficient Priors for Scalable Variational Inference in Bayesian Deep Neural Networks,Ranganath Krishnan; Mahesh Subedar; Omesh Tickoo,,,sdlcv2019.txt
+1,2019,paper,UGLLI Face Alignment: Estimating Uncertainty with Gaussian Log-Likelihood Loss,Abhinav Kumar; Tim K. Marks; Wenxuan Mou; Chen Feng; Xiaoming Liu,,,sdlcv2019.txt
+1,2019,paper,OpenVINO Deep Learning Workbench: Comprehensive Analysis and Tuning of Neural Networks Inference,Yury Gorbachev; Mikhail Fedorov; Iliya Slavutin; Artyom Tugarev; Marat Fatekhov; Yaroslav Tarkan,,,sdlcv2019.txt
+1,2019,paper,Stochastic Relational Network,Kang Min Yoo; Hyun Soo Jo; Hanbit Lee; Jeeseung Han; Sang-goo Lee,,,sdlcv2019.txt
+1,2019,paper,On the Geometry of Rectifier Convolutional Neural Networks,Matteo Gamba; Hossein Azizpour; Stefan Carlsson; Mårten Björkman,,,sdlcv2019.txt
+1,2019,paper,Attack Agnostic Statistical Method for Adversarial Detection,Sambuddha Saha; Aashish Kumar; Pratyush Sahay; George Jose; Srinivas S. Kruthiventi; Harikrishna Muralidhara,,,sdlcv2019.txt

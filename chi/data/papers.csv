@@ -1,0 +1,9 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,paper,Learning to Identify While Failing to Discriminate,Jure Sokolic; Miguel R. D. Rodrigues; Qiang Qiu; Guillermo Sapiro,,,chi2017.txt
+1,2017,paper,The Do's and Don'ts for CNN-Based Face Verification,Ankan Bansal; Carlos Domingo Castillo; Rajeev Ranjan; Rama Chellappa,,,chi2017.txt
+1,2017,paper,UHDB31: A Dataset for Better Understanding Face Recognition Across Pose and Illumination Variation,Ha A. Le; Ioannis A. Kakadiaris,,,chi2017.txt
+1,2017,paper,Intelligent Synthesis Driven Model Calibration: Framework and Face Recognition Application,Qiang Qiu; Jordan Hashemi; Guillermo Sapiro,,,chi2017.txt
+1,2017,paper,From Groups to Co-Traveler Sets: Pair Matching Based Person Re-identification Framework,Min Cao; Chen Chen; Xiyuan Hu; Silong Peng,,,chi2017.txt
+1,2017,paper,View-Invariant Gait Representation Using Joint Bayesian Regularized Non-negative Matrix Factorization,Maryam Babaee; Gerhard Rigoll,,,chi2017.txt
+1,2017,paper,Person Re-identification by Deep Learning Multi-scale Representations,Yanbei Chen; Xiatian Zhu; Shaogang Gong,,,chi2017.txt
+1,2017,paper,Unified Framework for Automated Person Re-identification and Camera Network Topology Inference in Camera Networks,Yeong-Jun Cho; Jae-Han Park; Su-A. Kim; Kyuewang Lee; Kuk-Jin Yoon,,,chi2017.txt

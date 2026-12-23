@@ -1,0 +1,14 @@
+edition,year,kind,title,people,session,track,programme
+1,2009,paper,3D Body-part tracking of two persons using a hierarchical body model,Leonid M. Raskin; Michael Rudzsky; Ehud Rivlin,,,themis2009.txt
+1,2009,paper,User-centric speaker report: Ranking-based effectiveness evaluation and feedback,Tianshi Gao; Chen Wu; Hamid Aghajan,,,themis2009.txt
+1,2009,paper,A regression-based approach to recover human pose from voxel data,Laetitia Gond; Patrick Sayd; Thierry Chateau; Michel Dhome,,,themis2009.txt
+1,2009,paper,Tracking of humans and estimation of body/head orientation from top-view single camera for visual focus of attention analysis,Ovgu Ozturk; Toshihiko Yamasaki; Kiyoharu Aizawa,,,themis2009.txt
+1,2009,paper,A framework for Human tracking using Kalman filter and fast mean shift algorithms,Ahmed Ali; Kenji Terada,,,themis2009.txt
+1,2009,paper,Modeling the product manifold of posture and motion,Ankur Datta; Yaser Sheikh; Takeo Kanade,,,themis2009.txt
+1,2009,paper,3D model-based marker-less human motion tracking in cluttered environment,André Gagalowicz; Chee Kwang Quah,,,themis2009.txt
+1,2009,paper,Monocular 3D human pose estimation using sparse motion features,Ben Daubney; David P. Gibson; Neill W. Campbell,,,themis2009.txt
+1,2009,paper,Multiple views gait recognition using View Transformation Model based on optimized Gait Energy Image,Worapan Kusakunniran; Qiang Wu; Hongdong Li; Jian Zhang,,,themis2009.txt
+1,2009,paper,Summarised hierarchical Markov models for speed-invariant action matching,Joe Kilner; Jean-Yves Guillemaut; Adrian Hilton,,,themis2009.txt
+1,2009,paper,Continuous recognition of motion based gestures in sign language,Daniel Kelly; John Mc Donald; Charles Markham,,,themis2009.txt
+1,2009,paper,Trajectory based Primitive Events for learning and recognizing activity,Guido Pusiol; François Brémond; Monique Thonnat,,,themis2009.txt
+1,2009,paper,The TUM Kitchen Data Set of everyday manipulation activities for motion tracking and action recognition,Moritz Tenorth; Jan Bandouch; Michael Beetz,,,themis2009.txt

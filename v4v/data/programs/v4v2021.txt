@@ -1,0 +1,9 @@
+# V4V 2021, held with ICCV 2021
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2021_workshops/V4V (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Beat-to-Beat Cardiac Pulse Rate Measurement From Video | Brian L. Hill {Brian L. Hill Dblpchixdhga}; Xin Liu {Xin Liu Dblphgxbicayde}; Daniel McDuff {Daniel McDuff Dblpgdxjgag}
+Estimating Heart Rate from Unlabelled Video | John Gideon {John Gideon Dblpbiaxciai}; Simon Stent {Simon Stent Dblpbegxcegb}
+LCOMS Lab's approach to the Vision For Vitals (V4V) Challenge | Yassine Ouzar {Yassine Ouzar Dblpdahxijhc}; Djamaleddine Djeldjli {Djamaleddine Djeldjli Dblpcffxjiii}; Frédéric Bousefsaf {Frédéric Bousefsaf Dblpbddxgfhd}; Choubeila Maaoui {Choubeila Maaoui Dblpcbxcgjg}
+Automatic region-based heart rate measurement using remote photoplethysmography | Benjamin Kossack {Benjamin Kossack Dblpcdjxbhjf}; Eric L. Wisotzky {Eric L. Wisotzky Dblpcdjxbggg}; Anna Hilsmann {Anna Hilsmann Dblpfhxbbhe}; Peter Eisert {Peter Eisert Dblpchxbacj}
+The First Vision For Vitals (V4V) Challenge for Non-Contact Video-Based Physiological Estimation | Ambareesh Revanur {Ambareesh Revanur Dblpcgcxgdda}; Zhihua Li {Zhihua Li Dblpacxbffg}; Umur A. Ciftci {Umur A. Ciftci Dblpbgfxjhig}; Lijun Yin {Lijun Yin Dblpyxlijunyin}; László A. Jeni {László A. Jeni Dblpdfxhfeh}

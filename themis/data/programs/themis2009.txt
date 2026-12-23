@@ -1,0 +1,17 @@
+# THEMIS 2009, held with ICCV 2009
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+3D Body-part tracking of two persons using a hierarchical body model | Leonid M. Raskin {Leonid M. Raskin Dblpabxjbhh}; Michael Rudzsky {Michael Rudzsky Dblpgaxgfbb}; Ehud Rivlin {Ehud Rivlin Dblpdcxfjhi}
+User-centric speaker report: Ranking-based effectiveness evaluation and feedback | Tianshi Gao {Tianshi Gao Dblphfxjjij}; Chen Wu {Chen Wu Dblphixdcbdyc}; Hamid Aghajan {Hamid Aghajan Dblpcdxbdaf}
+A regression-based approach to recover human pose from voxel data | Laetitia Gond {Laetitia Gond Dblphjxefea}; Patrick Sayd {Patrick Sayd Dblpgbxcjad}; Thierry Chateau {Thierry Chateau Dblpejxcbhd}; Michel Dhome {Michel Dhome Dblpcaxfgja}
+Tracking of humans and estimation of body/head orientation from top-view single camera for visual focus of attention analysis | Ovgu Ozturk {Ovgu Ozturk Dblpcixegeb}; Toshihiko Yamasaki {Toshihiko Yamasaki Dblpibxiib}; Kiyoharu Aizawa {Kiyoharu Aizawa Dblphbxfecg}
+A framework for Human tracking using Kalman filter and fast mean shift algorithms | Ahmed Ali {Ahmed Ali Dblpccxbcbhyd}; Kenji Terada {Kenji Terada Dblphcxgfdi}
+Modeling the product manifold of posture and motion | Ankur Datta {Ankur Datta Dblpjaxh}; Yaser Sheikh {Yaser Sheikh Dblphbxdfbg}; Takeo Kanade {Takeo Kanade Dblpkxtakeokanade}
+3D model-based marker-less human motion tracking in cluttered environment | André Gagalowicz {André Gagalowicz Dblpihxeebc}; Chee Kwang Quah {Chee Kwang Quah Dblpahxedic}
+Monocular 3D human pose estimation using sparse motion features | Ben Daubney {Ben Daubney Dblpibxcbhh}; David P. Gibson {David P. Gibson Dblpjixcchf}; Neill W. Campbell {Neill W. Campbell Dblpafxedje}
+Multiple views gait recognition using View Transformation Model based on optimized Gait Energy Image | Worapan Kusakunniran {Worapan Kusakunniran Dblpafxhfhg}; Qiang Wu {Qiang Wu Dblpihxcfddyb}; Hongdong Li {Hongdong Li Dblpfjxeifj}; Jian Zhang {Jian Zhang Dblpahxdbeyc}
+Summarised hierarchical Markov models for speed-invariant action matching | Joe Kilner {Joe Kilner Dblpghxhgah}; Jean-Yves Guillemaut {Jean-Yves Guillemaut Dblpjixddj}; Adrian Hilton {Adrian Hilton Dblpgdxde}
+Continuous recognition of motion based gestures in sign language | Daniel Kelly {Daniel Kelly Dblpfaxebab}; John Mc Donald {John Mc Donald Dblpcdaxeddg}; Charles Markham {Charles Markham Dblpgjxbdhi}
+Trajectory based Primitive Events for learning and recognizing activity | Guido Pusiol {Guido Pusiol Dblphgxhhci}; François Brémond {François Brémond Dblpjaxgebi}; Monique Thonnat {Monique Thonnat Dblpjaxcgd}
+The TUM Kitchen Data Set of everyday manipulation activities for motion tracking and action recognition | Moritz Tenorth {Moritz Tenorth Dblphgxhhei}; Jan Bandouch {Jan Bandouch Dblpihxehba}; Michael Beetz {Michael Beetz Dblpbxmichaelbeetz}

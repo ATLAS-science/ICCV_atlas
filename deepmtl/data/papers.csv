@@ -1,0 +1,8 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Concurrent Discrimination and Alignment for Self-Supervised Feature Learning,Anjan Dutta; Massimiliano Mancini; Zeynep Akata,,,deepmtl2021.txt
+1,2021,paper,Multi-Modal RGB-D Scene Recognition Across Domains,Andrea Ferreri; Silvia Bucci; Tatiana Tommasi,,,deepmtl2021.txt
+1,2021,paper,In Defense of the Learning Without Forgetting for Task Incremental Learning,Guy Oren; Lior Wolf,,,deepmtl2021.txt
+1,2021,paper,MILA: Multi-Task Learning from Videos via Efficient Inter-Frame Attention,Donghyun Kim; Tian Lan; Chuhang Zou; Ning Xu; Bryan A. Plummer; Stan Sclaroff; Jayan Eledath; Gérard G. Medioni,,,deepmtl2021.txt
+1,2021,paper,ConvNets vs. Transformers: Whose Visual Representations are More Transferable?,Hong-Yu Zhou; Chixiang Lu; Sibei Yang; Yizhou Yu,,,deepmtl2021.txt
+1,2021,paper,UniNet: A Unified Scene Understanding Network and Exploring Multi-Task Relationships through the Lens of Adversarial Attacks,NareshKumar Gurulingan; Elahe Arani; Bahram Zonooz,,,deepmtl2021.txt
+1,2021,paper,Audio-Visual Transformer Based Crowd Counting,Usman Sajid; Xiangyu Chen; Hasan Sajid; Taejoon Kim; Guanghui Wang,,,deepmtl2021.txt

@@ -1,0 +1,19 @@
+edition,year,kind,title,people,session,track,programme
+1,2011,paper,Efficient object detection and segmentation with a cascaded Hough Forest ISM,Konstantinos Rematas; Bastian Leibe,,,corp2011.txt
+1,2011,paper,Real-time multi-person tracking with detector assisted structure propagation,Dennis Mitzel; Bastian Leibe,,,corp2011.txt
+1,2011,paper,Semantic structure from motion with object and point interactions,Sid Ying-Ze Bao; Mohit Bagra; Silvio Savarese,,,corp2011.txt
+1,2011,paper,Evaluation of stereo algorithms for 3D object recognition,Federico Tombari; Fabio Gori,,,corp2011.txt
+1,2011,paper,Visual grasp affordances from appearance-based cues,Hyun Oh Song; Mario Fritz; Chunhui Gu; Trevor Darrell,,,corp2011.txt
+1,2011,paper,Robot localization using 3D-models and an off-board monocular camera,Stefan Hoermann; Paulo Vinicius Koerich Borges,,,corp2011.txt
+1,2011,paper,High resolution visual terrain classification for outdoor robots,Yasir Niaz Khan; Philippe Komma; Andreas Zell,,,corp2011.txt
+1,2011,paper,Driving me around the bend: Learning to drive from visual gist,Nicolas Pugeault; Richard Bowden,,,corp2011.txt
+1,2011,paper,Topological localization using optical flow descriptors,Navid Nourani-Vatani; Paulo Vinicius Koerich Borges; Jonathan M. Roberts; Mandyam V. Srinivasan,,,corp2011.txt
+1,2011,paper,Unsupervised discovery of object classes in 3D outdoor scenarios,Frank Moosmann; Miro Sauerland,,,corp2011.txt
+1,2011,paper,Visual control of a multi-robot coupled system: Application to collision avoidance in human-robot interaction,Jorge Pomares; Gabriel J. García; Iván Perea; Juan Antonio Corrales; Carlos Alberto Jara; Fernando Torres Medina,,,corp2011.txt
+1,2011,paper,Deformable part models revisited: A performance evaluation for object category pose estimation,Roberto Javier López-Sastre; Tinne Tuytelaars; Silvio Savarese,,,corp2011.txt
+1,2011,paper,Visual estimation of pointed targets for robot guidance via fusion of face pose and hand orientation,Maria Pateraki; Haris Baltzakis; Panos E. Trahanias,,,corp2011.txt
+1,2011,paper,More accurate pinhole camera calibration with imperfect planar target,Klaus H. Strobl; Gerd Hirzinger,,,corp2011.txt
+1,2011,paper,Detecting and tracking people using an RGB-D camera via multiple detector fusion,Wongun Choi; Caroline Pantofaru; Silvio Savarese,,,corp2011.txt
+1,2011,paper,Real-time plane extraction from depth images with the Randomized Hough Transform,Daniel Dubé; Andreas Zell,,,corp2011.txt
+1,2011,paper,"Visual object classification by robots, using on-line, self-supervised learning",Pejman Iravani; Peter Hall; Daniel Beale; Cyril Charron; Yulia Hicks,,,corp2011.txt
+1,2011,paper,A novel stereoscopic cue for figure-ground segregation of semi-transparent objects,Cody J. Phillips; Konstantinos G. Derpanis; Kostas Daniilidis,,,corp2011.txt

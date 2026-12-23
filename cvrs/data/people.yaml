@@ -1,0 +1,47 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:bjorn-waske-dblpcfxhafc, dblp: "25/7052"}
+  - {id: name:christian-heipke-dblpahxbbfj, dblp: "07/1159"}
+  - {id: name:eric-dumont-dblpgexihii, dblp: "64/8788"}
+  - {id: name:falko-schindler-dblpffxjafe, dblp: "55/9054"}
+  - {id: name:feniosky-pena-mora-dblppxfpenamora, dblp: "p/FPenaMora"}
+  - {id: name:francois-ayoub-dblpbcxjgcc, dblp: "12/9622"}
+  - {id: name:franz-leberl-dblpaixibh, dblp: "08/817"}
+  - {id: name:franz-rottensteiner-dblpidxgjcj, dblp: "83/6929"}
+  - {id: name:frederic-precioso-dblpidxbeah, dblp: "83/1407"}
+  - {id: name:jan-michael-frahm-dblpbjxgabb, dblp: "19/6011"}
+  - {id: name:jean-pierre-papelard-dblpjixbahia, dblp: "98/10780"}
+  - {id: name:jonathan-guyomard-dblpggxbahib, dblp: "66/10781"}
+  - {id: name:jorge-stolfi-dblpcaxfbdj, dblp: "20/5139"}
+  - {id: name:luc-van-gool-dblpgbxfabh, dblp: "61/5017"}
+  - {id: name:mani-golparvar-fard-dblpggxegge, dblp: "66/4664"}
+  - {id: name:markus-gerke-dblphjxdagh, dblp: "79/3067"}
+  - {id: name:mathieu-bredif-dblpaaxeedh, dblp: "00/4437"}
+  - {id: name:matthieu-cord-dblpgixdbbh, dblp: "68/3117"}
+  - {id: name:michael-ying-yang-dblpcexhghb, dblp: "24/7671"}
+  - {id: name:neucimar-j-leite-dblpeixegaj, dblp: "48/4609"}
+  - {id: name:neus-sabater-dblpfgxiiee, dblp: "56/8844"}
+  - {id: name:nicolas-hautiere-dblphxhautiere, dblp: "h/Hautiere"}
+  - {id: name:nicolas-paparoditis-dblpbjxcgaj, dblp: "19/2609"}
+  - {id: name:nicolas-thome-dblpggxeajf, dblp: "66/4095"}
+  - {id: name:norman-kerle-dblpjfxjiji, dblp: "95/9898"}
+  - {id: name:philipp-meixner-dblpccxihfa, dblp: "22/8750"}
+  - {id: name:radu-timofte-dblpcexigbg, dblp: "24/8616"}
+  - {id: name:raouf-babari-dblpdcxjcdi, dblp: "32/9238"}
+  - {id: name:ribana-roscher-dblpbbxbabba, dblp: "11/10110"}
+  - {id: name:rodrigo-minetto-dblpaaxbfii, dblp: "00/1588"}
+  - {id: name:sebastien-leprince-dblpfjxjgda, dblp: "59/9630"}
+  - {id: name:silvio-savarese-dblpfaxdfhi, dblp: "50/3578"}
+  - {id: name:simon-beckouche-dblpjdxbahia, dblp: "93/10780"}
+  - {id: name:thorsten-hoberg-dblpgdxbahib, dblp: "63/10781"}
+  - {id: name:wolfgang-forstner-dblpajxbcdi, dblp: "09/1238"}

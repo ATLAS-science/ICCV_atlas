@@ -1,0 +1,4 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,FCOS3D: Fully Convolutional One-Stage Monocular 3D Object Detection,Tai Wang; Xinge Zhu; Jiangmiao Pang; Dahua Lin,,,odi3d2021.txt
+1,2021,paper,MonoCInIS: Camera Independent Monocular 3D Object Detection using Instance Segmentation,Jonas Heylen; Mark De Wolf; Bruno Dawagne; Marc Proesmans; Luc Van Gool; Wim Abbeloos; Hazem Abdelkawy; Daniel Olmeda Reino,,,odi3d2021.txt
+1,2021,paper,Bridging the Reality Gap for Pose Estimation Networks using Sensor-Based Domain Randomization,Frederik Hagelskjær; Anders Glent Buch,,,odi3d2021.txt

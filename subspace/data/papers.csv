@@ -1,0 +1,25 @@
+edition,year,kind,title,people,session,track,programme
+1,2009,paper,Nonnegative Matrix Factorization with Gibbs Random Field modeling,Shengcai Liao; Zhen Lei; Stan Z. Li,,,subspace2009.txt
+1,2009,paper,Learning invariances with Stationary Subspace Analysis,Frank C. Meinecke; Paul von Bünau; Motoaki Kawanabe; Klaus-Robert Müller,,,subspace2009.txt
+1,2009,paper,Mahalanobis distance Minimization Mapping: M3,Aiko Oka; Toshikazu Wada,,,subspace2009.txt
+1,2009,paper,Large margin classifiers based on convex class models,Hakan Cevikalp; Bill Triggs,,,subspace2009.txt
+1,2009,paper,A general framework for Approximate Nearest Subspace search,Ronen Basri; Tal Hassner; Lihi Zelnik-Manor,,,subspace2009.txt
+1,2009,paper,A strategy of classification via sparse dictionary learned by non-negative K-SVD,Rongguo Zhang; Chunheng Wang; Baihua Xiao,,,subspace2009.txt
+1,2009,paper,Identity and Variation Spaces: Revisiting the Fisher Linear Discriminant,Sheng Zhang; Terence Sim; Mei-Chen Yeh,,,subspace2009.txt
+1,2009,paper,Investigating the spatial support of signal and noise in face recognition,Yun Fu; Simon J. D. Prince,,,subspace2009.txt
+1,2009,paper,Robust faces manifold modeling: Most expressive Vs. most Sparse criterion,Xiaoyang Tan; Lishan Qiao; Wenjuan Gao; Jun Liu,,,subspace2009.txt
+1,2009,paper,Stepwise Correlation metric based Discriminant Analysis and multi-probe images fusion for face recognition,Zhen Lei; Shengcai Liao; Stan Z. Li,,,subspace2009.txt
+1,2009,paper,Non-linear generative embeddings for kernels on latent variable models,Anna C. Carli; Manuele Bicego; Sisto Baldo; Vittorio Murino,,,subspace2009.txt
+1,2009,paper,Subset kernel PCA for pattern recognition,Yoshikazu Washizawa,,,subspace2009.txt
+1,2009,paper,Multiple pattern classification by sparse subspace decomposition,Tomoya Sakai,,,subspace2009.txt
+1,2009,paper,Visual category recognition using Spectral Regression and Kernel Discriminant Analysis,Muhammad Atif Tahir; Josef Kittler; Krystian Mikolajczyk; Fei Yan; Koen E. A. van de Sande; Theo Gevers,,,subspace2009.txt
+1,2009,paper,Spectral face clustering,Biswaroop Palit; Rakesh Nigam; Keren Perlmutter; Sharon M. Perlmutter,,,subspace2009.txt
+1,2009,paper,3D-MAM: 3D morphable appearance model for efficient fine head pose estimation from still images,Markus Storer; Martin Urschler; Horst Bischof,,,subspace2009.txt
+1,2009,paper,Optimal feature selection for subspace image matching,Gemma Roig; Xavier Boix; Fernando De la Torre,,,subspace2009.txt
+1,2009,paper,Learning good features for Active Shape Models,Nuria Brunet; Francisco Perez; Fernando De la Torre,,,subspace2009.txt
+1,2009,paper,Multilinear Isometric Embedding for visual pattern analysis,Yan Liu; Yang Liu; Keith C. C. Chan,,,subspace2009.txt
+1,2009,paper,Synthesis of multiple pose facial images using tensor-based subspace learning method,Xu Qiao; Yen-Wei Chen; Xian-Hua Han; Takanori Igarashi; Keisuke Nakao,,,subspace2009.txt
+1,2009,paper,Head pose estimation using multilinear subspace analysis for robot human awareness,Tonislav Ivanov; Larry H. Matthies; M. Alex O. Vasilescu,,,subspace2009.txt
+1,2009,paper,Median K-Flats for hybrid linear modeling with many outliers,Teng Zhang; Arthur Szlam; Gilad Lerman,,,subspace2009.txt
+1,2009,paper,Optimization on the manifold of multiple homographies,Anders P. Eriksson; Anton van den Hengel,,,subspace2009.txt
+1,2009,paper,Curve fitting by Spherical Least Squares on two-dimensional sphere,Jun Fujiki; Shotaro Akaho,,,subspace2009.txt

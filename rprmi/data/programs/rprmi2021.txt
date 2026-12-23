@@ -1,0 +1,10 @@
+# RPRMI 2021, held with ICCV 2021
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2021_workshops/RPRMI (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+The Watchlist Imbalance Effect in Biometric Face Identification: Comparing Theoretical Estimates and Empiric Measurements | Pawel Drozdowski {Pawel Drozdowski Dblpcahxeahi}; Christian Rathgeb {Christian Rathgeb Dblphixdhdb}; Christoph Busch {Christoph Busch Dblpejxgchd}
+XAI Handbook: Towards a Unified Framework for Explainable AI | Sebastian Palacio {Sebastian Palacio Dblpbggxaccc}; Adriano Lucieri {Adriano Lucieri Dblpcffxidcg}; Mohsin Munir {Mohsin Munir Dblpcbbxdijg}; Sheraz Ahmed {Sheraz Ahmed Dblpibxbaeaa}; Jörn Hees {Jörn Hees Dblpedxheab}; Andreas Dengel {Andreas Dengel Dblpdxandreasdengel}
+Towards Solving the DeepFake Problem : An Analysis on Improving DeepFake Detection using Dynamic Face Augmentation | Sowmen Das {Sowmen Das Dblpcigxbega}; Selim S. Seferbekov {Selim S. Seferbekov Dblpcccxbihi}; Arup Datta {Arup Datta Dblpcigxajbb}; Md. Saiful Islam {Md. Saiful Islam Dblpaexdfhc}; Md. Ruhul Amin {Md. Ruhul Amin Dblpcjxefdi}
+Unravelling the Effect of Image Distortions for Biased Prediction of Pre-trained Face Recognition Models | Puspita Majumdar {Puspita Majumdar Dblpcdaxccdf}; Surbhi Mittal {Surbhi Mittal Dblpchcxffdb}; Richa Singh {Richa Singh Dblphfxdfbc}; Mayank Vatsa {Mayank Vatsa Dblpfixdcd}
+Toward Affective XAI: Facial Affect Analysis for Understanding Explainable Human-AI Interactions | Luke Guerdan {Luke Guerdan Dblpcebxdgbb}; Alex Raymond {Alex Raymond Dblpcfexcafa}; Hatice Gunes {Hatice Gunes Dblpdixbhed}
+Bridging the gap between debiasing and privacy for deep learning | Carlo Alberto Barbano {Carlo Alberto Barbano Dblpcgcxgejf}; Enzo Tartaglione {Enzo Tartaglione Dblpbhaxabbf}; Marco Grangetto {Marco Grangetto Dblphhxcafi}

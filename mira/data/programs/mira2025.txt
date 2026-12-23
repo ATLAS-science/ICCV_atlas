@@ -1,0 +1,9 @@
+# MIRA 2025, held with ICCV 2025
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2025_workshops/MIRA (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Task-Driven Neural Adaptive Gain Control: 16-bit-to-8-bit Thermal Tone Mapping for Superior Object Detection | Hossein Javidnia {Hossein Javidnia Dblpbfjxicig}
+Towards a Generalizable Fusion Architecture for Multimodal Object Detection | Jad Berjawi {Jad Berjawi Dblpecaxcfaj}; Yoann Dupas {Yoann Dupas Dblpdijxdjcf}; Christophe Cérin {Christophe Cérin Dblpajxbcbj}
+TY-RIST: Tactical YOLO Tricks for Real-Time Infrared Small Target Detection | Abdulkarim Atrash {Abdulkarim Atrash Dblpebixbegf}; Seyda Ertekin {Seyda Ertekin Dblpfaxdiif}; Ömür Ugur {Ömür Ugur Dblpbfaxajhi}; Omar Moured {Omar Moured Dblpcibxhchf}; Yufan Chen {Yufan Chen Dblpjexicdbyb}; Jiaming Zhang {Jiaming Zhang Dblpibxbaabayb}
+Would SWIR Modality Help for Detection and Segmentation in Harsh Weather Conditions? An Experimental Study | Rohan Mehra {Rohan Mehra Dblpecixihdc}; Alexandre Riffard {Alexandre Riffard Dblpecixigie}; Mathieu Labussière {Mathieu Labussière Dblpccixghcc}; Pierre Duthon {Pierre Duthon Dblpcccxbfhg}; Romuald Aufrère {Romuald Aufrère Dblpadxbgfd}
+IVIFormer: Illumination-Aware Infrared-Visible Image Fusion via Adaptive Domain-Switching Cross Attention | Incheol Park {Incheol Park Dblpfbxbafgg}; Youngwan Jin {Youngwan Jin Dblpdiixabda}; Yagiz Nalçakan {Yagiz Nalçakan Dblpcdfxicie}; Hyeongjin Ju {Hyeongjin Ju Dblpdiixbebi}; Sanghyeop Yeo {Sanghyeop Yeo Dblpeafxdheg}; Shiho Kim {Shiho Kim Dblpiexgd}

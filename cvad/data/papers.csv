@@ -1,0 +1,6 @@
+edition,year,kind,title,people,session,track,programme
+1,2013,paper,Making Bertha See,Uwe Franke; David Pfeiffer; Clemens Rabe; Carsten Knöppel; Markus Enzweiler; Fridtjof Stein; Ralf G. Herrtwich,,,cvad2013.txt
+1,2013,paper,Visual Odometry by Multi-frame Feature Integration,Hernán Badino; Akihiro Yamamoto; Takeo Kanade,,,cvad2013.txt
+1,2013,paper,Integrated Pedestrian and Direction Classification Using a Random Decision Forest,Junli Tao; Reinhard Klette,,,cvad2013.txt
+1,2013,paper,Priors for Stereo Vision under Adverse Weather Conditions,Stefan Gehrig; Maxim Reznitskii; Nicolai Schneider; Uwe Franke; Joachim Weickert,,,cvad2013.txt
+1,2013,paper,Spatio-temporal Good Features to Track,Christoph Feichtenhofer; Axel Pinz,,,cvad2013.txt

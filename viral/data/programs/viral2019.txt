@@ -1,0 +1,7 @@
+# ViRaL 2019, held with ICCV 2019
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2019_workshops/ICCV2019_ViRaL (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Unsupervised Teacher-Student Model for Large-Scale Video Retrieval | Dong Liang {Dong Liang Dblpcdxbba}; Lanfen Lin {Lanfen Lin Dblpbdxddbf}; Rui Wang {Rui Wang Dblpagxccjd}; Jie Shao {Jie Shao Dblpacxfbdjyg}; Changhu Wang {Changhu Wang Dblpdaxddjd}; Yen-Wei Chen {Yen-Wei Chen Dblpffxbaaiyb}
+Fusion of Multimodal Embeddings for Ad-Hoc Video Search | Danny Francis {Danny Francis Dblpcacxhfac}; Phuong Anh Nguyen {Phuong Anh Nguyen Dblpjbxjfagyc}; Benoit Huet {Benoit Huet Dblphxbenoithuet}; Chong-Wah Ngo {Chong-Wah Ngo Dblpdaxecgf}
+Instance-Based Video Search via Multi-Task Retrieval and Re-Ranking | Zhicheng Zhao {Zhicheng Zhao Dblpffxhfehyb}; Guanyu Chen {Guanyu Chen Dblpbjcxhgbj}; Chong Chen {Chong Chen Dblpgdxhbd}; Xinyu Li {Xinyu Li Dblpiixcdfj}; Xuanlu Xiang {Xuanlu Xiang Dblpcchxhcci}; Yanyun Zhao {Yanyun Zhao Dblpbcxhfeh}; Fei Su {Fei Su Dblpgaxdaagyb}

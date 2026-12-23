@@ -1,0 +1,36 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:curzio-basso-dblpcjxbigc, dblp: "29/1862"}
+  - {id: name:david-b-cooper-dblpdhxbaif, dblp: "37/1085"}
+  - {id: name:feng-han-dblpfixcabcyb, dblp: "58/2012-1"}
+  - {id: name:frank-dellaert-dblpdxfrankdellaert, dblp: "d/FrankDellaert"}
+  - {id: name:gareth-loy-dblpcexgagf, dblp: "24/6065"}
+  - {id: name:jana-kosecka-dblpjxjanakosecka, dblp: "j/JanaKosecka"}
+  - {id: name:jean-philippe-tarel-dblpchxedga, dblp: "27/4360"}
+  - {id: name:joachim-bauer-dblpgjxbjcd, dblp: "69/1923"}
+  - {id: name:josephine-sullivan-dblpdcxdghb, dblp: "32/3671"}
+  - {id: name:kongbin-kang-dblpfhxccef, dblp: "57/2245"}
+  - {id: name:konrad-schindler-dblphdxeii, dblp: "73/488"}
+  - {id: name:kun-huang-dblpbaxebfbyb, dblp: "10/4151-1"}
+  - {id: name:michael-kaess-dblpcgxgadg, dblp: "26/6036"}
+  - {id: name:pascal-fua-dblpfxpfua, dblp: "f/PFua"}
+  - {id: name:ramakant-nevatia-dblpnxramakantnevatia, dblp: "n/RamakantNevatia"}
+  - {id: name:slobodan-ilic-dblphgxca, dblp: "76/20"}
+  - {id: name:song-chun-zhu-dblpbaxbadbd, dblp: "10/10313"}
+  - {id: name:stefan-carlsson-dblpbhxhaj, dblp: "17/709"}
+  - {id: name:sung-chun-lee-dblpadxbbjj, dblp: "03/1199"}
+  - {id: name:thomas-vetter-dblpdixfhbi, dblp: "38/5718"}
+  - {id: name:volker-blanz-dblpbxvolkerblanz, dblp: "b/VolkerBlanz"}
+  - {id: name:wei-hong-dblpicxfjbiyd, dblp: "82/5918-3"}
+  - {id: name:wei-zhang-dblpbaxeggbybi, dblp: "10/4661-18"}
+  - {id: name:yi-ma-dblpgjxbbbcyb, dblp: "69/1112-1"}

@@ -1,0 +1,7 @@
+edition,year,kind,title,people,session,track,programme
+1,2013,paper,Iterative Action and Pose Recognition Using Global-and-Pose Features and Action-Specific Models,Norimichi Ukita,,,haci2013.txt
+1,2013,paper,A Multi-scale Approach to Gesture Detection and Recognition,Natalia Neverova; Christian Wolf; Giulio Paci; Giacomo Sommavilla; Graham W. Taylor; Florian Nebout,,,haci2013.txt
+1,2013,paper,Context-Sensitive Conditional Ordinal Random Fields for Facial Action Intensity Estimation,Ognjen Rudovic; Vladimir Pavlovic; Maja Pantic,,,haci2013.txt
+1,2013,paper,Temporal Poselets for Collective Activity Detection and Recognition,Moin Nabi; Alessio Del Bue; Vittorio Murino,,,haci2013.txt
+1,2013,paper,Spatio-temporal Human-Object Interactions for Action Recognition in Videos,Victor Escorcia; Juan Carlos Niebles,,,haci2013.txt
+1,2013,paper,Less Is More: Video Trimming for Action Recognition,Borislav Antic; Timo Milbich; Björn Ommer,,,haci2013.txt

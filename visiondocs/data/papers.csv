@@ -1,0 +1,17 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Text Image Generation for Low-Resource Languages with Dual Translation Learning,Chihiro Noguchi; Shun Fukuda; Shoichiro Mihara; Masao Yamanaka,,,visiondocs2025.txt
+1,2025,paper,TAP-VL: Text Layout Aware Pretraining for Enriched Vision-Language Models,Jonathan Fhima; Elad Ben-Avraham; Oren Nuriel; Yair Kittenplon; Roy Ganz; Aviad Aberdam; Ron Litman,,,visiondocs2025.txt
+1,2025,paper,Structure-Aware Contrastive Learning for Diagram Understanding of Multimodal Models,Hiroshi Sasaki,,,visiondocs2025.txt
+1,2025,paper,Quo Vadis Handwritten Text Generation for Handwritten Text Recognition?,Vittorio Pippi; Konstantina Nikolaidou; Silvia Cascianelli; George Retsinas; Giorgos Sfikas; Rita Cucchiara; Marcus Liwicki,,,visiondocs2025.txt
+1,2025,paper,Describe Anything Model for Visual Question Answering on Text-Rich Images,Yen-Linh Vu; Dinh-Thang Duong; Truong-Binh Duong; Anh-Khoi Nguyen; Thanh-Huy Nguyen; Le Thien Phuc Nguyen; Jianhua Xing; Xingjian Li; Tianyang Wang; Ulas Bagci; Min Xu,,,visiondocs2025.txt
+1,2025,paper,ZOD: Zero-Shot and Out-of-Distribution Detection Dataset for Document Images,Talha Uddin Sheikh; Sankalp Sinha; Shino Sam; Didier Stricker; Muhammad Zeshan Afzal,,,visiondocs2025.txt
+1,2025,paper,CoSMo: A Multimodal Transformer for Page Stream Segmentation in Comic Books,Marc Serra Ortega; Emanuele Vivoli; Artemis Llabrés; Dimosthenis Karatzas,,,visiondocs2025.txt
+1,2025,paper,Scanned Documents Forensics: Detecting Inserted Characters Through Noise and Chromatic Artifacts,Marina Gardella; Julieta Umpierrez; Antoine Tadros; Seginus Mowlavi; Natalia Bottaioli; Diego Belzarena; Gabriele Facciolo; Roy Y. He; Jean-Michel Morel; Rafael Grompone von Gioi,,,visiondocs2025.txt
+1,2025,paper,PRISM: Pruning for Rank-adaptive Interpretable Segmentation Model with Application to Historical Document Multiband Images,Kilian Declercq; Abderrahmane Rahiche; Mohamed Cheriet,,,visiondocs2025.txt
+1,2025,paper,DocSemi: Efficient Document Layout Analysis with Guided Queries,Tahira Shehzadi; Ifza; Didier Stricker; Muhammad Zeshan Afzal,,,visiondocs2025.txt
+1,2025,paper,DIVE-Doc: Downscaling Foundational Image Visual Encoder into Hierarchical Architecture for DocVQA,Rayane Bencharef; Abderrahmane Rahiche; Mohamed Cheriet,,,visiondocs2025.txt
+1,2025,paper,CTC Transcription Alignment of the Bullinger Letters: Automatic Improvement of Annotation Quality,Marco Peer; Anna Scius-Bertrand; Andreas Fischer,,,visiondocs2025.txt
+1,2025,paper,Deep Learning-Based Intrusion Detection Systems for Phishing Email Detection: A Short Survey,Axel De Nardin; Silvia Zottin; Claudio Piciarelli; Gian Luca Foresti,,,visiondocs2025.txt
+1,2025,paper,Improved Information Extraction by Leveraging Multi-Hypothesis OCR at Inference Time,Arthur Hemmer; Nicola Bartolo; Mickaël Coustaty; Jean-Marc Ogier,,,visiondocs2025.txt
+1,2025,paper,"A Survey on Reading Order, Table of Contents, and Structure Extraction in Document Analysis",Simone Giovannini; Simone Marinai,,,visiondocs2025.txt
+1,2025,paper,ChemMiner: A Large Language Model Agent System for Chemical Literature Data Mining,Kexin Chen; Yuyang Du; Junyou Li; Hanqun Cao; Menghao Guo; Xilin Dang; Lanqing Li; Jiezhong Qiu; Guangyong Chen; Pheng-Ann Heng,,,visiondocs2025.txt

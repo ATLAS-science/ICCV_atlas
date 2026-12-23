@@ -1,0 +1,23 @@
+# Settings of the VOEC atlas. It has no repository of its own: it lives in
+# the folder voec/ of the ICCV atlas, and its page is docs/voec/
+# (build: ATLAS_SUB=voec). Made by tools/import_workshops.py.
+id: voec
+short: "VOEC"
+name: "IEEE International Workshop on Video-Oriented Object and Event Classification"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ICCV_atlas
+site: https://atlas-science.github.io/ICCV_atlas/voec/
+intro: >-
+  Every circle is a person who gave a paper at VOEC, the IEEE International Workshop on Video-Oriented Object and Event Classification.
+  It is about recognizing objects and events in video.
+  It was held together with ICCV, the IEEE/CVF International Conference on Computer Vision (2009), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes (sessions, session chairs, invited talks) of the workshops.
+talks_note: >-
+  Demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

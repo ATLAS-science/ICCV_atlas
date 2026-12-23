@@ -1,0 +1,9 @@
+# RePSS 2021, held with ICCV 2021
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2021_workshops/RePSS (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+An End-to-end Efficient Framework for Remote Physiological Signal Sensing | Chengyang Hu {Chengyang Hu Dblpdahxjbjf}; Ke-Yue Zhang {Ke-Yue Zhang Dblpchcxjcec}; Taiping Yao {Taiping Yao Dblpccgxgfbi}; Shouhong Ding {Shouhong Ding Dblpbbjxghdf}; Jilin Li {Jilin Li Dblpegxdaac}; Feiyue Huang {Feiyue Huang Dblpfdxfca}; Lizhuang Ma {Lizhuang Ma Dblpbaxejfa}
+MANet: a Motion-Driven Attention Network for Detecting the Pulse from a Facial Video with Drastic Motions | Xuenan Liu {Xuenan Liu Dblpcfexicah}; Xuezhi Yang {Xuezhi Yang Dblpdcxcaf}; Ziyan Meng {Ziyan Meng Dblpdahxijfj}; Ye Wang {Ye Wang Dblpeexgcjc}; Jie Zhang {Jie Zhang Dblpiexgiij}; Alexander Wong {Alexander Wong Dblpfcxeeab}
+Weakly Supervised rPPG Estimation for Respiratory Rate Estimation | Jingda Du {Jingda Du Dblpcgbxcgai}; Si-Qi Liu {Si-Qi Liu Dblpgaxjdgayd}; Bochao Zhang {Bochao Zhang Dblpagxjfad}; Pong C. Yuen {Pong C. Yuen Dblpyxpongchiyuen}
+Time Lab's approach to the Challenge on Computer Vision for Remote Physiological Measurement | Yuhang Dong {Yuhang Dong Dblpbhixjjad}; Gongping Yang {Gongping Yang Dblpicxfabc}; Yilong Yin {Yilong Yin Dblpjexefi}
+The 2nd Challenge on Remote Physiological Signal Sensing (RePSS) | Xiaobai Li {Xiaobai Li Dblpijxgai}; Haomiao Sun {Haomiao Sun Dblpdadxefab}; Zhaodong Sun {Zhaodong Sun Dblpchhxjhcd}; Hu Han {Hu Han Dblpadxgefbyb}; Antitza Dantcheva {Antitza Dantcheva Dblpbdxcjig}; Shiguang Shan {Shiguang Shan Dblpsxshiguangshan}; Guoying Zhao {Guoying Zhao Dblpdfxibe}

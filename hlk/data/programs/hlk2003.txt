@@ -1,0 +1,13 @@
+# HLK 2003, held with ICCV 2003
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Regularized 3D Morphable Models | Curzio Basso {Curzio Basso Dblpcjxbigc}; Thomas Vetter {Thomas Vetter Dblpdixfhbi}; Volker Blanz {Volker Blanz Dblpbxvolkerblanz}
+Bayesian Reconstruction of 3D Shapes and Scenes From A Single Image | Feng Han {Feng Han Dblpfixcabcyb}; Song Chun Zhu {Song Chun Zhu Dblpbaxbadbd}
+Symmetry-Based Photo Editing | Kun Huang {Kun Huang Dblpbaxebfbyb}; Wei Hong {Wei Hong Dblpicxfjbiyd}; Yi Ma {Yi Ma Dblpgjxbbbcyb}
+Generic Deformable Implicit Mesh Models for Automated Reconstruction | Slobodan Ilic {Slobodan Ilic Dblphgxca}; Pascal Fua {Pascal Fua Dblpfxpfua}
+Reconstruction of Objects with Jagged Edges through Rao-Blackwellized Fitting of Piecewise Smooth Subdivision Curves | Michael Kaess {Michael Kaess Dblpcgxgadg}; Frank Dellaert {Frank Dellaert Dblpdxfrankdellaert}
+A Unified Linear Fitting Approach for Singular and Non-Singular 3D Quadrics from Occluding Contours | Kongbin Kang {Kongbin Kang Dblpfhxccef}; Jean-Philippe Tarel {Jean-Philippe Tarel Dblpchxedga}; David B. Cooper {David B. Cooper Dblpdhxbaif}
+Interactive 3D Building Modeling Using a Hierarchical Representation | Sung Chun Lee {Sung Chun Lee Dblpadxbbjj}; Ramakant Nevatia {Ramakant Nevatia Dblpnxramakantnevatia}
+Pose-Based Clustering in Action Sequences | Gareth Loy {Gareth Loy Dblpcexgagf}; Josephine Sullivan {Josephine Sullivan Dblpdcxdghb}; Stefan Carlsson {Stefan Carlsson Dblpbhxhaj}
+A Model-Based Method For Building Reconstruction | Konrad Schindler {Konrad Schindler Dblphdxeii}; Joachim Bauer {Joachim Bauer Dblpgjxbjcd}
+Extraction, matching and pose recovery based on dominant rectangular structures | Wei Zhang {Wei Zhang Dblpbaxeggbybi}; Jana Kosecká {Jana Kosecká Dblpjxjanakosecka}

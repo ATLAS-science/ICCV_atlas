@@ -1,0 +1,4 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,paper,Local Geometry Inclusive Global Shape Representation,Somenath Das; Suchendra M. Bhandarkar,,,ibmad2017.txt
+1,2017,paper,Reliable Isometric Point Correspondence from Depth,Emel Küpçü; Yucel Yemez,,,ibmad2017.txt
+1,2017,paper,Real-Time Hand Tracking Under Occlusion from an Egocentric RGB-D Sensor,Franziska Mueller; Dushyant Mehta; Oleksandr Sotnychenko; Srinath Sridhar; Dan Casas; Christian Theobalt,,,ibmad2017.txt

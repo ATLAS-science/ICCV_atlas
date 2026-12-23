@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2011,paper,Efficient edge-preserving stereo matching,Cevahir Cigla; A. Aydin Alatan,,,ldrmc2011.txt
+1,2011,paper,An asymmetric real-time dense visual localisation and mapping system,Andrew I. Comport; Maxime Meilland; Patrick Rives,,,ldrmc2011.txt
+1,2011,paper,Real-time global prediction for temporally stable stereo,Martin Dobias; Radim Sára,,,ldrmc2011.txt
+1,2011,paper,Online 3D reconstruction using convex optimization,Gottfried Graber; Thomas Pock; Horst Bischof,,,ldrmc2011.txt
+1,2011,paper,Recursive Live Dense Reconstruction: Some comments on established and imaginable new approaches,Rudolf Mester,,,ldrmc2011.txt
+1,2011,paper,GEA optimization for live structureless motion estimation,Antonio L. Rodríguez; Pedro E. López-de-Teruel; Alberto Ruiz,,,ldrmc2011.txt
+1,2011,paper,Real-time visual odometry from dense RGB-D images,Frank Steinbrücker; Jürgen Sturm; Daniel Cremers,,,ldrmc2011.txt
+1,2011,paper,Surface reconstruction for RGB-D data using real-time depth propagation,Karthik Mahesh Varadarajan; Markus Vincze,,,ldrmc2011.txt
+1,2011,paper,Real-time structure and motion recovery from two views of a multiplanar scene,Javier-Flavio Vigueras Gomez; Stan Sclaroff,,,ldrmc2011.txt
+1,2011,paper,"Live 3D shape reconstruction, recognition and registration",Carlos Hernández; Frank Perbet; Minh-Tri Pham; George Vogiatzis; Oliver J. Woodford; Atsuto Maki; Björn Stenger; Roberto Cipolla,,,ldrmc2011.txt
