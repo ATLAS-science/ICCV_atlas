@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Demographic Differentials in Face Image Quality: Evaluation and Comparison on Real and Synthetic Data,André Dörsch; Johannes Merkle; Benjamin Tams; G. Gutierrez Alvarez; Peter Munch; Christoph Busch; Christian Rathgeb,,,cv4biom2025.txt
+1,2025,paper,Intrinsically-Interpretable Siamese Networks for Identity Recognition,Marco A. Rocha; Jaime S. Cardoso; Helena Montenegro,,,cv4biom2025.txt
+1,2025,paper,Evaluation of Human Visual Privacy Protection: A Three-Dimensional Framework and Benchmark Dataset,Sara Abdulaziz; Giacomo D'Amicantonio; Egor Bondarev,,,cv4biom2025.txt
+1,2025,paper,TAIGen: Training-Free Adversarial Image Generation via Diffusion Models,Susim Mukul Roy; Anubhooti Jain; Mayank Vatsa; Richa Singh,,,cv4biom2025.txt
+1,2025,paper,NegFaceDiff: The Power of Negative Context in Identity-Conditioned Diffusion for Synthetic Face Generation,Eduarda Caldeira; Naser Damer; Fadi Boutros,,,cv4biom2025.txt
+1,2025,paper,"Now You See Me, Now You Don't: A Unified Framework for Expression Consistent Anonymization in Talking Head Videos",Anil Egin; Andrea Tangherloni; Antitza Dantcheva,,,cv4biom2025.txt
+1,2025,paper,ViT-FIQA: Assessing Face Image Quality using Vision Transformers,Andrea Atzori; Fadi Boutros; Naser Damer,,,cv4biom2025.txt
+1,2025,paper,Are You in or Out (of Gallery)? Wisdom from the Same-Identity Crowd,Aman Bhatta; Maria Dhakal; Michael C. King; Kevin W. Bowyer,,,cv4biom2025.txt
+1,2025,paper,On Adversarial Robustness of Face Presentation Attack Detection Algorithms,Akshay Agarwal; Mayank Vatsa; Richa Singh,,,cv4biom2025.txt

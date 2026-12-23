@@ -1,0 +1,22 @@
+edition,year,kind,title,people,session,track,programme
+1,1999,paper,An Experimental Comparison of Stereo Algorithms,Richard Szeliski; Ramin Zabih,,,visalg1999.txt
+1,1999,paper,A General Method for Feature Matching and Model Extraction,Clark F. Olson,,,visalg1999.txt
+1,1999,paper,Characterizing the Performance of Multiple-Image Point-Correspondence Algorithms Using Self-Consistency,Yvan G. Leclerc; Quang-Tuan Luong; Pascal Fua,,,visalg1999.txt
+1,1999,paper,A Sampling Algorithm for Tracking Multiple Objects,Hai Tao; Harpreet S. Sawhney; Rakesh Kumar,,,visalg1999.txt
+1,1999,paper,Real-Time Tracking of Complex Structures for Visual Servoing,Tom Drummond; Roberto Cipolla,,,visalg1999.txt
+1,1999,paper,Direct Recovery of Planar-Parallax from Multiple Frames,Michal Irani; P. Anandan; Meir Cohen,,,visalg1999.txt
+1,1999,paper,Generalized Voxel Coloring,W. Bruce Culbertson; Thomas Malzbender; Gregory G. Slabaugh,,,visalg1999.txt
+1,1999,paper,Projective Reconstruction from N Views Having One View in Common,Martin Urban; Tomás Pajdla; Václav Hlavác,,,visalg1999.txt
+1,1999,paper,Point- and Line-Based Parameterized Image Varieties for Image-Based Rendering,Yakup Genc; Jean Ponce,,,visalg1999.txt
+1,1999,paper,Recovery of Circular Motion from Profiles of Surfaces,Paulo R. S. Mendonça; Kwan-Yee Kenneth Wong; Roberto Cipolla,,,visalg1999.txt
+1,1999,paper,"Optimization Criteria, Sensitivity and Robustness of Motion and Structure Estimation",Jana Kosecka; Yi Ma; Shankar Sastry,,,visalg1999.txt
+1,1999,paper,Gauge Independence in Optimization Algorithms for 3D Vision,Philip F. McLauchlan,,,visalg1999.txt
+1,1999,paper,Uncertainty Modeling for Optimal Structure from Motion,Daniel D. Morris; Ken-ichi Kanatani; Takeo Kanade,,,visalg1999.txt
+1,1999,paper,Error Characterization of the Factorization Approach to Shape and Motion Recovery,Zhaohui Sun; Visvanathan Ramesh; A. Murat Tekalp,,,visalg1999.txt
+1,1999,paper,Bootstrapping Errors-in-Variables Models,Bogdan Matei; Peter Meer,,,visalg1999.txt
+1,1999,paper,Annotation of Video by Alignment to Reference Imagery,Keith J. Hanna; Harpreet S. Sawhney; Rakesh Kumar; Yanlin Guo; Supun Samarasekera,,,visalg1999.txt
+1,1999,paper,Computer-Vision for the Post-production World: Facts and Challenges through the REALViZ Experience,Luc Robert,,,visalg1999.txt
+1,1999,paper,About Direct Methods,Michal Irani; P. Anandan,,,visalg1999.txt
+1,1999,paper,Feature Based Methods for Structure and Motion Estimation,Philip H. S. Torr; Andrew Zisserman,,,visalg1999.txt
+1,1999,paper,Bundle Adjustment - A Modern Synthesis,Bill Triggs; Philip F. McLauchlan; Richard I. Hartley; Andrew W. Fitzgibbon,,,visalg1999.txt
+1,1999,paper,Summary of the Panel Session,P. Anandan; Olivier D. Faugeras; Richard I. Hartley; Jitendra Malik; Joseph L. Mundy,,,visalg1999.txt

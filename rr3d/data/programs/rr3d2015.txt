@@ -1,0 +1,9 @@
+# 3dRR 2015, held with ICCV 2015
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2015_workshops/ICCV2015_W22 (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+3-D Volumetric Shape Abstraction from a Single 2-D Image | Pablo Sala {Pablo Sala Dblpcdxihec}; Sven J. Dickinson {Sven J. Dickinson Dblpdxsvenjdickinson}
+Building the View Graph of a Category by Exploiting Image Realism | Attila Szabó {Attila Szabó Dblpchxheea}; Andrea Vedaldi {Andrea Vedaldi Dblpjjxcicf}; Paolo Favaro {Paolo Favaro Dblpacxebgc}
+Dense Rigid Reconstruction from Unstructured Discontinuous Video | Karel Lebeda {Karel Lebeda Dblpbcixhihd}; Simon Hadfield {Simon Hadfield Dblpddxbahhb}; Richard Bowden {Richard Bowden Dblpbxrichardbowden}
+Reconstruction of Articulated Objects from a Moving Camera | Kaan Yücer {Kaan Yücer Dblpbccxeiai}; Oliver Wang {Oliver Wang Dblpghxfjde}; Alexander Sorkine-Hornung {Alexander Sorkine-Hornung Dblpegxebec}; Olga Sorkine-Hornung {Olga Sorkine-Hornung Dblpsxolgasorkine}
+Geodesic Convolutional Neural Networks on Riemannian Manifolds | Jonathan Masci {Jonathan Masci Dblpefxjccc}; Davide Boscaini {Davide Boscaini Dblpbcjxggcd}; Michael M. Bronstein {Michael M. Bronstein Dblpahxcggi}; Pierre Vandergheynst {Pierre Vandergheynst Dblpbgxdff}

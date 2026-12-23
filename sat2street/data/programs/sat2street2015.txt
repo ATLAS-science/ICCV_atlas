@@ -1,0 +1,6 @@
+# Satellite to Street 2015, held with ICCV 2015
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2015_workshops/ICCV2015_W28 (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Single Frame Based Video Geo-Localisation Using Structure Projection | Christoph Bodensteiner {Christoph Bodensteiner Dblpahxbcgb}; Sebastian Bullinger {Sebastian Bullinger Dblpbjhxjhce}; Simon Lemaire {Simon Lemaire Dblpbfaxdabf}; Michael Arens {Michael Arens Dblpgjxfdjb}
+Semantic Cross-View Matching | Francesco Castaldo {Francesco Castaldo Dblpbddxjead}; Amir Zamir {Amir Zamir Dblphgxigba}; Roland Angst {Roland Angst Dblpgexgcia}; Francesco Palmieri {Francesco Palmieri Dblpigxcfaiyb}; Silvio Savarese {Silvio Savarese Dblpfaxdfhi}

@@ -1,0 +1,44 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:abu-md-niamul-taufique-dblpcfhxjghc, dblp: "257/9672"}
+  - {id: name:andreas-e-savakis-dblpgexebgj, dblp: "64/4169"}
+  - {id: name:andrew-r-buck-dblpggxifgj, dblp: "66/8569"}
+  - {id: name:brendan-alvey-dblpbhhxiihj, dblp: "177/8879"}
+  - {id: name:christian-lusardi-dblpdahxjahd, dblp: "307/9073"}
+  - {id: name:deniz-kavzak-ufuktepe-dblpchhxggaf, dblp: "277/6605"}
+  - {id: name:derek-jacoby-dblphdxhbgb, dblp: "73/7161"}
+  - {id: name:derek-t-anderson-dblpgexedjb, dblp: "64/4391"}
+  - {id: name:ekincan-ufuktepe-dblpbhexifef, dblp: "174/8545"}
+  - {id: name:grant-j-scott-dblpgjxfhb, dblp: "69/571"}
+  - {id: name:hadi-aliakbarpour-dblpcjxibce, dblp: "29/8124"}
+  - {id: name:jaired-collins-dblpcbbxecec, dblp: "211/4242"}
+  - {id: name:james-m-keller-dblpbjxgbgc, dblp: "19/6162"}
+  - {id: name:joshua-fraser-dblpeaxbbcbh, dblp: "40/11217"}
+  - {id: name:kannappan-palaniappan-dblpcbxhaa, dblp: "21/700"}
+  - {id: name:khurram-shafique-dblpffxeaa, dblp: "55/400"}
+  - {id: name:lars-sommer-dblpbiaxdgfj, dblp: "180/3659"}
+  - {id: name:maoxu-li-dblpdahxjajd, dblp: "307/9093"}
+  - {id: name:marc-antoine-drouin-dblpcixbdfj, dblp: "28/1359"}
+  - {id: name:matthew-deardorff-dblpcgjxjjje, dblp: "269/9994"}
+  - {id: name:matthew-plaudis-dblpchhxcida, dblp: "277/2830"}
+  - {id: name:md-shahid-dblpdahxigcj, dblp: "307/8629"}
+  - {id: name:michael-teutsch-dblpijxbaddh, dblp: "89/10337"}
+  - {id: name:muhammad-azam-dblpebxecab, dblp: "41/4201"}
+  - {id: name:steve-suddarth-dblpbjixjecf, dblp: "198/9425"}
+  - {id: name:sumohana-s-channappayya-dblpejxjae, dblp: "49/904"}
+  - {id: name:timothy-krock-dblpdahxifbj, dblp: "307/8519"}
+  - {id: name:tristan-brodeur-dblpcehxgeed, dblp: "247/6443"}
+  - {id: name:wolfgang-kruger-dblpjexifd, dblp: "94/853"}
+  - {id: name:yuxiang-zhao-dblpbibxcegh, dblp: "181/2467"}
+  - {id: name:yvonne-coady-dblpcxyvonnecoady, dblp: "c/YvonneCoady"}
+  - {id: name:zeeshan-rasheed-dblpfaxgfibyc, dblp: "50/6581-2"}

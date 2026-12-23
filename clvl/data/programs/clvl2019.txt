@@ -1,0 +1,7 @@
+# CLVL 2019, held with ICCV 2019
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2019_workshops/ICCV2019_CLVL (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Are we Asking the Right Questions in MovieQA? | Bhavan Jasani {Bhavan Jasani Dblpbgbxdebb}; Rohit Girdhar {Rohit Girdhar Dblpbgbxcgdb}; Deva Ramanan {Deva Ramanan Dblpejxeii}
+SUN-Spot: An RGB-D Dataset With Spatial Referring Expressions | Cecilia Mauceri {Cecilia Mauceri Dblpbgaxhjfd}; Martha Palmer {Martha Palmer Dblppxmarthastonepalmer}; Christoffer Heckman {Christoffer Heckman Dblpbhaxifgi}
+Evaluating Text-to-Image Matching using Binary Image Selection (BISON) | Hexiang Hu {Hexiang Hu Dblpbhcxbbja}; Ishan Misra {Ishan Misra Dblpbcxbajfe}; Laurens van der Maaten {Laurens van der Maaten Dblpfdxcgfa}

@@ -1,0 +1,19 @@
+# 3DRW 2019, held with ICCV 2019
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2019_workshops/ICCV2019_3DRW (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Towards Dense 3D Reconstruction for Mixed Reality in Healthcare: Classical Multi-View Stereo vs Deep Learning | Kristina Prokopetc {Kristina Prokopetc Dblpbgexahac}; Romain Dupont {Romain Dupont Dblpifxfbfj}
+CNN-Based Cost Volume Analysis as Confidence Measure for Dense Matching | Max Mehltretter {Max Mehltretter Dblpbggxfhhh}; Christian Heipke {Christian Heipke Dblpahxbbfj}
+Silhouette-Assisted 3D Object Instance Reconstruction from a Cluttered Scene | Lin Li {Lin Li Dblphdxccfc}; Salman H. Khan {Salman H. Khan Dblpdcxbbfdfyb}; Nick Barnes {Nick Barnes Dblpebxcjae}
+Learned Semantic Multi-Sensor Depth Map Fusion | Denys Rozumnyi {Denys Rozumnyi Dblpbjaxhdeg}; Ian Cherabier {Ian Cherabier Dblpbjcxaaab}; Marc Pollefeys {Marc Pollefeys Dblppxmarcpollefeys}; Martin R. Oswald {Martin R. Oswald Dblpdhxhchc}
+Landmark-Guided Deformation Transfer of Template Facial Expressions for Automatic Generation of Avatar Blendshapes | Hayato Onizuka {Hayato Onizuka Dblpcfcxhffi}; Diego Thomas {Diego Thomas Dblpiexjeeh}; Hideaki Uchiyama {Hideaki Uchiyama Dblpbexbcbc}; Rin-Ichiro Taniguchi {Rin-Ichiro Taniguchi Dblpbexbdad}
+SharpNet: Fast and Accurate Recovery of Occluding Contours in Monocular Depth Estimation | Michaël Ramamonjisoa {Michaël Ramamonjisoa Dblpcebxgjfi}; Vincent Lepetit {Vincent Lepetit Dblpiaxfffg}
+A Direct Least-Squares Solution to Multi-View Absolute and Relative Pose from 2D-3D Perspective Line Pairs | Hichem Abdellali {Hichem Abdellali Dblpcdexecge}; Robert Frohlich {Robert Frohlich Dblpbfhxacjg}; Zoltan Kato {Zoltan Kato Dblpkxzkato}
+Counterfactual Depth from a Single RGB Image | Theerasit Issaranon {Theerasit Issaranon Dblpbjcxbfaa}; Chuhang Zou {Chuhang Zou Dblpbdixbjch}; David A. Forsyth {David A. Forsyth Dblpfxdavidaforsyth}
+Leveraging Vision Reconstruction Pipelines for Satellite Imagery | Kai Zhang {Kai Zhang Dblpffxjfhyef}; Noah Snavely {Noah Snavely Dblpddxegdg}; Jin Sun {Jin Sun Dblpjdxbfcaybb}
+3D Shape Reconstruction of Plant Roots in a Cylindrical Tank From Multiview Images | Takeshi Masuda {Takeshi Masuda Dblpjgxcbbdyb}
+Learning Dense Wide Baseline Stereo Matching for People | Akin Caliskan {Akin Caliskan Dblpbijxdjbg}; Armin Mustafa {Armin Mustafa Dblpedxbabgj}; Evren Imre {Evren Imre Dblpeaxbg}; Adrian Hilton {Adrian Hilton Dblpgdxde}
+FullFusion: A Framework for Semantic Reconstruction of Dynamic Scenes | Mihai Bujanca {Mihai Bujanca Dblpcegxhjhg}; Mikel Luján {Mikel Luján Dblpdcxdbac}; Barry Lennox {Barry Lennox Dblphbxccf}
+HumanMeshNet: Polygonal Mesh Recovery of Humans | Abbhinav Venkat {Abbhinav Venkat Dblpccgxehha}; Chaitanya Patel {Chaitanya Patel Dblpcehxfggh}; Yudhik Agrawal {Yudhik Agrawal Dblpcehxfjfi}; Avinash Sharma {Avinash Sharma Dblpaixeibbyb}
+To Bundle Adjust or Not: A Comparison of Relative Geolocation Correction Strategies for Satellite Multi-View Stereo | Roger Marí {Roger Marí Dblpcgaxcibg}; Carlo de Franchis {Carlo de Franchis Dblpbfdxigji}; Enric Meinhardt-Llopis {Enric Meinhardt-Llopis Dblpaexdedf}; Gabriele Facciolo {Gabriele Facciolo Dblpbcxhcch}
+3D Texturing From Multi-Date Satellite Images | Enric Meinhardt-Llopis {Enric Meinhardt-Llopis Dblpaexdedf}; Marie d'Autume {Marie d'Autume Dblpcbhxccfd}

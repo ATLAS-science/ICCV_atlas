@@ -1,0 +1,317 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "manifold",
+  "short": "Manifold Learning",
+  "name": "Workshop on Manifold Learning: From Euclid to Riemann",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ICCV_atlas",
+  "site": "https://atlas-science.github.io/ICCV_atlas/manifold/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2017,
+   "dates": "October 22-29, 2017",
+   "place": "Venice, Italy",
+   "web": "https://openaccess.thecvf.com/ICCV2017_workshops/ICCV2017_W21",
+   "programme": true,
+   "host": "iccv"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:amin-katouzian-dblpdexbadg",
+   "name": "Amin Katouzian",
+   "aliases": [],
+   "dblp": [
+    "34/1036"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anees-kazi-dblpbihxeecg",
+   "name": "Anees Kazi",
+   "aliases": [],
+   "dblp": [
+    "187/4426"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anoop-cherian-dblpeexhhde",
+   "name": "Anoop Cherian",
+   "aliases": [],
+   "dblp": [
+    "44/7734"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fadi-dornaika-dblpidxecia",
+   "name": "Fadi Dornaika",
+   "aliases": [],
+   "dblp": [
+    "83/4280"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mario-sznaier-dblpbexbgig",
+   "name": "Mario Sznaier",
+   "aliases": [],
+   "dblp": [
+    "14/1686"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mengran-gou-dblpbfaxecch",
+   "name": "Mengran Gou",
+   "aliases": [],
+   "dblp": [
+    "150/4227"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nassir-navab-dblpnxnassirnavab",
+   "name": "Nassir Navab",
+   "aliases": [],
+   "dblp": [
+    "n/NassirNavab"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nikolaos-papanikolopoulos-dblppxnikolaospapanikolopoulos",
+   "name": "Nikolaos Papanikolopoulos",
+   "aliases": [],
+   "dblp": [
+    "p/NikolaosPapanikolopoulos"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:octavia-i-camps-dblpgjxgjga",
+   "name": "Octavia I. Camps",
+   "aliases": [],
+   "dblp": [
+    "69/6960"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:panagiotis-stanitsas-dblpbhdxgafd",
+   "name": "Panagiotis Stanitsas",
+   "aliases": [],
+   "dblp": [
+    "173/6053"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pavan-k-turaga-dblpiaxbgic",
+   "name": "Pavan K. Turaga",
+   "aliases": [],
+   "dblp": [
+    "80/1682"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sailesh-conjeti-dblpbbfxfgha",
+   "name": "Sailesh Conjeti",
+   "aliases": [],
+   "dblp": [
+    "115/5670"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:suhas-lohit-dblpbgjxjajh",
+   "name": "Suhas Lohit",
+   "aliases": [],
+   "dblp": [
+    "169/9097"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vassilios-morellas-dblpjaxbhee",
+   "name": "Vassilios Morellas",
+   "aliases": [],
+   "dblp": [
+    "90/1744"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:youssof-el-traboulsi-dblpbdgxihfi",
+   "name": "Youssof El Traboulsi",
+   "aliases": [],
+   "dblp": [
+    "136/8758"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "manifold2017:000",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "moM: Mean of Moments Feature for Person Re-identification",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mengran-gou-dblpbfaxecch",
+     "as_printed": "Mengran Gou"
+    },
+    {
+     "id": "name:octavia-i-camps-dblpgjxgjga",
+     "as_printed": "Octavia I. Camps"
+    },
+    {
+     "id": "name:mario-sznaier-dblpbexbgig",
+     "as_printed": "Mario Sznaier"
+    }
+   ]
+  },
+  {
+   "id": "manifold2017:001",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Clustering Positive Definite Matrices by Learning Information Divergences",
+   "session": "",
+   "people": [
+    {
+     "id": "name:panagiotis-stanitsas-dblpbhdxgafd",
+     "as_printed": "Panagiotis Stanitsas"
+    },
+    {
+     "id": "name:anoop-cherian-dblpeexhhde",
+     "as_printed": "Anoop Cherian"
+    },
+    {
+     "id": "name:vassilios-morellas-dblpjaxbhee",
+     "as_printed": "Vassilios Morellas"
+    },
+    {
+     "id": "name:nikolaos-papanikolopoulos-dblppxnikolaospapanikolopoulos",
+     "as_printed": "Nikolaos Papanikolopoulos"
+    }
+   ]
+  },
+  {
+   "id": "manifold2017:002",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Margin Based Semi-Supervised Elastic Embedding for Face Image Analysis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:fadi-dornaika-dblpidxecia",
+     "as_printed": "Fadi Dornaika"
+    },
+    {
+     "id": "name:youssof-el-traboulsi-dblpbdgxihfi",
+     "as_printed": "Youssof El Traboulsi"
+    }
+   ]
+  },
+  {
+   "id": "manifold2017:003",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Coupled Manifold Learning for Retrieval Across Modalities",
+   "session": "",
+   "people": [
+    {
+     "id": "name:anees-kazi-dblpbihxeecg",
+     "as_printed": "Anees Kazi"
+    },
+    {
+     "id": "name:sailesh-conjeti-dblpbbfxfgha",
+     "as_printed": "Sailesh Conjeti"
+    },
+    {
+     "id": "name:amin-katouzian-dblpdexbadg",
+     "as_printed": "Amin Katouzian"
+    },
+    {
+     "id": "name:nassir-navab-dblpnxnassirnavab",
+     "as_printed": "Nassir Navab"
+    }
+   ]
+  },
+  {
+   "id": "manifold2017:004",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Learning Invariant Riemannian Geometric Representations Using Deep Nets",
+   "session": "",
+   "people": [
+    {
+     "id": "name:suhas-lohit-dblpbgjxjajh",
+     "as_printed": "Suhas Lohit"
+    },
+    {
+     "id": "name:pavan-k-turaga-dblpiaxbgic",
+     "as_printed": "Pavan K. Turaga"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:andrea-ferreri-dblpcijxbhja, dblp: "289/1790"}
+  - {id: name:anjan-dutta-dblpjbxichiyb, dblp: "91/8278-1"}
+  - {id: name:bahram-zonooz-dblpcfaxjfhd, dblp: "250/9573"}
+  - {id: name:bryan-a-plummer-dblpbgdxcdda, dblp: "163/2330"}
+  - {id: name:chixiang-lu-dblpcijxabhh, dblp: "289/0177"}
+  - {id: name:chuhang-zou-dblpbdixbjch, dblp: "138/1927"}
+  - {id: name:donghyun-kim-dblpddxghejyg, dblp: "33/6749-6"}
+  - {id: name:elahe-arani-dblpcfaxjahf, dblp: "250/9075"}
+  - {id: name:gerard-g-medioni-dblpacxdabg, dblp: "02/3016"}
+  - {id: name:guanghui-wang-dblpeexcdcdyb, dblp: "44/2323-1"}
+  - {id: name:guy-oren-dblpcjixbhgc, dblp: "298/1762"}
+  - {id: name:hasan-sajid-dblpbfexdgjj, dblp: "154/3699"}
+  - {id: name:hong-yu-zhou-dblphgxhicf, dblp: "76/7825"}
+  - {id: name:jayan-eledath-dblpihxgdge, dblp: "87/6364"}
+  - {id: name:lior-wolf-dblpidxebad, dblp: "83/4103"}
+  - {id: name:massimiliano-mancini-dblpbjcxcafi, dblp: "192/2058"}
+  - {id: name:nareshkumar-gurulingan-dblpcjjxbjfi, dblp: "299/1958"}
+  - {id: name:ning-xu-dblpaexfifg, dblp: "04/5856"}
+  - {id: name:sibei-yang-dblpcbfxeiif, dblp: "215/4885"}
+  - {id: name:silvia-bucci-dblpccexacjh, dblp: "224/0297"}
+  - {id: name:stan-sclaroff-dblpsxstansclaroff, dblp: "s/StanSclaroff"}
+  - {id: name:taejoon-kim-dblpccxdeidyb, dblp: "22/3483-1"}
+  - {id: name:tatiana-tommasi-dblpbaxbcgg, dblp: "10/1266"}
+  - {id: name:tian-lan-dblpdbxid, dblp: "31/83"}
+  - {id: name:usman-sajid-dblpcdexbhce, dblp: "234/1724"}
+  - {id: name:xiangyu-chen-dblpiexhfedyi, dblp: "84/7543-8"}
+  - {id: name:yizhou-yu-dblpjaxgijg, dblp: "90/6896"}
+  - {id: name:zeynep-akata-dblpbbhxeidi, dblp: "117/4838"}

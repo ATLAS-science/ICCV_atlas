@@ -1,0 +1,21 @@
+# ITCVPR 2011, held with ICCV 2011
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Iteratively merging information from a pair of flash/no-flash images using nonlinear diffusion | Hae Jong Seo {Hae Jong Seo Dblpjfxdahb}; Peyman Milanfar {Peyman Milanfar Dblpeixgiic}
+Efficient variational inference in large-scale Bayesian compressed sensing | George Papandreou {George Papandreou Dblphjxgdc}; Alan L. Yuille {Alan L. Yuille Dblpyxalanlyuille}
+STARS: A new ensemble partitioning approach | Olivier Pauly {Olivier Pauly Dblpdgxhgfj}; Diana Mateus {Diana Mateus Dblpffxghfe}; Nassir Navab {Nassir Navab Dblpnxnassirnavab}
+A multi-affine model for tensor decomposition | Yiqing Yang {Yiqing Yang Dblpdjxbahib}; Li Zhang {Li Zhang Dblpijxfjjcyd}; Sen Wang {Sen Wang Dblpgjxgead}; Hongrui Jiang {Hongrui Jiang Dblpcfxbahic}; Chris Murphy {Chris Murphy Dblpbcxddhe}; Jim Ver Hoeve {Jim Ver Hoeve Dblpbjxbahic}
+Search pruning in video surveillance systems: Efficiency-reliability tradeoff | Antitza Dantcheva {Antitza Dantcheva Dblpbdxcjig}; Arun Singh {Arun Singh Dblpdjxhgchyc}; Petros Elia {Petros Elia Dblpdexhjc}; Jean-Luc Dugelay {Jean-Luc Dugelay Dblpjgxgecj}
+Computing importance of 2D contour parts by reconstructability | Ge Guo {Ge Guo Dblpjaxddghyc}; Yizhou Wang {Yizhou Wang Dblphbxddihyb}; Tingting Jiang {Tingting Jiang Dblphcxciddyb}; Alan L. Yuille {Alan L. Yuille Dblpyxalanlyuille}; Wen Gao {Wen Gao Dblpgxwengao}
+Probabilistic shape-based segmentation using level sets | Melih S. Aslan {Melih S. Aslan Dblpdfxhfja}; Hossam E. Abdelmunim {Hossam E. Abdelmunim Dblpabxdhfd}; Aly A. Farag {Aly A. Farag Dblpffxgeba}
+A invertible dimension reduction of curves on a manifold | Sheng Yi {Sheng Yi Dblpbjxcedg}; Hamid Krim {Hamid Krim Dblpjfxbdfj}; Larry K. Norris {Larry K. Norris Dblpfgxjffa}
+Supervised feature quantization with entropy optimization | Yubin Kuang {Yubin Kuang Dblpcexjcdj}; Martin Byröd {Martin Byröd Dblpcdxdige}; Kalle Åström {Kalle Åström Dblpefxcajh}
+Evaluating image segments by applying the description length to sets of superpixels | Alexander Schick {Alexander Schick Dblpjcxhchb}; Rainer Stiefelhagen {Rainer Stiefelhagen Dblpdbxegjj}
+Bayesian online learning on Riemannian manifolds using a dual model with applications to video object tracking | Zulfiqar Hassan Khan {Zulfiqar Hassan Khan Dblpbixibba}; Irene Yu-Hua Gu {Irene Yu-Hua Gu Dblpgxireneyhgu}
+Exploring the representation capabilities of the HOG descriptor | Aditya Tatu {Aditya Tatu Dblpbjxddej}; François Lauze {François Lauze Dblphjxegdj}; Mads Nielsen {Mads Nielsen Dblpiaxbhfe}; Benjamin B. Kimia {Benjamin B. Kimia Dblpjaxcjbh}
+Information theoretic preattentive saliency: A closed-form solution | Marco Loog {Marco Loog Dblpifxeghh}
+An information theoretic approach to gender feature selection | Zhihong Zhang {Zhihong Zhang Dblpahxfjiayb}; Edwin R. Hancock {Edwin R. Hancock Dblphxedwinrhancock}; Jing Wu {Jing Wu Dblpiixdgaeye}
+An information geometry approach to shape density Minimum Description Length model selection | Adrian M. Peter {Adrian M. Peter Dblpjbxdabh}; Anand Rangarajan {Anand Rangarajan Dblpjaxgfbbyb}
+Tensor-based total bregman divergences between graphs | Francisco Escolano {Francisco Escolano Dblpexfranciscoescolano}; Meizhu Liu {Meizhu Liu Dblpdaxigfd}; Edwin R. Hancock {Edwin R. Hancock Dblphxedwinrhancock}
+Towards a theory of compositional learning and encoding of objects | Alan L. Yuille {Alan L. Yuille Dblpyxalanlyuille}

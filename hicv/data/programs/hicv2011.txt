@@ -1,0 +1,12 @@
+# HICV 2011, held with ICCV 2011
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Cultural factors in the regression of non-verbal communication perception | Tim Sheerman-Chase {Tim Sheerman-Chase Dblpjexbahib}; Eng-Jon Ong {Eng-Jon Ong Dblpbgxbddf}; Richard Bowden {Richard Bowden Dblpbxrichardbowden}
+Scene specific people detection by simple human interaction | Matteo Munaro {Matteo Munaro Dblpcixbahib}; Angelo Cenedese {Angelo Cenedese Dblphgxggaa}
+Interactive object segmentation for mono and stereo applications: Geodesic prior induced graph cut energy minimization | H. Emrah Tasli {H. Emrah Tasli Dblphexbahib}; A. Aydin Alatan {A. Aydin Alatan Dblpaixegdj}
+UMPM benchmark: A multi-person dataset with synchronized video and motion capture data for evaluation of articulated human motion and interaction | N. P. Van der Aa {N. P. Van der Aa Dblpbdexdadh}; Xinghan Luo {Xinghan Luo Dblphgxchaf}; Geert-Jan Giezeman {Geert-Jan Giezeman Dblpebxcjdh}; Robby T. Tan {Robby T. Tan Dblptxrobbyttan}; Remco C. Veltkamp {Remco C. Veltkamp Dblpvxremcocveltkamp}
+Expressive Maps for 3D Facial Expression Recognition | Omar Ocegueda {Omar Ocegueda Dblpeixfhgc}; Tianhong Fang {Tianhong Fang Dblpcfxieei}; Shishir K. Shah {Shishir K. Shah Dblpifxigbd}; Ioannis A. Kakadiaris {Ioannis A. Kakadiaris Dblpcjxbaii}
+Automatic user interaction correction via Multi-label Graph cuts | Antonio Hernández-Vela {Antonio Hernández-Vela Dblpjfxbabgi}; Carlos Primo {Carlos Primo Dblpbgxbahib}; Sergio Escalera {Sergio Escalera Dblphhxffch}
+Probabilistic subspace-based learning of shape dynamics modes for multi-view action recognition | Shanmugavadivel Karthikeyan {Shanmugavadivel Karthikeyan Dblpagxigfe}; Utkarsh Gaur {Utkarsh Gaur Dblpdaxfhgc}; Bangalore S. Manjunath {Bangalore S. Manjunath Dblpmxbsmanjunath}; Scott T. Grafton {Scott T. Grafton Dblpcixhccg}
+Modeling vs. learning approaches for monocular 3D human pose estimation | Wenjuan Gong {Wenjuan Gong Dblpgaxgafg}; Jürgen Brauer {Jürgen Brauer Dblpabxbahib}; Michael Arens {Michael Arens Dblpgjxfdjb}; Jordi Gonzàlez {Jordi Gonzàlez Dblpcexddbayb}

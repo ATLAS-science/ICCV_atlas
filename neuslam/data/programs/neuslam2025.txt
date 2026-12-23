@@ -1,0 +1,5 @@
+# NeuSLAM 2025, held with ICCV 2025
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2025_workshops/NeuSLAM (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+DROID-Splat Combining End-to-End SLAM with 3D Gaussian Splatting | Christian Homeyer {Christian Homeyer Dblpdbcxefdj}; Leon Begiristain {Leon Begiristain Dblpdjdxadhd}; Christoph Schnörr {Christoph Schnörr Dblpfjxfccg}

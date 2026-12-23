@@ -1,0 +1,15 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Enhancing Visual Embeddings through Weakly Supervised Captioning for Zero-Shot Learning,Matteo Bustreo; Jacopo Cavazza; Vittorio Murino,,,mdalc2019.txt
+1,2019,paper,ProtoGAN: Towards Few Shot Learning for Action Recognition,Sai Kumar Dwivedi; Vikram Gupta; Rahul Mitra; Shuaib Ahmed; Arjun Jain,,,mdalc2019.txt
+1,2019,paper,Deep Metric Transfer for Label Propagation with Limited Annotated Data,Bin Liu; Zhirong Wu; Han Hu; Stephen Lin,,,mdalc2019.txt
+1,2019,paper,Task-Discriminative Domain Alignment for Unsupervised Domain Adaptation,Behnam Gholami; Pritish Sahu; Minyoung Kim; Vladimir Pavlovic,,,mdalc2019.txt
+1,2019,paper,Bayesian 3D ConvNets for Action Recognition from Few Examples,Martin de la Riva; Pascal Mettes,,,mdalc2019.txt
+1,2019,paper,Input and Weight Space Smoothing for Semi-Supervised Learning,Safa Cicek; Stefano Soatto,,,mdalc2019.txt
+1,2019,paper,Picking Groups Instead of Samples: A Close Look at Static Pool-Based Meta-Active Learning,Ignasi Mas; Ramon Morros; Verónica Vilaplana,,,mdalc2019.txt
+1,2019,paper,Zero-Shot Semantic Segmentation via Variational Mapping,Naoki Kato; Toshihiko Yamasaki; Kiyoharu Aizawa,,,mdalc2019.txt
+1,2019,paper,Retro-Actions: Learning 'Close' by Time-Reversing 'Open' Videos,Will Price; Dima Damen,,,mdalc2019.txt
+1,2019,paper,Meta Module Generation for Fast Few-Shot Incremental Learning,Shudong Xie; Yiqun Li; Dongyun Lin; Tin Lay Nwe; Sheng Dong,,,mdalc2019.txt
+1,2019,paper,Adversarial Joint-Distribution Learning for Novel Class Sketch-Based Image Retrieval,Anubha Pandey; Ashish Mishra; Vinay Kumar Verma; Anurag Mittal,,,mdalc2019.txt
+1,2019,paper,Weakly Supervised One Shot Segmentation,Hasnain Raza; Mahdyar Ravanbakhsh; Tassilo Klein; Moin Nabi,,,mdalc2019.txt
+1,2019,paper,Object Grounding via Iterative Context Reasoning,Lei Chen; Mengyao Zhai; Jiawei He; Greg Mori,,,mdalc2019.txt
+1,2019,paper,Zero-Shot Hyperspectral Image Denoising With Separable Image Prior,Ryuji Imamura; Tatsuki Itasaka; Masahiro Okuda,,,mdalc2019.txt

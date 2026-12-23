@@ -1,0 +1,7 @@
+# WCVS 2013, held with ICCV 2013
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2013_workshops/ICCV2013_W16 (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Wearable Computer Vision Systems for a Cortical Visual Prosthesis | Wai Ho Li {Wai Ho Li Dblpffxbhdd}
+Wearable Smartphone: Wearable Hybrid Framework for Hand and Foot Gesture Interaction on Smartphone | Zhihan Lv {Zhihan Lv Dblpcbxjbbe}
+A Smartphone-Based Obstacle Detection and Classification System for Assisting Visually Impaired People | Ruxandra Tapu {Ruxandra Tapu Dblpefxbacdh}; Bogdan Mocanu {Bogdan Mocanu Dblpbicxehgg}; Andrei Bursuc {Andrei Bursuc Dblpeaxigjc}; Titus Zaharia {Titus Zaharia Dblpefxbaa}

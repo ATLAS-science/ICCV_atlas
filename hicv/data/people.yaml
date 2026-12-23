@@ -1,0 +1,39 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:a-aydin-alatan-dblpaixegdj, dblp: "08/4639"}
+  - {id: name:angelo-cenedese-dblphgxggaa, dblp: "76/6600"}
+  - {id: name:antonio-hernandez-vela-dblpjfxbabgi, dblp: "95/10168"}
+  - {id: name:bangalore-s-manjunath-dblpmxbsmanjunath, dblp: "m/BSManjunath"}
+  - {id: name:carlos-primo-dblpbgxbahib, dblp: "16/10781"}
+  - {id: name:eng-jon-ong-dblpbgxbddf, dblp: "16/1335"}
+  - {id: name:geert-jan-giezeman-dblpebxcjdh, dblp: "41/2937"}
+  - {id: name:h-emrah-tasli-dblphexbahib, dblp: "74/10781"}
+  - {id: name:ioannis-a-kakadiaris-dblpcjxbaii, dblp: "29/1088"}
+  - {id: name:jordi-gonzalez-dblpcexddbayb, dblp: "24/3310-1"}
+  - {id: name:jurgen-brauer-dblpabxbahib, dblp: "01/10781"}
+  - {id: name:matteo-munaro-dblpcixbahib, dblp: "28/10781"}
+  - {id: name:michael-arens-dblpgjxfdjb, dblp: "69/5391"}
+  - {id: name:n-p-van-der-aa-dblpbdexdadh, dblp: "134/3037"}
+  - {id: name:omar-ocegueda-dblpeixfhgc, dblp: "48/5762"}
+  - {id: name:remco-c-veltkamp-dblpvxremcocveltkamp, dblp: "v/RemcoCVeltkamp"}
+  - {id: name:richard-bowden-dblpbxrichardbowden, dblp: "b/RichardBowden"}
+  - {id: name:robby-t-tan-dblptxrobbyttan, dblp: "t/RobbyTTan"}
+  - {id: name:scott-t-grafton-dblpcixhccg, dblp: "28/7226"}
+  - {id: name:sergio-escalera-dblphhxffch, dblp: "77/5527"}
+  - {id: name:shanmugavadivel-karthikeyan-dblpagxigfe, dblp: "06/8654"}
+  - {id: name:shishir-k-shah-dblpifxigbd, dblp: "85/8613"}
+  - {id: name:tianhong-fang-dblpcfxieei, dblp: "25/8448"}
+  - {id: name:tim-sheerman-chase-dblpjexbahib, dblp: "94/10781"}
+  - {id: name:utkarsh-gaur-dblpdaxfhgc, dblp: "30/5762"}
+  - {id: name:wenjuan-gong-dblpgaxgafg, dblp: "60/6056"}
+  - {id: name:xinghan-luo-dblphgxchaf, dblp: "76/2705"}

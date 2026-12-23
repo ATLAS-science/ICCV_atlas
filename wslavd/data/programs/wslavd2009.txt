@@ -1,0 +1,14 @@
+# WS-LAVD 2009, held with ICCV 2009
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Applying incremental learning to parallel image segmentation | Cyril Charron {Cyril Charron Dblpgexgdfj}; Yulia Hicks {Yulia Hicks Dblphxyuliahicks}; Peter Hall {Peter Hall Dblphxpetermhall}
+BUBL: An effective region labeling tool using a hexagonal lattice | Carolina Galleguillos {Carolina Galleguillos Dblpbcxbbfh}; Peter Faymonville {Peter Faymonville Dblpafxheef}; Serge J. Belongie {Serge J. Belongie Dblpbxsjbelongie}
+Spectral camera clustering | Alexander Ladikos {Alexander Ladikos Dblpgfxfjjh}; Slobodan Ilic {Slobodan Ilic Dblphgxca}; Nassir Navab {Nassir Navab Dblpnxnassirnavab}
+Discriminative structured outputs prediction model and its efficient online learning algorithm | Yang Wu {Yang Wu Dblpfgxbeciyb}; Zejian Yuan {Zejian Yuan Dblpcgxeff}; Yuanliu Liu {Yuanliu Liu Dblpcgxbagda}; Nanning Zheng {Nanning Zheng Dblpahxcfgyb}
+Error-correcting semi-supervised learning with mode-filter on graphs | Weiwei Du {Weiwei Du Dblpiaxeeca}; Kiichi Urahama {Kiichi Urahama Dblpdgxcfj}
+Approximate nearest neighbor search on HDD | Noritaka Himei {Noritaka Himei Dblpcdgxaggj}; Toshikazu Wada {Toshikazu Wada Dblpaaxehib}
+Better matching with fewer features: The selection of useful features in large database recognition problems | Panu Turcot {Panu Turcot Dblpcdgxagjh}; David G. Lowe {David G. Lowe Dblpeexiec}
+Scaling object recognition: Benchmark of current state of the art techniques | Mohamed Aly {Mohamed Aly Dblpebxdihbyb}; Peter Welinder {Peter Welinder Dblphgxibah}; Mario E. Munich {Mario E. Munich Dblpcjxdcij}; Pietro Perona {Pietro Perona Dblppxpietroperona}
+Robust and efficient recognition of low-quality images by cascaded recognizers with massive local features | Koichi Kise {Koichi Kise Dblpkxkoichikise}; Kazuto Noguchi {Kazuto Noguchi Dblpbbxggdf}; Masakazu Iwamura {Masakazu Iwamura Dblpbhxdchc}
+Compressed representation of feature vectors using a Bloomier filter and its application to specific object recognition | Katsufumi Inoue {Katsufumi Inoue Dblpbhaxhdei}; Koichi Kise {Koichi Kise Dblpkxkoichikise}

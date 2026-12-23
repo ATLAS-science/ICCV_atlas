@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Lightweight Face Recognition Challenge,Jiankang Deng; Jia Guo; Debing Zhang; Yafeng Deng; Xiangju Lu; Song Shi,,,lfr2019.txt
+1,2019,paper,VarGFaceNet: An Efficient Variable Group Convolutional Neural Network for Lightweight Face Recognition,Mengjia Yan; Mengao Zhao; Zining Xu; Qian Zhang; Guoli Wang; Zhizhong Su,,,lfr2019.txt
+1,2019,paper,Improved Knowledge Distillation for Training Fast Low Resolution Face Recognition Model,Mengjiao Wang; Rujie Liu; Hajime Nada; Narishige Abe; Hidetsugu Uchida; Tomoaki Matsunami,,,lfr2019.txt
+1,2019,paper,Unknown Identity Rejection Loss: Utilizing Unlabeled Data for Face Recognition,Haiming Yu; Yin Fan; Keyu Chen; He Yan; Xiangju Lu; Junhui Liu; Danming Xie,,,lfr2019.txt
+1,2019,paper,Geometry Guided Feature Aggregation in Video Face Recognition,Baoyun Peng; Xiao Jin; Yichao Wu; Dongsheng Li,,,lfr2019.txt
+1,2019,paper,AirFace: Lightweight and Efficient Model for Face Recognition,Xianyang Li; Feng Wang; Qinghao Hu; Cong Leng,,,lfr2019.txt
+1,2019,paper,Effective Methods for Lightweight Image-Based and Video-Based Face Recognition,Yidong Ma,,,lfr2019.txt
+1,2019,paper,Factorizing and Reconstituting Large-Kernel MBConv for Lightweight Face Recognition,Yaqi Lyu; Jing Jiang; Kun Zhang; Yilun Hua; Miao Cheng,,,lfr2019.txt
+1,2019,paper,Towards Flops-Constrained Face Recognition,Yu Liu; Guanglu Song; Manyuan Zhang; Jihao Liu; Yucong Zhou; Junjie Yan,,,lfr2019.txt
+1,2019,paper,A Progressive Learning Framework for Unconstrained Face Recognition,Zhenhua Chai; Shengxi Li; Huanhuan Meng; Shenqi Lai; Xiaoming Wei; Jianwei Zhang,,,lfr2019.txt
+1,2019,paper,A Graph Based Unsupervised Feature Aggregation for Face Recognition,Yu Cheng; Yanfeng Li; Qiankun Liu; Yuan Yao; Venkata Sai Vijay Kumar Pedapudi; Xiaotian Fan; Chi Su; Shengmei Shen,,,lfr2019.txt
+1,2019,paper,ShuffleFaceNet: A Lightweight Face Architecture for Efficient and Highly-Accurate Face Recognition,Yoanna Martínez-Díaz; Luis S. Luevano; Heydi Mendez Vazquez; Miguel Nicolás-Díaz; Leonardo Chang; Miguel González-Mendoza,,,lfr2019.txt

@@ -1,0 +1,23 @@
+# Settings of the ITCVPR atlas. It has no repository of its own: it lives in
+# the folder itcv/ of the ICCV atlas, and its page is docs/itcv/
+# (build: ATLAS_SUB=itcv). Made by tools/import_workshops.py.
+id: itcv
+short: "ITCVPR"
+name: "IEEE Workshop on Information Theory in Computer Vision and Pattern Recognition"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ICCV_atlas
+site: https://atlas-science.github.io/ICCV_atlas/itcv/
+intro: >-
+  Every circle is a person who gave a paper at ITCVPR, the IEEE Workshop on Information Theory in Computer Vision and Pattern Recognition.
+  It is about using the theory of information to understand images.
+  It was held together with ICCV, the IEEE/CVF International Conference on Computer Vision (2011), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes (sessions, session chairs, invited talks) of the workshops.
+talks_note: >-
+  Demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

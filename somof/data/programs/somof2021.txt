@@ -1,0 +1,10 @@
+# SoMoF 2021, held with ICCV 2021
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2021_workshops/SoMoF (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Simple Baseline for Single Human Motion Forecasting | Chenxi Wang {Chenxi Wang Dblpfcxdbcbyd}; Yunfeng Wang {Yunfeng Wang Dblpgexdgia}; Zixuan Huang {Zixuan Huang Dblpcbixchbc}; Zhiwen Chen {Zhiwen Chen Dblpbddxdfbeyc}
+SCAT: Stride Consistency with Auto-regressive regressor and Transformer for hand pose estimation | Daiheng Gao {Daiheng Gao Dblpcfexibdh}; Bang Zhang {Bang Zhang Dblpbbxeaeg}; Qi Wang {Qi Wang Dblpbjxbjceybei}; Xindi Zhang {Xindi Zhang Dblpcfdxhgbbyd}; Pan Pan {Pan Pan Dblpeexcbae}; Yinghui Xu {Yinghui Xu Dblpbfxchhf}
+Pose Transformers (POTR): Human Motion Prediction with Non-Autoregressive Transformers | Ángel Martínez-González {Ángel Martínez-González Dblpeaxcha}; Michael Villamizar {Michael Villamizar Dblpcdxgjfi}; Jean-Marc Odobez {Jean-Marc Odobez Dblpjixbcai}
+STIRNet: A Spatial-temporal Interaction-aware Recursive Network for Human Trajectory Prediction | Yusheng Peng {Yusheng Peng Dblpchgxedji}; Gaofeng Zhang {Gaofeng Zhang Dblpebxffdj}; Xiangyu Li {Xiangyu Li Dblpihxjadc}; Liping Zheng {Liping Zheng Dblphbxfhb}
+Learning Decoupled Representations for Human Pose Forecasting | Behnam Parsaeifard {Behnam Parsaeifard Dblpcjgxgfig}; Saeed Saadatnejad {Saeed Saadatnejad Dblpcdcxeaib}; Yuejiang Liu {Yuejiang Liu Dblpcacxfhjj}; Taylor Mordan {Taylor Mordan Dblpcadxieae}; Alexandre Alahi {Alexandre Alahi Dblpeixdeff}
+Multi-Input Fusion for Practical Pedestrian Intention Prediction | Ankur Singh {Ankur Singh Dblpbjaxhjac}; Upendra Suddamalla {Upendra Suddamalla Dblpbhdxiiie}

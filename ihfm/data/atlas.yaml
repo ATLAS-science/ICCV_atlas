@@ -1,0 +1,24 @@
+# Settings of the I-HFM atlas. It has no repository of its own: it lives in
+# the folder ihfm/ of the ICCV atlas, and its page is docs/ihfm/
+# (build: ATLAS_SUB=ihfm). Made by tools/import_workshops.py.
+id: ihfm
+short: "I-HFM"
+name: "Workshop on Interactive Human-Centric Foundation Models"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ICCV_atlas
+site: https://atlas-science.github.io/ICCV_atlas/ihfm/
+intro: >-
+  Every circle is a person who gave a paper at I-HFM, the Workshop on Interactive Human-Centric Foundation Models.
+  It is about large models that work with people.
+  It was held together with ICCV, the IEEE/CVF International Conference on Computer Vision (2025), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own, and from the open archive of the
+  Computer Vision Foundation.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes (sessions, session chairs, invited talks) of the workshops.
+talks_note: >-
+  Demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

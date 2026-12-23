@@ -1,0 +1,28 @@
+# Subspace 2009, held with ICCV 2009
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Nonnegative Matrix Factorization with Gibbs Random Field modeling | Shengcai Liao {Shengcai Liao Dblpbgxidbd}; Zhen Lei {Zhen Lei Dblpffxbbcyb}; Stan Z. Li {Stan Z. Li Dblplxstanzli}
+Learning invariances with Stationary Subspace Analysis | Frank C. Meinecke {Frank C. Meinecke Dblpcdxdcbe}; Paul von Bünau {Paul von Bünau Dblpfgxbbcj}; Motoaki Kawanabe {Motoaki Kawanabe Dblpcixfjhb}; Klaus-Robert Müller {Klaus-Robert Müller Dblpmxkrmuller}
+Mahalanobis distance Minimization Mapping: M3 | Aiko Oka {Aiko Oka Dblpcdgxagfj}; Toshikazu Wada {Toshikazu Wada Dblpaaxehib}
+Large margin classifiers based on convex class models | Hakan Cevikalp {Hakan Cevikalp Dblpbexgcba}; Bill Triggs {Bill Triggs Dblpejxbgcc}
+A general framework for Approximate Nearest Subspace search | Ronen Basri {Ronen Basri Dblpbxronenbasri}; Tal Hassner {Tal Hassner Dblpgcxg}; Lihi Zelnik-Manor {Lihi Zelnik-Manor Dblpzxlihizelnikmanor}
+A strategy of classification via sparse dictionary learned by non-negative K-SVD | Rongguo Zhang {Rongguo Zhang Dblpdhxhgjh}; Chunheng Wang {Chunheng Wang Dblpfcxihb}; Baihua Xiao {Baihua Xiao Dblpbdxhhg}
+Identity and Variation Spaces: Revisiting the Fisher Linear Discriminant | Sheng Zhang {Sheng Zhang Dblpgjxgbdhyh}; Terence Sim {Terence Sim Dblphixdjc}; Mei-Chen Yeh {Mei-Chen Yeh Dblpijxdaga}
+Investigating the spatial support of signal and noise in face recognition | Yun Fu {Yun Fu Dblpbiixeaci}; Simon J. D. Prince {Simon J. D. Prince Dblppxsimonprince}
+Robust faces manifold modeling: Most expressive Vs. most Sparse criterion | Xiaoyang Tan {Xiaoyang Tan Dblphjxhgi}; Lishan Qiao {Lishan Qiao Dblpebxhdic}; Wenjuan Gao {Wenjuan Gao Dblpbidxbcif}; Jun Liu {Jun Liu Dblpjfxdhdgyd}
+Stepwise Correlation metric based Discriminant Analysis and multi-probe images fusion for face recognition | Zhen Lei {Zhen Lei Dblpffxbbcyb}; Shengcai Liao {Shengcai Liao Dblpbgxidbd}; Stan Z. Li {Stan Z. Li Dblplxstanzli}
+Non-linear generative embeddings for kernels on latent variable models | Anna C. Carli {Anna C. Carli Dblpbbgxgjhe}; Manuele Bicego {Manuele Bicego Dblpihxgdcb}; Sisto Baldo {Sisto Baldo Dblpejxigbe}; Vittorio Murino {Vittorio Murino Dblpgcxghja}
+Subset kernel PCA for pattern recognition | Yoshikazu Washizawa {Yoshikazu Washizawa Dblpchxcjcd}
+Multiple pattern classification by sparse subspace decomposition | Tomoya Sakai {Tomoya Sakai Dblphfxehdeyc}
+Visual category recognition using Spectral Regression and Kernel Discriminant Analysis | Muhammad Atif Tahir {Muhammad Atif Tahir Dblphdxbjec}; Josef Kittler {Josef Kittler Dblpkxjosefkittler}; Krystian Mikolajczyk {Krystian Mikolajczyk Dblpjgxedd}; Fei Yan {Fei Yan Dblpfcxeifbyb}; Koen E. A. van de Sande {Koen E. A. van de Sande Dblpbdxeada}; Theo Gevers {Theo Gevers Dblpbcxggaa}
+Spectral face clustering | Biswaroop Palit {Biswaroop Palit Dblpjdxbfig}; Rakesh Nigam {Rakesh Nigam Dblpcdgxaedi}; Keren Perlmutter {Keren Perlmutter Dblpacxcbjf}; Sharon M. Perlmutter {Sharon M. Perlmutter Dblpaexcbid}
+3D-MAM: 3D morphable appearance model for efficient fine head pose estimation from still images | Markus Storer {Markus Storer Dblpfjxfbab}; Martin Urschler {Martin Urschler Dblpgixdaj}; Horst Bischof {Horst Bischof Dblpgjxdhjd}
+Optimal feature selection for subspace image matching | Gemma Roig {Gemma Roig Dblpfixjgag}; Xavier Boix {Xavier Boix Dblpihxigfc}; Fernando De la Torre {Fernando De la Torre Dblpdxfernandodelatorre}
+Learning good features for Active Shape Models | Nuria Brunet {Nuria Brunet Dblpcdgxahcc}; Francisco Perez {Francisco Perez Dblpeixhgfb}; Fernando De la Torre {Fernando De la Torre Dblpdxfernandodelatorre}
+Multilinear Isometric Embedding for visual pattern analysis | Yan Liu {Yan Liu Dblplxyanliue}; Yang Liu {Yang Liu Dblpfbxdhbayh}; Keith C. C. Chan {Keith C. C. Chan Dblphbxgfbd}
+Synthesis of multiple pose facial images using tensor-based subspace learning method | Xu Qiao {Xu Qiao Dblpehxgcee}; Yen-Wei Chen {Yen-Wei Chen Dblpffxbaaiyb}; Xian-Hua Han {Xian-Hua Han Dblphcxdhga}; Takanori Igarashi {Takanori Igarashi Dblphfxgfgf}; Keisuke Nakao {Keisuke Nakao Dblpidxdchf}
+Head pose estimation using multilinear subspace analysis for robot human awareness | Tonislav Ivanov {Tonislav Ivanov Dblpcbjxadga}; Larry H. Matthies {Larry H. Matthies Dblpmxlarrymatthies}; M. Alex O. Vasilescu {M. Alex O. Vasilescu Dblpbfxejge}
+Median K-Flats for hybrid linear modeling with many outliers | Teng Zhang {Teng Zhang Dblpdixfbfgyc}; Arthur Szlam {Arthur Szlam Dblpccxghdd}; Gilad Lerman {Gilad Lerman Dblpiexdifa}
+Optimization on the manifold of multiple homographies | Anders P. Eriksson {Anders P. Eriksson Dblpegxgheg}; Anton van den Hengel {Anton van den Hengel Dblpvxantonvandenhengel}
+Curve fitting by Spherical Least Squares on two-dimensional sphere | Jun Fujiki {Jun Fujiki Dblpdexgigj}; Shotaro Akaho {Shotaro Akaho Dblpibxceai}

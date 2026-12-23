@@ -1,0 +1,24 @@
+# Vision Algorithms 1999, held with ICCV 1999
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+An Experimental Comparison of Stereo Algorithms | Richard Szeliski {Richard Szeliski Dblpegxcbig}; Ramin Zabih {Ramin Zabih Dblpzxraminzabih}
+A General Method for Feature Matching and Model Extraction | Clark F. Olson {Clark F. Olson Dblpgfxfdfe}
+Characterizing the Performance of Multiple-Image Point-Correspondence Algorithms Using Self-Consistency | Yvan G. Leclerc {Yvan G. Leclerc Dblpgcxgfbd}; Quang-Tuan Luong {Quang-Tuan Luong Dblpfdxchef}; Pascal Fua {Pascal Fua Dblpfxpfua}
+A Sampling Algorithm for Tracking Multiple Objects | Hai Tao {Hai Tao Dblpcfxbhba}; Harpreet S. Sawhney {Harpreet S. Sawhney Dblpigxgij}; Rakesh Kumar {Rakesh Kumar Dblpjixedhbyb}
+Real-Time Tracking of Complex Structures for Visual Servoing | Tom Drummond {Tom Drummond Dblpfaxbgdd}; Roberto Cipolla {Roberto Cipolla Dblpcxrobertocipolla}
+Direct Recovery of Planar-Parallax from Multiple Frames | Michal Irani {Michal Irani Dblpaexdbja}; P. Anandan {P. Anandan Dblpdexgfjyb}; Meir Cohen {Meir Cohen Dblpbhxbfbh}
+Generalized Voxel Coloring | W. Bruce Culbertson {W. Bruce Culbertson Dblpgdxbcdb}; Thomas Malzbender {Thomas Malzbender Dblphcxdgie}; Gregory G. Slabaugh {Gregory G. Slabaugh Dblpsxgregorygslabaugh}
+Projective Reconstruction from N Views Having One View in Common | Martin Urban {Martin Urban Dblpcfxebij}; Tomás Pajdla {Tomás Pajdla Dblppxtomaspajdla}; Václav Hlavác {Václav Hlavác Dblpbdxead}
+Point- and Line-Based Parameterized Image Varieties for Image-Based Rendering | Yakup Genc {Yakup Genc Dblpiexfeaa}; Jean Ponce {Jean Ponce Dblppxjeanponce}
+Recovery of Circular Motion from Profiles of Surfaces | Paulo R. S. Mendonça {Paulo R. S. Mendonça Dblpjjxbfga}; Kwan-Yee Kenneth Wong {Kwan-Yee Kenneth Wong Dblpwxkwanyeekennethwong}; Roberto Cipolla {Roberto Cipolla Dblpcxrobertocipolla}
+Optimization Criteria, Sensitivity and Robustness of Motion and Structure Estimation | Jana Kosecka {Jana Kosecka Dblpjxjanakosecka}; Yi Ma {Yi Ma Dblpgjxbbbcyb}; Shankar Sastry {Shankar Sastry Dblpsxshankarsastry}
+Gauge Independence in Optimization Algorithms for 3D Vision | Philip F. McLauchlan {Philip F. McLauchlan Dblpegxedah}
+Uncertainty Modeling for Optimal Structure from Motion | Daniel D. Morris {Daniel D. Morris Dblphixghjc}; Ken-ichi Kanatani {Ken-ichi Kanatani Dblpkxkenichikanatani}; Takeo Kanade {Takeo Kanade Dblpkxtakeokanade}
+Error Characterization of the Factorization Approach to Shape and Motion Recovery | Zhaohui Sun {Zhaohui Sun Dblpifxfaci}; Visvanathan Ramesh {Visvanathan Ramesh Dblpabxejag}; A. Murat Tekalp {A. Murat Tekalp Dblpaaxfacj}
+Bootstrapping Errors-in-Variables Models | Bogdan Matei {Bogdan Matei Dblpfjxcjcb}; Peter Meer {Peter Meer Dblpgaxgcja}
+Annotation of Video by Alignment to Reference Imagery | Keith J. Hanna {Keith J. Hanna Dblpbgxfbce}; Harpreet S. Sawhney {Harpreet S. Sawhney Dblpigxgij}; Rakesh Kumar {Rakesh Kumar Dblpjixedhbyb}; Yanlin Guo {Yanlin Guo Dblpaaxdgga}; Supun Samarasekera {Supun Samarasekera Dblpcgxeebd}
+Computer-Vision for the Post-production World: Facts and Challenges through the REALViZ Experience | Luc Robert {Luc Robert Dblphhxeifj}
+About Direct Methods | Michal Irani {Michal Irani Dblpaexdbja}; P. Anandan {P. Anandan Dblpdexgfjyb}
+Feature Based Methods for Structure and Motion Estimation | Philip H. S. Torr {Philip H. S. Torr Dblptxphiliphstorr}; Andrew Zisserman {Andrew Zisserman Dblpzxandrewzisserman}
+Bundle Adjustment - A Modern Synthesis | Bill Triggs {Bill Triggs Dblpejxbgcc}; Philip F. McLauchlan {Philip F. McLauchlan Dblpegxedah}; Richard I. Hartley {Richard I. Hartley Dblphxrihartley}; Andrew W. Fitzgibbon {Andrew W. Fitzgibbon Dblpfxandrewwfitzgibbon}
+Summary of the Panel Session | P. Anandan {P. Anandan Dblpdexgfjyb}; Olivier D. Faugeras {Olivier D. Faugeras Dblpeixebed}; Richard I. Hartley {Richard I. Hartley Dblphxrihartley}; Jitendra Malik {Jitendra Malik Dblpfixcjee}; Joseph L. Mundy {Joseph L. Mundy Dblpdcxfcjh}

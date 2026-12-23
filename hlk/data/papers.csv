@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2003,paper,Regularized 3D Morphable Models,Curzio Basso; Thomas Vetter; Volker Blanz,,,hlk2003.txt
+1,2003,paper,Bayesian Reconstruction of 3D Shapes and Scenes From A Single Image,Feng Han; Song Chun Zhu,,,hlk2003.txt
+1,2003,paper,Symmetry-Based Photo Editing,Kun Huang; Wei Hong; Yi Ma,,,hlk2003.txt
+1,2003,paper,Generic Deformable Implicit Mesh Models for Automated Reconstruction,Slobodan Ilic; Pascal Fua,,,hlk2003.txt
+1,2003,paper,Reconstruction of Objects with Jagged Edges through Rao-Blackwellized Fitting of Piecewise Smooth Subdivision Curves,Michael Kaess; Frank Dellaert,,,hlk2003.txt
+1,2003,paper,A Unified Linear Fitting Approach for Singular and Non-Singular 3D Quadrics from Occluding Contours,Kongbin Kang; Jean-Philippe Tarel; David B. Cooper,,,hlk2003.txt
+1,2003,paper,Interactive 3D Building Modeling Using a Hierarchical Representation,Sung Chun Lee; Ramakant Nevatia,,,hlk2003.txt
+1,2003,paper,Pose-Based Clustering in Action Sequences,Gareth Loy; Josephine Sullivan; Stefan Carlsson,,,hlk2003.txt
+1,2003,paper,A Model-Based Method For Building Reconstruction,Konrad Schindler; Joachim Bauer,,,hlk2003.txt
+1,2003,paper,"Extraction, matching and pose recovery based on dominant rectangular structures",Wei Zhang; Jana Kosecká,,,hlk2003.txt

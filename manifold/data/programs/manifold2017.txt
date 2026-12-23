@@ -1,0 +1,9 @@
+# Manifold Learning 2017, held with ICCV 2017
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2017_workshops/ICCV2017_W21 (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+moM: Mean of Moments Feature for Person Re-identification | Mengran Gou {Mengran Gou Dblpbfaxecch}; Octavia I. Camps {Octavia I. Camps Dblpgjxgjga}; Mario Sznaier {Mario Sznaier Dblpbexbgig}
+Clustering Positive Definite Matrices by Learning Information Divergences | Panagiotis Stanitsas {Panagiotis Stanitsas Dblpbhdxgafd}; Anoop Cherian {Anoop Cherian Dblpeexhhde}; Vassilios Morellas {Vassilios Morellas Dblpjaxbhee}; Nikolaos Papanikolopoulos {Nikolaos Papanikolopoulos Dblppxnikolaospapanikolopoulos}
+Margin Based Semi-Supervised Elastic Embedding for Face Image Analysis | Fadi Dornaika {Fadi Dornaika Dblpidxecia}; Youssof El Traboulsi {Youssof El Traboulsi Dblpbdgxihfi}
+Coupled Manifold Learning for Retrieval Across Modalities | Anees Kazi {Anees Kazi Dblpbihxeecg}; Sailesh Conjeti {Sailesh Conjeti Dblpbbfxfgha}; Amin Katouzian {Amin Katouzian Dblpdexbadg}; Nassir Navab {Nassir Navab Dblpnxnassirnavab}
+Learning Invariant Riemannian Geometric Representations Using Deep Nets | Suhas Lohit {Suhas Lohit Dblpbgjxjajh}; Pavan K. Turaga {Pavan K. Turaga Dblpiaxbgic}

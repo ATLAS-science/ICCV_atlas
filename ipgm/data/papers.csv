@@ -1,0 +1,6 @@
+edition,year,kind,title,people,session,track,programme
+1,2013,paper,Supervised Hierarchical Dirichlet Processes with Variational Inference,Cheng Zhang; Carl Henrik Ek; Xavi Gratal; Florian T. Pokorny; Hedvig Kjellström,,,ipgm2013.txt
+1,2013,paper,Infinite Latent Conditional Random Fields,Yun Jiang; Ashutosh Saxena,,,ipgm2013.txt
+1,2013,paper,Getting Feasible Variable Estimates from Infeasible Ones: MRF Local Polytope Study,Bogdan Savchynskyy; Stefan Schmidt,,,ipgm2013.txt
+1,2013,paper,Superpixel Coherency and Uncertainty Models for Semantic Segmentation,Seungryul Baek; Taegyu Lim; Yong Seok Heo; Sungbum Park; Hantak Kwak; Woosung Shim,,,ipgm2013.txt
+1,2013,paper,Video Object Segmentation by Salient Segment Chain Composition,Dan Banica; Alexandru Agape; Adrian Ion; Cristian Sminchisescu,,,ipgm2013.txt

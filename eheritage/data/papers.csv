@@ -1,0 +1,38 @@
+edition,year,kind,title,people,session,track,programme
+1,2009,paper,3D line drawing for archaeological illustration,Tao Luo; Renju Li; Hongbin Zha,,,eheritage2009.txt
+1,2009,paper,Prominent field for shape processing of archaeological artifacts,Michael Kolomenkin; Ilan Shimshoni; Ayellet Tal,,,eheritage2009.txt
+1,2009,paper,"Method of 3D reconstruction using graph cuts, and its application to preserving intangible cultural heritage",Kensuke Hisatomi; Kimihiro Tomiyama; Miwa Katayama; Yuichi Iwadate,,,eheritage2009.txt
+1,2009,paper,Image-based network rendering system for large sized meshes,Yasuhide Okamoto; Takeshi Oishi; Katsushi Ikeuchi,,,eheritage2009.txt
+1,2009,paper,Image guided reconstruction of un-sampled data: a coherent filling for uncomplete Cultural Heritage models,Matteo Dellepiane; Andrea Venturi; Roberto Scopigno,,,eheritage2009.txt
+1,2009,paper,Capturing village-level heritages with a hand-held camera-laser fusion sensor,Yunsu Bok; Dong-Geol Choi; Yekeun Jeong; In So Kweon,,,eheritage2009.txt
+1,2009,paper,Unsupervised ink type recognition in ancient manuscripts,Aaron Licata; Alexandra Psarrou; Vassiliki Kokla,,,eheritage2009.txt
+1,2009,paper,Weave pattern modeling of silk-like fabrics from multi-illuminated HDR image analysis,Ryo Ozaki; Yasuhiro Nishiwaki; Yuki Yakeda; Takahiro Yuhara; Hiromi T. Tanaka,,,eheritage2009.txt
+1,2009,paper,A lightness recovery algorithm for the multispectral acquisition of frescoed environments,Anna Paviotti; David A. Forsyth,,,eheritage2009.txt
+1,2009,paper,Automatically identifying join candidates in the Cairo Genizah,Lior Wolf; Rotem Littman; Naama Mayer; Nachum Dershowitz; Roni Shweka; Yaacov Choueka,,,eheritage2009.txt
+1,2009,paper,Enhancing color texture quality of 3D models for digital preservation of indigenous ceramic artworks,Beatriz Trinchão Andrade; Olga R. P. Bellon; Luciano Silva; Alexandre Vrubel,,,eheritage2009.txt
+1,2009,paper,Retrieving ancient Maya glyphs with Shape Context,Edgar Roman-Rangel; Carlos Pallan; Jean-Marc Odobez; Daniel Gatica-Perez,,,eheritage2009.txt
+2,2017,paper,Ancient Roman Coin Recognition in the Wild Using Deep Learning Based Recognition of Artistically Depicted Face Profiles,Imanol Schlag; Ognjen Arandjelovic,,,eheritage2017.txt
+2,2017,paper,A Learned Representation of Artist-Specific Colourisation,Nanne van Noord; Eric O. Postma,,,eheritage2017.txt
+2,2017,paper,Learning to Detect Fine-Grained Change Under Variant Imaging Conditions,Rui Huang; Wei Feng; Zezheng Wang; Mingyuan Fan; Liang Wan; Jizhou Sun,,,eheritage2017.txt
+2,2017,paper,Analysis of Partial Axial Symmetry on 3D Surfaces and Its Application in the Restoration of Cultural Heritage Objects,Ivan Sipiran,,,eheritage2017.txt
+2,2017,paper,Geometry Based Faceting of 3D Digitized Archaeological Fragments,Hanan ElNaghy; Leo Dorst,,,eheritage2017.txt
+2,2017,paper,An Interactive Tour Guide for a Heritage Site,Sahil Chelaramani; Vamsidhar Muthireddy; C. V. Jawahar,,,eheritage2017.txt
+3,2019,paper,PotSAC: A Robust Axis Estimator for Axially Symmetric Pot Fragments,Je Hyeong Hong; Young Min Kim; Koang-Chul Wi; Jinwook Kim,,,eheritage2019.txt
+3,2019,paper,Craquelure as a Graph: Application of Image Processing and Graph Neural Networks to the Description of Fracture Patterns,Oleksii Sidorov; Jon Yngve Hardeberg,,,eheritage2019.txt
+3,2019,paper,Attention-Aware Age-Agnostic Visual Place Recognition,Ziqi Wang; Jiahui Li; Seyran Khademi; Jan van Gemert,,,eheritage2019.txt
+3,2019,paper,End-to-End Partial Convolutions Neural Networks for Dunhuang Grottoes Wall-Painting Restoration,Tianxiu Yu; Cong Lin; Shijie Zhang; Shaodi You; Xiaohong Ding; Jian Wu; Jiawan Zhang,,,eheritage2019.txt
+4,2023,paper,3D surface Approximation of the Entire Bayeux Tapestry for Improved Pedagogical Access,Marjorie Redon; Matthieu Pizenberg; Yvain Quéau; Abderrahim Elmoataz,,,eheritage2023.txt
+4,2023,paper,DeFi: Detection and Filling of Holes in Point Clouds Towards Restoration of Digitized Cultural Heritage Models,Ramesh Ashok Tabib; Dikshit Hegde; Tejas Anvekar; Uma Mudenagudi,,,eheritage2023.txt
+4,2023,paper,Facsimiles-based deep learning for matching relief-printed decorations on medieval ceramic sherds,Khawla Brahim; Sylvie Treuillet; Matthieu Exbrayat; Sébastien Jesset,,,eheritage2023.txt
+4,2023,paper,Learning to rank approach for refining image retrieval in visual arts,Tetiana Yemelianenko; Iuliia Tkachenko; Tess Masclef; Mihaela Scuturici; Serge Miguet,,,eheritage2023.txt
+4,2023,paper,MatchMakerNet: Enabling Fragment Matching for Cultural Heritage Analysis,Ariana M. Villegas-Suarez; Cristian López; Ivan Sipiran,,,eheritage2023.txt
+4,2023,paper,Evaluation of 3D Reconstruction for Cultural Heritage Applications,Cristián Llull; Nelson Baloian; Benjamin Bustos; Kornelius Kupczik; Ivan Sipiran; Andres Baloian,,,eheritage2023.txt
+4,2023,paper,ASUR3D: Arbitrary Scale Upsampling and Refinement of 3D Point Clouds using Local Occupancy Fields,Akash Kumbar; Tejas Anvekar; Ramesh Ashok Tabib; Uma Mudenagudi,,,eheritage2023.txt
+4,2023,paper,Hyperspectral Imaging of In-Site Stained Glasses: Illumination Variation Compensation Using Two Perpendicular Scans,Suzan Joseph Kessy; Takuya Funatomi; Kazuya Kitano; Yuki Fujimura; Guillaume Caron; El Mustapha Mouaddib; Yasuhiro Mukaigawa,,,eheritage2023.txt
+4,2023,paper,Pigment Mapping for Tomb Murals using Neural Representation and Physics-based Model,Mayuka Tsuji; Yuki Fujimura; Takuya Funatomi; Yasuhiro Mukaigawa; Tetsuro Morimoto; Takeshi Oishi; Jun Takamatsu; Katsushi Ikeuchi,,,eheritage2023.txt
+4,2023,paper,CNN based Cuneiform Sign Detection Learned from Annotated 3D Renderings and Mapped Photographs with Illumination Augmentation,Ernst Stötzner; Timo Homburg; Hubert Mara,,,eheritage2023.txt
+4,2023,paper,Semantic Segmentation using Foundation Models for Cultural Heritage: an Experimental Study on Notre-Dame de Paris,Kévin Réby; Anaïs Guilhelm; Livio De Luca,,,eheritage2023.txt
+4,2023,paper,An interactive method for adaptive acquisition in Reflectance Transformation Imaging for cultural heritage,Muhammad Arsalan Khawaja; Sony George; Franck Marzani; Jon Yngve Hardeberg; Alamin Mansouri,,,eheritage2023.txt
+4,2023,paper,Diffusion Based Augmentation for Captioning and Retrieval in Cultural Heritage,Dario Cioni; Lorenzo Berlincioni; Federico Becattini; Alberto Del Bimbo,,,eheritage2023.txt
+4,2023,paper,Semantic Motif Segmentation of Archaeological Fresco Fragments,Aref Enayati; Luca Palmieri; Sebastiano Vascon; Marcello Pelillo; Sinem Aslan,,,eheritage2023.txt
+4,2023,paper,Volumetric Fast Fourier Convolution for Detecting Ink on the Carbonized Herculaneum Papyri,Fabio Quattrini; Vittorio Pippi; Silvia Cascianelli; Rita Cucchiara,,,eheritage2023.txt

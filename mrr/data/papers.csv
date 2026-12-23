@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Document Haystack: A Long Context Multimodal Image/Document Understanding Vision LLM Benchmark,Goeric Huybrechts; Srikanth Ronanki; Sai Muralidhar Jayanthi; Jack FitzGerald; Srinivasan Veeravanallur,,,mrr2025.txt
+1,2025,paper,Refining Skewed Perceptions in Vision-Language Contrastive Models through Visual Representations,Haocheng Dai; Sarang C. Joshi,,,mrr2025.txt
+1,2025,paper,Med-GRIM: Enhanced Zero-Shot Medical VQA Using Prompt-Embedded Multimodal Graph RAG,Rakesh Raj Madavan; Akshat Kaimal; Hashim Faisal; Chandrakala Shanmuganathan,,,mrr2025.txt
+1,2025,paper,Chrono: A Simple Blueprint for Representing Time in MLLMs,Boris Meinardus; Hector G. Rodriguez; Anil Batra; Anna Rohrbach; Marcus Rohrbach,,,mrr2025.txt
+1,2025,paper,Towards Reporting Bias in Visual-Language Datasets: Bi-Modal Data Augmentation by Decoupling Object-Attribute Association,Qiyu Wu; Mengjie Zhao; Yutong He; Lang Huang; Junya Ono; Hiromi Wakaki; Yuki Mitsufuji,,,mrr2025.txt
+1,2025,paper,Global-to-Local or Local-to-Global? Enhancing Image Retrieval with Efficient Local Search and Effective Global Re-Ranking,Dror Aiger; Bingyi Cao; Kaifeng Chen; André Araújo,,,mrr2025.txt
+1,2025,paper,Smart Routing for Multimodal Video Retrieval: When to Search What,Kevin Dela Rosa,,,mrr2025.txt
+1,2025,paper,IRR-LMM: Improving On-Demand Retail Recommendation with Large Multi-Modal Models,Yihao Zhao; Nan Lai; Xiaoming Li; Xu Yan; Wenhao Deng; Hujiang Huang; Shuai Zhang; Wei Lin,,,mrr2025.txt
+1,2025,paper,Visual Adaptive Prompting for Compositional Zero-Shot Learning,Kyle Stein; Andrew Arash Mahyari; Guillermo Francia; Eman El-Sheikh,,,mrr2025.txt
+1,2025,paper,"Rate-Distortion Limits for Multimodal Retrieval: Theory, Optimal Codes, and Finite-Sample Guarantees",Thomas Y. Chen,,,mrr2025.txt
+1,2025,paper,MIND-RAG: Multimodal Context-Aware and Intent-Aware Retrieval-Augmented Generation for Educational Publications,Jiayang Yu; Yuxi Xie; Guixuan Zhang; Jie Liu; Zhi Zeng; Ying Huang; Shuwu Zhang,,,mrr2025.txt

@@ -1,0 +1,40 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:abbas-omidi-dblpdahxicic, dblp: "307/8282"}
+  - {id: name:aida-mohammadshahi-dblpdahxiied, dblp: "307/8843"}
+  - {id: name:alessandro-avi-dblpdahxjcdd, dblp: "307/9233"}
+  - {id: name:amirhossein-heydarian-dblpdahxiihd, dblp: "307/8873"}
+  - {id: name:asad-munir-dblpcahxcfdf, dblp: "207/2535"}
+  - {id: name:bart-goossens-dblpfgxchd, dblp: "56/273"}
+  - {id: name:behnam-asghari-beirami-dblpdahxihbj, dblp: "307/8719"}
+  - {id: name:bogdan-kwolek-dblpgcxgiab, dblp: "62/6801"}
+  - {id: name:chengjin-lyu-dblpcabxghde, dblp: "201/6734"}
+  - {id: name:christian-micheloni-dblpcixdi, dblp: "28/38"}
+  - {id: name:davide-brunelli-dblpadxdbff, dblp: "03/3155"}
+  - {id: name:farzan-haddadi-dblpcixgfhj, dblp: "28/6579"}
+  - {id: name:gian-luca-foresti-dblpjdxffcc, dblp: "93/5522"}
+  - {id: name:giulia-martinelli-dblpdahxjbgd, dblp: "307/9163"}
+  - {id: name:leonardo-taccari-dblpjjxbacfh, dblp: "99/10257"}
+  - {id: name:mateusz-majcher-dblpcfjxffdh, dblp: "259/5537"}
+  - {id: name:matteo-nardello-dblpcbcxjeeh, dblp: "212/9447"}
+  - {id: name:matteo-zuccatti-dblpdahxjcgg, dblp: "307/9266"}
+  - {id: name:niccolo-bisagno-dblpcahxgcfb, dblp: "207/6251"}
+  - {id: name:nicola-conci-dblpdcxdgfc, dblp: "32/3652"}
+  - {id: name:nicola-garau-dblpbicxhbei, dblp: "182/7148"}
+  - {id: name:niki-martinel-dblpfgxbabaf, dblp: "56/10105"}
+  - {id: name:piotr-brodka-dblpebxhdhg, dblp: "41/7376"}
+  - {id: name:qingxiang-wang-dblpfixdidd, dblp: "58/3833"}
+  - {id: name:rita-pucci-dblpbhhxefdc, dblp: "177/4532"}
+  - {id: name:vaibhav-bansal-dblpcbbxhcdb, dblp: "211/7231"}
+  - {id: name:wilfried-philips-dblphhxgeic, dblp: "77/6482"}
+  - {id: name:yanting-zhang-dblpcbaxejafyb, dblp: "210/4905-1"}

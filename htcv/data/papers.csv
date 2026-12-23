@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Student-Teacher Oneness: A Storage-efficient approach that improves facial expression recognition,Zhenzhu Zheng; Christopher Rasmussen; Xi Peng,,,htcv2021.txt
+1,2021,paper,Sparse Feature Representation Learning for Deep Face Gender Transfer,Xudong Liu; Ruizhe Wang; Hao Peng; Minglei Yin; Chih-Fan Chen; Xin Li,,,htcv2021.txt
+1,2021,paper,Formula-driven Supervised Learning with Recursive Tiling Patterns,Hirokatsu Kataoka; Asato Matsumoto; Ryosuke Yamada; Yutaka Satoh; Eisuke Yamagata; Nakamasa Inoue,,,htcv2021.txt
+1,2021,paper,End-to-end Model-based Gait Recognition using Synchronized Multi-view Pose Constraint,Xiang Li; Yasushi Makihara; Chi Xu; Yasushi Yagi,,,htcv2021.txt
+1,2021,paper,Multi-Perspective Features Learning for Face Anti-Spoofing,Zhuming Wang; Yaowen Xu; Lifang Wu; Hu Han; Yukun Ma; Guozhang Ma,,,htcv2021.txt
+1,2021,paper,Rethinking Common Assumptions to Mitigate Racial Bias in Face Recognition Datasets,Matthew Gwilliam; Srinidhi Hegde; Lade Tinubu; Alex Hanson,,,htcv2021.txt
+1,2021,paper,Attention Aware Debiasing for Unbiased Model Prediction,Puspita Majumdar; Richa Singh; Mayank Vatsa,,,htcv2021.txt
+1,2021,paper,On the Importance of Encrypting Deep Features,Xingyang Ni; Heikki Huttunen; Esa Rahtu,,,htcv2021.txt
+1,2021,paper,Transformer Meets Part Model: Adaptive Part Division for Person Re-Identification,Shenqi Lai; Zhenhua Chai; Xiaolin Wei,,,htcv2021.txt
+1,2021,paper,SVEA: A Small-scale Benchmark for Validating the Usability of Post-hoc Explainable AI Solutions in Image and Signal Recognition,Sam Sattarzadeh; Mahesh Sudhakar; Konstantinos N. Plataniotis,,,htcv2021.txt
+1,2021,paper,FedAffect: Few-shot federated learning for facial expression recognition,Debaditya Shome; Tejaswini Kar,,,htcv2021.txt

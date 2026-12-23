@@ -1,0 +1,6 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Fusing Convolution and Vision Transformer Encoders for Object Height Estimation from Monocular Satellite and Aerial Images,Furkan Gültekin; Alper Koz; Reza Bahmanyar; Seyed Majid Azimi; Mehmet Lütfi Süzen,,,vast3d2025.txt
+1,2025,paper,Tile and Slide : A New Framework for Scaling NeRF from Local to Global 3D Earth Observation,Camille Billouard; Dawa Derksen; Alexandre Constantin; Bruno Vallet,,,vast3d2025.txt
+1,2025,paper,3DGS-to-PC: 3D Gaussian Splatting to Dense Point Clouds,Lewis A G. Stuart; Andrew Morton; Ian Stavness; Michael P. Pound,,,vast3d2025.txt
+1,2025,paper,MIRAGE: Unsupervised Single Image to Novel View Generation with Cross Attention Guidance,Llukman Cerkezi; Aram Davtyan; Sepehr Sameni; Paolo Favaro,,,vast3d2025.txt
+1,2025,paper,Adapting Stereo Vision from Objects to 3D Lunar Surface Reconstruction with the StereoLunar Dataset,Clementine Grethen; Simone Gasparini; Géraldine Morin; Jérémy Lebreton; Lucas Marti; Manuel Sanchez-Gestido,,,vast3d2025.txt

@@ -1,0 +1,19 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,A Hybrid Visual Transformer for Efficient Deep Human Activity Recognition,Youcef Djenouri; Ahmed Nabil Belbachir,,,nivt2023.txt
+1,2023,paper,SCSC: Spatial Cross-scale Convolution Module to Strengthen both CNNs and Transformers,Xijun Wang; Xiaojie Chu; Chunrui Han; Xiangyu Zhang,,,nivt2023.txt
+1,2023,paper,TSOSVNet: Teacher-student collaborative knowledge distillation for Online Signature Verification,Chandra Sekhar Vorugunti; Avinash Gautam; Viswanath Pulabaigari; Sreeja SR; Rama Krishna Sai G,,,nivt2023.txt
+1,2023,paper,SeMask: Semantically Masked Transformers for Semantic Segmentation,Jitesh Jain; Anukriti Singh; Nikita Orlov; Zilong Huang; Jiachen Li; Steven Walton; Humphrey Shi,,,nivt2023.txt
+1,2023,paper,Interactive Image Segmentation with Cross-Modality Vision Transformers,Kun Li; George Vosselman; Michael Ying Yang,,,nivt2023.txt
+1,2023,paper,Which Tokens to Use? Investigating Token Reduction in Vision Transformers,Joakim Bruslund Haurum; Sergio Escalera; Graham W. Taylor; Thomas B. Moeslund,,,nivt2023.txt
+1,2023,paper,Actor-agnostic Multi-label Action Recognition with Multi-modal Query,Anindya Mondal; Sauradip Nag; Joaquin M. Prada; Xiatian Zhu; Anjan Dutta,,,nivt2023.txt
+1,2023,paper,Hierarchical Spatiotemporal Transformers for Video Object Segmentation,Jun-Sang Yoo; Hongjae Lee; Seung-Won Jung,,,nivt2023.txt
+1,2023,paper,Explaining through Transformer Input Sampling,Alexandre Englebert; Sédrick Stassin; Géraldin Nanfack; Sidi Ahmed Mahmoudi; Xavier Siebert; Olivier Cornu; Christophe De Vleeschouwer,,,nivt2023.txt
+1,2023,paper,IDTransformer: Transformer for Intrinsic Image Decomposition,Partha Das; Maxime Gevers; Sezer Karaoglu; Theo Gevers,,,nivt2023.txt
+1,2023,paper,All-pairs Consistency Learning for Weakly Supervised Semantic Segmentation,Weixuan Sun; Yanhao Zhang; Zhen Qin; Zheyuan Liu; Lin Cheng; Fanyi Wang; Yiran Zhong; Nick Barnes,,,nivt2023.txt
+1,2023,paper,MSViT: Dynamic Mixed-scale Tokenization for Vision Transformers,Jakob Drachmann Havtorn; Amélie Royer; Tijmen Blankevoort; Babak Ehteshami Bejnordi,,,nivt2023.txt
+1,2023,paper,TransInpaint: Transformer-based Image Inpainting with Context Adaptation,Pourya Shamsolmoali; Masoumeh Zareapoor; Eric Granger,,,nivt2023.txt
+1,2023,paper,Spatio-Temporal Convolution-Attention Video Network,Ali Diba; Vivek Sharma; Mohammad Mahdi Arzani; Luc Van Gool,,,nivt2023.txt
+1,2023,paper,Dual-Contrastive Dual-Consistency Dual-Transformer: A Semi-Supervised Approach to Medical Image Segmentation,Ziyang Wang; Congying Ma,,,nivt2023.txt
+1,2023,paper,On Moving Object Segmentation from Monocular Video with Transformers,Christian Homeyer; Christoph Schnörr,,,nivt2023.txt
+1,2023,paper,MOSAIC: Multi-Object Segmented Arbitrary Stylization Using CLIP,Prajwal Ganugula; Y. S. S. S. Santosh Kumar; N. K. Sagar Reddy; Prabhath Chellingi; Avinash Thakur; Neeraj Kasera; C. Shyam Anand,,,nivt2023.txt
+1,2023,paper,Template-guided Illumination Correction for Document Images with Imperfect Geometric Reconstruction,Felix Hertlein; Alexander Naumann,,,nivt2023.txt

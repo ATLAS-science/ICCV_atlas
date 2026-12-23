@@ -1,0 +1,11 @@
+# ASI 2023, held with ICCV 2023
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2023_workshops/ASI (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Pointing Gesture Recognition via Self-supervised Regularization for ASD Screening | Cheol-Hwan Yoo {Cheol-Hwan Yoo Dblpbhdxegbj}; Jang-Hee Yoo {Jang-Hee Yoo Dblpjaxffch}; Ho-Won Kim {Ho-Won Kim Dblpdebxdddgyc}; ByungOk Han {ByungOk Han Dblphixjhbh}
+External Commonsense Knowledge as a Modality for Social Intelligence Question-Answering | Sanika Natu {Sanika Natu Dblpdcgxifej}; Shounak Sural {Shounak Sural Dblpdfhxaicc}; Sulagna Sarkar {Sulagna Sarkar Dblpchexgecc}
+D-ViSA: A Dataset for Detecting Visual Sentiment from Art Images | Seoyun Kim {Seoyun Kim Dblpdgexibhc}; ChaeHee An {ChaeHee An Dblpdgexicda}; Junyeop Cha {Junyeop Cha Dblpdgdxjegh}; Dongjae Kim {Dongjae Kim Dblpbgjxdihd}; Eunil Park {Eunil Park Dblpfgxjcff}
+Few Labels are Enough! Semi-supervised Graph Learning for Social Interaction | Nicola Corbellini {Nicola Corbellini Dblpdcaxaeii}; Jhony H. Giraldo {Jhony H. Giraldo Dblpbhaxaaie}; Giovanna Varni {Giovanna Varni Dblpbbxebcf}; Gualtiero Volpe {Gualtiero Volpe Dblpbaxbehc}
+Interaction acceptance modelling and estimation for a proactive engagement in the context of human-robot interactions | Timothée Dhaussy {Timothée Dhaussy Dblpdfjxhghh}; Bassam Jabaian {Bassam Jabaian Dblpccxjcdb}; Fabrice Lefèvre {Fabrice Lefèvre Dblphaxhfbi}
+Multi-Modal Correlated Network with Emotional Reasoning Knowledge for Social Intelligence Question-Answering | Baijun Xie {Baijun Xie Dblpcgcxbhic}; Chung Hyuk Park {Chung Hyuk Park Dblpdfxfjbi}
+Just Ask Plus: Using Transcripts for VideoQA | Mohammad Javad Pirhadi {Mohammad Javad Pirhadi Dblpddgxdgib}; Motahhare Mirzaei {Motahhare Mirzaei Dblpddgxccih}; Sauleh Eetemadi {Sauleh Eetemadi Dblpbfdxjgbf}

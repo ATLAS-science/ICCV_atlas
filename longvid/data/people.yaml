@@ -1,0 +1,44 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:abel-salinas-dblpdcdxjgih, dblp: "323/9687"}
+  - {id: name:alan-f-smeaton-dblpsxalanfsmeaton, dblp: "s/AlanFSmeaton"}
+  - {id: name:ayush-k-rai-dblpcicxebdj, dblp: "282/4139"}
+  - {id: name:chien-nguyen-dblpdfbxffea, dblp: "351/5540"}
+  - {id: name:daksh-dangi-dblpdidxfiib, dblp: "383/5881"}
+  - {id: name:dinesh-manocha-dblpmxdineshmanocha, dblp: "m/DineshManocha"}
+  - {id: name:eslam-mohamed-bakr-dblpddaxibaa, dblp: "330/8100"}
+  - {id: name:feiyan-hu-dblpbfhxaide, dblp: "157/0834"}
+  - {id: name:franck-dernoncourt-dblpbdcxeaed, dblp: "132/4043"}
+  - {id: name:gang-wu-dblpjjxgfbfybd, dblp: "99/6515-13"}
+  - {id: name:hoda-eldardiry-dblpfbxjjcd, dblp: "51/9923"}
+  - {id: name:hongjie-chen-dblpiaxehgbyd, dblp: "80/4761-3"}
+  - {id: name:joe-barrow-dblpcadxjghh, dblp: "203/9677"}
+  - {id: name:kyle-min-dblpcbixfejiyb, dblp: "218/5498-1"}
+  - {id: name:mohamed-elhoseiny-dblpbcfxcijeyb, dblp: "125/2894-1"}
+  - {id: name:mohamed-elmoghany-dblpbchxcedf, dblp: "127/2435"}
+  - {id: name:namyong-park-dblpbbgxjeaeyb, dblp: "116/9404-1"}
+  - {id: name:nedim-lipka-dblpeaxbcgg, dblp: "40/1266"}
+  - {id: name:nesreen-k-ahmed-dblpddxbbfbi, dblp: "33/11518"}
+  - {id: name:noel-e-o-connor-dblpabxceih, dblp: "01/2487"}
+  - {id: name:puneet-mathur-dblpbeixdhji, dblp: "148/3798"}
+  - {id: name:ruiyi-zhang-dblpaixhjhfyc, dblp: "08/7975-2"}
+  - {id: name:ryan-a-rossi-dblpbhxfaif, dblp: "17/5085"}
+  - {id: name:seunghyun-yoon-dblpgixdacayc, dblp: "68/3020-2"}
+  - {id: name:subhojyoti-mukherjee-dblpbjjxcadc, dblp: "199/2032"}
+  - {id: name:tarun-krishna-dblpbdhxhjea, dblp: "137/7940"}
+  - {id: name:thien-huu-nguyen-dblpbhxjeah, dblp: "17/9407"}
+  - {id: name:varun-manjunatha-dblpbfjxcaad, dblp: "159/2003"}
+  - {id: name:viet-dac-lai-dblpcfbxifeg, dblp: "251/8546"}
+  - {id: name:xiaolei-huang-dblpdcxfcahyc, dblp: "32/5207-2"}
+  - {id: name:yu-wang-dblpacxfiijybga, dblp: "02/5889-160"}
+  - {id: name:zhengzhong-tu-dblpcbixbehd, dblp: "218/1473"}

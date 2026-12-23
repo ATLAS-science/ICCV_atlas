@@ -1,0 +1,7 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,DiViD: Disentangled Video Diffusion for Static-Dynamic Factorization,Marzieh Gheisari; Auguste Genovesio,,,drl4real2025.txt
+1,2025,paper,FusionGen: Feature Fusion-Based Few-Shot EEG Data Generation,Yuheng Chen; Dingkun Liu; Xinyao Yang; Xinping Xu; Baicheng Chen; Dongrui Wu,,,drl4real2025.txt
+1,2025,paper,Textual Semantics Matters: Unsupervised Representation Disentanglement in Realistic Scenarios with Language Inductive Bias,Junhao Geng; Lexiang Lv; Jianxin Lin,,,drl4real2025.txt
+1,2025,paper,Why Compress what you can Generate? When GPT-4o Generation Ushers in Image Compression Fields,Yixin Gao; Xiaohan Pan; Xin Li; Zhibo Chen,,,drl4real2025.txt
+1,2025,paper,A Guided Fine-Tuning Framework for Diffusion Models With Disentangled Semantic Priors for Multi-Factor Image Editing,Baorui Peng; Zhongming Chen,,,drl4real2025.txt
+1,2025,paper,Controllable Generation with Disentangled Representative Learning of Multiple Perspectives in Autonomous Driving,Haoran Jin,,,drl4real2025.txt

@@ -1,0 +1,23 @@
+# Settings of the VRML atlas. It has no repository of its own: it lives in
+# the folder vrml/ of the ICCV atlas, and its page is docs/vrml/
+# (build: ATLAS_SUB=vrml). Made by tools/import_workshops.py.
+id: vrml
+short: "VRML"
+name: "Workshop on Virtual Representations and Modeling of Large-Scale Environments"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ICCV_atlas
+site: https://atlas-science.github.io/ICCV_atlas/vrml/
+intro: >-
+  Every circle is a person who gave a paper at VRML, the Workshop on Virtual Representations and Modeling of Large-Scale Environments.
+  It is about 3D models of streets and cities.
+  It was held together with ICCV, the IEEE/CVF International Conference on Computer Vision (2007), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes (sessions, session chairs, invited talks) of the workshops.
+talks_note: >-
+  Demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

@@ -1,0 +1,9 @@
+# PGMs 2013, held with ICCV 2013
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2013_workshops/ICCV2013_W8 (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Supervised Hierarchical Dirichlet Processes with Variational Inference | Cheng Zhang {Cheng Zhang Dblpicxgdieyf}; Carl Henrik Ek {Carl Henrik Ek Dblphjxgchd}; Xavi Gratal {Xavi Gratal Dblpiexjjgh}; Florian T. Pokorny {Florian T. Pokorny Dblpbcgxbhhh}; Hedvig Kjellström {Hedvig Kjellström Dblpkxhedvigkjellstrom}
+Infinite Latent Conditional Random Fields | Yun Jiang {Yun Jiang Dblpcbxejdg}; Ashutosh Saxena {Ashutosh Saxena Dblpicxgbij}
+Getting Feasible Variable Estimates from Infeasible Ones: MRF Local Polytope Study | Bogdan Savchynskyy {Bogdan Savchynskyy Dblpdcxbeba}; Stefan Schmidt {Stefan Schmidt Dblpbdxgihfyb}
+Superpixel Coherency and Uncertainty Models for Semantic Segmentation | Seungryul Baek {Seungryul Baek Dblpbiixgcaf}; Taegyu Lim {Taegyu Lim Dblpejxbahdb}; Yong Seok Heo {Yong Seok Heo Dblpbixdf}; Sungbum Park {Sungbum Park Dblpefxjbef}; Hantak Kwak {Hantak Kwak Dblpbexcjic}; Woosung Shim {Woosung Shim Dblpcbjxeghd}
+Video Object Segmentation by Salient Segment Chain Composition | Dan Banica {Dan Banica Dblpajxiehj}; Alexandru Agape {Alexandru Agape Dblpcdfxdfgf}; Adrian Ion {Adrian Ion Dblpdixdjch}; Cristian Sminchisescu {Cristian Sminchisescu Dblpjgxdicg}

@@ -1,0 +1,15 @@
+# NeurArch 2021, held with ICCV 2021
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2021_workshops/NeurArch (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+SCARLET-NAS: Bridging the Gap between Stability and Scalability in Weight-sharing Neural Architecture Search | Xiangxiang Chu {Xiangxiang Chu Dblpcahxiaac}; Bo Zhang {Bo Zhang Dblpdgxccfjyeg}; Qingyuan Li {Qingyuan Li Dblpbicxaafeyb}; Ruijun Xu {Ruijun Xu Dblpcdexgafi}; Xudong Li {Xudong Li Dblpajxecegyd}
+CONet: Channel Optimization for Convolutional Neural Networks | Mahdi S. Hosseini {Mahdi S. Hosseini Dblpbbixiiii}; Jia Shu Zhang {Jia Shu Zhang Dblpcjjxhhih}; Zhe Liu {Zhe Liu Dblphaxbcca}; Andre Fu {Andre Fu Dblpcjaxhjjf}; Jingxuan Su {Jingxuan Su Dblpcdhxbeii}; Mathieu Tuli {Mathieu Tuli Dblpcjjxhhfb}; Konstantinos N. Plataniotis {Konstantinos N. Plataniotis Dblppxkonstantinosnplataniotis}
+Russian Doll Network: Learning Nested Networks for Sample-Adaptive Dynamic Inference | Borui Jiang {Borui Jiang Dblpccexadch}; Yadong Mu {Yadong Mu Dblpffxbibh}
+Tiled Squeeze-and-Excite: Channel Attention With Local Spatial Context | Niv Vosco {Niv Vosco Dblpcjgxdjig}; Alon Shenkler {Alon Shenkler Dblpcjgxdjia}; Mark Grobman {Mark Grobman Dblpcdgxehae}
+DDUNet: Dense Dense U-Net with Applications in Image Denoising | Fan Jia {Fan Jia Dblpbebxhfjfyh}; Wing Hong Wong {Wing Hong Wong Dblpcdjxfief}; Tieyong Zeng {Tieyong Zeng Dblpgdxchef}
+PP-NAS: Searching for Plug-and-Play Blocks on Convolutional Neural Network | Biluo Shen {Biluo Shen Dblpdahxidih}; Anqi Xiao {Anqi Xiao Dblpdahxigej}; Jie Tian {Jie Tian Dblptxjietian}; Zhenhua Hu {Zhenhua Hu Dblpbcxdbji}
+Single-DARTS: Towards Stable Architecture Search | Pengfei Hou {Pengfei Hou Dblpcbfxdggi}; Ying Jin {Ying Jin Dblpegxbhg}; Yukang Chen {Yukang Chen Dblpccfxegab}
+Convolutional Filter Approximation Using Fractional Calculus | Julio Zamora-Esquivel {Julio Zamora-Esquivel Dblphhxfef}; Jesus Adan Cruz Vargas {Jesus Adan Cruz Vargas Dblpcgaxcgge}; Anthony D. Rhodes {Anthony D. Rhodes Dblpbidxgcab}; Lama Nachman {Lama Nachman Dblpgfxddef}; Narayan Sundararajan {Narayan Sundararajan Dblpchcxjeci}
+Graph-based Neural Architecture Search with Operation Embeddings | Michail Chatzianastasis {Michail Chatzianastasis Dblpcjcxecjg}; George Dasoulas {George Dasoulas Dblpcefxaadg}; Georgios Siolas {Georgios Siolas Dblpdaxhhdj}; Michalis Vazirgiannis {Michalis Vazirgiannis Dblpvxmvazirgiannis}
+Contextual Convolutional Neural Networks | Ionut Cosmin Duta {Ionut Cosmin Duta Dblpbeexffhh}; Mariana-Iuliana Georgescu {Mariana-Iuliana Georgescu Dblpcbixgidb}; Radu Tudor Ionescu {Radu Tudor Ionescu Dblpbcaxjaag}
+Leveraging Batch Normalization for Vision Transformers | Zhuliang Yao {Zhuliang Yao Dblpcbbxhcdc}; Yue Cao {Yue Cao Dblphexffhayb}; Yutong Lin {Yutong Lin Dblpcgbxjdjf}; Ze Liu {Ze Liu Dblphaxddd}; Zheng Zhang {Zheng Zhang Dblpbibxcgcbycc}; Han Hu {Han Hu Dblpfjxdhfeyb}

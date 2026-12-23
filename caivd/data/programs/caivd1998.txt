@@ -1,0 +1,13 @@
+# CAIVD 1998, held with ICCV 1998
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Retrieval of Paintings Using Effects Induced by Color Features | Jacopo M. Corridoni {Jacopo M. Corridoni Dblpcjxbhdi}; Alberto Del Bimbo {Alberto Del Bimbo Dblpbxalbertodelbimbo}; Pietro Pala {Pietro Pala Dblpfjxccaj}
+Selecting Good Keys for Triangle-Inequality-Based Pruning Algorithms | Andrew Berman {Andrew Berman Dblpfgxeee}; Linda G. Shapiro {Linda G. Shapiro Dblpsxlindagshapiro}
+Viewpoint-Invariant Indexing for Content-Based Image Retrieval | Sven J. Dickinson {Sven J. Dickinson Dblpdxsvenjdickinson}; Alex Pentland {Alex Pentland Dblppxalexpentland}; Suzanne Stevenson {Suzanne Stevenson Dblpjjxeaab}
+Image Organization and Retrieval Using a Flexible Shape Model | Wei Zhu {Wei Zhu Dblpidxeiaf}; Tanveer Fathima Syeda-Mahmood {Tanveer Fathima Syeda-Mahmood Dblpbbxfdig}
+Indoor-Outdoor Image Classification | Martin Szummer {Martin Szummer Dblpsxmartinszummer}; Rosalind W. Picard {Rosalind W. Picard Dblppxrwpicard}
+Video OCR for Digital News Archive | Toshio Sato {Toshio Sato Dblpgaxfdj}; Takeo Kanade {Takeo Kanade Dblpkxtakeokanade}; Ellen K. Hughes {Ellen K. Hughes Dblphjxbidf}; Michael A. Smith {Michael A. Smith Dblpcgxdfdgyc}
+Video Skimming and Characterization through the Combination of Image and Language Understanding | Michael A. Smith {Michael A. Smith Dblpcgxdfdgyc}; Takeo Kanade {Takeo Kanade Dblpkxtakeokanade}
+Commercial Video Retrieval by Induced Semantics | M. Caliani {M. Caliani Dblpbcxgjh}; Carlo Colombo {Carlo Colombo Dblpjbxhge}; Alberto Del Bimbo {Alberto Del Bimbo Dblpbxalbertodelbimbo}; Pietro Pala {Pietro Pala Dblpfjxccaj}
+Automatic Classification of Tennis Video for High-Level Content-Based Retrieval | G. Sudhir {G. Sudhir Dblpaaxddfh}; John Chung-Mong Lee {John Chung-Mong Lee Dblpjdxehgg}; Anil K. Jain {Anil K. Jain Dblpjxanilkjain}
+Content-Based 3D Neuroradiologic Image Retrieval: Preliminary Results | Yanxi Liu {Yanxi Liu Dblpdgjxfbieyb}; William E. Rothfus {William E. Rothfus Dblpdfxejfi}; Takeo Kanade {Takeo Kanade Dblpkxtakeokanade}

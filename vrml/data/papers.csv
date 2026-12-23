@@ -1,0 +1,9 @@
+edition,year,kind,title,people,session,track,programme
+1,2007,paper,Improving Stereo Sub-Pixel Accuracy for Long Range Stereo,Stefan K. Gehrig; Uwe Franke,,,vrml2007.txt
+1,2007,paper,Semiautomatic registration between ground-level panoramas and an orthorectified aerial image for building modeling,Lu Wang; Suya You; Ulrich Neumann,,,vrml2007.txt
+1,2007,paper,Automatic Camera Network Localization using Object Image Tracks,Marci Meingast; Songhwai Oh; Shankar Sastry,,,vrml2007.txt
+1,2007,paper,A systematic approach for 2D-image to 3D-range registration in urban environments,Lingyun Liu; Ioannis Stamos,,,vrml2007.txt
+1,2007,paper,Towards Wiki-based Dense City Modeling,Arnold Irschara; Christopher Zach; Horst Bischof,,,vrml2007.txt
+1,2007,paper,Simplifying the Reconstruction of 3D Models using Parameter Elimination,Daniel G. Aliaga; Ji Zhang; Mireille Boutin,,,vrml2007.txt
+1,2007,paper,Evaluation of Large Scale Scene Reconstruction,Paul Merrell; Philippos Mordohai; Jan-Michael Frahm; Marc Pollefeys,,,vrml2007.txt
+1,2007,paper,3-D Reconstruction from Sparse Views using Monocular Vision,Ashutosh Saxena; Min Sun; Andrew Y. Ng,,,vrml2007.txt

@@ -1,0 +1,25 @@
+# Human Motion 2007, held with ICCV 2007
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Marker-Less 3D Feature Tracking for Mesh-Based Human Motion Capture | Edilson de Aguiar {Edilson de Aguiar Dblpjbxgdfi}; Christian Theobalt {Christian Theobalt Dblpffxddeg}; Carsten Stoll {Carsten Stoll Dblpsxcarstenstoll}; Hans-Peter Seidel {Hans-Peter Seidel Dblpsxhanspeterseidel}
+Boosted Multiple Deformable Trees for Parsing Human Poses | Yang Wang {Yang Wang Dblpwxyangwangd}; Greg Mori {Greg Mori Dblpmxgregmori}
+Gradient-Enhanced Particle Filter for Vision-Based Motion Capture | Daniel Grest {Daniel Grest Dblpccxghec}; Volker Krüger {Volker Krüger Dblpgexeige}
+Multi-activity Tracking in LLE Body Pose Space | Tobias Jaeggli {Tobias Jaeggli Dblpgbxbafg}; Esther Koller-Meier {Esther Koller-Meier Dblpdbxgccf}; Luc Van Gool {Luc Van Gool Dblpgbxfabh}
+Exploiting Spatio-temporal Constraints for Robust 2D Pose Tracking | Grégory Rogez {Grégory Rogez Dblpejxeeai}; Ignasi Rius {Ignasi Rius Dblpiexcdcg}; Jesús Martínez del Rincón {Jesús Martínez del Rincón Dblpgfxbafg}; Carlos Orrite {Carlos Orrite Dblpoxcarlosorrite}
+Efficient Upper Body Pose Estimation from a Single Image or a Sequence | Matheen Siddiqui {Matheen Siddiqui Dblpbhxeibb}; Gérard G. Medioni {Gérard G. Medioni Dblpacxdabg}
+Real-Time and Markerless 3D Human Motion Capture Using Multiple Views | Brice Michoud {Brice Michoud Dblpeixeiij}; Erwan Guillou {Erwan Guillou Dblpjjxejhh}; Saïda Bouakaz {Saïda Bouakaz Dblpcdxeecb}
+Modeling Human Locomotion with Topologically Constrained Latent Variable Models | Raquel Urtasun {Raquel Urtasun Dblpuxraquelurtasun}; David J. Fleet {David J. Fleet Dblpahxcajj}; Neil D. Lawrence {Neil D. Lawrence Dblplxneildlawrence}
+Silhouette Based Generic Model Adaptation for Marker-Less Motion Capturing | Martin Sunkel {Martin Sunkel Dblpfjxcdce}; Bodo Rosenhahn {Bodo Rosenhahn Dblpajxcjhd}; Hans-Peter Seidel {Hans-Peter Seidel Dblpsxhanspeterseidel}
+3D Hand Tracking in a Stochastic Approximation Setting | Desmond Chik {Desmond Chik Dblpccxeghh}; Jochen Trumpf {Jochen Trumpf Dblpifxeec}; Nicol N. Schraudolph {Nicol N. Schraudolph Dblpfaxbjdi}
+Nonparametric Density Estimation with Adaptive, Anisotropic Kernels for Human Motion Tracking | Thomas Brox {Thomas Brox Dblpjhxefig}; Bodo Rosenhahn {Bodo Rosenhahn Dblpajxcjhd}; Daniel Cremers {Daniel Cremers Dblpcxdanielcremers}; Hans-Peter Seidel {Hans-Peter Seidel Dblpsxhanspeterseidel}
+Multi Person Tracking Within Crowded Scenes | Andrew Gilbert {Andrew Gilbert Dblpgdxdcfh}; Richard Bowden {Richard Bowden Dblpbxrichardbowden}
+Joint Appearance and Deformable Shape for Nonparametric Segmentation | Sylvain Boltz {Sylvain Boltz Dblpgfxdhfj}; Eric Debreuve {Eric Debreuve Dblpfixcggd}; Michel Barlaud {Michel Barlaud Dblpbxmichelbarlaud}
+Robust Spectral 3D-Bodypart Segmentation Along Time | Fabio Cuzzolin {Fabio Cuzzolin Dblpgaxcjbj}; Diana Mateus {Diana Mateus Dblpffxghfe}; Edmond Boyer {Edmond Boyer Dblpbxedmondboyer}; Radu Horaud {Radu Horaud Dblpfjxcajh}
+Articulated Object Registration Using Simulated Physical Force/Moment for 3D Human Motion Tracking | Bingbing Ni {Bingbing Ni Dblpgexidb}; Stefan Winkler {Stefan Winkler Dblpfhxebhg}; Ashraf A. Kassim {Ashraf A. Kassim Dblpaixgbch}
+An Ease-of-Use Stereo-Based Particle Filter for Tracking Under Occlusion | Ser-Nam Lim {Ser-Nam Lim Dblpaexggdd}; Larry S. Davis {Larry S. Davis Dblpdxlarrysdavis}
+Semi-Latent Dirichlet Allocation: A Hierarchical Model for Human Action Recognition | Yang Wang {Yang Wang Dblpwxyangwangd}; Payam Sabzmeydani {Payam Sabzmeydani Dblpffxbhda}; Greg Mori {Greg Mori Dblpmxgregmori}
+Recognizing Activities with Multiple Cues | Rahul Biswas {Rahul Biswas Dblpecxdfag}; Sebastian Thrun {Sebastian Thrun Dblptxsebastianthrun}; Kikuo Fujimura {Kikuo Fujimura Dblpfxkikuofujimura}
+Human Action Recognition Using Distribution of Oriented Rectangular Patches | Nazli Ikizler {Nazli Ikizler Dblpixnazliikizler}; Pinar Duygulu {Pinar Duygulu Dblpbgxejad}
+Human Motion Recognition Using Isomap and Dynamic Time Warping | Jaron Blackburn {Jaron Blackburn Dblpjgxgfai}; Eraldo Ribeiro {Eraldo Ribeiro Dblpjcxbacf}
+Behavior Histograms for Action Recognition and Human Detection | Christian Thurau {Christian Thurau Dblphcxgfcj}
+Learning Actions Using Robust String Kernels | Changjiang Yang {Changjiang Yang Dblpajxjdd}; Yanlin Guo {Yanlin Guo Dblpaaxdgga}; Harpreet S. Sawhney {Harpreet S. Sawhney Dblpigxgij}; Rakesh Kumar {Rakesh Kumar Dblpjixedhbyb}

@@ -1,0 +1,24 @@
+# Settings of the BigData3DCV atlas. It has no repository of its own: it lives in
+# the folder bigdata3d/ of the ICCV atlas, and its page is docs/bigdata3d/
+# (build: ATLAS_SUB=bigdata3d). Made by tools/import_workshops.py.
+id: bigdata3d
+short: "BigData3DCV"
+name: "Workshop on Big Data in 3D Computer Vision"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ICCV_atlas
+site: https://atlas-science.github.io/ICCV_atlas/bigdata3d/
+intro: >-
+  Every circle is a person who gave a paper at BigData3DCV, the Workshop on Big Data in 3D Computer Vision.
+  It is about 3D models from very many photos.
+  It was held together with ICCV, the IEEE/CVF International Conference on Computer Vision (2013), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own, and from the open archive of the
+  Computer Vision Foundation.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes (sessions, session chairs, invited talks) of the workshops.
+talks_note: >-
+  Demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

@@ -1,0 +1,57 @@
+edition,year,kind,title,people,session,track,programme
+1,2005,paper,Computational Anatomy and Computational Physiology for Medical Image Analysis,Nicholas Ayache,,,cvbia2005.txt
+1,2005,paper,Analyzing Anatomical Structures: Leveraging Multiple Sources of Knowledge,W. Eric L. Grimson; Polina Golland,,,cvbia2005.txt
+1,2005,paper,Advances on Medical Imaging and Computing,Tianzi Jiang; Xiaobo Li; Gaolang Gong; Meng Liang; Lixia Tian; Fuchun Lin; Yong He; Yufeng Zang; Chaozhe Zhu; Shuyu Li; Songyuan Tang,,,cvbia2005.txt
+1,2005,paper,Tracking of Migrating and Proliferating Cells in Phase-Contrast Microscopy Imagery for Tissue Engineering,Takeo Kanade; Kang Li,,,cvbia2005.txt
+1,2005,paper,Cardiology Meets Image Analysis: Just an Application or Can Image Analysis Usefully Impact Cardiology Practice?,J. Alison Noble,,,cvbia2005.txt
+1,2005,paper,Computer Vision Algorithms for Retinal Image Analysis: Current Results and Future Directions,Charles V. Stewart,,,cvbia2005.txt
+1,2005,paper,3D Statistical Shape Models to Embed Spatial Relationship Information,Jurgen Fripp; Pierrick Bourgeat; Andrea J. U. Mewes; Simon K. Warfield; Stuart Crozier; Sébastien Ourselin,,,cvbia2005.txt
+1,2005,paper,A Generalized Level Set Formulation of the Mumford-Shah Functional with Shape Prior for Medical Image Segmentation,Lishui Cheng; Xian Fan; Jie Yang; Yun Zhu,,,cvbia2005.txt
+1,2005,paper,"A Hybrid Eulerian-Lagrangian Approach for Thickness, Correspondence, and Gridding of Annular Tissues",Kelvin R. Rocha; Anthony J. Yezzi; Jerry L. Prince,,,cvbia2005.txt
+1,2005,paper,A Hybrid Framework for Image Segmentation Using Probabilistic Integration of Heterogeneous Constraints,Rui Huang; Vladimir Pavlovic; Dimitris N. Metaxas,,,cvbia2005.txt
+1,2005,paper,A Learning Framework for the Automatic and Accurate Segmentation of Cardiac Tagged MRI Images,Zhen Qian; Dimitris N. Metaxas; Leon Axel,,,cvbia2005.txt
+1,2005,paper,A Local Adaptive Algorithm for Microaneurysms Detection in Digital Fundus Images,Ke Huang; Michelle Yan,,,cvbia2005.txt
+1,2005,paper,A New Coarse-to-Fine Framework for 3D Brain MR Image Registration,Terrence Chen; Thomas S. Huang; Wotao Yin; Xiang Sean Zhou,,,cvbia2005.txt
+1,2005,paper,A New Vision Approach for Local Spectrum Features in Cervical Images via 2D Method of Geometric Restriction in Frequency Domain,Viara Van Raad,,,cvbia2005.txt
+1,2005,paper,Active Contours Under Topology Control Genus Preserving Level Sets,Florent Ségonne; Jean-Philippe Pons; W. Eric L. Grimson; Bruce Fischl,,,cvbia2005.txt
+1,2005,paper,A Novel Multifaceted Virtual Craniofacial Surgery Scheme Using Computer Vision,Ananda S. Chowdhury; Suchendra M. Bhandarkar; Ernest W. Tollner; Guigen Zhang; Jack C. Yu; Edmond F. Ritter,,,cvbia2005.txt
+1,2005,paper,A Novel Unsupervised Segmentation Method for MR Brain Images Based on Fuzzy Methods,Xian Fan; Jie Yang; Yuanjie Zheng; Lishui Cheng; Yun Zhu,,,cvbia2005.txt
+1,2005,paper,A Pattern Classification Approach to Aorta Calcium Scoring in Radiographs,Marleen de Bruijne,,,cvbia2005.txt
+1,2005,paper,"A Topologically Faithful, Tissue-Guided, Spatially Varying Meshing Strategy for Computing Patient-Specific Head Models for Endoscopic Pituitary Surgery Simulation",Michel A. Audette; Hervé Delingette; Alexander Fuchs; Oliver R. Astley; Kiyoyuki Chinzei,,,cvbia2005.txt
+1,2005,paper,Applying Prior Knowledge in the Segmentation of 3D Complex Anatomic Structures,Hong Shen; Yonggang Shi; Zhigang Peng,,,cvbia2005.txt
+1,2005,paper,Automatic Extraction of Femur Contours from Hip X-Ray Images,Ying Chen; Xianhe Ee; Wee Kheng Leow; Tet Sen Howe,,,cvbia2005.txt
+1,2005,paper,Automatic Landmarking of 2D Medical Shapes Using the Growing Neural Gas Network,Anastassia Angelopoulou; Alexandra Psarrou; José García Rodríguez; Kenneth Revett,,,cvbia2005.txt
+1,2005,paper,Biomedical Image Classification with Random Subwindows and Decision Trees,Raphaël Marée; Pierre Geurts; Justus H. Piater; Louis Wehenkel,,,cvbia2005.txt
+1,2005,paper,Combining Binary Classifiers for Automatic Cartilage Segmentation in Knee MRI,Jenny Folkesson; Ole Fogh Olsen; Paola Pettersen; Erik Dam; Claus Christiansen,,,cvbia2005.txt
+1,2005,paper,Computer-Aided Diagnosis (CAD) for Cervical Cancer Screening and Diagnosis: A New System Design in Medical Image Processing,Wenjing Li; Viara Van Raad; Jia Gu; Ulf Hansson; Johan Hakansson; Holger Lange; Daron Ferris,,,cvbia2005.txt
+1,2005,paper,Constrained Surface Evolutions for Prostate and Bladder Segmentation in CT Images,Mikaël Rousson; Ali Khamene; Mamadou Diallo; Juan Carlos Celi; Frank Sauer,,,cvbia2005.txt
+1,2005,paper,Curvilinear Structure Based Mammographic Registration,Lionel C. C. Wai; Michael Brady,,,cvbia2005.txt
+1,2005,paper,Deformable Registration for Generating Dissection Image of an Intestine from Annular Image Sequence,Suchit Pongnumkul; Ryusuke Sagawa; Tomio Echigo; Yasushi Yagi,,,cvbia2005.txt
+1,2005,paper,Distance-Intensity for Image Registration,Rui Gan; Albert C. S. Chung,,,cvbia2005.txt
+1,2005,paper,Efficient Population Registration of 3D Data,Lilla Zöllei; Erik G. Learned-Miller; W. Eric L. Grimson; William M. Wells III,,,cvbia2005.txt
+1,2005,paper,Efficient Symbolic Signatures for Classifying Craniosynostosis Skull Deformities,H. Jill Lin; Salvador Ruiz-Correa; Raymond W. Sze; Michael L. Cunningham; Matthew L. Speltz; Anne V. Hing; Linda G. Shapiro,,,cvbia2005.txt
+1,2005,paper,Elastic Interaction Models for Active Contours and Surfaces,Albert C. S. Chung; Yang Xiang; Jian Ye; Max W. K. Law,,,cvbia2005.txt
+1,2005,paper,Estimating Diameters of Pulmonary Nodules with Competition-Diffusion and Robust Ellipsoid Fit,Toshiro Kubota; Kazunori Okada,,,cvbia2005.txt
+1,2005,paper,Fast 3D Brain Segmentation Using Dual-Front Active Contours with Optional User-Interaction,Hua Li; Anthony J. Yezzi; Laurent D. Cohen,,,cvbia2005.txt
+1,2005,paper,Improved Motion Correction of fMRI Time-Series Corrupted with Major Head Movement Using Extended Motion-Corrected Independent Component Analysis,Rui Liao; Martin J. McKeown; Jeffrey L. Krolik,,,cvbia2005.txt
+1,2005,paper,Local or Global Minima: Flexible Dual-Front Active Contours,Hua Li; Anthony J. Yezzi,,,cvbia2005.txt
+1,2005,paper,Locally Switching Between Cost Functions in Iterative Non-rigid Registration,William Mullally; Margrit Betke; Carissa Bellardine; Kenneth Lutchen,,,cvbia2005.txt
+1,2005,paper,Multi-modal Image Registration by Quantitative-Qualitative Measure of Mutual Information (Q-MI),Hongxia Luan; Feihu Qi; Dinggang Shen,,,cvbia2005.txt
+1,2005,paper,Multi-scale Vessel Boundary Detection,Hüseyin Tek; Alper Ayvaci; Dorin Comaniciu,,,cvbia2005.txt
+1,2005,paper,Non-rigid Registration for Colorectal Cancer MR Images,Sarah L. Bond; Michael Brady,,,cvbia2005.txt
+1,2005,paper,Quantizing Calcification in the Lumbar Aorta on 2-D Lateral X-Ray Images,Lars A. Conrad-Hansen; Marleen de Bruijne; François Lauze; László B. Tankó; Mads Nielsen,,,cvbia2005.txt
+1,2005,paper,Real-Time Simulation of Deformable Soft Tissue Based on Mass-Spring and Medial Representation,Shaoting Zhang; Lixu Gu; Pengfei Huang; Jianfeng Xu,,,cvbia2005.txt
+1,2005,paper,Registration of 3D Angiographic and X-Ray Images Using Sequential Monte Carlo Sampling,Charles Florin; James Williams; Ali Khamene; Nikos Paragios,,,cvbia2005.txt
+1,2005,paper,Registration of PET and MR Hand Volumes Using Bayesian Networks,Derek R. Magee; Steven Tanner; Michael Waller; Dennis McGonagle; Alan P. Jeavons,,,cvbia2005.txt
+1,2005,paper,Segmentation and Volume Representation Based on Spheres for Non-rigid Registration,Jorge Rivera-Rovelo; Eduardo Bayro-Corrochano,,,cvbia2005.txt
+1,2005,paper,Segmentation of 3D CT Volume Images Using a Single 2D Atlas,Feng Ding; Wee Kheng Leow; Shih-Chang Wang,,,cvbia2005.txt
+1,2005,paper,Segmenting Brain Tumors with Conditional Random Fields and Support Vector Machines,Chi-Hoon Lee; Mark Schmidt; Albert Murtha; Aalo Bistritz; Jörg Sander; Russell Greiner,,,cvbia2005.txt
+1,2005,paper,Segmenting Cardiopulmonary Images Using Manifold Learning with Level Sets,Qilong Zhang; Robert Pless,,,cvbia2005.txt
+1,2005,paper,Shape Based Segmentation of Anatomical Structures in Magnetic Resonance Images,Kilian M. Pohl; John W. Fisher III; Ron Kikinis; W. Eric L. Grimson; William M. Wells III,,,cvbia2005.txt
+1,2005,paper,Simultaneous Segmentation and Motion Recovery in 3D Cardiac Image Analysis,Ling Zhuang; Huafeng Liu; Wei Chen; Hujun Bao; Pengcheng Shi,,,cvbia2005.txt
+1,2005,paper,Spatial and Temporal Analysis for Optical Imaging Data Using CWT and tICA,Yadong Liu; Guohua Zang; Fayi Liu; Lirong Yan; Ming Li; Zongtan Zhou; Dewen Hu,,,cvbia2005.txt
+1,2005,paper,Stereo Matching and 3-D Reconstruction for Optic Disk Images,Kai Zhang; Xu Xi; Zhang Li; Guoping Wang,,,cvbia2005.txt
+1,2005,paper,Total Variation Based Iterative Image Reconstruction,Guoqiang Yu; Liang Li; Jianwei Gu; Li Zhang,,,cvbia2005.txt
+1,2005,paper,Voronoi-Based Segmentation of Cells on Image Manifolds,Thouis R. Jones; Anne E. Carpenter; Polina Golland,,,cvbia2005.txt
+1,2005,paper,Parcellating the Intra-splenium Based on the Traced Fiber from Tractography,Gaolang Gong; Tianzi Jiang; Sheng Xie; Fuchun Lin,,,cvbia2005.txt
+1,2005,paper,Motion Compensation and Plane Tracking for Kinematic MR-Imaging,Daniel Bystrov; Vladimir Pekar; Kirsten Meetz; Heinrich Schulz; Thomas Netsch,,,cvbia2005.txt

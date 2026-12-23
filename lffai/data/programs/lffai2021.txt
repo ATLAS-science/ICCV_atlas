@@ -1,0 +1,6 @@
+# LargeFineFoodAI 2021, held with ICCV 2021
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2021_workshops/LFFAI (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Fine-Grain Prediction of Strawberry Freshness using Subsurface Scattering | Jeremy Klotz {Jeremy Klotz Dblpdahxijfe}; Vijay Rengarajan {Vijay Rengarajan Dblpbffxdchd}; Aswin C. Sankaranarayanan {Aswin C. Sankaranarayanan Dblpgixecge}
+Online Continual Learning For Visual Food Classification | Jiangpeng He {Jiangpeng He Dblpcgbxjbig}; Fengqing Zhu {Fengqing Zhu Dblpehxdcga}

@@ -1,0 +1,17 @@
+# TradiCV 2021, held with ICCV 2021
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2021_workshops/TradiCV (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Building 3D Morphable Models from a Single Scan | Skylar Sutherland {Skylar Sutherland Dblpchjxgeif}; Bernhard Egger {Bernhard Egger Dblpeaxcehbyb}; Josh Tenenbaum {Josh Tenenbaum Dblptxjoshuabtenenbaum}
+A Robust End-to-end Method for Parametric Curve Tracing via Soft Cosine-similarity-based Objective Function | Boran Han {Boran Han Dblpibxbadfg}; Jeremy Vila {Jeremy Vila Dblpcdixcaje}
+A Technical Survey and Evaluation of Traditional Point Cloud Clustering Methods for LiDAR Panoptic Segmentation | Yiming Zhao {Yiming Zhao Dblpidxgifgyci}; Xiao Zhang {Xiao Zhang Dblpejxeehi}; Xinming Huang {Xinming Huang Dblpbixgicdyb}
+Finite Aperture Stereo: 3D Reconstruction of Macro-Scale Scenes | Matthew Bailey {Matthew Bailey Dblpciexcbbj}; Adrian Hilton {Adrian Hilton Dblpgdxde}; Jean-Yves Guillemaut {Jean-Yves Guillemaut Dblpjixddj}
+Robust Face Frontalization For Visual Speech Recognition* | Zhiqi Kang {Zhiqi Kang Dblpchhxfcje}; Radu Horaud {Radu Horaud Dblpfjxcajh}; Mostafa Sadeghi {Mostafa Sadeghi Dblpbdbxgfij}
+Object Detection in Cluttered Environments with Sparse Keypoint Selection | Viktor Seib {Viktor Seib Dblpbbxjdfj}; Dietrich Paulus {Dietrich Paulus Dblppxdietrichpaulus}
+Effect of Parameter Optimization on Classical and Learning-based Image Matching Methods | Ufuk Efe {Ufuk Efe Dblpcjfxigii}; Kutalmis Gokalp Ince {Kutalmis Gokalp Ince Dblpbfixbggc}; A. Aydin Alatan {A. Aydin Alatan Dblpaixegdj}
+CAFT: Class Aware Frequency Transform for Reducing Domain Gap | Vikash Kumar {Vikash Kumar Dblpicxhehf}; Sarthak Srivastava {Sarthak Srivastava Dblpdahxjbej}; Rohit Lal {Rohit Lal Dblpcgbxbhdd}; Anirban Chakraborty {Anirban Chakraborty Dblphdxccigyb}
+Adapting Deep Neural Networks for Pedestrian-Detection to Low-Light Conditions without Re-training | Vedant Shah {Vedant Shah Dblpdaexiaij}; Anmol Agarwal {Anmol Agarwal Dblpchcxdcag}; Tanmay Tulsidas Verlekar {Tanmay Tulsidas Verlekar Dblpbhixfaeh}; Raghavendra Singh {Raghavendra Singh Dblphhxfbha}
+Towards realistic symmetry-based completion of previously unseen point clouds | Taras Rumezhak {Taras Rumezhak Dblpdahxigii}; Oles Dobosevych {Oles Dobosevych Dblpcfgxjjcf}; Rostyslav Hryniv {Rostyslav Hryniv Dblpjjxjgfc}; Vladyslav Selotkin {Vladyslav Selotkin Dblpdahxidja}; Volodymyr Karpiv {Volodymyr Karpiv Dblpdahxjbea}; Mykola Maksymenko {Mykola Maksymenko Dblpcdjxjdjg}
+A closed form solution for viewing graph construction in uncalibrated vision | Carlo Colombo {Carlo Colombo Dblpjbxhge}; Marco Fanfani {Marco Fanfani Dblpbcaxcdda}
+DC-VINS: Dynamic Camera Visual Inertial Navigation System with Online Calibration | Jason Rebello {Jason Rebello Dblpbidxjece}; Chunshang Li {Chunshang Li Dblpcgixdgfa}; Steven L. Waslander {Steven L. Waslander Dblpbixhbec}
+Absolute and Relative Pose Estimation in Refractive Multi View | Xiao Hu {Xiao Hu Dblpbjxbdhe}; François Lauze {François Lauze Dblphjxegdj}; Kim Steenstrup Pedersen {Kim Steenstrup Pedersen Dblpccxdgbd}; Jean Mélou {Jean Mélou Dblpbjjxcdhe}

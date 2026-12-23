@@ -1,0 +1,8 @@
+# CVAC 2015, held with ICCV 2015
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2015_workshops/ICCV2015_W2 (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Facial Micro-Expression Recognition Using Spatiotemporal Local Binary Pattern with Integral Projection | Xiaohua Huang {Xiaohua Huang Dblpbfxiiciyd}; Sujing Wang {Sujing Wang Dblpcajxhcbi}; Guoying Zhao {Guoying Zhao Dblpdfxibe}; Matti Pietikäinen {Matti Pietikäinen Dblpjfxejff}
+Facial Action Unit Detection Using Active Learning and an Efficient Non-linear Kernel Approximation | Thibaud Senechal {Thibaud Senechal Dblpbdxiahd}; Daniel McDuff {Daniel McDuff Dblpgdxjgag}; Rana El Kaliouby {Rana El Kaliouby Dblpjbxgfaa}
+Do Deep Neural Networks Learn Facial Action Units When Doing Expression Recognition? | Pooya Khorrami {Pooya Khorrami Dblpbefxiage}; Tom Le Paine {Tom Le Paine Dblpbffxjjec}; Thomas S. Huang {Thomas S. Huang Dblphxthomasshuang}
+FaceCept3D: Real Time 3D Face Tracking and Analysis | Sergey Tulyakov {Sergey Tulyakov Dblpeaxgbbf}; Radu-Laurentiu Vieriu {Radu-Laurentiu Vieriu Dblpbcjxdjgd}; Enver Sangineto {Enver Sangineto Dblpdgxegdf}; Nicu Sebe {Nicu Sebe Dblpcaxdfbj}

@@ -1,0 +1,4 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,paper,A Variational Study on BRDF Reconstruction in a Structured Light Scanner,Jannik Boll Nielsen; Jonathan Dyssel Stets; Rasmus Ahrenkiel Lyngby; Henrik Aanæs; Anders Bjorholm Dahl; Jeppe Revall Frisvad,,,bxdf2017.txt
+1,2017,paper,Efficient BRDF Sampling Using Projected Deviation Vector Parameterization,Tanaboon Tongbuasirilai; Jonas Unger; Murat Kurt,,,bxdf2017.txt
+1,2017,paper,Modeling the Anisotropic Reflectance of a Surface with Microstructure Engineered to Obtain Visible Contrast After Rotation,Andrea Luongo; Viggo Falster; Mads Brix Doest; Dongya Li; Francesco Regi; Yang Zhang,,,bxdf2017.txt

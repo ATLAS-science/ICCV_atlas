@@ -1,0 +1,31 @@
+edition,year,kind,title,people,session,track,programme
+1,2005,paper,A Study of Non-smooth Convex Flow Decomposition,Jing Yuan; Christoph Schnörr; Gabriele Steidl; Florian Becker,,,vlsm2005.txt
+1,2005,paper,Denoising Tensors via Lie Group Flows,Yaniv Gur; Nir A. Sochen,,,vlsm2005.txt
+1,2005,paper,Nonlinear Inverse Scale Space Methods for Image Restoration,Martin Burger; Stanley J. Osher; Jinjun Xu; Guy Gilboa,,,vlsm2005.txt
+1,2005,paper,Towards PDE-Based Image Compression,Irena Galic; Joachim Weickert; Martin Welk; Andrés Bruhn; Alexander G. Belyaev; Hans-Peter Seidel,,,vlsm2005.txt
+1,2005,paper,Color Image Deblurring with Impulsive Noise,Leah Bar; Alexander Brook; Nir A. Sochen; Nahum Kiryati,,,vlsm2005.txt
+1,2005,paper,Using an Oriented PDE to Repair Image Textures,Yan Niu; Tim Poston,,,vlsm2005.txt
+1,2005,paper,Image Cartoon-Texture Decomposition and Feature Selection Using the Total Variation Regularized L1 Functional,Wotao Yin; Donald Goldfarb; Stanley J. Osher,,,vlsm2005.txt
+1,2005,paper,Structure-Texture Decomposition by a TV-Gabor Model,Jean-François Aujol; Guy Gilboa; Tony F. Chan; Stanley J. Osher,,,vlsm2005.txt
+1,2005,paper,From Inpainting to Active Contours,François Lauze; Mads Nielsen,,,vlsm2005.txt
+1,2005,paper,Sobolev Active Contours,Ganesh Sundaramoorthi; Anthony J. Yezzi; Andrea Mennucci,,,vlsm2005.txt
+1,2005,paper,Advances in Variational Image Segmentation Using AM-FM Models: Regularized Demodulation and Probabilistic Cue Integration,Georgios Evangelopoulos; Iasonas Kokkinos; Petros Maragos,,,vlsm2005.txt
+1,2005,paper,Entropy Controlled Gauss-Markov Random Measure Field Models for Early Vision,Mariano Rivera; Omar Ocegueda; José L. Marroquín,,,vlsm2005.txt
+1,2005,paper,Global Minimization of the Active Contour Model with TV-Inpainting and Two-Phase Denoising,Shingyu Leung; Stanley J. Osher,,,vlsm2005.txt
+1,2005,paper,Combined Geometric-Texture Image Classification,Jean-François Aujol; Tony F. Chan,,,vlsm2005.txt
+1,2005,paper,Heuristically Driven Front Propagation for Geodesic Paths Extraction,Gabriel Peyré; Laurent D. Cohen,,,vlsm2005.txt
+1,2005,paper,Trimap Segmentation for Fast and User-Friendly Alpha Matting,Olivier Juan; Renaud Keriven,,,vlsm2005.txt
+1,2005,paper,Uncertainty-Driven Non-parametric Knowledge-Based Segmentation: The Corpus Callosum Case,Maxime Taron; Nikos Paragios; Marie-Pierre Jolly,,,vlsm2005.txt
+1,2005,paper,Dynamical Statistical Shape Priors for Level Set Based Sequence Segmentation,Daniel Cremers; Gareth Funka-Lea,,,vlsm2005.txt
+1,2005,paper,Non-rigid Shape Comparison of Implicitly-Defined Curves,Sheshadri R. Thiruvenkadam; David Groisser; Yunmei Chen,,,vlsm2005.txt
+1,2005,paper,Incorporating Rigid Structures in Non-rigid Registration Using Triangular B-Splines,Kexiang Wang; Ying He; Hong Qin,,,vlsm2005.txt
+1,2005,paper,Geodesic Image Interpolation: Parameterizing and Interpolating Spatiotemporal Images,Brian B. Avants; Charles L. Epstein; James C. Gee,,,vlsm2005.txt
+1,2005,paper,A Variational Approach for Object Contour Tracking,Nicolas Papadakis; Étienne Mémin; Frédéric Cao,,,vlsm2005.txt
+1,2005,paper,Implicit Free-Form-Deformations for Multi-frame Segmentation and Tracking,Konstantinos Karantzalos; Nikos Paragios,,,vlsm2005.txt
+1,2005,paper,A Surface Reconstruction Method for Highly Noisy Point Clouds,DanFeng Lu; Hongkai Zhao; Ming Jiang; ShuLin Zhou; Tie Zhou,,,vlsm2005.txt
+1,2005,paper,A C1 Globally Interpolatory Spline of Arbitrary Topology,Ying He; Miao Jin; Xianfeng Gu; Hong Qin,,,vlsm2005.txt
+1,2005,paper,Solving PDEs on Manifolds with Global Conformal Parametriazation,Lok Ming Lui; Yalin Wang; Tony F. Chan,,,vlsm2005.txt
+1,2005,paper,Fast Marching Method for Generic Shape from Shading,Emmanuel Prados; Stefano Soatto,,,vlsm2005.txt
+1,2005,paper,A Gradient Descent Procedure for Variational Dynamic Surface Problems with Constraints,Jan Erik Solem; Niels Chr. Overgaard,,,vlsm2005.txt
+1,2005,paper,Regularization of Mappings Between Implicit Manifolds of Arbitrary Dimension and Codimension,David Shafrir; Nir A. Sochen; Rachid Deriche,,,vlsm2005.txt
+1,2005,paper,Lens Distortion Calibration Using Level Sets,Moumen T. El-Melegy; Nagi H. Al-Ashwal,,,vlsm2005.txt

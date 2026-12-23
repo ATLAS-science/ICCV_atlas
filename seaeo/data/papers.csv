@@ -1,0 +1,20 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Towards High-Resolution Alignment and Super-Resolution of Multi-Sensor Satellite Imagery,Philip Wootaek Shin; Vishal Gaur; Rahul Ramachandran; Manil Maskey; Jack Sampson; Vijaykrishnan Narayanan; Sujit Roy,,,seaeo2025.txt
+1,2025,paper,GasTwinFormer: A Hybrid Vision Transformer for Livestock Methane Emission Segmentation and Dietary Classification in Optical Gas Imaging,Toqi Tahamid Sarker; Mohamed G. Embaby; Taminul Islam; Amer AbuGhazaleh; Khaled R. Ahmed,,,seaeo2025.txt
+1,2025,paper,ViewDelta: Scaling Scene Change Detection Through Text-Conditioning,Subin Varghese; Joshua Gao; Vedhus Hoskere,,,seaeo2025.txt
+1,2025,paper,Tree Mapping with Limited Data: Fine-Tuning Foundation Models for Multimodal Fusion,Xiaoyan Lu; Qihao Weng,,,seaeo2025.txt
+1,2025,paper,ViT-Koop: Vision-Transformer-Koopman Operators for Efficient Time-Series Forecasting of Earth-Observation Data,Takayuki Shinohara; Hidetaka Saomoto,,,seaeo2025.txt
+1,2025,paper,Resolution Revolution: A Physics-Guided Deep Learning Framework for Spatiotemporal Temperature Reconstruction,Shengjie Liu; Lu Zhang; Siqin Wang,,,seaeo2025.txt
+1,2025,paper,PyroFocus: A Deep Learning Approach to Real-Time Wildfire Detection in Multispectral Remote Sensing Imagery,Mark Moussa; Andre Williams; Seth Roffe; Douglas Morton,,,seaeo2025.txt
+1,2025,paper,LEGNet: A Lightweight Edge-Gaussian Network for Low-Quality Remote Sensing Image Object Detection,Wei Lu; Sibao Chen; Hui-Dong Li; Qing-Ling Shu; Chris H. Q. Ding; Jin Tang; Bin Luo,,,seaeo2025.txt
+1,2025,paper,Inland Excess Water (IEW) Monitoring Using Sentinel-1/2: A SplitClass Segmentation and Temporal Gap-Filling Approach,Yahya Ibrahim; Márta Belényesi; Chang Liu; Mátyás Richter-Cserey; Máté Simon; Tamás Szirányi; Csaba Benedek,,,seaeo2025.txt
+1,2025,paper,Towards Large Scale Geostatistical Methane Monitoring with Part-Based Object Detection,Adhemar de Senneville; Xavier Bou; Jean Louis Bonne; Nicolas Dumelié; Rafael Grompone von Gioi; Thibaud Ehret; Gabriele Facciolo,,,seaeo2025.txt
+1,2025,paper,IRLTrees3D: A 3D Reconstruction Dataset of Trees,Joseph Chai; Barry O'Sullivan; Hoang D. Nguyen,,,seaeo2025.txt
+1,2025,paper,Evaluating Performance of Reinforcement Learning Agents to Control Buildings Efficiently,Judah Goldfeder; Gabriel Guerra Trigo; Philippe Martin Wyder; Neil Kachappilly; Hod Lipson,,,seaeo2025.txt
+1,2025,paper,HA-RDet: Hybrid Anchor Rotation Detector for Oriented Object Detection,Phuc Nguyen,,,seaeo2025.txt
+1,2025,paper,Multi-Scale Hybrid CNN-Transformer for Smoke Detection in Satellite Images,Tony Zhang; Robert P. Dick,,,seaeo2025.txt
+1,2025,paper,Context-Aware Masking and Learnable Diffusion-Guided Patch Refinement in Transformers via Sparse Supervision for Hyperspectral Image Classification,Abhiroop Chatterjee; Susmita Ghosh; Ashish Ghosh,,,seaeo2025.txt
+1,2025,paper,Combining Transformers and CNNs for Efficient Object Detection in High-Resolution Satellite Imagery,Nicolas Drapier; Aladine Chetouani; Aurélien Chateigner,,,seaeo2025.txt
+1,2025,paper,AQUAH: Automatic Quantification and Unified Agent in Hydrology,Songkun Yan; Zhi Li; Siyu Zhu; Yixin Wen; Mofan Zhang; Mengye Chen; Jie Cao; Yang Hong,,,seaeo2025.txt
+1,2025,paper,BiodiverseNet: Multitask Learning on Fused Multispectral and Radar Data for Scalable Ecosystem Monitoring,Prasanth Yadla,,,seaeo2025.txt
+1,2025,paper,"Plantation Bench: A Multiscale, Multimodal Remote Sensing Benchmark for Plantation Mapping Under Distribution Shift",Angela Tsao; David B. Lobell,,,seaeo2025.txt

@@ -1,0 +1,5 @@
+edition,year,kind,title,people,session,track,programme
+1,2015,paper,Facial Micro-Expression Recognition Using Spatiotemporal Local Binary Pattern with Integral Projection,Xiaohua Huang; Sujing Wang; Guoying Zhao; Matti Pietikäinen,,,cvac2015.txt
+1,2015,paper,Facial Action Unit Detection Using Active Learning and an Efficient Non-linear Kernel Approximation,Thibaud Senechal; Daniel McDuff; Rana El Kaliouby,,,cvac2015.txt
+1,2015,paper,Do Deep Neural Networks Learn Facial Action Units When Doing Expression Recognition?,Pooya Khorrami; Tom Le Paine; Thomas S. Huang,,,cvac2015.txt
+1,2015,paper,FaceCept3D: Real Time 3D Face Tracking and Analysis,Sergey Tulyakov; Radu-Laurentiu Vieriu; Enver Sangineto; Nicu Sebe,,,cvac2015.txt

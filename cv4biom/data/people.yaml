@@ -1,0 +1,41 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:akshay-agarwal-dblpbfcxdghcyb, dblp: "152/3672-1"}
+  - {id: name:aman-bhatta-dblpdccxdhdh, dblp: "322/3737"}
+  - {id: name:andre-dorsch-dblpdahxebhh, dblp: "307/4177"}
+  - {id: name:andrea-atzori-dblpcigxhjfd, dblp: "286/7953"}
+  - {id: name:andrea-tangherloni-dblpbjaxcfdg, dblp: "190/2536"}
+  - {id: name:anil-egin-dblpechxacfa, dblp: "427/0250"}
+  - {id: name:antitza-dantcheva-dblpbdxcjig, dblp: "13/2986"}
+  - {id: name:anubhooti-jain-dblpdgdxhejg, dblp: "363/7496"}
+  - {id: name:benjamin-tams-dblpecxhifa, dblp: "42/7850"}
+  - {id: name:christian-rathgeb-dblphixdhdb, dblp: "78/3731"}
+  - {id: name:christoph-busch-dblpejxgchd, dblp: "49/6273"}
+  - {id: name:eduarda-caldeira-dblpdeixjdjf, dblp: "348/9395"}
+  - {id: name:egor-bondarev-dblpfcxcefa, dblp: "52/2450"}
+  - {id: name:fadi-boutros-dblpcdbxcfab, dblp: "231/2501"}
+  - {id: name:g-gutierrez-alvarez-dblpecixiheh, dblp: "428/8747"}
+  - {id: name:giacomo-d-amicantonio-dblpdfdxfjbj, dblp: "353/5919"}
+  - {id: name:helena-montenegro-dblpcjixagad, dblp: "298/0603"}
+  - {id: name:jaime-s-cardoso-dblpgfxfcdg, dblp: "65/5236"}
+  - {id: name:johannes-merkle-dblpfcxffja, dblp: "52/5590"}
+  - {id: name:kevin-w-bowyer-dblpbxkevinwbowyer, dblp: "b/KevinWBowyer"}
+  - {id: name:marco-a-rocha-dblpecixihce, dblp: "428/8724"}
+  - {id: name:maria-dhakal-dblpeaixadbi, dblp: "408/0318"}
+  - {id: name:mayank-vatsa-dblpfixdcd, dblp: "58/323"}
+  - {id: name:michael-c-king-dblpcbexdcia, dblp: "214/3280"}
+  - {id: name:naser-damer-dblpjixbaagf, dblp: "98/10065"}
+  - {id: name:peter-munch-dblpcefxchbg, dblp: "245/2716"}
+  - {id: name:richa-singh-dblphfxdfbc, dblp: "75/3512"}
+  - {id: name:sara-abdulaziz-dblpebdxchgh, dblp: "413/2767"}
+  - {id: name:susim-mukul-roy-dblpdihxddfc, dblp: "387/3352"}

@@ -1,0 +1,6 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Task-Driven Neural Adaptive Gain Control: 16-bit-to-8-bit Thermal Tone Mapping for Superior Object Detection,Hossein Javidnia,,,mira2025.txt
+1,2025,paper,Towards a Generalizable Fusion Architecture for Multimodal Object Detection,Jad Berjawi; Yoann Dupas; Christophe Cérin,,,mira2025.txt
+1,2025,paper,TY-RIST: Tactical YOLO Tricks for Real-Time Infrared Small Target Detection,Abdulkarim Atrash; Seyda Ertekin; Ömür Ugur; Omar Moured; Yufan Chen; Jiaming Zhang,,,mira2025.txt
+1,2025,paper,Would SWIR Modality Help for Detection and Segmentation in Harsh Weather Conditions? An Experimental Study,Rohan Mehra; Alexandre Riffard; Mathieu Labussière; Pierre Duthon; Romuald Aufrère,,,mira2025.txt
+1,2025,paper,IVIFormer: Illumination-Aware Infrared-Visible Image Fusion via Adaptive Domain-Switching Cross Attention,Incheol Park; Youngwan Jin; Yagiz Nalçakan; Hyeongjin Ju; Sanghyeop Yeo; Shiho Kim,,,mira2025.txt

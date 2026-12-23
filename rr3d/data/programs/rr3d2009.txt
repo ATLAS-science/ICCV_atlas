@@ -1,0 +1,13 @@
+# 3dRR 2009, held with ICCV 2009
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Active view selection for object and pose recognition | Zhaoyin Jia {Zhaoyin Jia Dblpgixijdi}; Yao-Jen Chang {Yao-Jen Chang Dblphcxgaij}; Tsuhan Chen {Tsuhan Chen Dblpcxtsuhanchen}
+Shading cues for object class detection | Michael Stark {Michael Stark Dblpigxeajgyd}; Michael Goesele {Michael Goesele Dblpjexbae}; Bernt Schiele {Bernt Schiele Dblpsxberntschiele}
+Road scene labeling using SfM module and 3D bag of textons | Yousun Kang {Yousun Kang Dblpdjxbied}; Koichiro Yamaguchi {Koichiro Yamaguchi Dblpdaxbhhe}; Takashi Naito {Takashi Naito Dblpehxgcfc}; Yoshiki Ninomiya {Yoshiki Ninomiya Dblpbfxdfdf}
+Semantic classification by covariance descriptors within a randomized forest | Stefan Kluckner {Stefan Kluckner Dblpacxggaj}; Horst Bischof {Horst Bischof Dblpgjxdhjd}
+3D pose estimation for planes | Changhai Xu {Changhai Xu Dblpbexdcad}; Benjamin Kuipers {Benjamin Kuipers Dblpkxbenjaminkuipers}; Aniket Murarka {Aniket Murarka Dblpfdxgfh}
+Image composition for object pop-out | Hongwen Kang {Hongwen Kang Dblpbcxiace}; Alexei A. Efros {Alexei A. Efros Dblpeaxgbfi}; Martial Hebert {Martial Hebert Dblphxmartialhebert}; Takeo Kanade {Takeo Kanade Dblpkxtakeokanade}
+Intrinsic shape signatures: A shape descriptor for 3D object recognition | Yu Zhong {Yu Zhong Dblpiexejgc}
+Scale and orientation invariant 3D interest point extraction using HK curvatures | Erdem Akagündüz {Erdem Akagündüz Dblpcgxfacf}; Ülkay Ulusoy {Ülkay Ulusoy Dblpcdgxaigc}
+2.5D Elastic Graph Matching algorithms | Stefanos Zafeiriou {Stefanos Zafeiriou Dblpcfxbiif}; Maria Petrou {Maria Petrou Dblpiaxghfj}; Vasileios Argyriou {Vasileios Argyriou Dblpdcxeih}

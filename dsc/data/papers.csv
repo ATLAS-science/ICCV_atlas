@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,PanopTOP: a framework for generating viewpoint-invariant human pose estimation datasets,Nicola Garau; Giulia Martinelli; Piotr Bródka; Niccolò Bisagno; Nicola Conci,,,dsc2021.txt
+1,2021,paper,Deep Quaternion Pose Proposals for 6D Object Pose Tracking,Mateusz Majcher; Bogdan Kwolek,,,dsc2021.txt
+1,2021,paper,Pedestrian Tracking through Coordinated Mining of Multiple Moving Cameras,Yanting Zhang; Qingxiang Wang,,,dsc2021.txt
+1,2021,paper,An Embedded Deep Learning-based Package for Traffic Law Enforcement,Abbas Omidi; Amirhossein Heydarian; Aida Mohammadshahi; Behnam Asghari Beirami; Farzan Haddadi,,,dsc2021.txt
+1,2021,paper,Self-Attention Agreement Among Capsules,Rita Pucci; Christian Micheloni; Niki Martinel,,,dsc2021.txt
+1,2021,paper,Resolution based Feature Distillation for Cross Resolution Person Re-Identification,Asad Munir; Chengjin Lyu; Bart Goossens; Wilfried Philips; Christian Micheloni,,,dsc2021.txt
+1,2021,paper,Domain-based semi-supervised learning: exploiting label invariance in unlabeled data from distributed cameras,Leonardo Taccari,,,dsc2021.txt
+1,2021,paper,Where Did I See It? Object Instance Re-Identification with Attention,Vaibhav Bansal; Gian Luca Foresti; Niki Martinel,,,dsc2021.txt
+1,2021,paper,Infrared dataset generation for people detection through superimposition of different camera sensors,Alessandro Avi; Matteo Zuccatti; Matteo Nardello; Nicola Conci; Davide Brunelli,,,dsc2021.txt

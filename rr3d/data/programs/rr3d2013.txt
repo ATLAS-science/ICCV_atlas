@@ -1,0 +1,12 @@
+# 3dRR 2013, held with ICCV 2013
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2013_workshops/ICCV2013_W19 (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Cubistic Representation for Real-Time 3D Shape and Pose Estimation of Unknown Rigid Object | Hiromasa Yoshimoto {Hiromasa Yoshimoto Dblpahxcehc}; Yuichi Nakamura {Yuichi Nakamura Dblpnxyuichinakamura}
+Object Detection by 3D Aspectlets and Occlusion Reasoning | Yu Xiang {Yu Xiang Dblpaaxghbg}; Silvio Savarese {Silvio Savarese Dblpfaxdfhi}
+Efficient Object Localization and Pose Estimation with 3D Wireframe Models | Erdem Yörük {Erdem Yörük Dblpghxbbii}; René Vidal {René Vidal Dblpvxrenevidal}
+Behind the Scenes: What Moving Targets Reveal about Static Scene Geometry | Geoffrey Taylor {Geoffrey Taylor Dblpddxegjh}; Fei Mai {Fei Mai Dblpbixdbeh}
+3D Object Representations for Fine-Grained Categorization | Jonathan Krause {Jonathan Krause Dblpgixjggb}; Michael Stark {Michael Stark Dblpigxeajgyd}; Jia Deng {Jia Deng Dblpahxgfcgyb}; Li Fei-Fei {Li Fei-Fei Dblphjxcfci}
+The Mesh-LBP: Computing Local Binary Patterns on Discrete Manifolds | Naoufel Werghi {Naoufel Werghi Dblpdgxfbbf}; Stefano Berretti {Stefano Berretti Dblpebxfgb}; Alberto Del Bimbo {Alberto Del Bimbo Dblpbxalbertodelbimbo}; Pietro Pala {Pietro Pala Dblpfjxccaj}
+Multiscale TILT Feature Detection with Application to Geometric Image Segmentation | Chi-Pang Lam {Chi-Pang Lam Dblpidxjefg}; Allen Y. Yang {Allen Y. Yang Dblpyxallenyyang}; Ehsan Elhamifar {Ehsan Elhamifar Dblphdxbcdb}; S. Shankar Sastry {S. Shankar Sastry Dblpsxshankarsastry}
+Which Edges Matter? | Aayush Bansal {Aayush Bansal Dblpbeixhaee}; Adarsh Kowdle {Adarsh Kowdle Dblpcfxibah}; Devi Parikh {Devi Parikh Dblpgexcbcb}; Andrew C. Gallagher {Andrew C. Gallagher Dblphdxcfj}; Larry Zitnick {Larry Zitnick Dblpbaxgiii}

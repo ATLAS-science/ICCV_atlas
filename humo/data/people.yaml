@@ -1,0 +1,69 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:andrew-gilbert-dblpgdxdcfh, dblp: "63/3257"}
+  - {id: name:ashraf-a-kassim-dblpaixgbch, dblp: "08/6127"}
+  - {id: name:bingbing-ni-dblpgexidb, dblp: "64/831"}
+  - {id: name:bodo-rosenhahn-dblpajxcjhd, dblp: "09/2973"}
+  - {id: name:brice-michoud-dblpeixeiij, dblp: "48/4889"}
+  - {id: name:carlos-orrite-dblpoxcarlosorrite, dblp: "o/CarlosOrrite"}
+  - {id: name:carsten-stoll-dblpsxcarstenstoll, dblp: "s/CarstenStoll"}
+  - {id: name:changjiang-yang-dblpajxjdd, dblp: "09/933"}
+  - {id: name:christian-theobalt-dblpffxddeg, dblp: "55/3346"}
+  - {id: name:christian-thurau-dblphcxgfcj, dblp: "72/6529"}
+  - {id: name:daniel-cremers-dblpcxdanielcremers, dblp: "c/DanielCremers"}
+  - {id: name:daniel-grest-dblpccxghec, dblp: "22/6742"}
+  - {id: name:david-j-fleet-dblpahxcajj, dblp: "07/2099"}
+  - {id: name:desmond-chik-dblpccxeghh, dblp: "22/4677"}
+  - {id: name:diana-mateus-dblpffxghfe, dblp: "55/6754"}
+  - {id: name:edilson-de-aguiar-dblpjbxgdfi, dblp: "91/6358"}
+  - {id: name:edmond-boyer-dblpbxedmondboyer, dblp: "b/EdmondBoyer"}
+  - {id: name:eraldo-ribeiro-dblpjcxbacf, dblp: "92/1025"}
+  - {id: name:eric-debreuve-dblpfixcggd, dblp: "58/2663"}
+  - {id: name:erwan-guillou-dblpjjxejhh, dblp: "99/4977"}
+  - {id: name:esther-koller-meier-dblpdbxgccf, dblp: "31/6225"}
+  - {id: name:fabio-cuzzolin-dblpgaxcjbj, dblp: "60/2919"}
+  - {id: name:gerard-g-medioni-dblpacxdabg, dblp: "02/3016"}
+  - {id: name:greg-mori-dblpmxgregmori, dblp: "m/GregMori"}
+  - {id: name:gregory-rogez-dblpejxeeai, dblp: "49/4408"}
+  - {id: name:hans-peter-seidel-dblpsxhanspeterseidel, dblp: "s/HansPeterSeidel"}
+  - {id: name:harpreet-s-sawhney-dblpigxgij, dblp: "86/689"}
+  - {id: name:ignasi-rius-dblpiexcdcg, dblp: "84/2326"}
+  - {id: name:jaron-blackburn-dblpjgxgfai, dblp: "96/6508"}
+  - {id: name:jesus-martinez-del-rincon-dblpgfxbafg, dblp: "65/1056"}
+  - {id: name:jochen-trumpf-dblpifxeec, dblp: "85/442"}
+  - {id: name:kikuo-fujimura-dblpfxkikuofujimura, dblp: "f/KikuoFujimura"}
+  - {id: name:larry-s-davis-dblpdxlarrysdavis, dblp: "d/LarrySDavis"}
+  - {id: name:luc-van-gool-dblpgbxfabh, dblp: "61/5017"}
+  - {id: name:martin-sunkel-dblpfjxcdce, dblp: "59/2324"}
+  - {id: name:matheen-siddiqui-dblpbhxeibb, dblp: "17/4811"}
+  - {id: name:michel-barlaud-dblpbxmichelbarlaud, dblp: "b/MichelBarlaud"}
+  - {id: name:nazli-ikizler-dblpixnazliikizler, dblp: "i/NazliIkizler"}
+  - {id: name:neil-d-lawrence-dblplxneildlawrence, dblp: "l/NeilDLawrence"}
+  - {id: name:nicol-n-schraudolph-dblpfaxbjdi, dblp: "50/1938"}
+  - {id: name:payam-sabzmeydani-dblpffxbhda, dblp: "55/1730"}
+  - {id: name:pinar-duygulu-dblpbgxejad, dblp: "16/4903"}
+  - {id: name:radu-horaud-dblpfjxcajh, dblp: "59/2097"}
+  - {id: name:rahul-biswas-dblpecxdfag, dblp: "42/3506"}
+  - {id: name:rakesh-kumar-dblpjixedhbyb, dblp: "98/4371-1"}
+  - {id: name:raquel-urtasun-dblpuxraquelurtasun, dblp: "u/RaquelUrtasun"}
+  - {id: name:richard-bowden-dblpbxrichardbowden, dblp: "b/RichardBowden"}
+  - {id: name:saida-bouakaz-dblpcdxeecb, dblp: "23/4421"}
+  - {id: name:sebastian-thrun-dblptxsebastianthrun, dblp: "t/SebastianThrun"}
+  - {id: name:ser-nam-lim-dblpaexggdd, dblp: "04/6633"}
+  - {id: name:stefan-winkler-dblpfhxebhg, dblp: "57/4176"}
+  - {id: name:sylvain-boltz-dblpgfxdhfj, dblp: "65/3759"}
+  - {id: name:thomas-brox-dblpjhxefig, dblp: "97/4586"}
+  - {id: name:tobias-jaeggli-dblpgbxbafg, dblp: "61/1056"}
+  - {id: name:volker-kruger-dblpgexeige, dblp: "64/4864"}
+  - {id: name:yang-wang-dblpwxyangwangd, dblp: "w/YangWang3"}
+  - {id: name:yanlin-guo-dblpaaxdgga, dblp: "00/3660"}

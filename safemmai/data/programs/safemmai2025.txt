@@ -1,0 +1,9 @@
+# SafeMM-AI 2025, held with ICCV 2025
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2025_workshops/SafeMM-AI (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Privacy Preservation Using Superimposed 3D-Models for Self-Supervised Training in Action Recognition | Asfandyar Azhar {Asfandyar Azhar Dblpeajxcbfd}; Nidhish Shah {Nidhish Shah Dblpdjexhcac}; Shaurjya Mandal {Shaurjya Mandal Dblpdebxifdc}; Yongjie Jessica Zhang {Yongjie Jessica Zhang Dblpecxefieyb}
+Pulling Back the Curtain: Unsupervised Adversarial Detection via Contrastive Auxiliary Networks | Eylon Mizrahi {Eylon Mizrahi Dblpdjjxgfih}; Raz Lapid {Raz Lapid Dblpdccxjcad}; Moshe Sipper {Moshe Sipper Dblpsxmoshesipper}
+Safety Without Semantic Disruptions: Editing-free Safe Image Generation via Context-preserving Dual Latent Reconstruction | Jordan Vice {Jordan Vice Dblpcfjxjjaa}; Naveed Akhtar {Naveed Akhtar Dblpbehxchef}; Mubarak Shah {Mubarak Shah Dblpsxmubarakshah}; Richard I. Hartley {Richard I. Hartley Dblphxrihartley}; Ajmal Mian {Ajmal Mian Dblpgdxiah}
+On the Importance of Conditioning for Privacy-Preserving Data Augmentation | Julian Lorenz {Julian Lorenz Dblpajxcjje}; Katja Ludwig {Katja Ludwig Dblpcgdxaibj}; Valentin Haug {Valentin Haug Dblpeafxbiib}; Rainer Lienhart {Rainer Lienhart Dblplxrainerlienhart}
+FrEVL: Leveraging Frozen Pretrained Embeddings for Efficient Vision-Language Understanding | Emmanuelle Bourigault {Emmanuelle Bourigault Dblpdafxhajj}; Pauline Bourigault {Pauline Bourigault Dblpdehxcggg}

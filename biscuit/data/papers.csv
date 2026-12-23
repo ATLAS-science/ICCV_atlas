@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,AdeptHEQ-FL: Adaptive Homomorphic Encryption for Federated Learning of Hybrid Classical-Quantum Models with Dynamic Layer Sparing,Md Abrar Jahin; Taufikur Rahman Fuad; Muhammad Firoz Mridha; Nafiz Fahad; Md. Jakir Hossen,,,biscuit2025.txt
+1,2025,paper,Evaluating the Trustworthiness of Foundation Models for Skin Lesion Segmentation,Yusung Chu; Byungho Oh; Sejung Yang,,,biscuit2025.txt
+1,2025,paper,Understanding Dataset Bias in Medical Imaging: A Case Study on Chest X-rays,Ethan Dack; Chengliang Dai,,,biscuit2025.txt
+1,2025,paper,Dino2-DR: A Trustworthy and Explainable Vision Transformer for Cross-Domain Diabetic Retinopathy Grading,Lucia Cascone; Luigi Di Biasi; Giuseppe Genito; Michele Nappi,,,biscuit2025.txt
+1,2025,paper,TrustMatch: Mitigating Pseudo-Label Bias in Semi-Supervised Learning with Trust-Aware Refinement,Hongyang He; Yundi Hong,,,biscuit2025.txt
+1,2025,paper,WaveDamp: Enhancing Natural Robustness in Endoscopy Through Wavelet-Based Frequency Damping,Haiko Middeljans; Carolus H. J. Kusters; Tim J. M. Jaspers; Martijn R. Jong; Rixta A. H. van Eijck van Heslinga; Floor Slooter; Albert Jeroen de Groof; Jacques J. Bergman; Peter H. N. de With; Fons van der Sommen,,,biscuit2025.txt
+1,2025,paper,SAM-SPJunc: Self-Prompting for Junction Detection in Retinal Images via Radius-Based Representations,Minasadat Attari; Kannappan Palaniappan; Filiz Bunyak,,,biscuit2025.txt
+1,2025,paper,Measuring and Addressing Information Leakage in Concept Bottleneck Models,Raffael Schon; Baptiste Abeloos; Stéphane Herbin,,,biscuit2025.txt
+1,2025,paper,Are Medical Image Generative Models Biologically Trustworthy?,Suhyun Ahn; Wonjung Park; Jinah Park,,,biscuit2025.txt

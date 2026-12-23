@@ -1,0 +1,11 @@
+# Extreme Imaging 2015, held with ICCV 2015
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2015_workshops/ICCV2015_W18 (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+A Century of Portraits: A Visual Historical Record of American High School Yearbooks | Shiry Ginosar {Shiry Ginosar Dblpjaxfgii}; Kate Rakelly {Kate Rakelly Dblpbhcxbdfd}; Sarah Sachs {Sarah Sachs Dblpbhcxbcaf}; Brian Yin {Brian Yin Dblpbhcxbeac}; Alexei A. Efros {Alexei A. Efros Dblpeaxgbfi}
+Scotopic Visual Recognition | Bo Chen {Bo Chen Dblpijxfgbfybj}; Pietro Perona {Pietro Perona Dblppxpietroperona}
+FlatCam: Replacing Lenses with Masks and Computation | M. Salman Asif {M. Salman Asif Dblpcbxbjba}; Ali Ayremlou {Ali Ayremlou Dblpfjxifhg}; Ashok Veeraraghavan {Ashok Veeraraghavan Dblpiexifi}; Richard G. Baraniuk {Richard G. Baraniuk Dblpdcxciae}; Aswin C. Sankaranarayanan {Aswin C. Sankaranarayanan Dblpgixecge}
+Low Power Depth and Velocity from a Passive Moving Sensor | Emma Alexander {Emma Alexander Dblpbfdxacaj}; Sanjeev J. Koppal {Sanjeev J. Koppal Dblpigxfebc}; Todd E. Zickler {Todd E. Zickler Dblpddxcchj}
+Estimating a Small Signal in the Presence of Large Noise | Amy Zhao {Amy Zhao Dblpbhgxajgj}; Frédo Durand {Frédo Durand Dblpihxcgbh}; John V. Guttag {John V. Guttag Dblpgxjohnvguttag}
+Exploring the Resolution Limit for In-Air Synthetic-Aperture Audio Imaging | Hisham Bedri {Hisham Bedri Dblpbeixihae}; Micha Feigin {Micha Feigin Dblpfjxecgc}; Petros T. Boufounos {Petros T. Boufounos Dblpjixgief}; Ramesh Raskar {Ramesh Raskar Dblprxrameshraskar}
+Crowdpainting with Light: Participatory Imaging at the Big Shot | Michael Peres {Michael Peres Dblpbhgxajih}; Andreas E. Savakis {Andreas E. Savakis Dblpgexebgj}

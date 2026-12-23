@@ -1,0 +1,33 @@
+# VLSM 2005, held with ICCV 2005
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+A Study of Non-smooth Convex Flow Decomposition | Jing Yuan {Jing Yuan Dblpbhxfhgfyf}; Christoph Schnörr {Christoph Schnörr Dblpfjxfccg}; Gabriele Steidl {Gabriele Steidl Dblpeixcace}; Florian Becker {Florian Becker Dblpbdxdhae}
+Denoising Tensors via Lie Group Flows | Yaniv Gur {Yaniv Gur Dblpacxddce}; Nir A. Sochen {Nir A. Sochen Dblpsxnirasochen}
+Nonlinear Inverse Scale Space Methods for Image Restoration | Martin Burger {Martin Burger Dblpgbxcdcd}; Stanley J. Osher {Stanley J. Osher Dblpcexfdfj}; Jinjun Xu {Jinjun Xu Dblpdexegeg}; Guy Gilboa {Guy Gilboa Dblpeexecca}
+Towards PDE-Based Image Compression | Irena Galic {Irena Galic Dblpdjxgjjg}; Joachim Weickert {Joachim Weickert Dblpwxjoachimweickert}; Martin Welk {Martin Welk Dblpbbxfdah}; Andrés Bruhn {Andrés Bruhn Dblpdgxbjbc}; Alexander G. Belyaev {Alexander G. Belyaev Dblpjexdbge}; Hans-Peter Seidel {Hans-Peter Seidel Dblpsxhanspeterseidel}
+Color Image Deblurring with Impulsive Noise | Leah Bar {Leah Bar Dblpcixcdh}; Alexander Brook {Alexander Brook Dblpiexgii}; Nir A. Sochen {Nir A. Sochen Dblpsxnirasochen}; Nahum Kiryati {Nahum Kiryati Dblpgjxbigi}
+Using an Oriented PDE to Repair Image Textures | Yan Niu {Yan Niu Dblpjjxdbhg}; Tim Poston {Tim Poston Dblppxtimposton}
+Image Cartoon-Texture Decomposition and Feature Selection Using the Total Variation Regularized L1 Functional | Wotao Yin {Wotao Yin Dblphgxccgf}; Donald Goldfarb {Donald Goldfarb Dblpjfxggic}; Stanley J. Osher {Stanley J. Osher Dblpcexfdfj}
+Structure-Texture Decomposition by a TV-Gabor Model | Jean-François Aujol {Jean-François Aujol Dblpcgxbffb}; Guy Gilboa {Guy Gilboa Dblpeexecca}; Tony F. Chan {Tony F. Chan Dblpgbxcfif}; Stanley J. Osher {Stanley J. Osher Dblpcexfdfj}
+From Inpainting to Active Contours | François Lauze {François Lauze Dblphjxegdj}; Mads Nielsen {Mads Nielsen Dblpiaxbhfe}
+Sobolev Active Contours | Ganesh Sundaramoorthi {Ganesh Sundaramoorthi Dblpbbxbdei}; Anthony J. Yezzi {Anthony J. Yezzi Dblpyxajyezzi}; Andrea Mennucci {Andrea Mennucci Dblpigxdgeh}
+Advances in Variational Image Segmentation Using AM-FM Models: Regularized Demodulation and Probabilistic Cue Integration | Georgios Evangelopoulos {Georgios Evangelopoulos Dblpfexggei}; Iasonas Kokkinos {Iasonas Kokkinos Dblpcbxejcc}; Petros Maragos {Petros Maragos Dblpccxeaad}
+Entropy Controlled Gauss-Markov Random Measure Field Models for Early Vision | Mariano Rivera {Mariano Rivera Dblphcxfab}; Omar Ocegueda {Omar Ocegueda Dblpeixfhgc}; José L. Marroquín {José L. Marroquín Dblpbixfcid}
+Global Minimization of the Active Contour Model with TV-Inpainting and Two-Phase Denoising | Shingyu Leung {Shingyu Leung Dblpcdxcbfi}; Stanley J. Osher {Stanley J. Osher Dblpcexfdfj}
+Combined Geometric-Texture Image Classification | Jean-François Aujol {Jean-François Aujol Dblpcgxbffb}; Tony F. Chan {Tony F. Chan Dblpgbxcfif}
+Heuristically Driven Front Propagation for Geodesic Paths Extraction | Gabriel Peyré {Gabriel Peyré Dblpgfxbhfj}; Laurent D. Cohen {Laurent D. Cohen Dblpcxlaurentdcohen}
+Trimap Segmentation for Fast and User-Friendly Alpha Matting | Olivier Juan {Olivier Juan Dblpahxefjc}; Renaud Keriven {Renaud Keriven Dblpaaxegfa}
+Uncertainty-Driven Non-parametric Knowledge-Based Segmentation: The Corpus Callosum Case | Maxime Taron {Maxime Taron Dblpfdxbeeh}; Nikos Paragios {Nikos Paragios Dblppxnikosparagios}; Marie-Pierre Jolly {Marie-Pierre Jolly Dblpjxmpjolly}
+Dynamical Statistical Shape Priors for Level Set Based Sequence Segmentation | Daniel Cremers {Daniel Cremers Dblpcxdanielcremers}; Gareth Funka-Lea {Gareth Funka-Lea Dblpjfxfdci}
+Non-rigid Shape Comparison of Implicitly-Defined Curves | Sheshadri R. Thiruvenkadam {Sheshadri R. Thiruvenkadam Dblpfixgdjd}; David Groisser {David Groisser Dblphhxgafj}; Yunmei Chen {Yunmei Chen Dblpcxyunmeichen}
+Incorporating Rigid Structures in Non-rigid Registration Using Triangular B-Splines | Kexiang Wang {Kexiang Wang Dblpfdxfbgb}; Ying He {Ying He Dblphxyingheb}; Hong Qin {Hong Qin Dblphjxgchyb}
+Geodesic Image Interpolation: Parameterizing and Interpolating Spatiotemporal Images | Brian B. Avants {Brian B. Avants Dblpaexghdj}; Charles L. Epstein {Charles L. Epstein Dblpcexfiib}; James C. Gee {James C. Gee Dblpdaxgjae}
+A Variational Approach for Object Contour Tracking | Nicolas Papadakis {Nicolas Papadakis Dblphaxbfca}; Étienne Mémin {Étienne Mémin Dblpjaxcgdc}; Frédéric Cao {Frédéric Cao Dblpefxbijd}
+Implicit Free-Form-Deformations for Multi-frame Segmentation and Tracking | Konstantinos Karantzalos {Konstantinos Karantzalos Dblpfaxcggb}; Nikos Paragios {Nikos Paragios Dblppxnikosparagios}
+A Surface Reconstruction Method for Highly Noisy Point Clouds | DanFeng Lu {DanFeng Lu Dblpfcxccdf}; Hongkai Zhao {Hongkai Zhao Dblpjixeeab}; Ming Jiang {Ming Jiang Dblpjxmingjiangb}; ShuLin Zhou {ShuLin Zhou Dblpcixcbdi}; Tie Zhou {Tie Zhou Dblpigxebc}
+A C1 Globally Interpolatory Spline of Arbitrary Topology | Ying He {Ying He Dblphxyingheb}; Miao Jin {Miao Jin Dblpidxche}; Xianfeng Gu {Xianfeng Gu Dblpgxxianfenggu}; Hong Qin {Hong Qin Dblphjxgchyb}
+Solving PDEs on Manifolds with Global Conformal Parametriazation | Lok Ming Lui {Lok Ming Lui Dblphhxbjfj}; Yalin Wang {Yalin Wang Dblpiixbciyb}; Tony F. Chan {Tony F. Chan Dblpgbxcfif}
+Fast Marching Method for Generic Shape from Shading | Emmanuel Prados {Emmanuel Prados Dblpcgxgbgd}; Stefano Soatto {Stefano Soatto Dblpaixbcgc}
+A Gradient Descent Procedure for Variational Dynamic Surface Problems with Constraints | Jan Erik Solem {Jan Erik Solem Dblpbexfgdd}; Niels Chr. Overgaard {Niels Chr. Overgaard Dblpacxfcai}
+Regularization of Mappings Between Implicit Manifolds of Arbitrary Dimension and Codimension | David Shafrir {David Shafrir Dblpbhxedej}; Nir A. Sochen {Nir A. Sochen Dblpsxnirasochen}; Rachid Deriche {Rachid Deriche Dblpahxecie}
+Lens Distortion Calibration Using Level Sets | Moumen T. El-Melegy {Moumen T. El-Melegy Dblpiixdgjf}; Nagi H. Al-Ashwal {Nagi H. Al-Ashwal Dblpgbxdddg}

@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2009,paper,Applying incremental learning to parallel image segmentation,Cyril Charron; Yulia Hicks; Peter Hall,,,wslavd2009.txt
+1,2009,paper,BUBL: An effective region labeling tool using a hexagonal lattice,Carolina Galleguillos; Peter Faymonville; Serge J. Belongie,,,wslavd2009.txt
+1,2009,paper,Spectral camera clustering,Alexander Ladikos; Slobodan Ilic; Nassir Navab,,,wslavd2009.txt
+1,2009,paper,Discriminative structured outputs prediction model and its efficient online learning algorithm,Yang Wu; Zejian Yuan; Yuanliu Liu; Nanning Zheng,,,wslavd2009.txt
+1,2009,paper,Error-correcting semi-supervised learning with mode-filter on graphs,Weiwei Du; Kiichi Urahama,,,wslavd2009.txt
+1,2009,paper,Approximate nearest neighbor search on HDD,Noritaka Himei; Toshikazu Wada,,,wslavd2009.txt
+1,2009,paper,Better matching with fewer features: The selection of useful features in large database recognition problems,Panu Turcot; David G. Lowe,,,wslavd2009.txt
+1,2009,paper,Scaling object recognition: Benchmark of current state of the art techniques,Mohamed Aly; Peter Welinder; Mario E. Munich; Pietro Perona,,,wslavd2009.txt
+1,2009,paper,Robust and efficient recognition of low-quality images by cascaded recognizers with massive local features,Koichi Kise; Kazuto Noguchi; Masakazu Iwamura,,,wslavd2009.txt
+1,2009,paper,Compressed representation of feature vectors using a Bloomier filter and its application to specific object recognition,Katsufumi Inoue; Koichi Kise,,,wslavd2009.txt

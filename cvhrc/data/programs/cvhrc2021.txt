@@ -1,0 +1,10 @@
+# CVinHRC 2021, held with ICCV 2021
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2021_workshops/CVinHRC (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Markerless Visual Tracking of a Container Crane Spreader | Manolis I. A. Lourakis {Manolis I. A. Lourakis Dblpdgxbbbh}; Maria Pateraki {Maria Pateraki Dblpcaxhhdf}
+Multi-modal Variational Faster R-CNN for Improved Visual Object Detection in Manufacturing | Panagiotis Mouzenidis {Panagiotis Mouzenidis Dblpdahxidcb}; Antonios Louros {Antonios Louros Dblpdahxijgb}; Dimitrios Konstantinidis {Dimitrios Konstantinidis Dblpbcjxijia}; Kosmas Dimitropoulos {Kosmas Dimitropoulos Dblpigxgbbe}; Petros Daras {Petros Daras Dblpdaxhbe}; Theofilos Mastos {Theofilos Mastos Dblpcegxajhb}
+An Anomaly Detection System via Moving Surveillance Robots with Human Collaboration | Muhammad Zaigham Zaheer {Muhammad Zaigham Zaheer Dblpcgaxecag}; Arif Mahmood {Arif Mahmood Dblpbixebdi}; Muhammad Haris Khan {Muhammad Haris Khan Dblpbffxdahg}; Marcella Astrid {Marcella Astrid Dblpbjexdafi}; Seung-Ik Lee {Seung-Ik Lee Dblpdaxbjac}
+3D Semantic Label Transfer in Human-Robot Collaboration | Dávid Rozenberszki {Dávid Rozenberszki Dblpcgixibab}; Gábor Sörös {Gábor Sörös Dblpihxbaiac}; Szilvia Szeier {Szilvia Szeier Dblpdahxjdgb}; András Lorincz {András Lorincz Dblpibxccga}
+Cloth mechanical parameter estimation and simulation for optimized robotic manipulation | Nikolaos E. Anatoliotakis {Nikolaos E. Anatoliotakis Dblpdahxjaff}; Panagiotis N. Koustoumpardis {Panagiotis N. Koustoumpardis Dblpajxfijb}; Konstantinos Moustakas {Konstantinos Moustakas Dblphexggb}
+InstancePose: Fast 6DoF Pose Estimation for Multiple Objects from a Single RGB Image | Lee Aing {Lee Aing Dblpcifxaeaf}; Wen-Nung Lie {Wen-Nung Lie Dblpahxfgfj}; Jui-Chiu Chiang {Jui-Chiu Chiang Dblpdexbfgg}; Guo-Shiang Lin {Guo-Shiang Lin Dblpgjxeajh}

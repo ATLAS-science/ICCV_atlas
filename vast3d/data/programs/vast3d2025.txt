@@ -1,0 +1,9 @@
+# 3D-VAST 2025, held with ICCV 2025
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2025_workshops/3D-VAST (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Fusing Convolution and Vision Transformer Encoders for Object Height Estimation from Monocular Satellite and Aerial Images | Furkan Gültekin {Furkan Gültekin Dblpecixihch}; Alper Koz {Alper Koz Dblpfaxecfi}; Reza Bahmanyar {Reza Bahmanyar Dblpbebxjige}; Seyed Majid Azimi {Seyed Majid Azimi Dblpcbfxdggf}; Mehmet Lütfi Süzen {Mehmet Lütfi Süzen Dblpgbxbaiei}
+Tile and Slide : A New Framework for Scaling NeRF from Local to Global 3D Earth Observation | Camille Billouard {Camille Billouard Dblpdhcxhfgc}; Dawa Derksen {Dawa Derksen Dblpccjxfaca}; Alexandre Constantin {Alexandre Constantin Dblpbeixgjfi}; Bruno Vallet {Bruno Vallet Dblpahxfiaj}
+3DGS-to-PC: 3D Gaussian Splatting to Dense Point Clouds | Lewis A G. Stuart {Lewis A G. Stuart Dblpdjhxffff}; Andrew Morton {Andrew Morton Dblpecxfcda}; Ian Stavness {Ian Stavness Dblpggxfaig}; Michael P. Pound {Michael P. Pound Dblpchxbefc}
+MIRAGE: Unsupervised Single Image to Novel View Generation with Cross Attention Guidance | Llukman Cerkezi {Llukman Cerkezi Dblpcaixbdbc}; Aram Davtyan {Aram Davtyan Dblpcjaxjbhg}; Sepehr Sameni {Sepehr Sameni Dblpcjhxdeji}; Paolo Favaro {Paolo Favaro Dblpacxebgc}
+Adapting Stereo Vision from Objects to 3D Lunar Surface Reconstruction with the StereoLunar Dataset | Clementine Grethen {Clementine Grethen Dblpecaxbggc}; Simone Gasparini {Simone Gasparini Dblpgcxcebf}; Géraldine Morin {Géraldine Morin Dblpbexbjed}; Jérémy Lebreton {Jérémy Lebreton Dblpccixjbji}; Lucas Marti {Lucas Marti Dblpgexiaeh}; Manuel Sanchez-Gestido {Manuel Sanchez-Gestido Dblpebcxffeh}

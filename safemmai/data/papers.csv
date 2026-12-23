@@ -1,0 +1,6 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Privacy Preservation Using Superimposed 3D-Models for Self-Supervised Training in Action Recognition,Asfandyar Azhar; Nidhish Shah; Shaurjya Mandal; Yongjie Jessica Zhang,,,safemmai2025.txt
+1,2025,paper,Pulling Back the Curtain: Unsupervised Adversarial Detection via Contrastive Auxiliary Networks,Eylon Mizrahi; Raz Lapid; Moshe Sipper,,,safemmai2025.txt
+1,2025,paper,Safety Without Semantic Disruptions: Editing-free Safe Image Generation via Context-preserving Dual Latent Reconstruction,Jordan Vice; Naveed Akhtar; Mubarak Shah; Richard I. Hartley; Ajmal Mian,,,safemmai2025.txt
+1,2025,paper,On the Importance of Conditioning for Privacy-Preserving Data Augmentation,Julian Lorenz; Katja Ludwig; Valentin Haug; Rainer Lienhart,,,safemmai2025.txt
+1,2025,paper,FrEVL: Leveraging Frozen Pretrained Embeddings for Efficient Vision-Language Understanding,Emmanuelle Bourigault; Pauline Bourigault,,,safemmai2025.txt

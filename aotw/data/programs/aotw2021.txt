@@ -1,0 +1,6 @@
+# AOT 2021, held with ICCV 2021
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2021_workshops/AOTW (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Leveraging Temporal Information for 3D Trajectory Estimation of Space Objects | Mohamed Adel Musallam {Mohamed Adel Musallam Dblpcjaxbhhj}; Miguel Ortiz del Castillo {Miguel Ortiz del Castillo Dblpdbaxffhf}; Kassem Al Ismaeil {Kassem Al Ismaeil Dblpbbjxbfea}; Marcos Damian Perez {Marcos Damian Perez Dblpcjaxbgdd}; Djamila Aouada {Djamila Aouada Dblpcaxhihc}
+The Aircraft Context Dataset: Understanding and Optimizing Data Variability in Aerial Domains | Daniel Steininger {Daniel Steininger Dblpcchxehaj}; Verena Widhalm {Verena Widhalm Dblpcifxjdfc}; Julia Simon {Julia Simon Dblpbdbxheji}; Andreas Kriegler {Andreas Kriegler Dblpdahxibhb}; Christoph Sulzbacher {Christoph Sulzbacher Dblpdahxjbgg}

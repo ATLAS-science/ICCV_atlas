@@ -1,0 +1,18 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Nuisance-Label Supervision: Robustness Improvement by Free Labels,Xinyue Wei; Weichao Qiu; Yi Zhang; Zihao Xiao; Alan L. Yuille,,,ildav2021.txt
+1,2021,paper,EdgeFlow: Achieving Practical Interactive Segmentation with Edge-Guided Flow,Yuying Hao; Yi Liu; Zewu Wu; Lin Han; Yizhou Chen; Guowei Chen; Lutao Chu; Shiyu Tang; Zhiliang Yu; Zeyu Chen; Baohua Lai,,,ildav2021.txt
+1,2021,paper,Data Augmentation for Scene Text Recognition,Rowel Atienza,,,ildav2021.txt
+1,2021,paper,Multi-Domain Conditional Image Translation: Translating Driving Datasets from Clear-Weather to Adverse Conditions,Vishal Vinod; K. Ram Prabhakar; R. Venkatesh Babu; Anirban Chakraborty,,,ildav2021.txt
+1,2021,paper,Using Synthetic Data Generation to Probe Multi-View Stereo Networks,Pranav Acharya; Daniel Lohn; Vivian Ross; Maya Ha; Alexander Rich; Ehsan Sayyad; Tobias Höllerer,,,ildav2021.txt
+1,2021,paper,Meta Self-Learning for Multi-Source Domain Adaptation: A Benchmark,Shuhao Qiu; Chuang Zhu; Wenli Zhou,,,ildav2021.txt
+1,2021,paper,Localizing Human Keypoints beyond the Bounding Box,Soonchan Park; Jinah Park,,,ildav2021.txt
+1,2021,paper,Learning to Localise and Count with Incomplete Dot-annotations,Feng Chen; Michael P. Pound; Andrew P. French,,,ildav2021.txt
+1,2021,paper,Class-Agnostic Segmentation Loss and Its Application to Salient Object Detection and Segmentation,Angira Sharma; Naeemullah Khan; Muhammad Mubashar; Ganesh Sundaramoorthi; Philip H. S. Torr,,,ildav2021.txt
+1,2021,paper,Reducing Label Effort: Self-Supervised meets Active Learning,Javad Zolfaghari Bengar; Joost van de Weijer; Bartlomiej Twardowski; Bogdan Raducanu,,,ildav2021.txt
+1,2021,paper,Self-improving classification performance through GAN distillation,Matteo Pennisi; Simone Palazzo; Concetto Spampinato,,,ildav2021.txt
+1,2021,paper,Interactive Labeling for Human Pose Estimation in Surveillance Videos,Mickael Cormier; Fabian Röpke; Thomas Golda; Jürgen Beyerer,,,ildav2021.txt
+1,2021,paper,Object-Based Augmentation for Building Semantic Segmentation: Ventura and Santa Rosa Case Study,Svetlana Illarionova; Sergey Nesteruk; Dmitrii Shadrin; Vladimir Ignatiev; Mariia Pukalchik; Ivan V. Oseledets,,,ildav2021.txt
+1,2021,paper,Bounding Box Dataset Augmentation for Long-range Object Distance Estimation,Marten Franke; Vaishnavi Gopinath; Chaitra Reddy; Danijela Ristic-Durrant; Kai Michels,,,ildav2021.txt
+1,2021,paper,Weakly-Supervised Semantic Segmentation by Learning Label Uncertainty,Robby Neven; Davy Neven; Bert De Brabandere; Marc Proesmans; Toon Goedemé,,,ildav2021.txt
+1,2021,paper,All you need are a few pixels: semantic segmentation with PixelPick,Gyungin Shin; Weidi Xie; Samuel Albanie,,,ildav2021.txt
+1,2021,paper,InAugment: Improving Classifiers via Internal Augmentation,Moab Arar; Ariel Shamir; Amit Bermano,,,ildav2021.txt

@@ -1,0 +1,6 @@
+# Diff3D 2021, held with ICCV 2021
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2021_workshops/Diff3D (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+DeepDraper: Fast and Accurate 3D Garment Draping over a 3D Human Body | Lokender Tiwari {Lokender Tiwari Dblpbgaxdcbg}; Brojeshwar Bhowmick {Brojeshwar Bhowmick Dblpiixhfcj}
+SSR: Semi-supervised Soft Rasterizer for single-view 2D to 3D Reconstruction | Issam H. Laradji {Issam H. Laradji Dblpbecxaaed}; Pau Rodríguez {Pau Rodríguez Dblpbjaxhhdf}; David Vázquez {David Vázquez Dblpjexigfd}; Derek Nowrouzezahrai {Derek Nowrouzezahrai Dblpdaxeccf}

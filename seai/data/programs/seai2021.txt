@@ -1,0 +1,5 @@
+# SEAI 2021, held with ICCV 2021
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2021_workshops/SEAI (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+SPACE: A Simulator for Physical Interactions and Causal Learning in 3D Environments | Jiafei Duan {Jiafei Duan Dblpchfxjjhd}; Samson Yu Bai Jian {Samson Yu Bai Jian Dblpcibxihci}; Cheston Tan {Cheston Tan Dblpbdgxjdgg}

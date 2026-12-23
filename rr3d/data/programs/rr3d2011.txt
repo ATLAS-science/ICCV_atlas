@@ -1,0 +1,15 @@
+# 3dRR 2011, held with ICCV 2011
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Automatic alignment of paintings and photographs depicting a 3D scene | Bryan C. Russell {Bryan C. Russell Dblpcjxcchh}; Josef Sivic {Josef Sivic Dblphbxfaag}; Jean Ponce {Jean Ponce Dblppxjeanponce}; Helene Dessales {Helene Dessales Dblpbexbahib}
+A hypothesize-and-bound algorithm for simultaneous object classification, pose estimation and 3D reconstruction from a single 2D image | Diego Rother {Diego Rother Dblpfhxgcfi}; René Vidal {René Vidal Dblpvxrenevidal}
+A compositional approach to learning part-based models of objects | Roozbeh Mottaghi {Roozbeh Mottaghi Dblpdgxgdd}; Ananth Ranganathan {Ananth Ranganathan Dblpfhxdhea}; Alan L. Yuille {Alan L. Yuille Dblpyxalanlyuille}
+Revisiting 3D geometric models for accurate object shape and pose | M. Zeeshan Zia {M. Zeeshan Zia Dblpeixbahib}; Michael Stark {Michael Stark Dblpigxeajgyd}; Bernt Schiele {Bernt Schiele Dblpsxberntschiele}; Konrad Schindler {Konrad Schindler Dblphdxeii}
+Projectable classifiers for multi-view object class recognition | Oscar M. Danielsson {Oscar M. Danielsson Dblpagxfgjh}; Stefan Carlsson {Stefan Carlsson Dblpbhxhaj}
+CAD-model recognition and 6DOF pose estimation using 3D cues | Aitor Aldoma {Aitor Aldoma Dblpjgxjjeb}; Markus Vincze {Markus Vincze Dblpcdxgafg}; Nico Blodow {Nico Blodow Dblpicxcede}; David Gossow {David Gossow Dblpbcxhjcb}; Suat Gedikli {Suat Gedikli Dblpicxcajj}; Radu Bogdan Rusu {Radu Bogdan Rusu Dblpefxdiif}; Gary R. Bradski {Gary R. Bradski Dblpbxgaryrbradski}
+Holistic 3D reconstruction of urban structures from low-rank textures | Hossein Mobahi {Hossein Mobahi Dblpjexbeja}; Zihan Zhou {Zihan Zhou Dblpaaxgfcfyb}; Allen Y. Yang {Allen Y. Yang Dblpyxallenyyang}; Yi Ma {Yi Ma Dblpgjxbbbcyb}
+Indoor scene segmentation using a structured light sensor | Nathan Silberman {Nathan Silberman Dblphfxbaedc}; Rob Fergus {Rob Fergus Dblphhxdhgd}
+Scale-space representation of scalar functions on 2D manifolds | Andrei Zaharescu {Andrei Zaharescu Dblpjfxfdbb}; Edmond Boyer {Edmond Boyer Dblpbxedmondboyer}; Radu Horaud {Radu Horaud Dblpfjxcajh}
+Scale and rotation invariant color features for weakly-supervised object Learning in 3D space | Asako Kanezaki {Asako Kanezaki Dblpdhxhgde}; Tatsuya Harada {Tatsuya Harada Dblpbexfiej}; Yasuo Kuniyoshi {Yasuo Kuniyoshi Dblpecxeddh}
+Trainable 3D recognition using stereo matching | Carlos Domingo Castillo {Carlos Domingo Castillo Dblpcxcarlosdcastillo}; David W. Jacobs {David W. Jacobs Dblpjxdavidwjacobs}

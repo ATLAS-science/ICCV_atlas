@@ -1,0 +1,13 @@
+# DSC 2021, held with ICCV 2021
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2021_workshops/DSC (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+PanopTOP: a framework for generating viewpoint-invariant human pose estimation datasets | Nicola Garau {Nicola Garau Dblpbicxhbei}; Giulia Martinelli {Giulia Martinelli Dblpdahxjbgd}; Piotr Bródka {Piotr Bródka Dblpebxhdhg}; Niccolò Bisagno {Niccolò Bisagno Dblpcahxgcfb}; Nicola Conci {Nicola Conci Dblpdcxdgfc}
+Deep Quaternion Pose Proposals for 6D Object Pose Tracking | Mateusz Majcher {Mateusz Majcher Dblpcfjxffdh}; Bogdan Kwolek {Bogdan Kwolek Dblpgcxgiab}
+Pedestrian Tracking through Coordinated Mining of Multiple Moving Cameras | Yanting Zhang {Yanting Zhang Dblpcbaxejafyb}; Qingxiang Wang {Qingxiang Wang Dblpfixdidd}
+An Embedded Deep Learning-based Package for Traffic Law Enforcement | Abbas Omidi {Abbas Omidi Dblpdahxicic}; Amirhossein Heydarian {Amirhossein Heydarian Dblpdahxiihd}; Aida Mohammadshahi {Aida Mohammadshahi Dblpdahxiied}; Behnam Asghari Beirami {Behnam Asghari Beirami Dblpdahxihbj}; Farzan Haddadi {Farzan Haddadi Dblpcixgfhj}
+Self-Attention Agreement Among Capsules | Rita Pucci {Rita Pucci Dblpbhhxefdc}; Christian Micheloni {Christian Micheloni Dblpcixdi}; Niki Martinel {Niki Martinel Dblpfgxbabaf}
+Resolution based Feature Distillation for Cross Resolution Person Re-Identification | Asad Munir {Asad Munir Dblpcahxcfdf}; Chengjin Lyu {Chengjin Lyu Dblpcabxghde}; Bart Goossens {Bart Goossens Dblpfgxchd}; Wilfried Philips {Wilfried Philips Dblphhxgeic}; Christian Micheloni {Christian Micheloni Dblpcixdi}
+Domain-based semi-supervised learning: exploiting label invariance in unlabeled data from distributed cameras | Leonardo Taccari {Leonardo Taccari Dblpjjxbacfh}
+Where Did I See It? Object Instance Re-Identification with Attention | Vaibhav Bansal {Vaibhav Bansal Dblpcbbxhcdb}; Gian Luca Foresti {Gian Luca Foresti Dblpjdxffcc}; Niki Martinel {Niki Martinel Dblpfgxbabaf}
+Infrared dataset generation for people detection through superimposition of different camera sensors | Alessandro Avi {Alessandro Avi Dblpdahxjcdd}; Matteo Zuccatti {Matteo Zuccatti Dblpdahxjcgg}; Matteo Nardello {Matteo Nardello Dblpcbcxjeeh}; Nicola Conci {Nicola Conci Dblpdcxdgfc}; Davide Brunelli {Davide Brunelli Dblpadxdbff}

@@ -1,0 +1,39 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alexander-wong-dblpfcxeeab, dblp: "52/4401"}
+  - {id: name:antitza-dantcheva-dblpbdxcjig, dblp: "13/2986"}
+  - {id: name:bochao-zhang-dblpagxjfad, dblp: "06/9503"}
+  - {id: name:chengyang-hu-dblpdahxjbjf, dblp: "307/9195"}
+  - {id: name:feiyue-huang-dblpfdxfca, dblp: "53/520"}
+  - {id: name:gongping-yang-dblpicxfabc, dblp: "82/5012"}
+  - {id: name:guoying-zhao-dblpdfxibe, dblp: "35/814"}
+  - {id: name:haomiao-sun-dblpdadxefab, dblp: "303/4501"}
+  - {id: name:hu-han-dblpadxgefbyb, dblp: "03/6451-1"}
+  - {id: name:jie-zhang-dblpiexgiij, dblp: "84/6889"}
+  - {id: name:jilin-li-dblpegxdaac, dblp: "46/3002"}
+  - {id: name:jingda-du-dblpcgbxcgai, dblp: "261/2608"}
+  - {id: name:ke-yue-zhang-dblpchcxjcec, dblp: "272/9242"}
+  - {id: name:lizhuang-ma-dblpbaxejfa, dblp: "10/4950"}
+  - {id: name:pong-c-yuen-dblpyxpongchiyuen, dblp: "y/PongChiYuen"}
+  - {id: name:shiguang-shan-dblpsxshiguangshan, dblp: "s/ShiguangShan"}
+  - {id: name:shouhong-ding-dblpbbjxghdf, dblp: "119/6735"}
+  - {id: name:si-qi-liu-dblpgaxjdgayd, dblp: "60/9360-3"}
+  - {id: name:taiping-yao-dblpccgxgfbi, dblp: "226/6518"}
+  - {id: name:xiaobai-li-dblpijxgai, dblp: "89/608"}
+  - {id: name:xuenan-liu-dblpcfexicah, dblp: "254/8207"}
+  - {id: name:xuezhi-yang-dblpdcxcaf, dblp: "32/205"}
+  - {id: name:ye-wang-dblpeexgcjc, dblp: "44/6292"}
+  - {id: name:yilong-yin-dblpjexefi, dblp: "94/458"}
+  - {id: name:yuhang-dong-dblpbhixjjad, dblp: "178/9903"}
+  - {id: name:zhaodong-sun-dblpchhxjhcd, dblp: "277/9723"}
+  - {id: name:ziyan-meng-dblpdahxijfj, dblp: "307/8959"}

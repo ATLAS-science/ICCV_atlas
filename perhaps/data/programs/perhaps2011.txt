@@ -1,0 +1,8 @@
+# PERHAPS 2011, held with ICCV 2011
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+A discriminative prototype selection approach for graph embedding in human action recognition | Ehsan Zare Borzeshi {Ehsan Zare Borzeshi Dblpaaxbabag}; Massimo Piccardi {Massimo Piccardi Dblppxmassimopiccardi}; Richard Yi Da Xu {Richard Yi Da Xu Dblpdixdage}
+Action recognition by learning discriminative key poses | Shahzad Cheema {Shahzad Cheema Dblpdbxbahib}; Abdalrahman Eweiwi {Abdalrahman Eweiwi Dblphixbahib}; Christian Thurau {Christian Thurau Dblphcxgfcj}; Christian Bauckhage {Christian Bauckhage Dblpeexcfga}
+Temporal key poses for human action recognition | Abdalrahman Eweiwi {Abdalrahman Eweiwi Dblphixbahib}; Shahzad Cheema {Shahzad Cheema Dblpdbxbahib}; Christian Thurau {Christian Thurau Dblphcxgfcj}; Christian Bauckhage {Christian Bauckhage Dblpeexcfga}
+Human action silhouette recognition based on tensor analysis using synthetic silhouette data | Chan-Su Lee {Chan-Su Lee Dblpjaxfbcc}; Yui Man Lui {Yui Man Lui Dblphfxhj}; Sung Yong Chun {Sung Yong Chun Dblpebxheji}

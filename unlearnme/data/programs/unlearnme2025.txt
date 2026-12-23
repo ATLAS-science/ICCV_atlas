@@ -1,0 +1,9 @@
+# U&ME 2025, held with ICCV 2025
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2025_workshops/U&ME (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Genμ: The Generative Machine Unlearning Challenge | Kartik Thakral {Kartik Thakral Dblpcfgxecda}; Shreyansh Pathak {Shreyansh Pathak Dblpebdxgjfe}; Tamar Glaser {Tamar Glaser Dblpigxbahib}; Tal Hassner {Tal Hassner Dblpgcxg}; Diego Garcia-Olano {Diego Garcia-Olano Dblpbggxfaba}; Iacopo Masi {Iacopo Masi Dblpjjxigbh}; Richa Singh {Richa Singh Dblphfxdfbc}; Mayank Vatsa {Mayank Vatsa Dblpfixdcd}
+QAQ: Quality Adaptive Quantization for LLM KV Cache | Wen Cheng {Wen Cheng Dblpiaxdbfjyb}; Shichen Dong {Shichen Dong Dblpdeexbbdc}; Jiayu Qin {Jiayu Qin Dblpcgdxgggeyb}; Wei Wang {Wei Wang Dblpwxweiwangc}
+Guardians of Generation: Dynamic Inference-Time Copyright Shielding with Adaptive Guidance for AI Image Generation | Soham Roy {Soham Roy Dblpceexjbgf}; Abhishek Mishra {Abhishek Mishra Dblphexjjhf}; Aakash Sen Sharma {Aakash Sen Sharma Dblpdihxbbia}; Shirish S. Karande {Shirish S. Karande Dblpbdgxidhh}; Murari Mandal {Murari Mandal Dblpbhfxigci}
+Segmentation by Merging Models Specialized to Each Class | Kazuya Shibata {Kazuya Shibata Dblpbcxedac}; Kazuhiro Hotta {Kazuhiro Hotta Dblpfexhei}
+Bias-Aware Machine Unlearning: Towards Fairer Vision Models via Controllable Forgetting | Sai Siddhartha Chary Aylapuram {Sai Siddhartha Chary Aylapuram Dblpebhxecgb}; Veeraraju Elluru {Veeraraju Elluru Dblpebhxegff}; Shivang Agarwal {Shivang Agarwal Dblpcchxccef}

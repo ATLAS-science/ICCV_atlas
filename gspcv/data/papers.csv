@@ -1,0 +1,7 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Skeleton Graph Scattering Networks for 3D Skeleton-based Human Motion Prediction,Maosen Li; Siheng Chen; Zihui Liu; Zijing Zhang; Lingxi Xie; Qi Tian; Ya Zhang,,,gspcv2021.txt
+1,2021,paper,Border-SegGCN: Improving Semantic Segmentation by Refining the Border Outline using Graph Convolutional Network,Naina Dhingra; George Chogovadze; Andreas M. Kunz,,,gspcv2021.txt
+1,2021,paper,Moving Object Detection for Event-based Vision using Graph Spectral Clustering,Anindya Mondal; Shashant R; Jhony H. Giraldo; Thierry Bouwmans; Ananda S. Chowdhury,,,gspcv2021.txt
+1,2021,paper,Zero-Shot Learning via Contrastive Learning on Dual Knowledge Graphs,Jin Wang; Bo Jiang,,,gspcv2021.txt
+1,2021,paper,Unsupervised Learning of Geometric Sampling Invariant Representations for 3D Point Clouds,Haolan Chen; Shitong Luo; Xiang Gao; Wei Hu,,,gspcv2021.txt
+1,2021,paper,Parameterized Pseudo-Differential Operators for Graph Convolutional Neural Networks,Kevin Potter; Steven Sleder; Matthew Smith; Shehan Perera; Alper Yilmaz; John Tencer,,,gspcv2021.txt

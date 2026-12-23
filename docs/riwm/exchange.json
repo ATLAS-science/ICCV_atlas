@@ -1,0 +1,85 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "riwm",
+  "short": "RIWM",
+  "name": "Workshop on Reliable and Interactable World Models",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ICCV_atlas",
+  "site": "https://atlas-science.github.io/ICCV_atlas/riwm/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2025,
+   "dates": "October 19-25, 2025",
+   "place": "Honolulu, HI, USA",
+   "web": "https://openaccess.thecvf.com/ICCV2025_workshops/RIWM",
+   "programme": true,
+   "host": "iccv"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:ariane-middel-dblpedxgijb",
+   "name": "Ariane Middel",
+   "aliases": [],
+   "dblp": [
+    "43/6891"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pouya-shaeri-dblpdidxjaai",
+   "name": "Pouya Shaeri",
+   "aliases": [],
+   "dblp": [
+    "383/9008"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:saud-alkhaled-dblpeabxjefh",
+   "name": "Saud AlKhaled",
+   "aliases": [],
+   "dblp": [
+    "401/9457"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "riwm2025:000",
+   "edition": 1,
+   "year": 2025,
+   "kind": "paper",
+   "title": "A Multimodal Physics-Informed Neural Network Approach for Mean Radiant Temperature Modeling",
+   "session": "",
+   "people": [
+    {
+     "id": "name:pouya-shaeri-dblpdidxjaai",
+     "as_printed": "Pouya Shaeri"
+    },
+    {
+     "id": "name:saud-alkhaled-dblpeabxjefh",
+     "as_printed": "Saud AlKhaled"
+    },
+    {
+     "id": "name:ariane-middel-dblpedxgijb",
+     "as_printed": "Ariane Middel"
+    }
+   ]
+  }
+ ]
+}

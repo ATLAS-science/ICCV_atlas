@@ -1,0 +1,30 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alessio-del-bue-dblphdxgbbh, dblp: "73/6117"}
+  - {id: name:bjorn-ommer-dblpbbxeaji, dblp: "11/4098"}
+  - {id: name:borislav-antic-dblpidxbafj, dblp: "83/1059"}
+  - {id: name:christian-wolf-dblpdixcgagyb, dblp: "38/2606-1"}
+  - {id: name:florian-nebout-dblpbfhxidjc, dblp: "157/8392"}
+  - {id: name:giacomo-sommavilla-dblpjfxbaejf, dblp: "95/10495"}
+  - {id: name:giulio-paci-dblpifxibff, dblp: "85/8155"}
+  - {id: name:graham-w-taylor-dblpbhxbgdd, dblp: "17/1633"}
+  - {id: name:juan-carlos-niebles-dblpcgxgeh, dblp: "26/647"}
+  - {id: name:maja-pantic-dblppxmajapantic, dblp: "p/MajaPantic"}
+  - {id: name:moin-nabi-dblpbghxahei, dblp: "167/0748"}
+  - {id: name:natalia-neverova-dblpbbjxbejf, dblp: "119/1495"}
+  - {id: name:norimichi-ukita-dblpegxfiib, dblp: "46/5881"}
+  - {id: name:ognjen-rudovic-dblpfdxcb, dblp: "53/21"}
+  - {id: name:timo-milbich-dblpbcaxagcf, dblp: "120/0625"}
+  - {id: name:victor-escorcia-dblpbgjxeifa, dblp: "169/4850"}
+  - {id: name:vittorio-murino-dblpgcxghja, dblp: "62/6790"}
+  - {id: name:vladimir-pavlovic-dblpjixcfag, dblp: "98/2506"}

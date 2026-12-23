@@ -1,0 +1,5 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,paper,Multilevel Approximate Robust Principal Component Analysis,Vahan Hovhannisyan; Yannis Panagakis; Stefanos Zafeiriou; Panos Parpas,,,matrixtensor2017.txt
+1,2017,paper,Factorized Convolutional Neural Networks,Min Wang; Baoyuan Liu; Hassan Foroosh,,,matrixtensor2017.txt
+1,2017,paper,A Factorization Approach for Enabling Structure-from-Motion/SLAM Using Integer Arithmetic,Nilesh A. Ahuja; Mahesh Subedar; Omesh Tickoo; Yeongseon Lee,,,matrixtensor2017.txt
+1,2017,paper,Accurate Structure Recovery via Weighted Nuclear Norm: A Low Rank Approach to Shape-from-Focus,Prashanth Kumar G.; Rajiv Ranjan Sahay,,,matrixtensor2017.txt

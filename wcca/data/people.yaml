@@ -1,0 +1,49 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:daiwon-hyun-dblpecixihha, dblp: "428/8770"}
+  - {id: name:eutteum-kim-dblpecixihje, dblp: "428/8794"}
+  - {id: name:geonhui-jang-dblpdgjxaiie, dblp: "369/0884"}
+  - {id: name:geonwoo-song-dblpecixighj, dblp: "428/8679"}
+  - {id: name:guillaume-mougeot-dblpcehxgfcb, dblp: "247/6521"}
+  - {id: name:haneol-kim-dblpddfxibaf, dblp: "335/8105"}
+  - {id: name:hatnim-kim-dblpecixihih, dblp: "428/8787"}
+  - {id: name:hyeokjun-lee-dblpecexfgbd, dblp: "424/5613"}
+  - {id: name:hyeon-seong-jeong-dblpebdxggad, dblp: "413/6603"}
+  - {id: name:hyoung-min-na-dblpebdxcefg, dblp: "413/2456"}
+  - {id: name:hyoungseo-cho-dblpdgixgghb, dblp: "368/6671"}
+  - {id: name:hyunho-lee-dblpjbxcbba, dblp: "91/2110"}
+  - {id: name:jaehyun-lee-dblpbjdxicgg, dblp: "193/8266"}
+  - {id: name:jeonghyo-song-dblpeajxhjcb, dblp: "409/7921"}
+  - {id: name:jinyoung-kim-dblpijxdfaa, dblp: "89/3500"}
+  - {id: name:jonghwan-bae-dblpecixihge, dblp: "428/8764"}
+  - {id: name:jungmin-lee-dblpdaxbjfiyb, dblp: "30/1958-1"}
+  - {id: name:myungjoo-kang-dblpgexfgfh, dblp: "64/5657"}
+  - {id: name:nojun-kwak-dblpejxciag, dblp: "49/2806"}
+  - {id: name:sabbir-ahmed-dblpdjxfajg, dblp: "39/5096"}
+  - {id: name:sanghun-park-dblpegxdaha, dblp: "46/3070"}
+  - {id: name:sangwoo-jo-dblpeixdagj, dblp: "48/3069"}
+  - {id: name:seongyeon-oh-dblpecixiidd, dblp: "428/8833"}
+  - {id: name:seonwoo-shin-dblpecixiiej, dblp: "428/8849"}
+  - {id: name:seungkwan-choi-dblpecixihfb, dblp: "428/8751"}
+  - {id: name:seungryeol-eom-dblpecixihib, dblp: "428/8781"}
+  - {id: name:soyoung-lee-dblpihxedbc, dblp: "87/4312"}
+  - {id: name:sunho-park-dblphexgicf, dblp: "74/6825"}
+  - {id: name:syed-rifat-raiyan-dblpdehxcjcb, dblp: "347/2921"}
+  - {id: name:taehoon-kim-dblpbhxedag, dblp: "17/4306"}
+  - {id: name:wonhark-park-dblpdfgxcgje, dblp: "356/2694"}
+  - {id: name:wonsik-shin-dblpdajxbgda, dblp: "309/1630"}
+  - {id: name:xiantao-zhang-dblpfgxbbdg, dblp: "56/1136"}
+  - {id: name:yeonseo-choi-dblpecixigfb, dblp: "428/8651"}
+  - {id: name:young-joon-yoo-dblpbegxeadb, dblp: "146/4031"}
+  - {id: name:youngjoon-yoo-dblpecexffhg, dblp: "424/5576"}
+  - {id: name:zibran-zarif-amio-dblpdifxiegg, dblp: "385/8466"}

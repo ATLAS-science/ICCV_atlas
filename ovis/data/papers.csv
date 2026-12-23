@@ -1,0 +1,7 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Pedestrian Occlusion Level Classification using Keypoint Detection and 2D Body Surface Area Estimation,Shane Gilroy; Martin Glavin; Edward Jones; Darragh Mullins,,,ovis2021.txt
+1,2021,paper,Characterizing Scattered Occlusions for Effective Dense-Mode Crowd Counting,Khalid J. Almalki; Baek-Young Choi; Yu Chen; Sejun Song,,,ovis2021.txt
+1,2021,paper,Occluded Video Instance Segmentation with Set Prediction Approach,Heechul Bae; Soonyong Song; Junhee Park,,,ovis2021.txt
+1,2021,paper,Limited Sampling Reference Frame for MaskTrack R-CNN,Zhuang Li; Leilei Cao; Hongbin Wang,,,ovis2021.txt
+1,2021,paper,"A Single-Stage, Bottom-up Approach for Occluded VIS using Spatio-temporal Embeddings",Ali Athar; Sabarinath Mahadevan; Aljosa Osep; Laura Leal-Taixé; Bastian Leibe,,,ovis2021.txt
+1,2021,paper,From VIS To OVIS: A Technical Report To Promote The Development Of The Field,Wenbo Li; Xuesheng Li; Qiwei Xu; Chen Li,,,ovis2021.txt

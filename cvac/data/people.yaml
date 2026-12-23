@@ -1,0 +1,26 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:daniel-mcduff-dblpgdxjgag, dblp: "63/9606"}
+  - {id: name:enver-sangineto-dblpdgxegdf, dblp: "36/4635"}
+  - {id: name:guoying-zhao-dblpdfxibe, dblp: "35/814"}
+  - {id: name:matti-pietikainen-dblpjfxejff, dblp: "95/4955"}
+  - {id: name:nicu-sebe-dblpcaxdfbj, dblp: "20/3519"}
+  - {id: name:pooya-khorrami-dblpbefxiage, dblp: "145/8064"}
+  - {id: name:radu-laurentiu-vieriu-dblpbcjxdjgd, dblp: "129/3963"}
+  - {id: name:rana-el-kaliouby-dblpjbxgfaa, dblp: "91/6500"}
+  - {id: name:sergey-tulyakov-dblpeaxgbbf, dblp: "40/6115"}
+  - {id: name:sujing-wang-dblpcajxhcbi, dblp: "209/7218"}
+  - {id: name:thibaud-senechal-dblpbdxiahd, dblp: "13/8073"}
+  - {id: name:thomas-s-huang-dblphxthomasshuang, dblp: "h/ThomasSHuang"}
+  - {id: name:tom-le-paine-dblpbffxjjec, dblp: "155/9942"}
+  - {id: name:xiaohua-huang-dblpbfxiiciyd, dblp: "15/8828-3"}

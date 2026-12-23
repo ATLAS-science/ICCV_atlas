@@ -1,0 +1,49 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,A Simple and Generic Framework for Feature Distillation via Channel-wise Transformation,Ziwei Liu; Yongtao Wang; Xiaojie Chu; Nan Dong; Shengxiang Qi; Haibin Ling,,,resourcecv2023.txt
+1,2023,paper,Deterministic Neural Illumination Mapping for Efficient Auto-White Balance Correction,Furkan Kinli; Doga Yilmaz; Baris Özcan; Furkan Kiraç,,,resourcecv2023.txt
+1,2023,paper,A Comprehensive Study of Transfer Learning under Constraints,Tom Pégeot; Inna Kucher; Adrian Popescu; Bertrand Delezoide,,,resourcecv2023.txt
+1,2023,paper,Ray-Patch: An Efficient Querying for Light Field Transformers,Tomás Berriel Martins; Javier Civera,,,resourcecv2023.txt
+1,2023,paper,Cross-model temporal cooperation via saliency maps for efficient frame classification,Tomaso Trinci; Tommaso Bianconcini; Leonardo Sarti; Leonardo Taccari; Francesco Sambo,,,resourcecv2023.txt
+1,2023,paper,YOLOBench: Benchmarking Efficient Object Detectors on Embedded Systems,Ivan Lazarevich; Matteo Grimaldi; Ravish Kumar; Saptarshi Mitra; Shahrukh Khan; Sudhakar Sah Deeplite,,,resourcecv2023.txt
+1,2023,paper,Accelerating Deep Neural Networks via Semi-Structured Activation Sparsity,Matteo Grimaldi; Darshan C. Ganji; Ivan Lazarevich; Sudhakar Sah Deeplite,,,resourcecv2023.txt
+1,2023,paper,Revisiting Kernel Temporal Segmentation as an Adaptive Tokenizer for Long-form Video Understanding,Mohamed Afham; Satya Narayan Shukla; Omid Poursaeed; Pengchuan Zhang; Ashish Shah; Sernam Lim,,,resourcecv2023.txt
+1,2023,paper,NCQS: Nonlinear Convex Quadrature Surrogate Hyperparameter Optimization,Sophia J. Abraham; Kehelwala Dewage Gayan Maduranga; Jeffery Kinnison; Jonathan D. Hauenstein; Walter J. Scheirer,,,resourcecv2023.txt
+1,2023,paper,"When Layers Play the Lottery, all Tickets Win at Initialization",Artur Jordão; George Corrêa de Araújo; Helena de Almeida Maia; Hélio Pedrini,,,resourcecv2023.txt
+1,2023,paper,Video Action Recognition with Adaptive Zooming Using Motion Residuals,Mostafa Shahabinejad; Irina Kezele; Seyed Shahabeddin Nabavi; Wentao Liu; Seel Patel; Yuanhao Yu; Yang Wang; Jin Tang,,,resourcecv2023.txt
+1,2023,paper,Shapley Deep Learning: A Consensus for General-Purpose Vision Systems,Youcef Djenouri; Ahmed Nabil Belbachir; Tomasz P. Michalak; Anis Yazidi,,,resourcecv2023.txt
+1,2023,paper,HyperSparse Neural Networks: Shifting Exploration to Exploitation through Adaptive Regularization,Patrick Glandorf; Timo Kaiser; Bodo Rosenhahn,,,resourcecv2023.txt
+1,2023,paper,Reconstructing Pruned Filters using Cheap Spatial Transformations,Roy Miles; Krystian Mikolajczyk,,,resourcecv2023.txt
+1,2023,paper,"Enhancing Differentiable Architecture Search: A Study on Small Number of Cell Blocks in the Search Stage, and Important Branches-based Cells Selection",Bedionita Soro; Chong Song,,,resourcecv2023.txt
+1,2023,paper,CoroNetGAN: Controlled Pruning of GANs via Hypernetworks,Aman Kumar; Khushboo Anand; Shubham Mandloi; Ashutosh Mishra; Avinash Thakur; Neeraj Kasera; A. P. Prathosh,,,resourcecv2023.txt
+1,2023,paper,Developing Robust and Lightweight Adversarial Defenders by Enforcing Orthogonality on Attack-Agnostic Denoising Autoencoders,Aristeidis Bifis; Emmanouil Z. Psarakis; Dimitrios I. Kosmopoulos,,,resourcecv2023.txt
+1,2023,paper,QBitOpt: Fast and Accurate Bitwidth Reallocation during Training,Jorn Peters; Marios Fournarakis; Markus Nagel; Mart van Baalen; Tijmen Blankevoort,,,resourcecv2023.txt
+1,2023,paper,MGiaD: Multigrid in all dimensions. Efficiency and robustness by weight sharing and coarsening in resolution and channel dimensions,Antonia van Betteray; Matthias Rottmann; Karsten Kahl,,,resourcecv2023.txt
+1,2023,paper,Accumulation Knowledge Distillation for Conditional GAN Compression,Tingwei Gao; Rujiao Long,,,resourcecv2023.txt
+1,2023,paper,Characterizing Face Recognition for Resource Efficient Deployment on Edge,Ayan Biswas; Sai Amrit Patnaik; A. H. Abdul Hafez; Anoop M. Namboodiri,,,resourcecv2023.txt
+1,2023,paper,MOFA: A Model Simplification Roadmap for Image Restoration on Mobile Devices,Xiangyu Chen; Ruiwen Zhen; Shuai Li; Xiaotian Li; Guanghui Wang,,,resourcecv2023.txt
+1,2023,paper,DetOFA: Efficient Training of Once-for-All Networks for Object Detection using Path Filter,Yuiko Sakuma; Masato Ishii; Takuya Narihira,,,resourcecv2023.txt
+1,2023,paper,Post Training Mixed Precision Quantization of Neural Networks using First-Order Information,Arun Chauhan; Utsav Tiwari; Vikram N. R,,,resourcecv2023.txt
+1,2023,paper,ZiCo-BC: A Bias Corrected Zero-Shot NAS for Vision Tasks,Kartikeya Bhardwaj; Hsin-Pai Cheng; Sweta Priyadarshi; Zhuojin Li,,,resourcecv2023.txt
+1,2023,paper,Bi-Encoder Cascades for Efficient Image Search,Robert Hönig; Jan Ackermann; Mingyuan Chi,,,resourcecv2023.txt
+1,2023,paper,Tiny and Efficient Model for the Edge Detection Generalization,Xavier Soria; Yachuan Li; Mohammad Rouhani; Angel Domingo Sappa,,,resourcecv2023.txt
+1,2023,paper,Factorized Dynamic Fully-Connected Layers for Neural Networks,Francesca Babiloni; Thomas Tanay; Jiankang Deng; Matteo Maggioni; Stefanos Zafeiriou,,,resourcecv2023.txt
+1,2023,paper,DONNAv2 - Lightweight Neural Architecture Search for Vision tasks,Sweta Priyadarshi; Tianyu Jiang; Hsin-Pai Cheng; Sendil Krishna; Viswanath Ganapathy; Chirag Patel,,,resourcecv2023.txt
+1,2023,paper,RCD-SGD: Resource-Constrained Distributed SGD in Heterogeneous Environment Via Submodular Partitioning,Haoze He; Parijat Dube,,,resourcecv2023.txt
+1,2023,paper,Can Unstructured Pruning Reduce the Depth in Deep Neural Networks?,Zhu Liao; Victor Quétu; Van-Tam Nguyen; Enzo Tartaglione,,,resourcecv2023.txt
+1,2023,paper,Surround the Nonlinearity: Inserting Foldable Convolutional Autoencoders to Reduce Activation Footprint,Baptiste Rossigneux; Inna Kucher; Vincent Lorrain; Emmanuel Casseau,,,resourcecv2023.txt
+1,2023,paper,Cross-Domain Transfer Learning with CoRTe: Consistent and Reliable Transfer from Black-Box to Lightweight Segmentation Model,Claudia Cuttano; Antonio Tavera; Fabio Cermelli; Giuseppe Averta; Barbara Caputo,,,resourcecv2023.txt
+1,2023,paper,Efficient Neural PDE-Solvers using Quantization Aware Training,Winfried van den Dool; Tijmen Blankevoort; Max Welling; Yuki M. Asano,,,resourcecv2023.txt
+1,2023,paper,Single-Shot Pruning for Pre-trained Models: Rethinking the Importance of Magnitude Pruning,Hirokazu Kohama; Hiroaki Minoura; Tsubasa Hirakawa; Takayoshi Yamashita; Hironobu Fujiyoshi,,,resourcecv2023.txt
+1,2023,paper,SCoTTi: Save Computation at Training Time with an adaptive framework,Ziyu Li; Enzo Tartaglione; Van-Tam Nguyen,,,resourcecv2023.txt
+1,2023,paper,Softmax Bias Correction for Quantized Generative Models,Nilesh Prasad Pandey; Marios Fournarakis; Chirag Patel; Markus Nagel,,,resourcecv2023.txt
+1,2023,paper,Entropic Score metric: Decoupling Topology and Size in Training-free NAS,Niccolò Cavagnero; Luca Robbiano; Francesca Pistilli; Barbara Caputo; Giuseppe Averta,,,resourcecv2023.txt
+1,2023,paper,Fast Object Detection in High-Resolution Videos,Ryan Tran; Atul Kanaujia; Vasu Parameswaran,,,resourcecv2023.txt
+1,2023,paper,Extending TrOCR for Text Localization-Free OCR of Full-Page Scanned Receipt Images,Hongkuan Zhang; Edward Whittaker; Ikuo Kitagishi,,,resourcecv2023.txt
+1,2023,paper,Multi-Exit Resource-Efficient Neural Architecture for Image Classification with Optimized Fusion Block,Youva Addad; Alexis Lechervy; Frédéric Jurie,,,resourcecv2023.txt
+1,2023,paper,Lightweight Vision Transformer with Spatial and Channel Enhanced Self-Attention,Jiahao Zheng; Longqi Yang; Yiying Li; Ke Yang; Zhiyuan Wang; Jun Zhou,,,resourcecv2023.txt
+1,2023,paper,Dynamic Neural Network is All You Need: Understanding the Robustness of Dynamic Mechanisms in Neural Networks,Mirazul Haque; Wei Yang,,,resourcecv2023.txt
+1,2023,paper,AntiNODE: Evaluating Efficiency Robustness of Neural ODEs,Mirazul Haque; Simin Chen; Wasif Arman Haque; Cong Liu; Wei Yang,,,resourcecv2023.txt
+1,2023,paper,Shannon Strikes Again! Entropy-based Pruning in Deep Neural Networks for Transfer Learning under Extreme Memory and Computation Budgets,Gabriele Spadaro; Riccardo Renzulli; Andrea Bragagnolo; Jhony H. Giraldo; Attilio Fiandrotti; Marco Grangetto; Enzo Tartaglione,,,resourcecv2023.txt
+1,2023,paper,InstaTune: Instantaneous Neural Architecture Search During Fine-Tuning,Sharath Nittur Sridhar; Souvik Kundu; Sairam Sundaresan; Maciej Szankin; Anthony Sarah,,,resourcecv2023.txt
+1,2023,paper,Quantized Generative Models for Solving Inverse Problems,Kartheek Kumar Reddy Nareddy; Vinayak Killedar; Chandra Sekhar Seelamantula,,,resourcecv2023.txt
+1,2023,paper,RCV2023 Challenges: Benchmarking Model Training and Inference for Resource-Constrained Deep Learning,Rishabh Tiwari; Arnav Chavan; Deepak K. Gupta; Gowreesh Mago; Animesh Gupta; Akash Gupta; Suraj Sharan; Yukun Yang; Shanwei Zhao; Shihao Wang; Youngjun Kwak; Seonghun Jeong; Yunseung Lee; Changick Kim; Subin Kim; Ganzorig Gankhuyag; Ho Jung; Junwhan Ryu; HaeMoon Kim; Byeong Hak Kim; Tu Vo; Sheir Zaheer; Alexander C. Holston; Chan Y. Park; Dheemant Dixit; Nahush Lele; Kushagra Bhushan; Debjani Bhowmick; Devanshu Arya; Sadaf Gulshad; Amirhossein Habibian; Amir Ghodrati; Babak Ehteshami Bejnordi; Jai Gupta; Zhuang Liu; Jiahui Yu; Dilip K. Prasad; Zhiqiang Shen,,,resourcecv2023.txt

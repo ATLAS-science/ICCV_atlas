@@ -1,0 +1,5 @@
+edition,year,kind,title,people,session,track,programme
+1,2013,paper,Multi-instance Object Segmentation with Exemplars,Xuming He; Stephen Gould,,,gmsu2013.txt
+1,2013,paper,Hierarchical Segment Support for Categorical Image Labeling,Michael Donoser; Hayko Riemenschneider,,,gmsu2013.txt
+1,2013,paper,Convex Optimization for Scene Understanding,Mohamed Souiai; Claudia Nieuwenhuis; Evgeny Strekalovskiy; Daniel Cremers,,,gmsu2013.txt
+1,2013,paper,Proximity Priors for Variational Semantic Segmentation and Recognition,Julia Bergbauer; Claudia Nieuwenhuis; Mohamed Souiai; Daniel Cremers,,,gmsu2013.txt

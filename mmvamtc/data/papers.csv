@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,FaceSyncNet: A Deep Learning-Based Approach for Non-Linear Synchronization of Facial Performance Videos,Yoonjae Cho; Dohyeong Kim; Edwin Truman; Jean-Charles Bazin,,,mmvamtc2019.txt
+1,2019,paper,A Tale of Two Modalities for Video Captioning,Pankaj Joshi; Chitwan Saharia; Vishwajeet Singh; Digvijaysingh Gautam; Ganesh Ramakrishnan; Preethi Jyothi,,,mmvamtc2019.txt
+1,2019,paper,Learning to Detect and Retrieve Objects From Unlabeled Videos,Elad Amrani; Rami Ben-Ari; Tal Hakim; Alex M. Bronstein,,,mmvamtc2019.txt
+1,2019,paper,Supplementary Material: AVA-ActiveSpeaker: An Audio-Visual Dataset for Active Speaker Detection,Joseph Roth; Zhonghua Xi; Caroline Pantofaru; Sourish Chaudhuri; Ondrej Klejch; Radhika Marvin; Andrew C. Gallagher; Liat Kaver; Sharadh Ramaswamy; Arkadiusz Stopczynski; Cordelia Schmid,,,mmvamtc2019.txt
+1,2019,paper,Multi-Modal Domain Adaptation for Fine-Grained Action Recognition,Jonathan Munro; Dima Damen,,,mmvamtc2019.txt
+1,2019,paper,Summarizing Long-Length Videos with GAN-Enhanced Audio/Visual Features,Hansol Lee; Gyemin Lee,,,mmvamtc2019.txt
+1,2019,paper,DIFRINT: Deep Iterative Frame Interpolation for Full-Frame Video Stabilization,Jinsoo Choi; In So Kweon,,,mmvamtc2019.txt
+1,2019,paper,Audio-Video Based Emotion Recognition Using Minimum Cost Flow Algorithm,Xuan-Bac Nguyen; Gueesang Lee; Soo-Hyung Kim; Hyung-Jeong Yang,,,mmvamtc2019.txt
+1,2019,paper,Multi-Modal Pyramid Feature Combination for Human Action Recognition,Carlos Roig; Manuel Sarmiento; David Varas; Issey Masuda; Juan Carlos Riveiro; Elisenda Bou-Balust,,,mmvamtc2019.txt

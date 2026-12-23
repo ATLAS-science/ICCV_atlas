@@ -1,0 +1,17 @@
+# RSL-CV 2015, held with ICCV 2015
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2015_workshops/ICCV2015_W24 (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+A Simple Method for Subspace Estimation with Corrupted Columns | Viktor Larsson {Viktor Larsson Dblpbegxdahb}; Carl Olsson {Carl Olsson Dblpghxfeij}; Fredrik Kahl {Fredrik Kahl Dblpabxhabd}
+Dual Principal Component Pursuit | Manolis C. Tsakiris {Manolis C. Tsakiris Dblpeixjiaa}; René Vidal {René Vidal Dblpvxrenevidal}
+Sparse Subspace Clustering for Incomplete Images | Xiao Wen {Xiao Wen Dblpbedxjefe}; Linbo Qiao {Linbo Qiao Dblpbhgxajfg}; Shiqian Ma {Shiqian Ma Dblpgexgfa}; Wei Liu {Wei Liu Dblpejxdcidyf}; Hong Cheng {Hong Cheng Dblpifxfgdhyb}
+Filtrated Spectral Algebraic Subspace Clustering | Manolis C. Tsakiris {Manolis C. Tsakiris Dblpeixjiaa}; René Vidal {René Vidal Dblpvxrenevidal}
+Pose and Expression-Coherent Face Recovery in the Wild | Xavier P. Burgos-Artizzu {Xavier P. Burgos-Artizzu Dblpbdxdh}; Joaquin Zepeda {Joaquin Zepeda Dblpcexdeji}; François Le Clerc {François Le Clerc Dblpffxffcd}; Patrick Pérez {Patrick Pérez Dblphbxbbgh}
+Robust Matrix Regression for Illumination and Occlusion Tolerant Face Recognition | Jianchun Xie {Jianchun Xie Dblphixgcgf}; Jian Yang {Jian Yang Dblpyxjianyangd}; Jianjun Qian {Jianjun Qian Dblpadxdcij}; Ying Tai {Ying Tai Dblpbfixbdie}
+Image Saliency Detection with Sparse Representation of Learnt Texture Atoms | Lai Jiang {Lai Jiang Dblpejxjbehye}; Mai Xu {Mai Xu Dblpcaxfdfd}; Zhaoting Ye {Zhaoting Ye Dblpbhgxajci}; Zulin Wang {Zulin Wang Dblpdhxbaicj}
+Object Extraction from Bounding Box Prior with Double Sparse Reconstruction | Lingzheng Dai {Lingzheng Dai Dblpbcgxbaec}; Jundi Ding {Jundi Ding Dblpgexgjdi}; Jian Yang {Jian Yang Dblpyxjianyangd}; Fanlong Zhang {Fanlong Zhang Dblpbebxhcjj}; Junxia Li {Junxia Li Dblpbcgxahda}
+Visual Tracking via Nonnegative Regularization Multiple Locality Coding | Fanghui Liu {Fanghui Liu Dblpbbjxbadi}; Tao Zhou {Tao Zhou Dblpjixeefayc}; Jie Yang {Jie Yang Dblpbcxbbjiyc}; Irene Y. H. Gu {Irene Y. H. Gu Dblpgxireneyhgu}
+Multi-resolution Dynamic Mode Decomposition for Foreground/Background Separation and Object Tracking | J. Nathan Kutz {J. Nathan Kutz Dblphexbfbg}; Xing Fu {Xing Fu Dblpcexdidg}; Steven L. Brunton {Steven L. Brunton Dblpbdgxgbdh}; N. Benjamin Erichson {N. Benjamin Erichson Dblpbhdxfbfd}
+Background Subtraction via Superpixel-Based Online Matrix Decomposition with Structured Foreground Constraints | Sajid Javed {Sajid Javed Dblpbedxcjgb}; Seon Ho Oh {Seon Ho Oh Dblpjdxbbedd}; Andrews Sobral {Andrews Sobral Dblpbeexjeha}; Thierry Bouwmans {Thierry Bouwmans Dblpeixfdgh}; Soon Ki Jung {Soon Ki Jung Dblpigxeggi}
+Adaptive Low Rank Approximation for Tensors | Xiaofei Wang {Xiaofei Wang Dblpfixgfhg}; Carmeliza Navasca {Carmeliza Navasca Dblpggxibeg}
+Online Stochastic Tensor Decomposition for Background Subtraction in Multispectral Video Sequences | Andrews Sobral {Andrews Sobral Dblpbeexjeha}; Sajid Javed {Sajid Javed Dblpbedxcjgb}; Soon Ki Jung {Soon Ki Jung Dblpigxeggi}; Thierry Bouwmans {Thierry Bouwmans Dblpeixfdgh}; El-hadi Zahzah {El-hadi Zahzah Dblpgjxcddj}

@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Anomaly Detection for In situ Marine Plankton Images,Yuchun Pu; Zhenghui Feng; Zhonglei Wang; Zhenyu Yang; Jianping Li,,,oceanvision2021.txt
+1,2021,paper,Improving Rare-Class Recognition of Marine Plankton with Hard Negative Mining,Joseph L. Walker; Eric C. Orenstein,,,oceanvision2021.txt
+1,2021,paper,Super-resolution for in situ Plankton Images,Wenqi Ma; Tao Chen; Zhengwen Zhang; Zhenyu Yang; Chao Dong; Jianping Qiao; Jianping Li,,,oceanvision2021.txt
+1,2021,paper,A New Deep Learning Engine for CoralNet,Qimin Chen; Oscar Beijbom; Stephen Chan; Jessica Bouwmeester; David J. Kriegman,,,oceanvision2021.txt
+1,2021,paper,Hyperspectral 3D Mapping of Underwater Environments,Maxime Ferrera; Aurélien Arnaubec; Klemen Istenic; Nuno Gracias; Touria Bajjouk,,,oceanvision2021.txt
+1,2021,paper,Underwater marker-based pose-estimation with associated uncertainty,Petter Risholm; Peter Ørnulf Ivarsen; Karl-Henrik Haugholt; Ahmed Mohammed,,,oceanvision2021.txt
+1,2021,paper,The VAROS Synthetic Underwater Data Set: Towards realistic multi-sensor underwater data with ground truth,Peder Georg Olofsson Zwilgmeyer; Mauhing Yip; Andreas Langeland Teigen; Rudolf Mester; Annette Stahl,,,oceanvision2021.txt
+1,2021,paper,In-Situ Joint Light and Medium Estimation for Underwater Color Restoration,David Nakath; Mengkun She; Yifan Song; Kevin Köser,,,oceanvision2021.txt
+1,2021,paper,The Marine Debris Dataset for Forward-Looking Sonar Semantic Segmentation,Deepak Singh; Matias Valdenegro-Toro,,,oceanvision2021.txt

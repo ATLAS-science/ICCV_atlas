@@ -1,0 +1,7 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,paper,Deterministic Policy Gradient Based Robotic Path Planning with Continuous Action Spaces,Somdyuti Paul; Lovekesh Vig,,,vipar2017.txt
+1,2017,paper,Lightweight Monocular Obstacle Avoidance by Salient Feature Fusion,Andrea Manno-Kovacs; Levente Kovács,,,vipar2017.txt
+1,2017,paper,Commonsense Scene Semantics for Cognitive Robotics: Towards Grounding Embodied Visuo-Locomotive Interactions,Jakob Suchan; Mehul Bhatt,,,vipar2017.txt
+1,2017,paper,Is Deep Learning Safe for Robot Vision? Adversarial Examples Against the iCub Humanoid,Marco Melis; Ambra Demontis; Battista Biggio; Gavin Brown; Giorgio Fumera; Fabio Roli,,,vipar2017.txt
+1,2017,paper,CAD: Scale Invariant Framework for Real-Time Object Detection,Huajun Zhou; Zechao Li; Chengcheng Ning; Jinhui Tang,,,vipar2017.txt
+1,2017,paper,Learning to Segment Affordances,Timo Lüddecke; Florentin Wörgötter,,,vipar2017.txt

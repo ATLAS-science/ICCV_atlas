@@ -1,0 +1,8 @@
+# Underwater Vision 2013, held with ICCV 2013
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2013_workshops/ICCV2013_W24 (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+A Pixel-Wise Varifocal Camera Model for Efficient Forward Projection and Linear Extrinsic Calibration of Underwater Cameras with Flat Housings | Ryo Kawahara {Ryo Kawahara Dblpgaxibhb}; Shohei Nobuhara {Shohei Nobuhara Dblpccxeage}; Takashi Matsuyama {Takashi Matsuyama Dblphaxddaj}
+Transmission Estimation in Underwater Single Images | Paulo Drews Jr. {Paulo Drews Jr. Dblphgxhheh}; Erickson Rangel do Nascimento {Erickson Rangel do Nascimento Dblpjcxhhif}; F. Moraes {F. Moraes Dblpcdfxdfje}; Silvia S. C. Botelho {Silvia S. C. Botelho Dblpedxebhb}; Mario F. M. Campos {Mario F. M. Campos Dblphaxecch}
+An Analysis of Monochrome Conversions and Normalizations on the Local Binary Patterns Texture Descriptors | Navid Nourani-Vatani {Navid Nourani-Vatani Dblpdfxjid}; Mark De Deuge {Mark De Deuge Dblpbbhxcaea}; Bertrand Douillard {Bertrand Douillard Dblpdfxcicb}; Stefan B. Williams {Stefan B. Williams Dblpdixbfje}
+Categorization of Underwater Habitats Using Dynamic Video Textures | Jun Hu {Jun Hu Dblpcixeeb}; Han Zhang {Han Zhang Dblpcgxebijyba}; Anastasia Miliou {Anastasia Miliou Dblpcdfxdfif}; Thodoris Tsimpidis {Thodoris Tsimpidis Dblpcdfxdfff}; Hazel Thornton {Hazel Thornton Dblpcdfxdfeg}; Vladimir Pavlovic {Vladimir Pavlovic Dblpjixcfag}

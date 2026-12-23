@@ -1,0 +1,9 @@
+# CoView 2019, held with ICCV 2019
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2019_workshops/ICCV2019_CoView (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Enhancing Temporal Action Localization with Transfer Learning from Action Recognition | Ahsan Iqbal {Ahsan Iqbal Dblpbidxgifa}; Alexander Richard {Alexander Richard Dblphdxjihg}; Juergen Gall {Juergen Gall Dblpbdxgjca}
+Temporal U-Nets for Video Summarization with Scene and Action Recognition | Heeseung Kwon {Heeseung Kwon Dblpccgxedji}; Woohyun Shim {Woohyun Shim Dblpbdexfedf}; Minsu Cho {Minsu Cho Dblpjdxehec}
+Video Summarization by Learning Relationships between Action and Scene | Jungin Park {Jungin Park Dblpcdbxfbfhyb}; Jiyoung Lee {Jiyoung Lee Dblpcgxebafyf}; Sangryul Jeon {Sangryul Jeon Dblpbjfxgajj}; Kwanghoon Sohn {Kwanghoon Sohn Dblpcbxcdhd}
+Video Multitask Transformer Network | Hongje Seong {Hongje Seong Dblpcdbxfbff}; Junhyuk Hyun {Junhyuk Hyun Dblpbgjxaied}; Euntai Kim {Euntai Kim Dblpgfxgidb}
+Comprehensive Video Understanding: Video Summarization with Content-Based Video Recommender Design | Yudong Jiang {Yudong Jiang Dblpbfaxecfg}; Kaixu Cui {Kaixu Cui Dblpcfbxigbb}; Bo Peng {Bo Peng Dblpadxfjfe}; Changliang Xu {Changliang Xu Dblpbdfxfbej}

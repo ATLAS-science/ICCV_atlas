@@ -1,0 +1,24 @@
+# Settings of the VQualA atlas. It has no repository of its own: it lives in
+# the folder vquala/ of the ICCV atlas, and its page is docs/vquala/
+# (build: ATLAS_SUB=vquala). Made by tools/import_workshops.py.
+id: vquala
+short: "VQualA"
+name: "Visual Quality Assessment Competition Workshop"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ICCV_atlas
+site: https://atlas-science.github.io/ICCV_atlas/vquala/
+intro: >-
+  Every circle is a person who gave a paper at VQualA, the Visual Quality Assessment Competition Workshop.
+  It is about measuring how good an image or a video looks.
+  It was held together with ICCV, the IEEE/CVF International Conference on Computer Vision (2025), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own, and from the open archive of the
+  Computer Vision Foundation.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes (sessions, session chairs, invited talks) of the workshops.
+talks_note: >-
+  Demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

@@ -1,0 +1,9 @@
+# CVAD 2013, held with ICCV 2013
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2013_workshops/ICCV2013_W7 (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Making Bertha See | Uwe Franke {Uwe Franke Dblpfgxcaif}; David Pfeiffer {David Pfeiffer Dblpfixhchb}; Clemens Rabe {Clemens Rabe Dblpghxbfgg}; Carsten Knöppel {Carsten Knöppel Dblpggxgec}; Markus Enzweiler {Markus Enzweiler Dblpjaxejdc}; Fridtjof Stein {Fridtjof Stein Dblpihxcghc}; Ralf G. Herrtwich {Ralf G. Herrtwich Dblphcxfbhj}
+Visual Odometry by Multi-frame Feature Integration | Hernán Badino {Hernán Badino Dblpegxgbig}; Akihiro Yamamoto {Akihiro Yamamoto Dblpcexfjga}; Takeo Kanade {Takeo Kanade Dblpkxtakeokanade}
+Integrated Pedestrian and Direction Classification Using a Random Decision Forest | Junli Tao {Junli Tao Dblphixiefe}; Reinhard Klette {Reinhard Klette Dblpkxreinhardklette}
+Priors for Stereo Vision under Adverse Weather Conditions | Stefan Gehrig {Stefan Gehrig Dblpbhxgjaa}; Maxim Reznitskii {Maxim Reznitskii Dblpcdfxdgbe}; Nicolai Schneider {Nicolai Schneider Dblpbbixjghg}; Uwe Franke {Uwe Franke Dblpfgxcaif}; Joachim Weickert {Joachim Weickert Dblpwxjoachimweickert}
+Spatio-temporal Good Features to Track | Christoph Feichtenhofer {Christoph Feichtenhofer Dblpbchxbjdh}; Axel Pinz {Axel Pinz Dblpaaxffjf}

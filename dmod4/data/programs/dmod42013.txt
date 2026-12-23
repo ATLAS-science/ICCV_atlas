@@ -1,0 +1,8 @@
+# 4DMOD 2013, held with ICCV 2013
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2013_workshops/ICCV2013_W9 (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+A Convex Relaxation Approach to Space Time Multi-view 3D Reconstruction | Martin R. Oswald {Martin R. Oswald Dblpdhxhchc}; Daniel Cremers {Daniel Cremers Dblpcxdanielcremers}
+One-Shot Entire Shape Scanning by Utilizing Multiple Projector-Camera Constraints of Grid Patterns | Nozomu Kasuya {Nozomu Kasuya Dblpbixgbcd}; Ryusuke Sagawa {Ryusuke Sagawa Dblpffxjic}; Ryo Furukawa {Ryo Furukawa Dblpbcxbhidyb}; Hiroshi Kawasaki {Hiroshi Kawasaki Dblpiexefhf}
+Single-View RGBD-Based Reconstruction of Dynamic Human Geometry | Charles Malleson {Charles Malleson Dblpdgxbahib}; Martin Klaudiny {Martin Klaudiny Dblpbbjxbegh}; Adrian Hilton {Adrian Hilton Dblpgdxde}; Jean-Yves Guillemaut {Jean-Yves Guillemaut Dblpjixddj}
+Robust Model-Based 3D Torso Pose Estimation in RGB-D Sequences | Markos Sigalas {Markos Sigalas Dblpijxhhei}; Maria Pateraki {Maria Pateraki Dblpcaxhhdf}; Iason Oikonomidis {Iason Oikonomidis Dblpbcxhfjb}; Panos E. Trahanias {Panos E. Trahanias Dblpjexddgh}

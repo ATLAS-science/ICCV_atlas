@@ -1,0 +1,18 @@
+edition,year,kind,title,people,session,track,programme
+1,2011,paper,Iteratively merging information from a pair of flash/no-flash images using nonlinear diffusion,Hae Jong Seo; Peyman Milanfar,,,itcv2011.txt
+1,2011,paper,Efficient variational inference in large-scale Bayesian compressed sensing,George Papandreou; Alan L. Yuille,,,itcv2011.txt
+1,2011,paper,STARS: A new ensemble partitioning approach,Olivier Pauly; Diana Mateus; Nassir Navab,,,itcv2011.txt
+1,2011,paper,A multi-affine model for tensor decomposition,Yiqing Yang; Li Zhang; Sen Wang; Hongrui Jiang; Chris Murphy; Jim Ver Hoeve,,,itcv2011.txt
+1,2011,paper,Search pruning in video surveillance systems: Efficiency-reliability tradeoff,Antitza Dantcheva; Arun Singh; Petros Elia; Jean-Luc Dugelay,,,itcv2011.txt
+1,2011,paper,Computing importance of 2D contour parts by reconstructability,Ge Guo; Yizhou Wang; Tingting Jiang; Alan L. Yuille; Wen Gao,,,itcv2011.txt
+1,2011,paper,Probabilistic shape-based segmentation using level sets,Melih S. Aslan; Hossam E. Abdelmunim; Aly A. Farag,,,itcv2011.txt
+1,2011,paper,A invertible dimension reduction of curves on a manifold,Sheng Yi; Hamid Krim; Larry K. Norris,,,itcv2011.txt
+1,2011,paper,Supervised feature quantization with entropy optimization,Yubin Kuang; Martin Byröd; Kalle Åström,,,itcv2011.txt
+1,2011,paper,Evaluating image segments by applying the description length to sets of superpixels,Alexander Schick; Rainer Stiefelhagen,,,itcv2011.txt
+1,2011,paper,Bayesian online learning on Riemannian manifolds using a dual model with applications to video object tracking,Zulfiqar Hassan Khan; Irene Yu-Hua Gu,,,itcv2011.txt
+1,2011,paper,Exploring the representation capabilities of the HOG descriptor,Aditya Tatu; François Lauze; Mads Nielsen; Benjamin B. Kimia,,,itcv2011.txt
+1,2011,paper,Information theoretic preattentive saliency: A closed-form solution,Marco Loog,,,itcv2011.txt
+1,2011,paper,An information theoretic approach to gender feature selection,Zhihong Zhang; Edwin R. Hancock; Jing Wu,,,itcv2011.txt
+1,2011,paper,An information geometry approach to shape density Minimum Description Length model selection,Adrian M. Peter; Anand Rangarajan,,,itcv2011.txt
+1,2011,paper,Tensor-based total bregman divergences between graphs,Francisco Escolano; Meizhu Liu; Edwin R. Hancock,,,itcv2011.txt
+1,2011,paper,Towards a theory of compositional learning and encoding of objects,Alan L. Yuille,,,itcv2011.txt

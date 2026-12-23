@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,paper,Towards Automated Recognition of Facial Expressions in Animal Models,Gaddi Blumrosen; David Hawellek; Bijan Pesaran,,,vwm2017.txt
+1,2017,paper,Towards Automated Visual Monitoring of Individual Gorillas in the Wild,Clemens-Alexander Brust; Tilo Burghardt; Milou Groenenberg; Christoph Käding; Hjalmar S. Kühl; Marie L. Manguette; Joachim Denzler,,,vwm2017.txt
+1,2017,paper,Integral Curvature Representation and Matching Algorithms for Identification of Dolphins and Whales,Hendrik J. Weideman; Zachary M. Jablons; Jason Holmberg; Kiirsten Flynn; John Calambokidis; Reny B. Tyson; Jason B. Allen; Randall S. Wells; Krista Hupman; Kim Urian; Charles V. Stewart,,,vwm2017.txt
+1,2017,paper,Visual Tracking of Small Animals in Cluttered Natural Environments Using a Freely Moving Camera,Benjamin Risse; Michael Mangan; Barbara Webb; Luca Del Pero,,,vwm2017.txt
+1,2017,paper,Visual Localisation and Individual Identification of Holstein Friesian Cattle via Deep Learning,William Andrew; Colin Greatwood; Tilo Burghardt,,,vwm2017.txt
+1,2017,paper,Towards Automatic Wild Animal Detection in Low Quality Camera-Trap Images Using Two-Channeled Perceiving Residual Pyramid Networks,Chunbiao Zhu; Thomas H. Li; Ge Li,,,vwm2017.txt
+1,2017,paper,Deep Census: AUV-Based Scallop Population Monitoring,Christopher Rasmussen; Jiayi Zhao; Danielle Ferraro; Arthur Trembanis,,,vwm2017.txt
+1,2017,paper,Coral-Segmentation: Training Dense Labeling Models with Sparse Ground Truth,Iñigo Alonso; Ana B. Cambra; Adolfo Muñoz; Tali Treibitz; Ana C. Murillo,,,vwm2017.txt
+1,2017,paper,A Computer Vision Framework for Detecting and Preventing Human-Elephant Collisions,Ankush Mittal; Isha Dua; Pushkar Shukla; Balasubramanian Raman,,,vwm2017.txt
+1,2017,paper,Active Learning for the Classification of Species in Underwater Images from a Fixed Observatory,Ingunn Nilssen; Torben Möller; Tim W. Nattkemper,,,vwm2017.txt

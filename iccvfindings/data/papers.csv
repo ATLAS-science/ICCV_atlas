@@ -1,0 +1,32 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Similarity-Aware Selective State-Space Modeling for Semantic Correspondence,Seungwook Kim; Minsu Cho,,,iccvfindings2025.txt
+1,2025,paper,Video-MMLU: A Massive Multi-Discipline Lecture Understanding Benchmark,Enxin Song; Wenhao Chai; Weili Xu; Jianwen Xie; Yuxuan Liu; Gaoang Wang,,,iccvfindings2025.txt
+1,2025,paper,Zero-Shot Customized Video Editing with Diffusion Feature Transfer,Wei Chen; Huidong Liu; Yang Liu; Chien-Chih Wang; Moyan Li; Hongdong Li; Bryan Wang,,,iccvfindings2025.txt
+1,2025,paper,BLIP-3: A Family of Open Large Multimodal Models,Le Xue; Manli Shu; Anas Awadalla; Jun Wang; An Yan; Senthil Purushwalkam; Honglu Zhou; Viraj Prabhu; Yutong Dai; Michael S. Ryoo; Shrikant Kendre; Jieyu Zhang; Shao-Yen Tseng; Gustavo A. Lujan-Moreno; Matthew L. Olson; Musashi Hinck; David Cobbley; Vasudev Lal; Can Qin; Shu Zhang; Chia-Chih Chen; Ning Yu; Juntao Tan; Tulika Manoj Awalgaonkar; Shelby Heinecke; Huan Wang; Yejin Choi; Ludwig Schmidt; Zeyuan Chen; Silvio Savarese; Juan Carlos Niebles; Caiming Xiong; Ran Xu,,,iccvfindings2025.txt
+1,2025,paper,Zero-Shot Subject-Centric Generation for Creative Application Using Entropy Fusion,Kaifeng Zou; Xiaoyi Feng; Tao Huang; Zizhou Huang; Haihang Zhang; Yuntao Zou; Dagang Li,,,iccvfindings2025.txt
+1,2025,paper,Multimodal Representation Alignment for Image Generation: Text-Image Interleaved Control is Easier than You Think,Liang Chen; Shuai Bai; Wenhao Chai; Weichu Xie; Haozhe Zhao; Leon Vinci; Junyang Lin; Baobao Chang,,,iccvfindings2025.txt
+1,2025,paper,CST Anti-UAV: A Thermal Infrared Benchmark for Tiny UAV Tracking in Complex Scenes,Bin Xie; Congxuan Zhang; Fagan Wang; Peng Liu; Feng Lu; Zhen Chen; Weiming Hu,,,iccvfindings2025.txt
+1,2025,paper,Probing the Representational Power of Sparse Autoencoders in Vision Models,Matthew L. Olson; Musashi Hinck; Neale Ratzlaff; Changbai Li; Phillip Howard; Vasudev Lal; Shao-Yen Tseng,,,iccvfindings2025.txt
+1,2025,paper,M3DocVQA: Multi-Modal Multi-Page Multi-Document Understanding,Jaemin Cho; Debanjan Mahata; Ozan Irsoy; Yujie He; Mohit Bansal,,,iccvfindings2025.txt
+1,2025,paper,From Flat to Round: Redefining Brain Decoding with Surface-Based fMRI and Cortex Structure,Sijin Yu; Zijiao Chen; Wenxuan Wu; Shengxian Chen; Zhongliang Liu; Jingxin Nie; Xiaofen Xing; Xiangmin Xu; Xin Zhang,,,iccvfindings2025.txt
+1,2025,paper,Debias Your Large Multi-Modal Model at Test-Time via Non-Contrastive Visual Attribute Steering,Neale Ratzlaff; Matthew L. Olson; Musashi Hinck; Shao-Yen Tseng; Vasudev Lal; Phillip Howard,,,iccvfindings2025.txt
+1,2025,paper,DEARLi: Decoupled Enhancement of Recognition and Localization for Semi-Supervised Panoptic Segmentation,Ivan Martinovic; Josip Saric; Marin Orsic; Matej Kristan; Sinisa Segvic,,,iccvfindings2025.txt
+1,2025,paper,Multi-Objective Optimization for Deep Neural Network Calibration,Dexter Neo; Tsuhan Chen,,,iccvfindings2025.txt
+1,2025,paper,SCRAMBLe: Enhancing Multimodal LLM Compositionality with Synthetic Preference Data,Samarth Mishra; Kate Saenko; Venkatesh Saligrama,,,iccvfindings2025.txt
+1,2025,paper,BadPatch: Diffusion-Based Generation of Physical Adversarial Patches,Zhixiang Wang; Xingjun Ma; Yu-Gang Jiang,,,iccvfindings2025.txt
+1,2025,paper,AdCorDA: Classifier Refinement via Adversarial Correction and Domain Adaptation,Lulan Shen; Ali Edalati; Xiangyu Li; Brett H. Meyer; Warren J. Gross; James J. Clark,,,iccvfindings2025.txt
+1,2025,paper,ORXE: Orchestrating Experts for Dynamically Configurable Efficiency,Qingyuan Wang; Guoxin Wang; Barry Cardiff; Deepu John,,,iccvfindings2025.txt
+1,2025,paper,SynBalance: Harnessing Synthetic Data in Long-tailed Recognition,Zhongyu Jiang; Jiarui Cai; Chang Liu; Dongsheng An; Jonathan Wu,,,iccvfindings2025.txt
+1,2025,paper,CAFE: Unifying Representation and Generation with Contrastive-Autoregressive Finetuning,Hao Yu; Zhuokai Zhao; Shen Yan; Lukasz Korycki; Jianyu Wang; Baosheng He; Jiayi Liu; Lizhu Zhang; Xiangjun Fan; Hanchao Yu,,,iccvfindings2025.txt
+1,2025,paper,GeoDiff: Geometry-Guided Diffusion for Metric Depth Estimation,Tuan Pham; Thanh-Tung Le; Xiaohui Xie; Stephan Mandt,,,iccvfindings2025.txt
+1,2025,paper,Data Leakage in Visual Datasets,Patrick Ramos; Ryan Ramos; Noa Garcia,,,iccvfindings2025.txt
+1,2025,paper,IDMR: Towards Instance-Driven Precise Visual Correspondence in Multimodal Retrieval,Bangwei Liu; Yicheng Bao; Shaohui Lin; Xuhong Wang; Xin Tan; Yingchun Wang; Yuan Xie; Chaochao Lu,,,iccvfindings2025.txt
+1,2025,paper,MIDAS: Modeling Ground-Truth Distributions with Dark Knowledge for Domain Generalized Stereo Matching,Peng Xu; Zhiyu Xiang; Jingyun Fu; Tianyu Pu; Hanzhi Zhong; Eryun Liu,,,iccvfindings2025.txt
+1,2025,paper,OpenInsGaussian: Open-Vocabulary Instance Gaussian Segmentation with Context-Aware Cross-View Fusion,Tianyu Huang; Runnan Chen; Dongting Hu; Fengming Huang; Mingming Gong; Tongliang Liu,,,iccvfindings2025.txt
+1,2025,paper,Scaling Open-Vocabulary Action Detection,Zhen Hao Sia; Yogesh Singh Rawat,,,iccvfindings2025.txt
+1,2025,paper,CAM-Seg: A Continuous-valued Embedding Approach for Semantic Image Generation,Masud Ahmed; Zahid Hasan; Syed Arefinul Haque; Abu Zaher Md Faridee; Sanjay Purushotham; Suya You; Nirmalya Roy,,,iccvfindings2025.txt
+1,2025,paper,NAS Just Once: Neural Architecture Search for Joint Image-Video Recognition,Sofia Casarin; Sergio Escalera; Oswald Lanz,,,iccvfindings2025.txt
+1,2025,paper,DNF-Avatar: Distilling Neural Fields for Real-time Animatable Avatar Relighting,Zeren Jiang; Shaofei Wang; Siyu Tang,,,iccvfindings2025.txt
+1,2025,paper,SPIE: Semantic and Structural Post-Training of Image Editing Diffusion Models with AI Feedback,Elior Benarous; Yilun Du; Heng Yang,,,iccvfindings2025.txt
+1,2025,paper,LOCAL: Latent Orthonormal Contrastive Learning for Paired Image Classification,Fei Dou; Jin Lu; Tan Zhu; Jinbo Bi,,,iccvfindings2025.txt
+1,2025,paper,Tuning-Free Multi-Event Long Video Generation via Synchronized Coupled Sampling,Subin Kim; Seoung Wug Oh; Jui-Hsien Wang; Joon-Young Lee; Jinwoo Shin,,,iccvfindings2025.txt

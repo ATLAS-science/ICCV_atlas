@@ -1,0 +1,33 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Are we Asking the Right Questions in MovieQA?,Bhavan Jasani; Rohit Girdhar; Deva Ramanan,,,clvl2019.txt
+1,2019,paper,SUN-Spot: An RGB-D Dataset With Spatial Referring Expressions,Cecilia Mauceri; Martha Palmer; Christoffer Heckman,,,clvl2019.txt
+1,2019,paper,Evaluating Text-to-Image Matching using Binary Image Selection (BISON),Hexiang Hu; Ishan Misra; Laurens van der Maaten,,,clvl2019.txt
+2,2021,paper,Egocentric Biochemical Video-and-Language Dataset,Taichi Nishimura; Kojiro Sakoda; Atsushi Hashimoto; Yoshitaka Ushiku; Natsuko Tanaka; Fumihito Ono; Hirotaka Kameko; Shinsuke Mori,,,clvl2021.txt
+2,2021,paper,CIGLI: Conditional Image Generation from Language & Image,Xiaopeng Lu; Lynnette Hui Xian Ng; Jared Fernandez; Hao Zhu,,,clvl2021.txt
+2,2021,paper,Semi-Autoregressive Transformer for Image Captioning,Yuanen Zhou; Yong Zhang; Zhenzhen Hu; Meng Wang,,,clvl2021.txt
+2,2021,paper,Latent Variable Models for Visual Question Answering,Zixu Wang; Yishu Miao; Lucia Specia,,,clvl2021.txt
+2,2021,paper,What You Say Is Not What You Do: Studying Visio-Linguistic Models for TV Series Summarization,Alison Reboud; Raphaël Troncy,,,clvl2021.txt
+2,2021,paper,Visual Question Answering with Textual Representations for Images,Yusuke Hirota; Noa Garcia; Mayu Otani; Chenhui Chu; Yuta Nakashima; Ittetsu Taniguchi; Takao Onoye,,,clvl2021.txt
+2,2021,paper,Language-guided Multi-Modal Fusion for Video Action Recognition,Jenhao Hsiao; Yikang Li; Chiuman Ho,,,clvl2021.txt
+3,2023,paper,Sparse Linear Concept Discovery Models,Konstantinos P. Panousis; Dino Ienco; Diego Marcos,,,clvl2023.txt
+3,2023,paper,ProVLA: Compositional Image Search with Progressive Vision-Language Alignment and Multimodal Fusion,Zhizhang Hu; Xinliang Zhu; Son Tran; René Vidal; Arnab Dhua,,,clvl2023.txt
+3,2023,paper,Vision-Language Models Performing Zero-Shot Tasks Exhibit Disparities Between Gender Groups,Melissa Hall; Laura Gustafson; Aaron Adcock; Ishan Misra; Candace Ross,,,clvl2023.txt
+3,2023,paper,BiLMa: Bidirectional Local-Matching for Text-based Person Re-identification,Takuro Fujii; Shuhei Tarashima,,,clvl2023.txt
+3,2023,paper,Alignment and Generation Adapter for Efficient Video-text Understanding,Han Fang; Zhifei Yang; Yuhan Wei; Xianghao Zang; Chao Ban; Zerun Feng; Zhongjiang He; Yongxiang Li; Hao Sun,,,clvl2023.txt
+3,2023,paper,LLaViLo: Boosting Video Moment Retrieval via Adapter-Based Multimodal Modeling,Kaijing Ma; Xianghao Zang; Zerun Feng; Han Fang; Chao Ban; Yuhan Wei; Zhongjiang He; Yongxiang Li; Hao Sun,,,clvl2023.txt
+3,2023,paper,Zero-Shot and Few-Shot Video Question Answering with Multi-Modal Prompts,Deniz Engin; Yannis Avrithis,,,clvl2023.txt
+3,2023,paper,ECO: Ensembling Context Optimization for Vision-Language Models,Lorenzo Agnolucci; Alberto Baldrati; Francesco Todino; Federico Becattini; Marco Bertini; Alberto Del Bimbo,,,clvl2023.txt
+3,2023,paper,A Cross-Dataset Study on the Brazilian Sign Language Translation,Amanda Hellen de Avellar Sarmento; Moacir Antonelli Ponti,,,clvl2023.txt
+3,2023,paper,Context-VQA: Towards Context-Aware and Purposeful Visual Question Answering,Nandita Naik; Christopher Potts; Elisa Kreiss,,,clvl2023.txt
+3,2023,paper,Explaining Vision and Language through Graphs of Events in Space and Time,Mihai Masala; Nicolae Cudlenco; Traian Rebedea; Marius Leordeanu,,,clvl2023.txt
+3,2023,paper,Mapping Memes to Words for Multimodal Hateful Meme Classification,Giovanni Burbi; Alberto Baldrati; Lorenzo Agnolucci; Marco Bertini; Alberto Del Bimbo,,,clvl2023.txt
+3,2023,paper,Cross-Modal Dense Passage Retrieval for Outside Knowledge Visual Question Answering,Benjamin Z. Reichman; Larry Heck,,,clvl2023.txt
+3,2023,paper,PatFig: Generating Short and Long Captions for Patent Figures,Dana Aubakirova; Kim Gerdes; Lufei Liu,,,clvl2023.txt
+3,2023,paper,An empirical study of the effect of video encoders on Temporal Video Grounding,Ignacio Meza De La Jara; Cristian Rodriguez Opazo; Edison Marrese-Taylor; Felipe Bravo-Marquez,,,clvl2023.txt
+3,2023,paper,Towards Vision-Language Mechanistic Interpretability: A Causal Tracing Tool for BLIP,Vedant Palit; Rohan Pandey; Aryaman Arora; Paul Pu Liang,,,clvl2023.txt
+3,2023,paper,Multimodal Neurons in Pretrained Text-Only Transformers,Sarah Schwettmann; Neil Chowdhury; Samuel Klein; David Bau; Antonio Torralba,,,clvl2023.txt
+4,2025,paper,Noise is an Efficient Learner for Zero-Shot Vision-Language Models,Raza Imam; Asif Hanif; Jian Zhang; Khaled Waleed Dawoud; Yova Kementchedjhieva; Mohammad Yaqub,,,clvl2025.txt
+4,2025,paper,STORM: Token-Efficient Long Video Understanding for Multimodal LLMs,Jindong Jiang; Xiuyu Li; Zhijian Liu; Muyang Li; Guo Chen; Zhiqi Li; De-An Huang; Guilin Liu; Zhiding Yu; Kurt Keutzer; Sungjin Ahn; Jan Kautz; Hongxu Yin; Yao Lu; Song Han; Wonmin Byeon,,,clvl2025.txt
+4,2025,paper,Context-Aware Image Caption Editing via Hallucination-Resistant Visual Instruction Tuning,Yoonhyung Kim; Byung Ok Kang; Hwa Jeon Song,,,clvl2025.txt
+4,2025,paper,PLOT-TAL: Prompt-Learning with Optimal Transport for Few-Shot Temporal Action Localization,Edward Fish; Andrew Gilbert,,,clvl2025.txt
+4,2025,paper,AutoConcept: Unsupervised Extraction of Constituent Concepts from Single Image,Pranav Singh Chib; Kirtankumar Vijaykumar Patel; Mudit Gupta; Pise Ashutosh Kalidas; Pravendra Singh,,,clvl2025.txt

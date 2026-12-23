@@ -1,0 +1,6 @@
+edition,year,kind,title,people,session,track,programme
+1,2015,paper,"Joint Estimation of Depth, Reflectance and Illumination for Depth Refinement",Kichang Kim; Akihiko Torii; Masatoshi Okutomi,,,invrender2015.txt
+1,2015,paper,Bilayer Blind Deconvolution with the Light Field Camera,Meiguang Jin; Paramanand Chandramouli; Paolo Favaro,,,invrender2015.txt
+1,2015,paper,Multi-Shot Deblurring for 3D Scenes,M. Arun; A. N. Rajagopalan; Gunasekaran S. Seetharaman,,,invrender2015.txt
+1,2015,paper,Efficient and Robust Inverse Lighting of a Single Face Image Using Compressive Sensing,Miguel Heredia Conde; Davoud Shahlaei; Volker Blanz; Otmar Loffeld,,,invrender2015.txt
+1,2015,paper,Scene Intrinsics and Depth from a Single Image,Evan Shelhamer; Jonathan T. Barron; Trevor Darrell,,,invrender2015.txt

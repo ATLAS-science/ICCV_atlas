@@ -1,0 +1,12 @@
+# RSL-CV 2021, held with ICCV 2021
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2021_workshops/RSLCV (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Relaxations for Non-Separable Cardinality/Rank Penalties | Carl Olsson {Carl Olsson Dblpghxfeij}; Daniele Gerosa {Daniele Gerosa Dblpdahxifdb}; Marcus Carlsson {Marcus Carlsson Dblpchxjagc}
+Double-Weighted Low-Rank Matrix Recovery Based on Rank Estimation | Zhengqin Xu {Zhengqin Xu Dblpceaxhbba}; Huasong Xing {Huasong Xing Dblpdahxieah}; Shun Fang {Shun Fang Dblpccjxbeec}; Shiqian Wu {Shiqian Wu Dblpdixiai}; Shoulie Xie {Shoulie Xie Dblpeexbdgc}
+Background/Foreground Separation: Guided Attention based Adversarial Modeling (GAAM) versus Robust Subspace Learning Methods | Maryam Sultana {Maryam Sultana Dblpcbaxbggb}; Arif Mahmood {Arif Mahmood Dblpbixebdi}; Thierry Bouwmans {Thierry Bouwmans Dblpeixfdgh}; Muhammad Haris Khan {Muhammad Haris Khan Dblpbffxdahgya}; Soon Ki Jung {Soon Ki Jung Dblpigxeggi}
+Fast Robust Tensor Principal Component Analysis via Fiber CUR Decomposition * | HanQin Cai {HanQin Cai Dblpdjdxcaih}; Zehan Chao {Zehan Chao Dblpcfbxjfhc}; Longxiu Huang {Longxiu Huang Dblpbjjxdejj}; Deanna Needell {Deanna Needell Dblpadxcgjb}
+Convolutional Auto-Encoder with Tensor-Train Factorization | Manish Sharma {Manish Sharma Dblpicxgdii}; Panos P. Markopoulos {Panos P. Markopoulos Dblpbddxdfic}; Eli Saber {Eli Saber Dblpefxedb}; M. Salman Asif {M. Salman Asif Dblpcbxbjba}; Ashley Prater-Bennette {Ashley Prater-Bennette Dblpbfixjabi}
+Synthetic Temporal Anomaly Guided End-to-End Video Anomaly Detection | Marcella Astrid {Marcella Astrid Dblpbjexdafi}; Muhammad Zaigham Zaheer {Muhammad Zaigham Zaheer Dblpcgaxecag}; Seung-Ik Lee {Seung-Ik Lee Dblpdaxbjac}
+TransBlast: Self-Supervised Learning Using Augmented Subspace with Transformer for Background/Foreground Separation | Islam I. Osman {Islam I. Osman Dblpchjxcagg}; Mohamed H. Abdelpakey {Mohamed H. Abdelpakey Dblpcchxchhc}; Mohamed S. Shehata {Mohamed S. Shehata Dblpddxcejf}
+Graph CNN for Moving Object Detection in Complex Environments from Unseen Videos | Jhony H. Giraldo {Jhony H. Giraldo Dblpbhaxaaie}; Sajid Javed {Sajid Javed Dblpbedxcjgb}; Naoufel Werghi {Naoufel Werghi Dblpdgxfbbf}; Thierry Bouwmans {Thierry Bouwmans Dblpeixfdgh}

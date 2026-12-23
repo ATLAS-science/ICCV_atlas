@@ -1,0 +1,17 @@
+edition,year,kind,title,people,session,track,programme
+1,2011,paper,Event-driven feature analysis in a 4D spatiotemporal representation for ambient assisted living,Ahmed Nabil Belbachir; Aneta Nowakowska; Stephan Schraml; Georg Wiesmann; Robert Sablatnig,,,dmod42011.txt
+1,2011,paper,Joint reconstruction of 3D shape and non-rigid motion in a region-growing framework,Ye Liu; Yan Qiu Chen,,,dmod42011.txt
+1,2011,paper,FEM models to code non-rigid EKF monocular SLAM,Antonio Agudo; Begoña Calvo; J. M. M. Montiel,,,dmod42011.txt
+1,2011,paper,4D facial expression recognition,Tianhong Fang; Xi Zhao; Shishir K. Shah; Ioannis A. Kakadiaris,,,dmod42011.txt
+1,2011,paper,Multiview projectors/cameras system for 3D reconstruction of dynamic scenes,Ryo Furukawa; Ryusuke Sagawa; Amaël Delaunoy; Hiroshi Kawasaki,,,dmod42011.txt
+1,2011,paper,3D dynamics analysis in Teichmüller space,Wei Zeng; Xianfeng David Gu,,,dmod42011.txt
+1,2011,paper,3D reconstruction of bat flight kinematics from sparse multiple views,Attila Bergou; Sharon Swartz; Kenneth Breuer; Gabriel Taubin,,,dmod42011.txt
+1,2011,paper,The wave kernel signature: A quantum mechanical approach to shape analysis,Mathieu Aubry; Ulrich Schlickewei; Daniel Cremers,,,dmod42011.txt
+1,2011,paper,Motion capture from dynamic orthographic cameras,Magnus Burenius; Josephine Sullivan; Stefan Carlsson,,,dmod42011.txt
+1,2011,paper,Facial expression recognition with temporal modeling of shapes,Suyog Dutt Jain; Changbo Hu; Jake K. Aggarwal,,,dmod42011.txt
+1,2011,paper,A pixel-based approach to template-based monocular 3D reconstruction of deformable surfaces,Abed Malti; Adrien Bartoli; Toby Collins,,,dmod42011.txt
+1,2011,paper,Fast volumetric visual hull computation,Oliver Grau,,,dmod42011.txt
+2,2013,paper,A Convex Relaxation Approach to Space Time Multi-view 3D Reconstruction,Martin R. Oswald; Daniel Cremers,,,dmod42013.txt
+2,2013,paper,One-Shot Entire Shape Scanning by Utilizing Multiple Projector-Camera Constraints of Grid Patterns,Nozomu Kasuya; Ryusuke Sagawa; Ryo Furukawa; Hiroshi Kawasaki,,,dmod42013.txt
+2,2013,paper,Single-View RGBD-Based Reconstruction of Dynamic Human Geometry,Charles Malleson; Martin Klaudiny; Adrian Hilton; Jean-Yves Guillemaut,,,dmod42013.txt
+2,2013,paper,Robust Model-Based 3D Torso Pose Estimation in RGB-D Sequences,Markos Sigalas; Maria Pateraki; Iason Oikonomidis; Panos E. Trahanias,,,dmod42013.txt

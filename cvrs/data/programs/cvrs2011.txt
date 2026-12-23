@@ -1,0 +1,15 @@
+# CVRS 2011, held with ICCV 2011
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Robust outliers detection in image point matching | Simon Beckouche {Simon Beckouche Dblpjdxbahia}; Sébastien Leprince {Sébastien Leprince Dblpfjxjgda}; Neus Sabater {Neus Sabater Dblpfgxiiee}; François Ayoub {François Ayoub Dblpbcxjgcc}
+Multi-view manhole detection, recognition, and 3D localisation | Radu Timofte {Radu Timofte Dblpcexigbg}; Luc Van Gool {Luc Van Gool Dblpgbxfabh}
+A hierarchical conditional random field model for labeling and classifying images of man-made scenes | Michael Ying Yang {Michael Ying Yang Dblpcexhghb}; Wolfgang Förstner {Wolfgang Förstner Dblpajxbcdi}
+Graph matching in 3D space for structural seismic damage assessment | Markus Gerke {Markus Gerke Dblphjxdagh}; Norman Kerle {Norman Kerle Dblpjfxjiji}
+3D roof details by 3D aerial vision | Philipp Meixner {Philipp Meixner Dblpccxihfa}; Franz Leberl {Franz Leberl Dblpaixibh}; Mathieu Brédif {Mathieu Brédif Dblpaaxeedh}
+Computer vision for the remote sensing of atmospheric visibility | Raouf Babari {Raouf Babari Dblpdcxjcdi}; Nicolas Hautière {Nicolas Hautière Dblphxhautiere}; Eric Dumont {Eric Dumont Dblpgexihii}; Jean-Pierre Papelard {Jean-Pierre Papelard Dblpjixbahia}; Nicolas Paparoditis {Nicolas Paparoditis Dblpbjxcgaj}
+Text detection and recognition in urban scenes | Rodrigo Minetto {Rodrigo Minetto Dblpaaxbfii}; Nicolas Thome {Nicolas Thome Dblpggxeajf}; Matthieu Cord {Matthieu Cord Dblpgixdbbh}; Jorge Stolfi {Jorge Stolfi Dblpcaxfbdj}; Frédéric Precioso {Frédéric Precioso Dblpidxbeah}; Jonathan Guyomard {Jonathan Guyomard Dblpggxbahib}; Neucimar J. Leite {Neucimar J. Leite Dblpeixegaj}
+Classification of multitemporal remote sensing data of different resolution using Conditional Random Fields | Thorsten Hoberg {Thorsten Hoberg Dblpgdxbahib}; Franz Rottensteiner {Franz Rottensteiner Dblpidxgjcj}; Christian Heipke {Christian Heipke Dblpahxbbfj}
+Incremental import vector machines for large area land cover classification | Ribana Roscher {Ribana Roscher Dblpbbxbabba}; Björn Waske {Björn Waske Dblpcfxhafc}; Wolfgang Förstner {Wolfgang Förstner Dblpajxbcdi}
+Monitoring changes of 3D building elements from unordered photo collections | Mani Golparvar Fard {Mani Golparvar Fard Dblpggxegge}; Feniosky Peña-Mora {Feniosky Peña-Mora Dblppxfpenamora}; Silvio Savarese {Silvio Savarese Dblpfaxdfhi}
+Classification and reconstruction of surfaces from point clouds of man-made objects | Falko Schindler {Falko Schindler Dblpffxjafe}; Wolfgang Förstner {Wolfgang Förstner Dblpajxbcdi}; Jan-Michael Frahm {Jan-Michael Frahm Dblpbjxgabb}

@@ -1,0 +1,15 @@
+# HTCV 2021, held with ICCV 2021
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2021_workshops/HTCV (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Student-Teacher Oneness: A Storage-efficient approach that improves facial expression recognition | Zhenzhu Zheng {Zhenzhu Zheng Dblpbhgxcife}; Christopher Rasmussen {Christopher Rasmussen Dblphfxehaa}; Xi Peng {Xi Peng Dblpbejxhhgcyf}
+Sparse Feature Representation Learning for Deep Face Gender Transfer | Xudong Liu {Xudong Liu Dblpjaxcbeeyg}; Ruizhe Wang {Ruizhe Wang Dblpbccxihbfye}; Hao Peng {Hao Peng Dblpgjxhhecybg}; Minglei Yin {Minglei Yin Dblpbeixbaed}; Chih-Fan Chen {Chih-Fan Chen Dblpdhxbafhf}; Xin Li {Xin Li Dblpajxbdgfyf}
+Formula-driven Supervised Learning with Recursive Tiling Patterns | Hirokatsu Kataoka {Hirokatsu Kataoka Dblpbcixhfcc}; Asato Matsumoto {Asato Matsumoto Dblpcfixijdd}; Ryosuke Yamada {Ryosuke Yamada Dblpceaxefia}; Yutaka Satoh {Yutaka Satoh Dblpfhxbhgf}; Eisuke Yamagata {Eisuke Yamagata Dblpcidxgbbi}; Nakamasa Inoue {Nakamasa Inoue Dblpchxigbi}
+End-to-end Model-based Gait Recognition using Synchronized Multi-view Pose Constraint | Xiang Li {Xiang Li Dblpeaxbejbyci}; Yasushi Makihara {Yasushi Makihara Dblphfxbbd}; Chi Xu {Chi Xu Dblpdexbbhyd}; Yasushi Yagi {Yasushi Yagi Dblpghxgcjg}
+Multi-Perspective Features Learning for Face Anti-Spoofing | Zhuming Wang {Zhuming Wang Dblpiixfiac}; Yaowen Xu {Yaowen Xu Dblpbihxbfec}; Lifang Wu {Lifang Wu Dblpibxeijf}; Hu Han {Hu Han Dblpadxgefbyb}; Yukun Ma {Yukun Ma Dblpbgjxhcff}; Guozhang Ma {Guozhang Ma Dblpcjdxbdgi}
+Rethinking Common Assumptions to Mitigate Racial Bias in Face Recognition Datasets | Matthew Gwilliam {Matthew Gwilliam Dblpcgfxcdja}; Srinidhi Hegde {Srinidhi Hegde Dblpbjexfedj}; Lade Tinubu {Lade Tinubu Dblpdabxiagc}; Alex Hanson {Alex Hanson Dblpbfgxhhcdyc}
+Attention Aware Debiasing for Unbiased Model Prediction | Puspita Majumdar {Puspita Majumdar Dblpcdaxccdf}; Richa Singh {Richa Singh Dblphfxdfbc}; Mayank Vatsa {Mayank Vatsa Dblpfixdcd}
+On the Importance of Encrypting Deep Features | Xingyang Ni {Xingyang Ni Dblpbgdxeeic}; Heikki Huttunen {Heikki Huttunen Dblpdjxjh}; Esa Rahtu {Esa Rahtu Dblpdexdieg}
+Transformer Meets Part Model: Adaptive Part Division for Person Re-Identification | Shenqi Lai {Shenqi Lai Dblpcdixabfj}; Zhenhua Chai {Zhenhua Chai Dblpbexbgae}; Xiaolin Wei {Xiaolin Wei Dblpbffxffjj}
+SVEA: A Small-scale Benchmark for Validating the Usability of Post-hoc Explainable AI Solutions in Image and Signal Recognition | Sam Sattarzadeh {Sam Sattarzadeh Dblpchgxabci}; Mahesh Sudhakar {Mahesh Sudhakar Dblpchgxaeeg}; Konstantinos N. Plataniotis {Konstantinos N. Plataniotis Dblppxkonstantinosnplataniotis}
+FedAffect: Few-shot federated learning for facial expression recognition | Debaditya Shome {Debaditya Shome Dblpcjbxdggi}; Tejaswini Kar {Tejaswini Kar Dblpccgxfjja}

@@ -1,0 +1,10 @@
+# ViPAR 2017, held with ICCV 2017
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2017_workshops/ICCV2017_W14 (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Deterministic Policy Gradient Based Robotic Path Planning with Continuous Action Spaces | Somdyuti Paul {Somdyuti Paul Dblpcaexbhdi}; Lovekesh Vig {Lovekesh Vig Dblpbgxeffj}
+Lightweight Monocular Obstacle Avoidance by Salient Feature Fusion | Andrea Manno-Kovacs {Andrea Manno-Kovacs Dblpbfixjgcg}; Levente Kovács {Levente Kovács Dblpjjxffhg}
+Commonsense Scene Semantics for Cognitive Robotics: Towards Grounding Embodied Visuo-Locomotive Interactions | Jakob Suchan {Jakob Suchan Dblpbcaxcijj}; Mehul Bhatt {Mehul Bhatt Dblpdixgicj}
+Is Deep Learning Safe for Robot Vision? Adversarial Examples Against the iCub Humanoid | Marco Melis {Marco Melis Dblpbixeif}; Ambra Demontis {Ambra Demontis Dblpbghxaibf}; Battista Biggio {Battista Biggio Dblpcjxbida}; Gavin Brown {Gavin Brown Dblpjdxcafhyb}; Giorgio Fumera {Giorgio Fumera Dblpcjxehhj}; Fabio Roli {Fabio Roli Dblpcixijg}
+CAD: Scale Invariant Framework for Real-Time Object Detection | Huajun Zhou {Huajun Zhou Dblpcafxhbfg}; Zechao Li {Zechao Li Dblpfbxigjd}; Chengcheng Ning {Chengcheng Ning Dblpcafxhcbg}; Jinhui Tang {Jinhui Tang Dblphfxbada}
+Learning to Segment Affordances | Timo Lüddecke {Timo Lüddecke Dblpbecxdjee}; Florentin Wörgötter {Florentin Wörgötter Dblpdhxfdfd}

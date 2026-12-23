@@ -1,0 +1,41 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:a-aydin-alatan-dblpaixegdj, dblp: "08/4639"}
+  - {id: name:alberto-ruiz-dblprxalbertoruiz, dblp: "r/AlbertoRuiz"}
+  - {id: name:andrew-i-comport-dblpeexjed, dblp: "44/943"}
+  - {id: name:antonio-l-rodriguez-dblphhxffei, dblp: "77/5548"}
+  - {id: name:atsuto-maki-dblpdgxfeda, dblp: "36/5430"}
+  - {id: name:bjorn-stenger-dblpsxbstenger, dblp: "s/BStenger"}
+  - {id: name:carlos-hernandez-dblpbexbiaeyc, dblp: "14/1804-2"}
+  - {id: name:cevahir-cigla-dblphgxdbea, dblp: "76/3140"}
+  - {id: name:daniel-cremers-dblpcxdanielcremers, dblp: "c/DanielCremers"}
+  - {id: name:frank-perbet-dblpccxh, dblp: "22/7"}
+  - {id: name:frank-steinbrucker-dblphdxhjii, dblp: "73/7988"}
+  - {id: name:george-vogiatzis-dblpdgxcjij, dblp: "36/2989"}
+  - {id: name:gottfried-graber-dblpbjixajdb, dblp: "198/0931"}
+  - {id: name:horst-bischof-dblpgjxdhjd, dblp: "69/3793"}
+  - {id: name:javier-flavio-vigueras-gomez-dblpicxcifc, dblp: "82/2852"}
+  - {id: name:jurgen-sturm-dblphexbgbg, dblp: "74/1616"}
+  - {id: name:karthik-mahesh-varadarajan-dblpjaxjjih, dblp: "90/9987"}
+  - {id: name:markus-vincze-dblpcdxgafg, dblp: "23/6056"}
+  - {id: name:martin-dobias-dblpecxbahib, dblp: "42/10781"}
+  - {id: name:maxime-meilland-dblpahxbaaaf, dblp: "07/10005"}
+  - {id: name:minh-tri-pham-dblpigxeajb, dblp: "86/4091"}
+  - {id: name:oliver-j-woodford-dblpbbxgca, dblp: "11/620"}
+  - {id: name:patrick-rives-dblpjbxehah, dblp: "91/4707"}
+  - {id: name:pedro-e-lopez-de-teruel-dblpdaxbegb, dblp: "30/1461"}
+  - {id: name:radim-sara-dblpfaxcchf, dblp: "50/2275"}
+  - {id: name:roberto-cipolla-dblpcxrobertocipolla, dblp: "c/RobertoCipolla"}
+  - {id: name:rudolf-mester-dblpaexchch, dblp: "04/2727"}
+  - {id: name:stan-sclaroff-dblpsxstansclaroff, dblp: "s/StanSclaroff"}
+  - {id: name:thomas-pock-dblpeixgeah, dblp: "48/6407"}

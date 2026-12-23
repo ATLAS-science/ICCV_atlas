@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Rotation Estimation of Multiple In-Vehicle Cameras from Dual FoV,Jun Sato; Fumihiko Sakaue; Shunya Kumano; Yusuke Ueda; Naoki Kawasaki,,,calipose2025.txt
+1,2025,paper,Sem-MASt3R: Semantically Guided Feature Matching with MASt3R,Dario Tenore; Daniel Barath; Marc Pollefeys; Qunjie Zhou,,,calipose2025.txt
+1,2025,paper,$f$ COP: Monocular Focal Length Estimation from Category-Level Object Priors,Xinyue Zhang; Jiaqi Yang; Xiangting Meng; Abdelrahman Mohamed; Laurent Kneip,,,calipose2025.txt
+1,2025,paper,Optic Illusion Patterns for Accurate Camera Calibration,Gaku Nakano; Takenobu Kiyama,,,calipose2025.txt
+1,2025,paper,Model Ensemble to Fuse Geometric and Learning Solutions for Camera Rotation Estimation,Bhuvan Aggarwal; Amit More; Mudit Soni; S. Divakar Bhat,,,calipose2025.txt
+1,2025,paper,Direct Camera Calibration from Vanishing Points via Polynomial Solvers,Norio Kosaka,,,calipose2025.txt
+1,2025,paper,Generalizable Visual Localization for Gaussian Splatting Scene Representations,Fadi Khatib; Dror Moran; Guy Trostianetsky; Yoni Kasten; Meirav Galun; Ronen Basri,,,calipose2025.txt
+1,2025,paper,FUSELOC: Fusing Global and Local Descriptors for Fast and Robust 2D-3D Matching in Visual Localization,Son Tung Nguyen; Alejandro Fontán; Michael Milford; Tobias Fischer,,,calipose2025.txt
+1,2025,paper,Alignment Scores: Robust Metrics for Multiview Pose Accuracy Evaluation,Seong Hun Lee; Javier Civera,,,calipose2025.txt

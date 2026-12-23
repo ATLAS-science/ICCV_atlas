@@ -19,6 +19,11 @@ Type a name or a word of a title in the search box.
 The papers of 19 of the 20 conferences, from 1988 to 2025. The exact numbers of the current build are in
 [`data/stats.json`](data/stats.json).
 
+**Workshops**: 137 workshops that were held only together with ICCV (1998-2025) are atlases of their own, because each has its
+own organizers and programme committee: see the list in [WORKSHOPS.md](WORKSHOPS.md). Their papers are not counted as ICCV
+papers. Workshops that were also held with other conferences are in
+[CV-Workshops_atlas](https://github.com/ATLAS-science/CV-Workshops_atlas).
+
 ## Where the data come from
 
 - [dblp](https://dblp.org/db/conf/iccv/), the computer science bibliography (dump of 2026-12-22, licence CC0).
@@ -31,8 +36,10 @@ The papers of 19 of the 20 conferences, from 1988 to 2025. The exact numbers of 
 ## What is missing
 
 - The papers of the first conference (London, June 8-11, 1987): no open catalogue lists them one by one.
-- The programmes: sessions, session chairs, invited talks and tutorials. They are being added.
-- The workshops held together with ICCV. They are being added too, each as an atlas of its own.
+- The programmes: sessions, session chairs, invited talks and tutorials, of the conference and of the workshops.
+- Workshops whose papers are not in the books of ICCV or in dblp. The books of 2007, 2009 and 2011 do not name the workshop
+  of a paper: there the papers are told apart by their order, pages and topics.
+- Two short papers of 2019 whose workshop is not known (pages 4581-4586 of the book of the workshops).
 
 Do you know something that is missing or wrong? Press "Suggestions & corrections" on the page, or open an
 [issue](https://github.com/ATLAS-science/ICCV_atlas/issues).
@@ -45,7 +52,9 @@ Do you know something that is missing or wrong? Press "Suggestions & corrections
 | `data/programs/iccv<year>.txt` | the papers of one conference, one line each ([format](data/programs/README.md)) |
 | `data/workshops.yaml` | the list of conferences: number, dates, place |
 | `data/sources/extra-iccv.tsv` | the papers dblp lacks |
-| `tools/import_dblp.py` | writes the programme files |
+| `data/sources/workshop-*.tsv`, `extra-workshops.tsv`, `hosts.tsv` | the workshops, their papers and pages |
+| `<workshop>/data/`, `docs/<workshop>/` | the data and the page of one workshop |
+| `tools/import_dblp.py`, `tools/import_workshops.py` | write the programme files of the conference and of the workshops |
 | `data/programme/`, `tools/add_programme.py` | the programmes, and the tool that adds them to the programme files |
 | `tools/build_atlas.py`, `tools/check_atlas.py` | build and check the atlas (the same in all [conference atlases](CONFERENCE-ATLAS.md)) |
 

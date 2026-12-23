@@ -1,0 +1,558 @@
+{
+ "name:bowen-zhou-dblpgbxfaceyc": [
+  87.6,
+  56.0
+ ],
+ "name:can-hu-dblpaixidig": [
+  42.0,
+  -55.8
+ ],
+ "name:chaoyang-liao-dblpebhxgigc": [
+  45.2,
+  27.9
+ ],
+ "name:chen-change-loy-dblpabxfiff": [
+  103.8,
+  -23.7
+ ],
+ "name:cheng-chen-dblpbaxcbh": [
+  80.7,
+  -18.6
+ ],
+ "name:cheng-tang-dblpbexbbfde": [
+  85.5,
+  -38.2
+ ],
+ "name:chengcheng-han-dblpeajxcaad": [
+  92.7,
+  24.0
+ ],
+ "name:chenhao-qiu-dblpdbfxfjib": [
+  113.9,
+  58.9
+ ],
+ "name:chong-peng-dblpafxheab": [
+  79.2,
+  45.7
+ ],
+ "name:cong-wang-dblpbixchhbydd": [
+  739.9,
+  59.3
+ ],
+ "name:cong-xu-dblpehxeiae": [
+  97.0,
+  -35.6
+ ],
+ "name:dailin-li-dblpcbgxiafc": [
+  114.5,
+  12.4
+ ],
+ "name:david-a-clifton-dblpijxgece": [
+  43.8,
+  41.0
+ ],
+ "name:feiyu-wang-dblpbidxjadg": [
+  136.3,
+  13.7
+ ],
+ "name:feng-gao-dblpbaxcghe": [
+  87.3,
+  68.9
+ ],
+ "name:guibo-zhu-dblpbcfxcbbd": [
+  76.6,
+  -30.1
+ ],
+ "name:guopeng-tang-dblpebhxgfbc": [
+  55.9,
+  35.7
+ ],
+ "name:guoyou-li-dblpgdxbfaj": [
+  67.8,
+  18.1
+ ],
+ "name:haibo-lu-dblpbfjxgcbe": [
+  66.9,
+  -62.2
+ ],
+ "name:han-fang-dblpcajxhighyc": [
+  67.4,
+  -51.1
+ ],
+ "name:han-qi-dblphgxfijf": [
+  -0.5,
+  -2.3
+ ],
+ "name:hanxiao-wu-dblpbdcxeicf": [
+  125.7,
+  26.3
+ ],
+ "name:haobo-cheng-dblpbbixcbdi": [
+  58.6,
+  60.6
+ ],
+ "name:heng-wang-dblpgbxfgbi": [
+  579.9,
+  84.7
+ ],
+ "name:hongbo-sun-dblphhxghda": [
+  108.4,
+  49.6
+ ],
+ "name:hongyao-chen-dblpchdxiheg": [
+  67.5,
+  32.8
+ ],
+ "name:huayong-hu-dblpebhxgihi": [
+  57.4,
+  -5.5
+ ],
+ "name:hui-lid-dblpecixihgi": [
+  68.0,
+  46.1
+ ],
+ "name:hyeongjin-nam-dblpdcexhjch": [
+  47.7,
+  67.8
+ ],
+ "name:jaerin-lee-dblpchfxdbfg": [
+  12.6,
+  45.5
+ ],
+ "name:jaeyoung-chung-dblpfbxdide": [
+  97.2,
+  52.1
+ ],
+ "name:jiaheng-ma-dblpebexjjbe": [
+  126.8,
+  14.0
+ ],
+ "name:jiajun-zhang-dblphbxgjfa": [
+  55.4,
+  20.3
+ ],
+ "name:jiakai-zhou-dblpdecxfaif": [
+  81.4,
+  -54.7
+ ],
+ "name:jiang-yu-dblpddxcfhi": [
+  14.3,
+  -19.7
+ ],
+ "name:jianing-wang-dblpifxbegg": [
+  81.8,
+  12.4
+ ],
+ "name:jie-yang-dblpbcxbbji": [
+  69.6,
+  -14.4
+ ],
+ "name:jin-feng-dblpfjxfebb": [
+  24.7,
+  -17.4
+ ],
+ "name:jing-he-dblpifxjd": [
+  18.7,
+  55.8
+ ],
+ "name:jinglin-zhou-dblpeixgiai": [
+  79.5,
+  23.4
+ ],
+ "name:jingxuan-li-dblphbxidbd": [
+  126.1,
+  2.0
+ ],
+ "name:jirui-huang-dblpdhaxcgfa": [
+  134.9,
+  24.9
+ ],
+ "name:joonkyu-park-dblpcjaxbgib": [
+  91.0,
+  4.3
+ ],
+ "name:josef-kittler-dblpkxjosefkittler": [
+  68.7,
+  63.3
+ ],
+ "name:juneyoung-ro-dblpdjfxigdj": [
+  38.0,
+  83.1
+ ],
+ "name:junghun-oh-dblpcibxihcj": [
+  65.5,
+  75.6
+ ],
+ "name:junming-liang-dblpcfgxgchf": [
+  56.9,
+  -17.6
+ ],
+ "name:kai-tian-dblpdcxcfajyc": [
+  44.8,
+  -0.0
+ ],
+ "name:kanggeon-lee-dblpddgxcjej": [
+  132.4,
+  -10.8
+ ],
+ "name:kyoung-mu-lee-dblpbhxeacj": [
+  95.0,
+  -45.4
+ ],
+ "name:lihao-zheng-dblpbcaxidahyb": [
+  27.3,
+  17.0
+ ],
+ "name:linnan-zhao-dblpeafxcjbh": [
+  53.8,
+  -59.9
+ ],
+ "name:luc-van-gool-dblpgbxfabh": [
+  50.9,
+  -43.3
+ ],
+ "name:mengxi-jia-dblpcgixhjie": [
+  73.9,
+  -42.5
+ ],
+ "name:mingxin-jin-dblpbjbxdihg": [
+  672.6,
+  151.9
+ ],
+ "name:mohammed-abdul-hafeez-khan-dblpdebxgdig": [
+  539.4,
+  251.4
+ ],
+ "name:muyang-yan-dblpcfdxifhg": [
+  38.9,
+  -44.3
+ ],
+ "name:namwoo-kim-dblpcghxfddj": [
+  -141.2,
+  430.5
+ ],
+ "name:nguyen-thanh-thien-dblpddjxhife": [
+  19.9,
+  41.1
+ ],
+ "name:peng-xu-dblpiexfigyf": [
+  121.0,
+  47.0
+ ],
+ "name:pu-luo-dblpdhdxgbad": [
+  26.9,
+  -46.0
+ ],
+ "name:qi-li-dblpbibxcgii": [
+  28.8,
+  49.6
+ ],
+ "name:qiang-zhou-dblpedxdbic": [
+  14.0,
+  17.2
+ ],
+ "name:ruilin-yao-dblpdhfxcbef": [
+  42.7,
+  13.9
+ ],
+ "name:ruiming-he-dblpdefxeeeh": [
+  113.5,
+  -45.3
+ ],
+ "name:sa-yang-dblpbdexijeg": [
+  104.9,
+  -52.4
+ ],
+ "name:shengwu-xiong-dblpjgxebdeyb": [
+  77.3,
+  58.1
+ ],
+ "name:shien-song-dblpdaexbebc": [
+  82.5,
+  -6.1
+ ],
+ "name:shijie-dong-dblpfaxdagh": [
+  130.8,
+  -10.8
+ ],
+ "name:shili-xiong-dblpbddxahgg": [
+  80.2,
+  -69.8
+ ],
+ "name:shuai-shao-dblphbxicab": [
+  119.0,
+  -24.8
+ ],
+ "name:shutao-li-dblpecixiidf": [
+  104.7,
+  25.6
+ ],
+ "name:siddhartha-bhattacharyya-dblpcdaxjhbg": [
+  699.4,
+  226.0
+ ],
+ "name:taofeng-xue-dblpcdjxeeah": [
+  101.0,
+  65.4
+ ],
+ "name:tianyang-xu-dblpbgjxegch": [
+  20.9,
+  -29.8
+ ],
+ "name:tianyi-gao-dblpcaexjcja": [
+  29.9,
+  -34.0
+ ],
+ "name:tianyu-zou-dblpeaixdcec": [
+  51.4,
+  -27.6
+ ],
+ "name:tingting-li-dblpafxcafd": [
+  18.4,
+  -41.5
+ ],
+ "name:turghun-osman-dblpebhxhbfg": [
+  44.0,
+  -14.5
+ ],
+ "name:vibhav-vineet-dblpacxiagh": [
+  606.7,
+  158.8
+ ],
+ "name:wanjuan-sui-dblpecixiggi": [
+  141.2,
+  -457.8
+ ],
+ "name:wei-zhang-dblpbaxeggb": [
+  1.3,
+  12.8
+ ],
+ "name:weiyang-su-dblpcacxhdai": [
+  1.0,
+  12.5
+ ],
+ "name:wooseok-lee-dblpbgixgdaa": [
+  47.3,
+  54.4
+ ],
+ "name:xiao-jun-wu-dblpbdxfbgiyb": [
+  37.6,
+  66.4
+ ],
+ "name:xiaodong-dong-dblpbjgxecbj": [
+  101.1,
+  65.1
+ ],
+ "name:xiaopeng-zhou-dblpdabxfdhh": [
+  94.7,
+  -56.5
+ ],
+ "name:xin-chen-dblpcexbfbi": [
+  120.9,
+  -37.1
+ ],
+ "name:xin-wei-dblpjaxcabi": [
+  130.2,
+  35.8
+ ],
+ "name:xinwei-long-dblpchixccef": [
+  32.6,
+  5.0
+ ],
+ "name:xinyi-you-dblpcjbxdagd": [
+  102.3,
+  -0.1
+ ],
+ "name:xudong-kang-dblpbcaxjbcg": [
+  12.0,
+  -33.8
+ ],
+ "name:xujie-zhou-dblpdgfxahbf": [
+  11.0,
+  -7.8
+ ],
+ "name:xusheng-liu-dblpbegxebgg": [
+  83.5,
+  35.1
+ ],
+ "name:yanan-wang-dblphhxeghd": [
+  115.3,
+  22.0
+ ],
+ "name:yanbin-huang-dblpbaxbaabf": [
+  56.9,
+  48.4
+ ],
+ "name:yang-liu-dblpfbxdhba": [
+  34.1,
+  27.2
+ ],
+ "name:yang-yang-dblpeixefa": [
+  5.0,
+  -24.6
+ ],
+ "name:yanglin-deng-dblpcidxgfig": [
+  75.9,
+  74.4
+ ],
+ "name:yash-jain-dblpcffxcgbh": [
+  632.1,
+  318.6
+ ],
+ "name:yashu-kang-dblpcidxdidb": [
+  22.1,
+  29.1
+ ],
+ "name:yaxiong-chen-dblpbaxjfeg": [
+  63.7,
+  -30.3
+ ],
+ "name:ye-yuan-dblpddxgdbf": [
+  58.9,
+  7.3
+ ],
+ "name:yi-wen-dblpbaxhgb": [
+  136.6,
+  2.7
+ ],
+ "name:yicen-tian-dblpecbxbffh": [
+  61.6,
+  -42.7
+ ],
+ "name:yichen-zhao-dblpbfhxhibf": [
+  9.6,
+  3.0
+ ],
+ "name:yifang-zhang-dblpcchxbbce": [
+  91.3,
+  -25.2
+ ],
+ "name:yihua-shao-dblpdhfxgihh": [
+  118.9,
+  -9.9
+ ],
+ "name:yilin-tao-dblpcccxhaci": [
+  114.6,
+  1.3
+ ],
+ "name:yin-tang-dblpfaxfdij": [
+  32.3,
+  -53.9
+ ],
+ "name:yipeng-lin-dblpdfgxjdfg": [
+  11.7,
+  27.6
+ ],
+ "name:yiqing-wang-dblpfixhhib": [
+  37.7,
+  53.1
+ ],
+ "name:yiting-xi-dblpecixiiec": [
+  100.6,
+  12.6
+ ],
+ "name:yongkang-yu-dblpdibxdaef": [
+  6.2,
+  36.8
+ ],
+ "name:yoonjin-yoon-dblpbijxjghi": [
+  -74.0,
+  457.8
+ ],
+ "name:yuan-yuan-dblpgexfiefyb": [
+  647.2,
+  -7.9
+ ],
+ "name:yue-zhong-dblpbbxbabje": [
+  121.4,
+  47.2
+ ],
+ "name:yumei-li-dblpebfxcajj": [
+  42.4,
+  -33.3
+ ],
+ "name:yuxin-qin-dblpcdixchfi": [
+  32.6,
+  -8.6
+ ],
+ "name:yuying-chen-dblpcahxhgjc": [
+  131.3,
+  -25.2
+ ],
+ "name:yuzhe-cen-dblpecixigeh": [
+  1.0,
+  -12.4
+ ],
+ "name:zhaofan-zou-dblpcagxfiad": [
+  54.0,
+  -57.9
+ ],
+ "name:zhaohong-liu-dblpcfjxbbcb": [
+  32.5,
+  39.8
+ ],
+ "name:zhaoxiang-wang-dblpbiixchgc": [
+  93.2,
+  40.4
+ ],
+ "name:zhehao-shen-dblpdeexehei": [
+  87.5,
+  71.4
+ ],
+ "name:zhenglin-du-dblpcfdxcjdi": [
+  95.3,
+  -12.1
+ ],
+ "name:zhengyang-li-dblpbdgxcecf": [
+  108.7,
+  -35.9
+ ],
+ "name:zhenni-huang-dblpdafxhjcd": [
+  56.2,
+  72.9
+ ],
+ "name:zhenwei-shao-dblpdebxfihd": [
+  81.6,
+  -53.9
+ ],
+ "name:zhilong-song-dblpcfixdcdi": [
+  72.1,
+  0.7
+ ],
+ "name:zhiyong-feng-dblpajxjefe": [
+  115.6,
+  34.9
+ ],
+ "name:zhiyu-wang-dblpdgxcfgb": [
+  27.7,
+  62.6
+ ],
+ "name:zhou-yu-dblpidxdcafyb": [
+  118.4,
+  -22.6
+ ],
+ "name:ziang-li-dblpjixbagfi": [
+  19.8,
+  8.8
+ ],
+ "name:zihan-zhai-dblpecixihgc": [
+  0.5,
+  25.3
+ ],
+ "name:zijian-zhang-dblpedxgfce": [
+  35.0,
+  -23.1
+ ],
+ "name:ziyang-peng-dblpcfhxegbg": [
+  107.3,
+  -14.2
+ ],
+ "name:ziyun-xiao-dblpdbbxbeig": [
+  21.5,
+  -4.0
+ ],
+ "name:zongshu-li-dblpdjexfgce": [
+  104.2,
+  38.7
+ ]
+}

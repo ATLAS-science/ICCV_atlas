@@ -1,0 +1,8 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,A Framework for Semi-automatic Collection of Temporal Satellite Imagery for Analysis of Dynamic Regions,Nicholas Kashani Motlagh; Aswathnarayan Radhakrishnan; Jim Davis; Roman Ilin,,,luai2021.txt
+1,2021,paper,Convolutional Neural Networks Based Remote Sensing Scene Classification under Clear and Cloudy Environments,Huiming Sun; Yuewei Lin; Qin Zou; Shaoyue Song; Jianwu Fang; Hongkai Yu,,,luai2021.txt
+1,2021,paper,Double Head Predictor based Few-Shot Object Detection for Aerial Imagery,Stefan Wolf; Jonas Meier; Lars Sommer; Jürgen Beyerer,,,luai2021.txt
+1,2021,paper,Self-Supervised Pretraining and Controlled Augmentation Improve Rare Wildlife Recognition in UAV Images,Xiaochen Zheng; Benjamin Kellenberger; Rui Gong; Irena Hajnsek; Devis Tuia,,,luai2021.txt
+1,2021,paper,Get better 1 pixel PCK: ladder scales correspondence flow networks for remote sensing image matching in higher resolution,Weitao Chen; Zhibin Wang; Hao Li,,,luai2021.txt
+1,2021,paper,Progressive Unsupervised Deep Transfer Learning for Forest Mapping in Satellite Image,Nouman Ahmed; Sudipan Saha; Muhammad Shahzad; Muhammad Moazam Fraz; Xiao Xiang Zhu,,,luai2021.txt
+1,2021,paper,LUAI Challenge 2021 on Learning to Understand Aerial Images,Gui-Song Xia; Jian Ding; Ming Qian; Nan Xue; Jiaming Han; Xiang Bai; Michael Ying Yang; Shengyang Li; Serge J. Belongie; Jiebo Luo; Mihai Datcu; Marcello Pelillo; Liangpei Zhang; Qiang Zhou; Chao-hui Yu; Kaixuan Hu; Yingjia Bu; Wenming Tan; Zhe Yang; Wei Li; Shang Liu; Jiaxuan Zhao; Tianzhi Ma; Zi-han Gao; Lingqi Wang; Yi Zuo; Licheng Jiao; Chang Meng; Hao Wang; Jiahao Wang; Yiming Hui; Zhuojun Dong; Jie Zhang; Qianyue Bao; Zixiao Zhang; Fang Liu,,,luai2021.txt

@@ -1,0 +1,23 @@
+# Settings of the MMVAMTC atlas. It has no repository of its own: it lives in
+# the folder mmvamtc/ of the ICCV atlas, and its page is docs/mmvamtc/
+# (build: ATLAS_SUB=mmvamtc). Made by tools/import_workshops.py.
+id: mmvamtc
+short: "MMVAMTC"
+name: "Workshop on Multi-Modal Video Analysis and Moments in Time Challenge"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ICCV_atlas
+site: https://atlas-science.github.io/ICCV_atlas/mmvamtc/
+intro: >-
+  Every circle is a person who gave a paper at MMVAMTC, the Workshop on Multi-Modal Video Analysis and Moments in Time Challenge.
+  It is about understanding short videos by picture and sound.
+  It was held together with ICCV, the IEEE/CVF International Conference on Computer Vision (2019), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes (sessions, session chairs, invited talks) of the workshops.
+talks_note: >-
+  Demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

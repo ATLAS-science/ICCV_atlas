@@ -1,0 +1,6 @@
+# ASI 2025, held with ICCV 2025
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2025_workshops/ASI (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+RealTalk: Realistic Emotion-Aware Lifelike Talking-Head Synthesis | Wenqing Wang {Wenqing Wang Dblpadxejic}; Yun Fu {Yun Fu Dblpaaxfibfyb}
+Toward Socially Aware Vision-Language Models: Evaluating Cultural Competence Through Multimodal Story Generation | Arka Mukherjee {Arka Mukherjee Dblpgdxbagjj}; Shreya Ghosh {Shreya Ghosh Dblpbddxeigeyc}

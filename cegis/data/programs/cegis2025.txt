@@ -1,0 +1,6 @@
+# CEGIS 2025, held with ICCV 2025
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2025_workshops/CEGIS (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+An Information-Theoretic Approach to Diversity Evaluation of Prompt-Based Generative Models | Mohammad Jalali {Mohammad Jalali Dblphhxcbbi}; Azim Ospanov {Azim Ospanov Dblpdicxeffi}; Amin Gohari {Amin Gohari Dblpejxbbbeb}; Farzan Farnia {Farzan Farnia Dblpbdcxhhfh}
+On the Distributed Evaluation of Generative Models | Zixiao Wang {Zixiao Wang Dblpbebxbjedyb}; Farzan Farnia {Farzan Farnia Dblpbdcxhhfh}; Zhenghao Lin {Zhenghao Lin Dblpcgaxffbd}; Yunheng Shen {Yunheng Shen Dblpddfxiaih}; Bei Yu {Bei Yu Dblpcixeffgyb}

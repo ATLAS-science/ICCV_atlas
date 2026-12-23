@@ -1,0 +1,14 @@
+# LDRMC 2011, held with ICCV 2011
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Efficient edge-preserving stereo matching | Cevahir Cigla {Cevahir Cigla Dblphgxdbea}; A. Aydin Alatan {A. Aydin Alatan Dblpaixegdj}
+An asymmetric real-time dense visual localisation and mapping system | Andrew I. Comport {Andrew I. Comport Dblpeexjed}; Maxime Meilland {Maxime Meilland Dblpahxbaaaf}; Patrick Rives {Patrick Rives Dblpjbxehah}
+Real-time global prediction for temporally stable stereo | Martin Dobias {Martin Dobias Dblpecxbahib}; Radim Sára {Radim Sára Dblpfaxcchf}
+Online 3D reconstruction using convex optimization | Gottfried Graber {Gottfried Graber Dblpbjixajdb}; Thomas Pock {Thomas Pock Dblpeixgeah}; Horst Bischof {Horst Bischof Dblpgjxdhjd}
+Recursive Live Dense Reconstruction: Some comments on established and imaginable new approaches | Rudolf Mester {Rudolf Mester Dblpaexchch}
+GEA optimization for live structureless motion estimation | Antonio L. Rodríguez {Antonio L. Rodríguez Dblphhxffei}; Pedro E. López-de-Teruel {Pedro E. López-de-Teruel Dblpdaxbegb}; Alberto Ruiz {Alberto Ruiz Dblprxalbertoruiz}
+Real-time visual odometry from dense RGB-D images | Frank Steinbrücker {Frank Steinbrücker Dblphdxhjii}; Jürgen Sturm {Jürgen Sturm Dblphexbgbg}; Daniel Cremers {Daniel Cremers Dblpcxdanielcremers}
+Surface reconstruction for RGB-D data using real-time depth propagation | Karthik Mahesh Varadarajan {Karthik Mahesh Varadarajan Dblpjaxjjih}; Markus Vincze {Markus Vincze Dblpcdxgafg}
+Real-time structure and motion recovery from two views of a multiplanar scene | Javier-Flavio Vigueras Gomez {Javier-Flavio Vigueras Gomez Dblpicxcifc}; Stan Sclaroff {Stan Sclaroff Dblpsxstansclaroff}
+Live 3D shape reconstruction, recognition and registration | Carlos Hernández {Carlos Hernández Dblpbexbiaeyc}; Frank Perbet {Frank Perbet Dblpccxh}; Minh-Tri Pham {Minh-Tri Pham Dblpigxeajb}; George Vogiatzis {George Vogiatzis Dblpdgxcjij}; Oliver J. Woodford {Oliver J. Woodford Dblpbbxgca}; Atsuto Maki {Atsuto Maki Dblpdgxfeda}; Björn Stenger {Björn Stenger Dblpsxbstenger}; Roberto Cipolla {Roberto Cipolla Dblpcxrobertocipolla}

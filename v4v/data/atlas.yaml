@@ -1,0 +1,24 @@
+# Settings of the V4V atlas. It has no repository of its own: it lives in
+# the folder v4v/ of the ICCV atlas, and its page is docs/v4v/
+# (build: ATLAS_SUB=v4v). Made by tools/import_workshops.py.
+id: v4v
+short: "V4V"
+name: "Vision for Vitals Workshop and Challenge"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ICCV_atlas
+site: https://atlas-science.github.io/ICCV_atlas/v4v/
+intro: >-
+  Every circle is a person who gave a paper at V4V, the Vision for Vitals Workshop and Challenge.
+  It is about measuring pulse and breath by a camera.
+  It was held together with ICCV, the IEEE/CVF International Conference on Computer Vision (2021), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own, and from the open archive of the
+  Computer Vision Foundation.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes (sessions, session chairs, invited talks) of the workshops.
+talks_note: >-
+  Demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

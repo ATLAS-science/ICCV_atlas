@@ -1,0 +1,8 @@
+# GMSU 2013, held with ICCV 2013
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2013_workshops/ICCV2013_W1 (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Multi-instance Object Segmentation with Exemplars | Xuming He {Xuming He Dblpadxecda}; Stephen Gould {Stephen Gould Dblpijxbfgj}
+Hierarchical Segment Support for Categorical Image Labeling | Michael Donoser {Michael Donoser Dblpcjxeejj}; Hayko Riemenschneider {Hayko Riemenschneider Dblpiixfibh}
+Convex Optimization for Scene Understanding | Mohamed Souiai {Mohamed Souiai Dblpbbjxbejg}; Claudia Nieuwenhuis {Claudia Nieuwenhuis Dblpcfxffei}; Evgeny Strekalovskiy {Evgeny Strekalovskiy Dblpbaxjjij}; Daniel Cremers {Daniel Cremers Dblpcxdanielcremers}
+Proximity Priors for Variational Semantic Segmentation and Recognition | Julia Bergbauer {Julia Bergbauer Dblpbdaxbicb}; Claudia Nieuwenhuis {Claudia Nieuwenhuis Dblpcfxffei}; Mohamed Souiai {Mohamed Souiai Dblpbbjxbejg}; Daniel Cremers {Daniel Cremers Dblpcxdanielcremers}

@@ -1,0 +1,19 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Domain-Agnostic Learning With Anatomy-Consistent Embedding for Cross-Modality Liver Segmentation,Junlin Yang; Nicha C. Dvornek; Fan Zhang; Juntang Zhuang; Julius Chapiro; Ming De Lin; James S. Duncan,,,vrmi2019.txt
+1,2019,paper,Unimodal-Uniform Constrained Wasserstein Training for Medical Diagnosis,Xiaofeng Liu; Xu Han; Yukai Qiao; Yi Ge; Site Li; Jun Lu,,,vrmi2019.txt
+1,2019,paper,Deep Multiresolution Cellular Communities for Semantic Segmentation of Multi-Gigapixel Histology Images,Sajid Javed; Arif Mahmood; Naoufel Werghi; Nasir M. Rajpoot,,,vrmi2019.txt
+1,2019,paper,KNEEL: Knee Anatomical Landmark Localization Using Hourglass Networks,Aleksei Tiulpin; Iaroslav Melekhov; Simo Saarakkala,,,vrmi2019.txt
+1,2019,paper,DeepLIMa: Deep Learning Based Lesion Identification in Mammograms,Zhenjie Cao; Zhicheng Yang; Xiaoyan Zhuo; Ruei-Sung Lin; Shibin Wu; Lingyun Huang; Mei Han; Yanbo Zhang; Jie Ma,,,vrmi2019.txt
+1,2019,paper,Breast Tumor Cellularity Assessment Using Deep Neural Networks,Alexander Rakhlin; Aleksei Tiulpin; Alexey A. Shvets; Alexandr A. Kalinin; Vladimir I. Iglovikov; Sergey I. Nikolenko,,,vrmi2019.txt
+1,2019,paper,Retinal Image Classification via Vasculature-Guided Sequential Attention,Mengliu Zhao; Ghassan Hamarneh,,,vrmi2019.txt
+1,2019,paper,CGC-Net: Cell Graph Convolutional Network for Grading of Colorectal Cancer Histology Images,Yanning Zhou; Simon Graham; Navid Alemi Koohbanani; Muhammad Shaban; Pheng-Ann Heng; Nasir M. Rajpoot,,,vrmi2019.txt
+1,2019,paper,Using the Triplet Loss for Domain Adaptation in WCE,Pablo Laiz; Jordi Vitrià; Santi Seguí,,,vrmi2019.txt
+1,2019,paper,Bi-Directional ConvLSTM U-Net with Densley Connected Convolutions,Reza Azad; Maryam Asadi-Aghbolaghi; Mahmood Fathy; Sergio Escalera,,,vrmi2019.txt
+1,2019,paper,UPI-Net: Semantic Contour Detection in Placental Ultrasound,Huan Qi; Sally L. Collins; J. Alison Noble,,,vrmi2019.txt
+1,2019,paper,RethNet: Object-by-Object Learning for Detecting Facial Skin Problems,Shohrukh Bekmirzaev; Seoyoung Oh; Sangwook Yoo,,,vrmi2019.txt
+1,2019,paper,Prostate Cancer Inference via Weakly-Supervised Learning using a Large Collection of Negative MRI,Ruiming Cao; Xinran Zhong; Fabien Scalzo; Steven S. Raman; Kyung Hyun Sung,,,vrmi2019.txt
+1,2019,paper,Building a Breast-Sentence Dataset: Its Usefulness for Computer-Aided Diagnosis,Hyebin Lee; Seong Tae Kim; Yong Man Ro,,,vrmi2019.txt
+1,2019,paper,Improving Robustness of Deep Learning Based Knee MRI Segmentation: Mixup and Adversarial Domain Adaptation,Egor Panfilov; Aleksei Tiulpin; Stefan Klein; Miika T. Nieminen; Simo Saarakkala,,,vrmi2019.txt
+1,2019,paper,Photometric Transformer Networks and Label Adjustment for Breast Density Prediction,Jaehwan Lee; Donggeun Yoo; Hyo-Eun Kim,,,vrmi2019.txt
+1,2019,paper,Branding - Fusion of Meta Data and Musculoskeletal Radiographs for Multi-Modal Diagnostic Recognition,Obioma Pelka; Felix Nensa; Christoph M. Friedrich,,,vrmi2019.txt
+1,2019,paper,WhiteNNer-Blind Image Denoising via Noise Whiteness Priors,Saeed Izadi; Zahra Mirikharaji; Mengliu Zhao; Ghassan Hamarneh,,,vrmi2019.txt

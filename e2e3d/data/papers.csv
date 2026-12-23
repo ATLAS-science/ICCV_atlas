@@ -1,0 +1,9 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,"Total-Editing: Head Avatar with Editable Appearance, Motion, and Lighting",Yizhou Zhao; Chunjiang Liu; Haoyu Chen; Bhiksha Raj; Min Xu; Tadas Baltrusaitis; Mitch Rundle; HsiangTao Wu; Kamran Ghasedi,,,e2e3d2025.txt
+1,2025,paper,EVA-Gaussian: 3D Gaussian-Based Real-Time Human Novel View Synthesis Under Diverse Multi-View Camera Settings,Yingdong Hu; Zhening Liu; Jiawei Shao; Zehong Lin; Jun Zhang,,,e2e3d2025.txt
+1,2025,paper,PU-Gaussian: Point Cloud Upsampling using 3D Gaussian Representation,Mahmoud Khater; Mona Strauss; Philipp von Olshausen; Alexander Reiterer,,,e2e3d2025.txt
+1,2025,paper,CSG-Fusion: Consistent Sparse-View Gaussian Splatting via Matching-based Fusion,Yan Xia; Wenbo Ji; Weirong Chen; Daniel Cremers,,,e2e3d2025.txt
+1,2025,paper,Artist-Created Mesh Generation from Raw Observation,Yao He; Youngjoong Kwon; Wenxiao Cai; Ehsan Adeli,,,e2e3d2025.txt
+1,2025,paper,DAPS-AGF: Depth-Aware Perceptual Similarity with Adaptive Gradient Filtering for Enhanced Outdoor Scene Reconstruction,Aqsa Yousaf; Arkajyoti Mitra; Paul Agbaje; Afia Anjum; Habeeb Olufowobi,,,e2e3d2025.txt
+1,2025,paper,PointSeg: A Training-Free Paradigm for 3D Scene Segmentation via Foundation Models,Qingdong He; Jinlong Peng; Zhengkai Jiang; Xiaobin Hu; Jiangning Zhang,,,e2e3d2025.txt
+1,2025,paper,DeepCollide: Scalable Data-Driven High DoF Configuration Space Modeling Using Implicit Neural Representations,Gabriel Guo; Judah Goldfeder; Aniv Ray; Tony Dear; Hod Lipson,,,e2e3d2025.txt

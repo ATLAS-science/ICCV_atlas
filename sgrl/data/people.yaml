@@ -1,0 +1,40 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alexander-kolesnikov-dblpbdhxgjgdyd, dblp: "137/6963-3"}
+  - {id: name:alina-kuznetsova-dblpbbhxfijh, dblp: "117/5897"}
+  - {id: name:apoorva-dornadula-dblpcecxjbdg, dblp: "242/9136"}
+  - {id: name:austin-narcomey-dblpcdjxebhi, dblp: "239/4178"}
+  - {id: name:brendt-wohlberg-dblpefxfeda, dblp: "45/5430"}
+  - {id: name:brigit-schroeder-dblpcejxcgbd, dblp: "249/2613"}
+  - {id: name:catherine-potts-dblpcgaxchij, dblp: "260/2789"}
+  - {id: name:christoph-lampert-dblpghxcbdg, dblp: "67/2136"}
+  - {id: name:christopher-re-dblprxchristopherre, dblp: "r/ChristopherRe"}
+  - {id: name:cong-wu-dblpdaxbahgiyg, dblp: "30/10768-6"}
+  - {id: name:daniel-dorda-dblpcgaxddea, dblp: "260/3340"}
+  - {id: name:diane-oyen-dblpihxbaibd, dblp: "87/10813"}
+  - {id: name:hanlin-tang-dblpbhjxddii, dblp: "179/3388"}
+  - {id: name:josef-kittler-dblpkxjosefkittler, dblp: "k/JosefKittler"}
+  - {id: name:li-fei-fei-dblphjxcfci, dblp: "79/2528"}
+  - {id: name:liping-yang-dblpbdxbfigyc, dblp: "13/1586-2"}
+  - {id: name:michael-s-bernstein-dblpeixcfeh, dblp: "48/2547"}
+  - {id: name:moin-nabi-dblpbghxahei, dblp: "167/0748"}
+  - {id: name:nikolaos-gkanatsios-dblpccfxfghh, dblp: "225/5677"}
+  - {id: name:paroma-varma-dblpbiixgcdg, dblp: "188/6236"}
+  - {id: name:petros-koutras-dblpbegxgaha, dblp: "146/6070"}
+  - {id: name:petros-maragos-dblpccxeaad, dblp: "22/4003"}
+  - {id: name:ranjay-krishna-dblpbghxdhif, dblp: "167/3785"}
+  - {id: name:subarna-tripathi-dblpidxdcid, dblp: "83/3283"}
+  - {id: name:vassilis-pitsikalis-dblpdbxhafb, dblp: "31/7051"}
+  - {id: name:vincent-s-chen-dblpcdjxifih, dblp: "239/8587"}
+  - {id: name:vittorio-ferrari-dblpbgxdgai, dblp: "16/3608"}
+  - {id: name:xiao-jun-wu-dblpbdxfbgiyb, dblp: "13/5168-1"}

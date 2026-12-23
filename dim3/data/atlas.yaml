@@ -1,0 +1,23 @@
+# Settings of the 3DIM atlas. It has no repository of its own: it lives in
+# the folder dim3/ of the ICCV atlas, and its page is docs/dim3/
+# (build: ATLAS_SUB=dim3). Made by tools/import_workshops.py.
+id: dim3
+short: "3DIM"
+name: "IEEE International Workshop on 3-D Digital Imaging and Modeling"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ICCV_atlas
+site: https://atlas-science.github.io/ICCV_atlas/dim3/
+intro: >-
+  Every circle is a person who gave a paper at 3DIM, the IEEE International Workshop on 3-D Digital Imaging and Modeling.
+  It is about measuring objects in 3D and making models of them.
+  It was held together with ICCV, the IEEE/CVF International Conference on Computer Vision (2009), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes (sessions, session chairs, invited talks) of the workshops.
+talks_note: >-
+  Demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

@@ -1,0 +1,4 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Forecasting and Visualizing Air Quality from Sky Images with Vision-Language Models,Mohammad Saleh Vahdatpour; Maryam Eyvazi; Yan-Qing Zhang,,,mclcv2025.txt
+1,2025,paper,PerFairX: Is There a Balance Between Fairness and Personality in Large Language Model Recommendations?,Chandan Kumar Sah,,,mclcv2025.txt
+1,2025,paper,MCL for MLLMs: Benchmarking Forgetting in Task-Incremental Multimodal Learning,Zichao Li,,,mclcv2025.txt

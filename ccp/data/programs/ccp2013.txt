@@ -1,0 +1,7 @@
+# Converging Perspectives 2013, held with ICCV 2013
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2013_workshops/ICCV2013_W17 (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Observing the Natural World with Flickr | Jingya Wang {Jingya Wang Dblpadxbafha}; Mohammed Korayem {Mohammed Korayem Dblpifxijia}; David J. Crandall {David J. Crandall Dblpcxdavidcrandall}
+Processing Geotagged Image Sets for Collaborative Compositing and View Construction | Levente Kovács {Levente Kovács Dblpjjxffhg}
+From Label Maps to Label Strokes: Semantic Segmentation for Street Scenes from Incomplete Training Data | Shengqi Zhu {Shengqi Zhu Dblpfgxhijayd}; Yiqing Yang {Yiqing Yang Dblpdjxbahib}; Li Zhang {Li Zhang Dblpijxfjjcyd}

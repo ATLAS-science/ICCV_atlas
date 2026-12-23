@@ -1,0 +1,16 @@
+# BigData3DCV 2013, held with ICCV 2013
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://openaccess.thecvf.com/ICCV2013_workshops/ICCV2013_W21 (which papers belong to the workshop; read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+A Novel Local Surface Description for Automatic 3D Object Recognition in Low Resolution Cluttered Scenes | Syed Afaq Ali Shah {Syed Afaq Ali Shah Dblpbebxjjdh}; Mohammed Bennamoun {Mohammed Bennamoun Dblpaaxdcbe}; Farid Boussaïd {Farid Boussaïd Dblpaexgdfe}; Amar A. El-Sallam {Amar A. El-Sallam Dblpbgxccj}
+A Scalable Collaborative Online System for City Reconstruction | Ole Untzelmann {Ole Untzelmann Dblpbfaxecea}; Torsten Sattler {Torsten Sattler Dblpfbxjafe}; Sven Middelberg {Sven Middelberg Dblpbfaxeccd}; Leif Kobbelt {Leif Kobbelt Dblpkxleifkobbelt}
+Fury of the Swarm: Efficient and Very Accurate Triangulation for Multi-view Scene Reconstruction | Shawn Recker {Shawn Recker Dblpjcxigac}; Mauricio Hess-Flores {Mauricio Hess-Flores Dblphaxhfja}; Kenneth I. Joy {Kenneth I. Joy Dblpcbxegei}
+Sparse Approximations of 3D Mesh Geometry Using Frames as Overcomplete Dictionaries | Maja Krivokuca {Maja Krivokuca Dblpbcexdabf}; Waleed H. Abdulla {Waleed H. Abdulla Dblpbhhxdbbj}; Burkhard C. Wünsche {Burkhard C. Wünsche Dblpwxburkhardwunsche}
+Targetless Calibration of a Lidar - Perspective Camera Pair | Levente Tamas {Levente Tamas Dblpejxhdca}; Zoltan Kato {Zoltan Kato Dblpkxzkato}
+Optimal Reduction of Large Image Databases for Location Recognition | Michal Havlena {Michal Havlena Dblpdexdgff}; Wilfried Hartmann {Wilfried Hartmann Dblpbfbxiijj}; Konrad Schindler {Konrad Schindler Dblphdxeii}
+Three Dimensional Motion Trail Model for Gesture Recognition | Bin Liang {Bin Liang Dblphbxgafdyd}; Lihong Zheng {Lihong Zheng Dblpiixeabf}
+3D Surface Extraction Using Incremental Tetrahedra Carving | Takayuki Sugiura {Takayuki Sugiura Dblpacxgfjb}; Akihiko Torii {Akihiko Torii Dblpbcxejbi}; Masatoshi Okutomi {Masatoshi Okutomi Dblpbhxffif}
+Fast and Accurate Large-Scale Stereo Reconstruction Using Variational Methods | Georg Kuschk {Georg Kuschk Dblpibxbajig}; Daniel Cremers {Daniel Cremers Dblpcxdanielcremers}
+Kinect Shadow Detection and Classification | Teng Deng {Teng Deng Dblpbehxegec}; Hui Li {Hui Li Dblpggxddih}; Jianfei Cai {Jianfei Cai Dblpidxgajg}; Tat-Jen Cham {Tat-Jen Cham Dblpcjxdiai}; Henry Fuchs {Henry Fuchs Dblpfxhenryfuchs}
+Semantic Parsing of Street Scene Images Using 3D LiDAR Point Cloud | Pouria Babahajiani {Pouria Babahajiani Dblpbgbxahhh}; Lixin Fan {Lixin Fan Dblpdgxdbbb}; Moncef Gabbouj {Moncef Gabbouj Dblpaixgfjh}
+Memory Efficient 3D Integral Volumes | Martin Urschler {Martin Urschler Dblpgixdaj}; Alexander Bornik {Alexander Bornik Dblpggxhaba}; Michael Donoser {Michael Donoser Dblpcjxeejj}
