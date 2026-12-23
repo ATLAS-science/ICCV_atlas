@@ -2,6 +2,8 @@
 # source: https://dblp.org/db/conf/iccv/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://www.crossref.org/ (read 2026-12-23): 1 papers that dblp lacks (data/sources/extra-iccv.tsv)
 # GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://iccv2021.thecvf.com/node/63 (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 0 papers of the proceedings placed in their sessions, 5 talks only in the programme, 1612 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
 MVTN: Multi-View Transformation Network for 3D Shape Recognition | Abdullah Hamdi {Abdullah Hamdi Dblpcafxcgcf}; Silvio Giancola {Silvio Giancola Dblpbhdxdfhb}; Bernard Ghanem {Bernard Ghanem Dblpdhxcfbg}
 GLiT: Neural Architecture Search for Global and Local Image Transformer | Boyu Chen {Boyu Chen Dblpbggxfcaf}; Peixia Li {Peixia Li Dblpcbdxfijg}; Chuming Li {Chuming Li Dblpcebxgaic}; Baopu Li {Baopu Li Dblpeexdiab}; Lei Bai {Lei Bai Dblpbbjxbccdyb}; Chen Lin {Chen Lin Dblpdhxdbacyd}; Ming Sun {Ming Sun Dblpdjxbehbyi}; Junjie Yan {Junjie Yan Dblpbbfxjgfg}; Wanli Ouyang {Wanli Ouyang Dblpbhxhjjc}
 CvT: Introducing Convolutions to Vision Transformers | Haiping Wu {Haiping Wu Dblpajxgdjc}; Bin Xiao {Bin Xiao Dblpedxfbdeye}; Noel Codella {Noel Codella Dblpbhcxbbhe}; Mengchen Liu {Mengchen Liu Dblpbdhxcbfa}; Xiyang Dai {Xiyang Dai Dblpbhgxfeha}; Lu Yuan {Lu Yuan Dblpggxgheayb}; Lei Zhang {Lei Zhang Dblpzxleizhang}
@@ -1614,3 +1616,10 @@ Invisible Backdoor Attack with Sample-Specific Triggers | Yuezun Li {Yuezun Li D
 Rethinking the Backdoor Attacks' Triggers: A Frequency Perspective | Yi Zeng {Yi Zeng Dblphfxbeiyf}; Won Park {Won Park Dblpdhxjdbg}; Z. Morley Mao {Z. Morley Mao Dblpjbxfie}; Ruoxi Jia {Ruoxi Jia Dblpbehxfdffyb}
 Black-box Detection of Backdoor Attacks with Limited Information and Data | Yinpeng Dong {Yinpeng Dong Dblpbidxajia}; Xiao Yang {Xiao Yang Dblpfhxddifyci}; Zhijie Deng {Zhijie Deng Dblpcajxejfj}; Tianyu Pang {Tianyu Pang Dblpcacxcffa}; Zihao Xiao {Zihao Xiao Dblpcahxcaafyc}; Hang Su {Hang Su Dblpcgxfdhbyg}; Jun Zhu {Jun Zhu Dblpfaxcgeeyb}
 PointBA: Towards Backdoor Attacks in 3D Point Cloud | Xinke Li {Xinke Li Dblpbbgxefib}; Zhirui Chen {Zhirui Chen Dblpcfbxjfgc}; Yue Zhao {Yue Zhao Dblpeixhg}; Zekun Tong {Zekun Tong Dblpcfixaegj}; Yabang Zhao {Yabang Zhao Dblpcijxcbdb}; Andrew Lim {Andrew Lim Dblpjcxjhc}; Joey Tianyi Zhou {Joey Tianyi Zhou Dblpbcdxfbba}
+@session Keynote | 
+@keynote Keynote | Judith Donath {Judith Donath Dblpgexiidf}
+@session Panels | 
+@panel Old School/New School Panel | Serge Belongie {Serge J. Belongie Dblpbxsjbelongie} [moderator]; Andrew Davison {Andrew J. Davison Dblpdxandrewjdavison}; Alexei Efros {Alexei A. Efros Dblpeaxgbfi}; Svetlana Lazebnik {Svetlana Lazebnik Dblpffxfbia}; Jitendra Malik {Jitendra Malik Dblpfixcjee}; Aude Oliva {Aude Oliva Dblpjjxffdi}; Richard Szeliski {Richard Szeliski Dblpegxcbig}
+@panel Deepfakes and Data Security | Tal Hassner {Tal Hassner Dblpgcxg} [moderator]; Hany Farid {Hany Farid Dblpfaxgjjd}; Cristian Canton Ferrer {Cristian Canton Dblpedxjfa}; Sam Gregory {Sam Gregory Dblpbbhxgjif}; Mei Ngan; Luisa Verdoliva {Luisa Verdoliva Dblpgcxjc}
+@panel Fireside Chat | CJ Taylor {Camillo J. Taylor Dblptxcamillojtaylor} [moderator]; Negar Rostamzadeh {Negar Rostamzadeh Dblpbcgxajic} [moderator]; Caroline Sinders {Caroline Sinders Dblpchfxdfcf}
+@panel Industry and Computer Vision Panel | John Tsotsos {John K. Tsotsos Dblptxjohnktsotsos} [moderator]; Sanja Fidler {Sanja Fidler Dblpaixggah}; Rita Cucchiara {Rita Cucchiara Dblpcxritacucchiara}; David Forsyth {David A. Forsyth Dblpfxdavidaforsyth}; Vladlen Koltun {Vladlen Koltun Dblpggxfefi}; Georgia Gkioxari {Georgia Gkioxari Dblpbdfxeijf}

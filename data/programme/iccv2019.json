@@ -1,0 +1,1309 @@
+{
+ "year": 2019,
+ "source": "https://iccv2019.thecvf.com/files/guides/ICCV_2019_Main_Conference.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Architectures, Multi-Task Learning, Domain Adaptation (Oral 1.2A)",
+   "chairs": [
+    "Judy Hoffman {Judy Hoffman Dblpefxbaddg}",
+    "Min Sun {Min Sun Dblpgcxchfayb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Exploring Randomly Wired Neural Networks for Image Recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Progressive Differentiable Architecture Search: Bridging the Depth Gap Between Search and Evaluation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multinomial Distribution Learning for Effective Neural Architecture Search",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Searching for MobileNetV3",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Data-Free Quantization Through Weight Equalization and Bias Correction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Camera That CNNs: Towards Embedded Neural Networks on Pixel Processor Arrays",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Knowledge Distillation via Route Constrained Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distillation-Based Training for Multi-Exit Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Similarity-Preserving Knowledge Distillation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Many Task Learning With Task Routing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stochastic Filter Groups for Multi-Task CNNs: Learning Specialist and Generalist Convolution Kernels",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Transferability and Hardness of Supervised Classification Tasks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Moment Matching for Multi-Source Domain Adaptation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unsupervised Domain Adaptation via Regularized Conditional Alignment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Larger Norm More Transferable: An Adaptive Feature Norm Approach for Unsupervised Domain Adaptation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "UM-Adapt: Unsupervised Multi-Task Adaptation Using Adversarial Cross-Task Distillation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Episodic Training for Domain Generalization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Domain Adaptation for Structured Output via Discriminative Patch Representations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Semi-Supervised Learning by Augmented Distribution Alignment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "S4L: Self-Supervised Semi-Supervised Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Multi-View Geometry, 3D Scene Understanding (Oral 1.2B)",
+   "chairs": [
+    "Ko Nishino {Ko Nishino Dblpahxchag}",
+    "Lourdes Agapito {Lourdes Agapito Dblphaxdgjh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Privacy Preserving Image Queries for Camera Localization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Calibration Wizard: A Guidance System for Camera Calibration Based on Modelling Geometric and Corner Uncertainty",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Gated2Depth: Real-Time Dense Lidar From Gated Images",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "X-Section: Cross-Section Prediction for Enhanced RGB-D Fusion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning an Event Sequence Embedding for Dense Event-Based Deep Stereo",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Point-Based Multi-View Stereo Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Discrete Laplace Operator Estimation for Dynamic 3D Reconstruction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deep Non-Rigid Structure From Motion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Equivariant Multi-View Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Interpolated Convolutional Networks for 3D Point Cloud Understanding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Revisiting Point Cloud Classification: A New Benchmark Dataset and Classification Model on Real-World Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PointCloud Saliency Maps",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ShellNet: Efficient Point Cloud Convolutional Neural Networks Using Concentric Shells Statistics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unsupervised Deep Learning for Structured Shape Matching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Linearly Converging Quasi Branch and Bound Algorithms for Global Rigid Registration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Consensus Maximization Tree Search Revisited",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quasi-Globally Optimal and Efficient Vanishing Point Estimation in Manhattan World",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Efficient Solution to the Homography-Based Relative Pose Problem With a Common Reference Direction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Quaternion-Based Certifiably Optimal Solution to the Wahba Problem With Outliers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PLMP - Point-Line Minimal Problems in Complete Multi-View Visibility",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Feature Representations, Similarity Learning (Oral 2.1A)",
+   "chairs": [
+    "Ming-Ming Cheng {Ming-Ming Cheng Dblpefxhfjc}",
+    "Camille Couprie {Camille Couprie Dblpgjxigfi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Sampling-Free Epistemic Uncertainty Estimation Using Approximated Variance Propagation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Universal Adversarial Perturbation via Prior Driven Uncertainty Approximation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Understanding Deep Networks via Extremal Perturbations and Smooth Masks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unsupervised Pre-Training of Image Features on Non-Curated Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Local Descriptors With a CDF-Based Dynamic Soft Margin",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bayes-Factor-VAE: Hierarchical Bayesian Deep Auto-Encoder Models for Factor Disentanglement",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Linearized Multi-Sampling for Differentiable Image Transformation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AdaTransform: Adaptive Data Transformation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CARAFE: Content-Aware ReAssembly of FEatures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AFD-Net: Aggregated Feature Difference Learning for Cross-Spectral Image Patch Matching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deep Joint-Semantics Reconstructing Hashing for Large-Scale Unsupervised Cross-Modal Retrieval",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unsupervised Neural Quantization for Compressed-Domain Similarity Search",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Siamese Networks: The Tale of Two Manifolds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Combinatorial Embedding Networks for Deep Graph Matching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fashion Retrieval via Graph Reasoning Networks on a Similarity Pyramid",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Low Level Vision (Oral 2.1B)",
+   "chairs": [
+    "Hiroshi Ishikawa {Hiroshi Ishikawa Dblpixhiroshiishikawac}",
+    "Jinwei Gu {Jinwei Gu Dblpgbxbbea}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Wavelet Domain Style Transfer for an Effective Perception-Distortion Tradeoff in Single Image Super-Resolution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Toward Real-World Single Image Super-Resolution: A New Benchmark and a New Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RankSRGAN: Generative Adversarial Networks With Ranker for Image Super-Resolution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Progressive Fusion Video Super-Resolution Network via Exploiting Non-Local Spatio-Temporal Correlations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deep SR-ITM: Joint Learning of Super-Resolution and Inverse Tone-Mapping for 4K UHD HDR Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic PET Image Reconstruction Using Nonnegative Matrix Factorization Incorporated With Deep Image Prior",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DSIC: Deep Stereo Image Compression",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Variable Rate Deep Image Compression With a Conditional Autoencoder",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Real Image Denoising With Feature Attention",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Noise Flow: Noise Modeling With Conditional Normalizing Flows",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bottleneck Potentials in Markov Random Fields",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Seeing Motion in the Dark",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SENSE: A Shared Encoder Network for Scene-Flow Estimation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Generative Modeling & Synthesis (Oral 3.1A)",
+   "chairs": [
+    "Ming-Yu Liu {Ming-Yu Liu Dblpbhxidgiyb}",
+    "Eli Shechtman {Eli Shechtman Dblpfaxbjbi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Image2StyleGAN: How to Embed Images Into the StyleGAN Latent Space?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Controllable Artistic Text Style Transfer via Shape-Matching GAN",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Understanding Generalized Whitening and Coloring Transform for Universal Style Transfer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Implicit Generative Models by Matching Perceptual Features",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Free-Form Image Inpainting With Gated Convolution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FiNet: Compatible and Diverse Fashion Image Inpainting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "InGAN: Capturing and Retargeting the \"DNA\" of a Natural Image",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Seeing What a GAN Cannot Generate",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "COCO-GAN: Generation by Parts via Conditional Coordinating",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Neural Turtle Graphics for Modeling City Road Layouts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Texture Fields: Learning Texture Representations in Function Space",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PointFlow: 3D Point Cloud Generation With Continuous Normalizing Flows",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Meta-Sim: Learning to Generate Synthetic Datasets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Specifying Object Attributes and Relations in Interactive Scene Generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SinGAN: Learning a Generative Model From a Single Natural Image",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Vision, Language, & Text (Oral 3.1B)",
+   "chairs": [
+    "Gunhee Kim {Gunhee Kim Dblpefxbbf}",
+    "Vicente Ordonez {Vicente Ordonez Dblphexhfie}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "VaTeX: A Large-Scale, High-Quality Multilingual Dataset for Video-and-Language Research",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Graph-Based Framework to Bridge Movies and Synopses",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "From Strings to Things: Knowledge-Enabled VQA Model That Can Read and Reason",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Counterfactual Critic Multi-Agent Training for Scene Graph Generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robust Change Captioning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Attention on Attention for Image Captioning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic Graph Attention for Referring Expression Comprehension",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Visual Semantic Reasoning for Image-Text Matching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Phrase Localization Without Paired Training Examples",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning to Assemble Neural Module Tree Networks for Visual Grounding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Fast and Accurate One-Stage Approach to Visual Grounding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Zero-Shot Grounding of Objects From Natural Language Queries",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Unconstrained End-to-End Text Spotting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "What Is Wrong With Scene Text Recognition Model Comparisons? Dataset and Model Analysis",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Recognition, Detection, & Re-Identification (Oral 3.2A)",
+   "chairs": [
+    "Diane Larlus {Diane Larlus Dblpeixeadd}",
+    "David Crandall {David J. Crandall Dblpcxdavidcrandall}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Variational Adversarial Active Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Confidence Regularized Self-Training",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Anchor Loss: Modulating Loss Scale Based on Prediction Difficulty",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Local Aggregation for Unsupervised Learning of Visual Embeddings",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PR Product: A Substitute for Inner Product in Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CutMix: Regularization Strategy to Train Strong Classifiers With Localizable Features",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Interpretable Object Detection by Unfolding Latent Structures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scaling Object Detection by Transferring Classification Weights",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scale-Aware Trident Networks for Object Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Object-Aware Instance Labeling for Weakly Supervised Object Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Generative Modeling for Small-Data Object Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Transductive Learning for Zero-Shot Object Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Training and Adversarial Background Regularization for Unsupervised Domain Adaptive One-Stage Object Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Memory-Based Neighbourhood Embedding for Visual Recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Similarity Grouping: A Simple Unsupervised Cross Domain Adaptation Approach for Person Re-Identification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deep Reinforcement Active Learning for Human-in-the-Loop Person Re-Identification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Dual-Path Model With Adaptive Attention for Vehicle Re-Identification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bayesian Loss for Crowd Count Estimation With Point Supervision",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Spatial Awareness to Improve Crowd Counting",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Video & Action Underst&ing (Oral 3.2B)",
+   "chairs": [
+    "Laura Leal-Taixé {Laura Leal-Taixé Dblpehxieid}",
+    "Bohyung Han {Bohyung Han Dblphdxeiia}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "GradNet: Gradient-Guided Network for Visual Object Tracking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FAMNet: Joint Learning of Feature, Affinity and Multi-Dimensional Assignment for Online Multiple Object Tracking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Discriminative Model Prediction for Tracking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DynamoNet: Dynamic Action and Motion Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SlowFast Networks for Video Recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Generative Multi-View Human Action Recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-Agent Reinforcement Learning Based Frame Sampling for Effective Untrimmed Video Recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SCSampler: Sampling Salient Clips From Video for Efficient Action Recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Weakly Supervised Energy-Based Learning for Action Segmentation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "What Would You Expect? Anticipating Egocentric Actions With Rolling-Unrolling LSTMs and Modality Attention",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PIE: A Large-Scale Dataset and Models for Pedestrian Intention Estimation and Trajectory Prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "STGAT: Modeling Spatial-Temporal Interactions for Human Trajectory Prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Motion in Feature Space: Locally-Consistent Deformable Convolution Networks for Fine-Grained Action Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dual Attention Matching for Audio-Visual Event Localization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Uncertainty-Aware Audiovisual Activity Recognition Using Deep Bayesian Variational Inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Non-Local Recurrent Neural Memory for Supervised Sequence Modeling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Temporal Attentive Alignment for Large-Scale Video Domain Adaptation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Action Assessment by Joint Relation Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unsupervised Procedure Learning via Joint Dynamic Summarization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ViSiL: Fine-Grained Spatio-Temporal Video Similarity Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Single-View 3D Modeling, Pose Estimation (Oral 4.1A)",
+   "chairs": [
+    "Natalia Neverova {Natalia Neverova Dblpbbjxbejf}",
+    "Jaesik Park {Jaesik Park Dblpaaxbaddg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning Single Camera Depth Estimation Using Dual-Pixels",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Domain-Adaptive Single-View 3D Reconstruction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Transformable Bottleneck Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RIO: 3D Object Instance Re-Localization in Changing Indoor Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pix2Pose: Pixel-Wise Coordinate Regression of Objects for 6D Pose Estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CDPN: Coordinates-Based Disentangled Pose Network for Real-Time RGB-Based 6-DoF Object Pose Estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "C3DPO: Canonical 3D Pose Networks for Non-Rigid Structure From Motion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning to Reconstruct 3D Manhattan Wireframes From a Single Image",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Soft Rasterizer: A Differentiable Renderer for Image-Based 3D Reasoning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learnable Triangulation of Human Pose",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "xR-EgoPose: Egocentric 3D Human Pose From an HMD Camera",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DeepHuman: 3D Human Reconstruction From a Single Image",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Neural Network for Detailed Human Depth Estimation From a Single Image",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DenseRaC: Joint 3D Pose and Shape Estimation by Dense Render-and-Compare",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Not All Parts Are Created Equal: 3D Pose Estimation by Modeling Bi-Directional Dependencies of Body Parts",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Computational Photography (Oral 4.1B)",
+   "chairs": [
+    "Min H. Kim {Min H. Kim Dblpjcxfbec}",
+    "Imari Sato {Imari Sato Dblpjcxbaba}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Extreme View Synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "View Independent Generative Adversarial Network for Novel View Synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cascaded Context Pyramid for Full-Resolution 3D Semantic Scene Completion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "View-Consistent 4D Light Field Superpixel Segmentation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GLoSH: Global-Local Spherical Harmonics for Intrinsic Image Decomposition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Surface Normals and Shape From Water",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Restoration of Non-Rigidly Distorted Underwater Images Using a Combination of Compressive Sensing and Local Polynomial Image Representations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Perspective Undistortion of Portraits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Photorealistic Reconstruction of Highly Multiplexed Lensless Images",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unconstrained Motion Deblurring for Dual-Lens Cameras",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stochastic Exposure Coding for Handling Multi-ToF-Camera Interference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Convolutional Approximations to the General Non-Line-of-Sight Imaging Operator",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Agile Depth Sensing Using Triangulation Light Curtains",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Asynchronous Single-Photon 3D Imaging",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Segmentation, Detection, 3D Scene Understanding (Oral 4.2A)",
+   "chairs": [
+    "Yong Jae Lee {Yong Jae Lee Dblpbfxfehb}",
+    "Minsu Cho {Minsu Cho Dblpjdxehec}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "YOLACT: Real-Time Instance Segmentation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Expectation-Maximization Attention Networks for Semantic Segmentation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-Class Part Parsing With Joint Boundary-Semantic Awareness",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Explaining Neural Networks Semantically and Quantitatively",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PANet: Few-Shot Image Semantic Segmentation With Prototype Alignment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ShapeMask: Learning to Segment Novel Objects by Refining Shape Priors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sequence Level Semantics Aggregation for Video Object Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Video Object Segmentation Using Space-Time Memory Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Zero-Shot Video Object Segmentation via Attentive Graph Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MeteorNet: Deep Learning on Dynamic 3D Point Cloud Sequences",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "3D Instance Segmentation via Multi-Task Metric Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DeepGCNs: Can GCNs Go As Deep As CNNs?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deep Hough Voting for 3D Object Detection in Point Clouds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "M3D-RPN: Monocular 3D Region Proposal Network for Object Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SemanticKITTI: A Dataset for Semantic Scene Understanding of LiDAR Sequences",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "WoodScape: A Multi-Task, Multi-Camera Fisheye Dataset for Autonomous Driving",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalable Place Recognition Under Appearance Change for Autonomous Driving",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploring the Limitations of Behavior Cloning for Autonomous Driving",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Habitat: A Platform for Embodied AI Research",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Face & Body Modeling (Oral 4.2B)",
+   "chairs": [
+    "Victor Lempitsky {Victor S. Lempitsky Dblpbhxjib}",
+    "Yu-Chiang Frank Wang {Yu-Chiang Frank Wang Dblpdaxbgja}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Towards Interpretable Face Recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Co-Mining: Deep Face Recognition With Noisy Labels",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Few-Shot Adaptive Gaze Estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Live Face De-Identification in Video",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Face Video Deblurring Using 3D Facial Priors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Semi-Supervised Monocular 3D Face Reconstruction With End-to-End Shape-Preserved Domain Transfer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "3D Face Modeling From Diverse Raw Scan Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Decoupled 3D Facial Shape Model by Adversarial Training",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Photo-Realistic Facial Details Synthesis From Single Image",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "S2GAN: Share Aging Factors Across Ages and Share Aging Trends Among Individuals",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PuppetGAN: Cross-Domain Image Manipulation by Demonstration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Few-Shot Adversarial Learning of Realistic Neural Talking Head Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pose-Aware Multi-Level Feature Network for Human Object Interaction Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TRB: A Novel Triplet Representation for Understanding 2D Human Body",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Trajectory Dependencies for Human Motion Prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cross-Domain Adaptation for Animal Pose Estimation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Everything You Need to Know to Reproduce SOTA Deep Learning Models",
+     "authors": [
+      "Hang Zhang [organizer]",
+      "Tong He [organizer]",
+      "Zhi Zhang [organizer]",
+      "Zhongyue Zhang {Zhongyue Zhang Dblpbffxggie} [organizer]",
+      "Haibin Lin {Haibin Lin Dblpbecxbicj} [organizer]",
+      "Aston Zhang {Aston Zhang Dblpbecxjbfa} [organizer]",
+      "Mu Li [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: From Image Restoration to Enhancement and Beyond",
+     "authors": [
+      "Radu Timofte {Radu Timofte Dblpcexigbg} [organizer]",
+      "Shuhang Gu {Shuhang Gu Dblpbcgxbaci} [organizer]",
+      "Martin Danelljan {Martin Danelljan Dblpbfbxiiei} [organizer]",
+      "Zhiwu Huang {Zhiwu Huang Dblpehxhhbb} [organizer]",
+      "Robby T. Tan {Robby T. Tan Dblptxrobbyttan} [organizer]",
+      "Dengxin Dai {Dengxin Dai Dblpjixigbg} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Global Optimization for Geometric Understanding with Provable Guarantees",
+     "authors": [
+      "Luca Carlone {Luca Carlone Dblphcxidgg} [organizer]",
+      "Tat-Jun Chin {Tat-Jun Chin Dblpjfxcadg} [organizer]",
+      "Anders Eriksson {Anders Eriksson Dblpihxebeb} [organizer]",
+      "Fredrik Kahl {Fredrik Kahl Dblpabxhabd} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Interpretable Machine Learning for Computer Vision",
+     "authors": [
+      "Bolei Zhou {Bolei Zhou Dblpegxiagg} [organizer]",
+      "Zeynep Akata {Zeynep Akata Dblpbbhxeidi} [organizer]",
+      "Andrea Vedaldi {Andrea Vedaldi Dblpjjxcicf} [organizer]",
+      "Trevor Darrell {Trevor Darrell Dblpdxtrevordarrell} [organizer]",
+      "Alan L. Yuille {Alan L. Yuille Dblpyxalanlyuille} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Understanding Color and the In-Camera Image Processing Pipeline for Computer Vision",
+     "authors": [
+      "Michael S. Brown {Michael S. Brown Dblpacxehdd} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Holistic 3D Reconstruction: Learning to Reconstruct Holistic 3D Structures from Sensorial Data",
+     "authors": [
+      "Zihan Zhou {Zihan Zhou Dblpaaxgfcfyb} [organizer]",
+      "Yasutaka Furukawa {Yasutaka Furukawa Dblpdhxbhca} [organizer]",
+      "Yi Ma {Yi Ma Dblpgjxbbbcyb} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Visual Recognition for Images, Video, and 3D",
+     "authors": [
+      "Alexander Kirillov {Alexander Kirillov Dblpbhcxbdij} [organizer]",
+      "Ross Girshick {Ross B. Girshick Dblpijxhgfi} [organizer]",
+      "Kaiming He {Kaiming He Dblpdexhgfj} [organizer]",
+      "Justin Johnson {Justin Johnson Dblpaexddjgyb} [organizer]",
+      "Georgia Gkioxari {Georgia Gkioxari Dblpbdfxeijf} [organizer]",
+      "Christoph Feichtenhofer {Christoph Feichtenhofer Dblpbchxbjdh} [organizer]",
+      "Saining Xie {Saining Xie Dblpbcgxajga} [organizer]",
+      "Haoqi Fan {Haoqi Fan Dblpbdhxfheh} [organizer]",
+      "Yuxin Wu {Yuxin Wu Dblpjaxijheye} [organizer]",
+      "Nikhila Ravi {Nikhila Ravi Dblpceixhgfa} [organizer]",
+      "Wan-Yen Lo {Wan-Yen Lo Dblpfcxbfgi} [organizer]",
+      "Piotr Dollár {Piotr Dollár Dblpgcxhfa} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Large-Scale Visual Place Recognition and Image-Based Localization",
+     "authors": [
+      "Eric Brachmann {Eric Brachmann Dblpbbhxjgij} [organizer]",
+      "Torsten Sattler {Torsten Sattler Dblpfbxjafe} [organizer]",
+      "Giorgos Tolias {Giorgos Tolias Dblpajxegfc} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Accelerating Computer Vision With Mixed Precision",
+     "authors": [
+      "Arun Mallya {Arun Mallya Dblpbehxcbeg} [organizer]",
+      "Carl Case {Carl Case Dblpgjxjjgh} [organizer]",
+      "Paulius Micikevicius {Paulius Micikevicius Dblpdhxdfh} [organizer]",
+      "Pavlo Molchanov {Pavlo Molchanov Dblpbgfxibgj} [organizer]",
+      "Karan Sapra {Karan Sapra Dblpgaxbaaie} [organizer]",
+      "Guilin Liu {Guilin Liu Dblpifxeac} [organizer]",
+      "Ting-Chun Wang {Ting-Chun Wang Dblpbbjxacaj} [organizer]",
+      "Ming-Yu Liu {Ming-Yu Liu Dblpbhxidgiyb} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Second- and Higher-Order Representations in Computer Vision",
+     "authors": [
+      "Piotr Koniusz {Piotr Koniusz Dblpcfxigbg} [organizer]",
+      "Mehrtash Harandi {Mehrtash Harandi Dblpjcxfjcb} [organizer]",
+      "Lei Wang {Lei Wang Dblpwxleiwangb} [organizer]",
+      "Ruiping Wang {Ruiping Wang Dblpgaxbfcjyb} [organizer]"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaaxbaddg": "00/10336",
+  "Dblpaaxgfcfyb": "00/6525-1",
+  "Dblpabxhabd": "01/7013",
+  "Dblpacxehdd": "02/4733",
+  "Dblpaexddjgyb": "04/3396-1",
+  "Dblpahxchag": "07/2706",
+  "Dblpajxegfc": "09/4652",
+  "Dblpbbhxeidi": "117/4838",
+  "Dblpbbhxjgij": "117/9689",
+  "Dblpbbjxacaj": "119/0209",
+  "Dblpbbjxbejf": "119/1495",
+  "Dblpbcgxajga": "126/0960",
+  "Dblpbcgxbaci": "126/1028",
+  "Dblpbchxbjdh": "127/1937",
+  "Dblpbdfxeijf": "135/4895",
+  "Dblpbdhxfheh": "137/5747",
+  "Dblpbecxbicj": "142/1829",
+  "Dblpbecxjbfa": "142/9150",
+  "Dblpbehxcbeg": "147/2146",
+  "Dblpbfbxiiei": "151/8848",
+  "Dblpbffxggie": "155/6684",
+  "Dblpbfxfehb": "15/5471",
+  "Dblpbgfxibgj": "165/8169",
+  "Dblpbhcxbdij": "172/1389",
+  "Dblpbhxidgiyb": "17/8368-1",
+  "Dblpbhxjib": "17/981",
+  "Dblpceixhgfa": "248/7650",
+  "Dblpcexigbg": "24/8616",
+  "Dblpcfxigbg": "25/8616",
+  "Dblpcxdavidcrandall": "c/DavidCrandall",
+  "Dblpdaxbgja": "30/1690",
+  "Dblpdexhgfj": "34/7659",
+  "Dblpdhxbhca": "37/1720",
+  "Dblpdhxdfh": "37/357",
+  "Dblpdxtrevordarrell": "d/TrevorDarrell",
+  "Dblpefxbaddg": "45/10336",
+  "Dblpefxbbf": "45/115",
+  "Dblpefxhfjc": "45/7592",
+  "Dblpegxiagg": "46/8066",
+  "Dblpehxhhbb": "47/7711",
+  "Dblpehxieid": "47/8483",
+  "Dblpeixeadd": "48/4033",
+  "Dblpfaxbjbi": "50/1918",
+  "Dblpfbxjafe": "51/9054",
+  "Dblpfcxbfgi": "52/1568",
+  "Dblpgaxbaaie": "60/10084",
+  "Dblpgaxbfcjyb": "60/1529-1",
+  "Dblpgbxbbea": "61/1140",
+  "Dblpgcxchfayb": "62/2750-1",
+  "Dblpgcxhfa": "62/750",
+  "Dblpgjxbbbcyb": "69/1112-1",
+  "Dblpgjxigfi": "69/8658",
+  "Dblpgjxjjgh": "69/9967",
+  "Dblphaxdgjh": "70/3697",
+  "Dblphcxidgg": "72/8366",
+  "Dblphdxeiia": "73/4880",
+  "Dblphexhfie": "74/7584",
+  "Dblpifxeac": "85/402",
+  "Dblpihxebeb": "87/4141",
+  "Dblpijxhgfi": "89/7658",
+  "Dblpixhiroshiishikawac": "i/HiroshiIshikawa2",
+  "Dblpjaxijheye": "90/8974-4",
+  "Dblpjcxbaba": "92/1010",
+  "Dblpjcxfbec": "92/5142",
+  "Dblpjcxfjcb": "92/5921",
+  "Dblpjdxehec": "93/4742",
+  "Dblpjfxcadg": "95/2036",
+  "Dblpjixigbg": "98/8616",
+  "Dblpjjxcicf": "99/2825",
+  "Dblptxrobbyttan": "t/RobbyTTan",
+  "Dblpwxleiwangb": "w/LeiWang1",
+  "Dblpyxalanlyuille": "y/AlanLYuille"
+ }
+}

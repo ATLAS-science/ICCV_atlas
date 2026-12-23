@@ -17,9 +17,13 @@ intro: >-
 # e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
 # the page shows it only when the button "Suggestions & corrections" is pressed
 contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+# at ICCV a paper shown in a poster session is an ordinary full paper of the proceedings
+kinds:
+  paper: ["Poster Session", "^Posters and Demos"]
 gaps: >-
   Missing: the papers of the first conference (London, 1987), which no open catalogue lists one by one; the programmes
-  (sessions, session chairs, invited talks, tutorials).
+  (sessions, session chairs, invited talks, tutorials) of 1988-2001, 2005, 2007 and 2011; only a part of the programme is
+  known for 2003, 2009 (sessions without chairs), 2013, 2015 (keynotes) and 2021 (keynote and panels).
 talks_note: >-
   Invited talks, tutorials, panels and session chairs are shown with a label and counted apart from the papers; choose what
   to see in the list “Show”.

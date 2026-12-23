@@ -1,6 +1,7 @@
 # ICCV 2015
 # source: https://dblp.org/db/conf/iccv/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://www.pamitc.org/iccv15/plenary.html (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 1 papers of the proceedings placed in their sessions, 0 talks only in the programme, 525 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
 Ask Your Neurons: A Neural-Based Approach to Answering Questions about Images | Mateusz Malinowski {Mateusz Malinowski Dblpbaxdefb}; Marcus Rohrbach {Marcus Rohrbach Dblpgfxhchb}; Mario Fritz {Mario Fritz Dblpahxfhab}
 Segment-Phrase Table for Semantic Segmentation, Visual Entailment and Paraphrasing | Hamid Izadinia {Hamid Izadinia Dblpifxhcgi}; Fereshteh Sadeghi {Fereshteh Sadeghi Dblpbdxhcha}; Santosh Kumar Divvala {Santosh Kumar Divvala Dblpidxhgfi}; Hannaneh Hajishirzi {Hannaneh Hajishirzi Dblpfcxbcjg}; Yejin Choi {Yejin Choi Dblpijxfhjyb}; Ali Farhadi {Ali Farhadi Dblpdhxficg}
 Aligning Books and Movies: Towards Story-Like Visual Explanations by Watching Movies and Reading Books | Yukun Zhu {Yukun Zhu Dblpbixbahhh}; Ryan Kiros {Ryan Kiros Dblpcccxjejf}; Richard S. Zemel {Richard S. Zemel Dblpbgxgdgg}; Ruslan Salakhutdinov {Ruslan Salakhutdinov Dblpgcxfiie}; Raquel Urtasun {Raquel Urtasun Dblpuxraquelurtasun}; Antonio Torralba {Antonio Torralba Dblptxantoniobtorralba}; Sanja Fidler {Sanja Fidler Dblpaixggah}
@@ -76,7 +77,6 @@ Learning to Boost Filamentary Structure Segmentation | Lin Gu {Lin Gu Dblphaxdeb
 Weakly-Supervised Structured Output Learning with Flexible and Latent Graphs Using High-Order Loss Functions | Gustavo Carneiro {Gustavo Carneiro Dblpfdxdgaj}; Tingying Peng {Tingying Peng Dblpacxbbfbb}; Christine Bayer {Christine Bayer Dblpbegxdhff}; Nassir Navab {Nassir Navab Dblpnxnassirnavab}
 Efficient Classifier Training to Minimize False Merges in Electron Microscopy Segmentation | Toufiq Parag {Toufiq Parag Dblpcbxcccb}; Dan C. Ciresan {Dan C. Ciresan Dblpcdxgjcc}; Alessandro Giusti {Alessandro Giusti Dblphbxgfci}
 On Statistical Analysis of Neuroimages with Imperfect Registration | Won Hwa Kim {Won Hwa Kim Dblpbcxbachi}; Sathya N. Ravi {Sathya N. Ravi Dblpbfjxcbcd}; Sterling C. Johnson {Sterling C. Johnson Dblpejxichd}; Ozioma C. Okonkwo {Ozioma C. Okonkwo Dblpbfaxddcj}; Vikas Singh {Vikas Singh Dblpcgxbiba}
-Convex Optimization with Abstract Linear Operators | Steven Diamond {Steven Diamond Dblpbfdxbjib}; Stephen P. Boyd {Stephen P. Boyd Dblpbxspboyd}
 Building Dynamic Cloud Maps from the Ground Up | Calvin Murdock {Calvin Murdock Dblpbchxaefe}; Nathan Jacobs {Nathan Jacobs Dblpicxdbea}; Robert Pless {Robert Pless Dblphgxbjgh}
 A Versatile Learning-Based 3D Temporal Tracker: Scalable, Robust, Online | David Joseph Tan {David Joseph Tan Dblpbbjxbcif}; Federico Tombari {Federico Tombari Dblpbgxdfdj}; Slobodan Ilic {Slobodan Ilic Dblphgxca}; Nassir Navab {Nassir Navab Dblpnxnassirnavab}
 Realtime Edge-Based Visual Odometry for a Monocular Camera | Juan Jose Tarrio {Juan Jose Tarrio Dblpbhgxbfbj}; Sol Pedre {Sol Pedre Dblpfexhfef}
@@ -527,3 +527,5 @@ Partial Person Re-Identification | Wei-Shi Zheng {Wei-Shi Zheng Dblpdaxidjj}; Xi
 Shape Interaction Matrix Revisited and Robustified: Efficient Subspace Clustering with Corrupted and Incomplete Data | Pan Ji {Pan Ji Dblpbddxgfcf}; Mathieu Salzmann {Mathieu Salzmann Dblpbixefdd}; Hongdong Li {Hongdong Li Dblpfjxeifj}
 Multiple Hypothesis Tracking Revisited | Chanho Kim {Chanho Kim Dblpbdfxejaf}; Fuxin Li {Fuxin Li Dblpadxchid}; Arridhana Ciptadi {Arridhana Ciptadi Dblpehxiej}; James M. Rehg {James M. Rehg Dblprxjmrehg}
 Learning to Track: Online Multi-object Tracking by Decision Making | Yu Xiang {Yu Xiang Dblpaaxghbg}; Alexandre Alahi {Alexandre Alahi Dblpeixdeff}; Silvio Savarese {Silvio Savarese Dblpfaxdfhi}
+@session Plenary Session | 
+@keynote Convex Optimization with Abstract Linear Operators | Steven Diamond {Steven Diamond Dblpbfdxbjib}; Stephen P. Boyd {Stephen P. Boyd Dblpbxspboyd}

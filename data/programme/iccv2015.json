@@ -1,0 +1,24 @@
+{
+ "year": 2015,
+ "source": "https://www.pamitc.org/iccv15/plenary.html",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Plenary Session",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Convex Optimization with Abstract Linear Operators",
+     "authors": [
+      "Stephen Boyd {Stephen P. Boyd Dblpbxspboyd}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbxspboyd": "b/SPBoyd"
+ }
+}
