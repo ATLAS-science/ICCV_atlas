@@ -90,7 +90,6 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [PERHAPS](https://atlas-science.github.io/ICCV_atlas/perhaps/) | Workshop on Performance Evaluation on Recognition of Human Actions and Pose Estimation Methods | 2011 | 4 |
 | [PGMs](https://atlas-science.github.io/ICCV_atlas/ipgm/) | Workshop on Inference for Probabilistic Graphical Models | 2013 | 5 |
 | [RCV (Resource Efficient)](https://atlas-science.github.io/ICCV_atlas/resourcecv/) | Workshop on Resource Efficient Deep Learning for Computer Vision | 2023 | 48 |
-| [RePSS](https://atlas-science.github.io/ICCV_atlas/repss/) | Workshop and Challenge on Remote Physiological Signal Sensing | 2021 | 5 |
 | [Responsible Imaging](https://atlas-science.github.io/ICCV_atlas/respimaging/) | Workshop on Responsible Imaging | 2025 | 4 |
 | [RHWC](https://atlas-science.github.io/ICCV_atlas/rhwc/) | To NeRF or Not to NeRF: A View Synthesis Challenge for Human Heads | 2023 | 2 |
 | [RIWM](https://atlas-science.github.io/ICCV_atlas/riwm/) | Workshop on Reliable and Interactable World Models | 2025 | 1 |
