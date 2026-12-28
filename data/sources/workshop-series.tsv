@@ -84,7 +84,6 @@ oceanvision	OceanVision	Workshop on Computer Vision in the Ocean	seeing in the s
 odi3d	3DODI	Workshop on 3D Object Detection from Images	finding objects in 3D from ordinary images
 ovis	OVIS	Occluded Video Instance Segmentation Workshop and Challenge	following objects that hide behind each other
 perhaps	PERHAPS	Workshop on Performance Evaluation on Recognition of Human Actions and Pose Estimation Methods	fair comparison of programs that recognize actions and poses
-repss	RePSS	Workshop and Challenge on Remote Physiological Signal Sensing	measuring the pulse by a camera
 resourcecv	RCV (Resource Efficient)	Workshop on Resource Efficient Deep Learning for Computer Vision	small and fast neural networks
 respimaging	Responsible Imaging	Workshop on Responsible Imaging	honest and fair use of cameras
 rhwc	RHWC	To NeRF or Not to NeRF: A View Synthesis Challenge for Human Heads	drawing a head from a new side
